@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AB%25C3%25BCnyamin_%25C4%25B0BRAH%25C4%25B0MO%25C4%259ELU%2FKitaplar%2F%25C4%25B0SLAM_F%25C4%25B0LOZOFLARI"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Omar_Khayyam2.JPG?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>İslam Filozofları</h4><p class="sub">Kindî’den sonrasına</p><p class="note">İslam düşünce tarihinin filozofları ve bilginleri.</p><p class="note count">92 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:B%C3%BCnyamin_%C4%B0BRAH%C4%B0MO%C4%9ELU/Kitaplar/%C4%B0SLAM_F%C4%B0LOZOFLARI">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AB%25C3%25BCnyamin_%25C4%25B0BRAH%25C4%25B0MO%25C4%259ELU%2FKitaplar%2F%25C4%25B0SLAM_F%25C4%25B0LOZOFLARI">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AArkeograf%2FKitaplar%2FMusevilik%2C_H%25C4%25B1ristiyanl%25C4%25B1k%2C_%25C4%25B0slam"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Abrahamic_religions.png?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Musevilik, Hıristiyanlık, İslam</h4><p class="sub">İbrahimî dinler</p><p class="note">Ortak peygamberler, inançlar ve topluluklar.</p><p class="note count">38 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Arkeograf/Kitaplar/Musevilik,_H%C4%B1ristiyanl%C4%B1k,_%C4%B0slam">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AArkeograf%2FKitaplar%2FMusevilik%2C_H%25C4%25B1ristiyanl%25C4%25B1k%2C_%25C4%25B0slam">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

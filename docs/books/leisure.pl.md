@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FLe%25C5%259Bna_Ksi%25C4%2599ga_CDPH"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/General_Baden-Powell,_Bain_news_service_photo_portrait.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Leśna Księga CDPH</h4><p class="sub">Poradnik harcerski</p><p class="note">Organizacje, stopnie, symbole i historia harcerstwa i skautingu.</p><p class="note count">85 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedia:Ksi%C4%85%C5%BCki/Le%C5%9Bna_Ksi%C4%99ga_CDPH">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FLe%25C5%259Bna_Ksi%25C4%2599ga_CDPH">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

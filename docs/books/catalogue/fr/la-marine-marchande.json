@@ -1,0 +1,472 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-marine-marchande",
+   "name": "La marine marchande",
+   "book_title": "La marine marchande",
+   "book_subtitle": "Cargos, équipages et routes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "La plupart des marchandises voyagent par mer. Les navires qui les portent, les routes qu'ils suivent, leurs équipages et les règles du métier.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre décrit le transport de marchandises par mer. Chaque article a été choisi pour un maillon de la chaîne : le navire, la route, les gens de mer, l'entreprise ou la règle.\n\nOn découvre d'abord les types de navires, puis les grandes routes, leurs canaux et leurs détroits. Un chapitre est consacré aux équipages et à leur formation, un autre aux armateurs, aux contrats et à la classification. Le dernier traite des conventions internationales, de la pollution, de la piraterie et des naufrages.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes deux photos montrent de grands porte-conteneurs. La conclusion est le poème « L'Albatros » de Charles Baudelaire, pris sur Wikisource : il met en scène des hommes d'équipage et l'oiseau qui suit leur navire.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les compagnies, les flottes et les chiffres changent vite, et le droit maritime demande des sources officielles. Les articles viennent de Wikipédia : leur qualité varie d'une page à l'autre et certains sont courts. Chaque page garde son texte, ses images et ses références, ce qui permet de vérifier une information ou de poursuivre la lecture.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Albatros — Charles Baudelaire\n\nSouvent, pour s’amuser, les hommes d’équipage\nPrennent des albatros, vastes oiseaux des mers,\nQui suivent, indolents compagnons de voyage,\nLe navire glissant sur les gouffres amers.\n\nÀ peine les ont-ils déposés sur les planches,\nQue ces rois de l’azur, maladroits et honteux,\nLaissent piteusement leurs grandes ailes blanches\nComme des avirons traîner à côté d’eux.\n\nCe voyageur ailé, comme il est gauche et veule !\nLui, naguère si beau, qu’il est comique et laid !\nL’un agace son bec avec un brûle-gueule,\nL’autre mime, en boitant, l’infirme qui volait !\n\nLe Poëte est semblable au prince des nuées\nQui hante la tempête et se rit de l’archer ;\nExilé sur le sol au milieu des huées,\nSes ailes de géant l’empêchent de marcher.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L%E2%80%99Albatros",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Marine marchande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marine_marchande",
+     "selected": true
+    },
+    {
+     "title": "Roulier (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roulier_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Cargo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cargo",
+     "selected": true
+    },
+    {
+     "title": "Porte-conteneurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porte-conteneurs",
+     "selected": true
+    },
+    {
+     "title": "Pétrolier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9trolier",
+     "selected": true
+    },
+    {
+     "title": "Vraquier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vraquier",
+     "selected": true
+    },
+    {
+     "title": "Méthanier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thanier",
+     "selected": true
+    },
+    {
+     "title": "Chimiquier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chimiquier",
+     "selected": true
+    },
+    {
+     "title": "Navire frigorifique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navire_frigorifique",
+     "selected": true
+    },
+    {
+     "title": "Transport maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transport_maritime",
+     "selected": true
+    },
+    {
+     "title": "Route maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_maritime",
+     "selected": true
+    },
+    {
+     "title": "Conteneur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conteneur",
+     "selected": true
+    },
+    {
+     "title": "Canal de Suez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_de_Suez",
+     "selected": true
+    },
+    {
+     "title": "Canal de Panama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
+     "selected": true
+    },
+    {
+     "title": "Détroit de Malacca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Malacca",
+     "selected": true
+    },
+    {
+     "title": "Détroit d'Ormuz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_d%27Ormuz",
+     "selected": true
+    },
+    {
+     "title": "Route maritime du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_maritime_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Passage du Nord-Ouest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passage_du_Nord-Ouest",
+     "selected": true
+    },
+    {
+     "title": "Cap Horn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cap_Horn",
+     "selected": true
+    },
+    {
+     "title": "École nationale de la marine marchande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_de_la_marine_marchande",
+     "selected": true
+    },
+    {
+     "title": "Équipage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipage",
+     "selected": true
+    },
+    {
+     "title": "Quart (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quart_%28marine%29",
+     "selected": true
+    },
+    {
+     "title": "École nationale supérieure maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_sup%C3%A9rieure_maritime",
+     "selected": true
+    },
+    {
+     "title": "Inscription maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inscription_maritime",
+     "selected": true
+    },
+    {
+     "title": "Scorbut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scorbut",
+     "selected": true
+    },
+    {
+     "title": "Pavillon de complaisance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pavillon_de_complaisance",
+     "selected": true
+    },
+    {
+     "title": "Armateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armateur",
+     "selected": true
+    },
+    {
+     "title": "CMA CGM",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CMA_CGM",
+     "selected": true
+    },
+    {
+     "title": "Maersk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maersk",
+     "selected": true
+    },
+    {
+     "title": "Mediterranean Shipping Company",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mediterranean_Shipping_Company",
+     "selected": true
+    },
+    {
+     "title": "Cosco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cosco",
+     "selected": true
+    },
+    {
+     "title": "Hapag-Lloyd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hapag-Lloyd",
+     "selected": true
+    },
+    {
+     "title": "Affrètement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affr%C3%A8tement",
+     "selected": true
+    },
+    {
+     "title": "Connaissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Connaissement",
+     "selected": true
+    },
+    {
+     "title": "Compagnie royale d'assurances maritimes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_royale_d%27assurances_maritimes",
+     "selected": true
+    },
+    {
+     "title": "Lloyd's Register",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lloyd%27s_Register",
+     "selected": true
+    },
+    {
+     "title": "Société de classification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_de_classification",
+     "selected": true
+    },
+    {
+     "title": "Organisation maritime internationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_maritime_internationale",
+     "selected": true
+    },
+    {
+     "title": "SOLAS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SOLAS",
+     "selected": true
+    },
+    {
+     "title": "Marpol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marpol",
+     "selected": true
+    },
+    {
+     "title": "Droit maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_maritime",
+     "selected": true
+    },
+    {
+     "title": "Piraterie moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piraterie_moderne",
+     "selected": true
+    },
+    {
+     "title": "Marée noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9e_noire",
+     "selected": true
+    },
+    {
+     "title": "Naufrage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naufrage",
+     "selected": true
+    },
+    {
+     "title": "Ballast (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballast_%28marine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La flotte marchande",
+     "level": 1,
+     "article_keys": [
+      "fr:title:marine marchande",
+      "fr:title:roulier (navire)",
+      "fr:title:cargo",
+      "fr:title:porte-conteneurs",
+      "fr:title:pétrolier",
+      "fr:title:vraquier",
+      "fr:title:méthanier",
+      "fr:title:chimiquier",
+      "fr:title:navire frigorifique"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les marchandises et les routes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:transport maritime",
+      "fr:title:route maritime",
+      "fr:title:conteneur",
+      "fr:title:canal de suez",
+      "fr:title:canal de panama",
+      "fr:title:détroit de malacca",
+      "fr:title:détroit d'ormuz",
+      "fr:title:route maritime du nord",
+      "fr:title:passage du nord-ouest",
+      "fr:title:cap horn"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les équipages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:école nationale de la marine marchande",
+      "fr:title:équipage",
+      "fr:title:quart (marine)",
+      "fr:title:école nationale supérieure maritime",
+      "fr:title:inscription maritime",
+      "fr:title:scorbut",
+      "fr:title:pavillon de complaisance"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Compagnies et acteurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:armateur",
+      "fr:title:cma cgm",
+      "fr:title:maersk",
+      "fr:title:mediterranean shipping company",
+      "fr:title:cosco",
+      "fr:title:hapag-lloyd",
+      "fr:title:affrètement",
+      "fr:title:connaissement",
+      "fr:title:compagnie royale d'assurances maritimes",
+      "fr:title:lloyd's register",
+      "fr:title:société de classification"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Règles et dangers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:organisation maritime internationale",
+      "fr:title:solas",
+      "fr:title:marpol",
+      "fr:title:droit maritime",
+      "fr:title:piraterie moderne",
+      "fr:title:marée noire",
+      "fr:title:naufrage",
+      "fr:title:ballast (marine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:marine marchande",
+    "fr:title:roulier (navire)",
+    "fr:title:cargo",
+    "fr:title:porte-conteneurs",
+    "fr:title:pétrolier",
+    "fr:title:vraquier",
+    "fr:title:méthanier",
+    "fr:title:chimiquier",
+    "fr:title:navire frigorifique",
+    "fr:title:transport maritime",
+    "fr:title:route maritime",
+    "fr:title:conteneur",
+    "fr:title:canal de suez",
+    "fr:title:canal de panama",
+    "fr:title:détroit de malacca",
+    "fr:title:détroit d'ormuz",
+    "fr:title:route maritime du nord",
+    "fr:title:passage du nord-ouest",
+    "fr:title:cap horn",
+    "fr:title:école nationale de la marine marchande",
+    "fr:title:équipage",
+    "fr:title:quart (marine)",
+    "fr:title:école nationale supérieure maritime",
+    "fr:title:inscription maritime",
+    "fr:title:scorbut",
+    "fr:title:pavillon de complaisance",
+    "fr:title:armateur",
+    "fr:title:cma cgm",
+    "fr:title:maersk",
+    "fr:title:mediterranean shipping company",
+    "fr:title:cosco",
+    "fr:title:hapag-lloyd",
+    "fr:title:affrètement",
+    "fr:title:connaissement",
+    "fr:title:compagnie royale d'assurances maritimes",
+    "fr:title:lloyd's register",
+    "fr:title:société de classification",
+    "fr:title:organisation maritime internationale",
+    "fr:title:solas",
+    "fr:title:marpol",
+    "fr:title:droit maritime",
+    "fr:title:piraterie moderne",
+    "fr:title:marée noire",
+    "fr:title:naufrage",
+    "fr:title:ballast (marine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:OOCL_Zeebrugge_IMO_9908140_C_Hamburg_25-11-2023_(1).jpg",
+    "title": "OOCL_Zeebrugge_IMO_9908140_C_Hamburg_25-11-2023_(1).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:MV_Umm_Salal_R01.jpg",
+    "title": "MV_Umm_Salal_R01.jpg"
+   }
+  }
+ ]
+}

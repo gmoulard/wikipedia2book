@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACHaSePoiNT%2FKitaplar%2FAntikM%25C4%25B1s%25C4%25B1r"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Antik Mısır</h4><p class="sub">Firavunların ülkesi</p><p class="note">Ptolemaios Hanedanı, Horus, Manetho ve nekropoller.</p><p class="note count">6 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:CHaSePoiNT/Kitaplar/AntikM%C4%B1s%C4%B1r">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACHaSePoiNT%2FKitaplar%2FAntikM%25C4%25B1s%25C4%25B1r">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACan_%25C3%2596mer_-_Wiki%2FKitaplar%2FKartacaTarihi"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Hannibal_route_of_invasion.gif?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Kartaca Tarihi</h4><p class="sub">Pön Savaşları</p><p class="note">Roma ile Kartaca’nın üç büyük savaşı ve Hannibal.</p><p class="note count">6 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Can_%C3%96mer_-_Wiki/Kitaplar/KartacaTarihi">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACan_%25C3%2596mer_-_Wiki%2FKitaplar%2FKartacaTarihi">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

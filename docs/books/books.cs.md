@@ -51,6 +51,16 @@ Texty článků mají licenci CC BY-SA 4.0 (uveďte zdroj a zachovejte stejnou l
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Pro dospělé (18+): sexualita a erotická literatura</h4></a><p>0 knih</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## Najít další knihy
+
+- [Nápověda: knihy na Wikipedii](https://cs.wikipedia.org/wiki/N%C3%A1pov%C4%9Bda:Editor_knih)
+- [Kategorie knih Wikipedie](https://cs.wikipedia.org/wiki/Kategorie:Wikipedie:Knihy)
+- [Seznam knih projektu](https://cs.wikipedia.org/wiki/Special:PrefixIndex/Wikipedie:Knihy/)
+- [Hledat knihy uživatelů](https://cs.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Knihy%22&ns2=1&fulltext=1)
+- [Wikiknihy](https://cs.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Sestavte si vlastní knihu: [pokyny ke zkopírování](prompts.md).
 
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

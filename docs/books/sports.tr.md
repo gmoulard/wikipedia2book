@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACagdix%2FKitaplar%2FOlimpik_Sporlar"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Phelps_400m_IM_Missouri_GP_2008.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Olimpik Sporlar</h4><p class="sub">Yaz ve kış dalları</p><p class="note">Yüzme, sutopu ve diğer olimpiyat sporları.</p><p class="note count">60 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Cagdix/Kitaplar/Olimpik_Sporlar">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACagdix%2FKitaplar%2FOlimpik_Sporlar">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

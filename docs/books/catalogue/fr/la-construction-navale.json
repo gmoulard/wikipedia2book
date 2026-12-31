@@ -1,0 +1,569 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-construction-navale",
+   "name": "La construction navale",
+   "book_title": "La construction navale",
+   "book_subtitle": "Chantiers et techniques",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Comment naît un navire : la coque, les matériaux, la propulsion, les grands chantiers et les ingénieurs qui ont changé le métier.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit un navire depuis la planche à dessin jusqu'au lancement. Les articles ont été choisis pour le métier, la science de la coque, les techniques d'assemblage, les moteurs, les chantiers et les inventeurs.\n\nLes premiers chapitres présentent le chantier et la coque, avec la flottabilité et la stabilité. Viennent ensuite les matériaux, du bois calfaté aux composites, puis la propulsion, de la voile aux moteurs et au nucléaire. Le livre se termine par de grands chantiers et par des ingénieurs.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre les chantiers de l'Atlantique vus du ciel, la dernière un bâtiment de guerre en construction. La conclusion est « Le Chêne » d'Auguste Brizeux, pris sur Wikisource, où l'arbre devient navire sous la main du charpentier.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce n'est pas un manuel d'architecture navale. Les articles viennent de Wikipédia : leur qualité varie d'une page à l'autre et certains sont courts. Chaque page garde son texte, ses images et ses références, ce qui permet de vérifier une information ou de poursuivre la lecture.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Chêne — Auguste Brizeux\n\nChantons tous le chêne, roi des grands bois !\nChantons tous, jeunes gens, et chantons les arbres verts\nCruel est celui qui coupe les chênes :\nHélas ! combien d’arbres en Bretagne ont été abattus !\n\nLes arbres sont sacrés ! Les Nains, chaque nuit,\nViennent danser autour des vieux chênes ;\nEt les pauvres Trépassés, à la clarté de la lune.\nRépandent là des larmes, des larmes sur la terre.\n\nAvec son feuillage touffu un chêne de cent ans,\nEt avec ses cheveux longs sur le cou un Breton,\nSont comme deux frères : deux frères sans mentir,\nPleins de force et de vie, fermes et durs tous deux.\nJ’ai vu à Scaer un chêne si élevé\nQu’il dressait dans les cieux sa tête au-dessus du vent ;\nJ’y ai trouvé un lutteur si solide\nQu’il avait sur la terre ses pieds comme attachés.\n\nSi le chêne tombait sous les coups du tonnerre,\nUn navire dans son corps profond, un navire sera taillé :\nA l’œuvre donc, charpentier ! puis accourez, marins !\nLe roi des montagnes est encore roi de la mer.\n\nVous aussi, campagnards, venez ! avec chaque branche,\nFaites des pieux et des fléaux, avec la souche une charrue !\nPourtant élevons d’abord à l’angle des chemins\nL’arbre de la croix sur lequel fut attaché Notre-Seigneur.\n\nSur ma tombe, jeunes gens, vous mettrez un chêne ;\nEt le rossignol plaintif chantera sur le faîte :\nLe Barde aux cheveux blonds est ici dans la tombe,\nCelui-là dans son cœur aimait les Bretons.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Harpe_d%E2%80%99Armorique/Le_Ch%C3%AAne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Construction navale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Construction_navale",
+     "selected": true
+    },
+    {
+     "title": "Chantier naval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chantier_naval",
+     "selected": true
+    },
+    {
+     "title": "Architecture navale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_navale",
+     "selected": true
+    },
+    {
+     "title": "Architecte naval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecte_naval",
+     "selected": true
+    },
+    {
+     "title": "Cale (maritime)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cale_%28maritime%29",
+     "selected": true
+    },
+    {
+     "title": "Forme de radoub",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forme_de_radoub",
+     "selected": true
+    },
+    {
+     "title": "Lancement d'un navire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lancement_d%27un_navire",
+     "selected": true
+    },
+    {
+     "title": "Génie maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9nie_maritime",
+     "selected": true
+    },
+    {
+     "title": "Coque (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coque_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Quille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quille",
+     "selected": true
+    },
+    {
+     "title": "Membrure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Membrure",
+     "selected": true
+    },
+    {
+     "title": "Bordé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bord%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Carène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Car%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Franc-bord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franc-bord",
+     "selected": true
+    },
+    {
+     "title": "Tonnage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonnage",
+     "selected": true
+    },
+    {
+     "title": "Déplacement (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9placement_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Équilibre du navire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quilibre_du_navire",
+     "selected": true
+    },
+    {
+     "title": "Poussée d'Archimède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouss%C3%A9e_d%27Archim%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Bulbe d'étrave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bulbe_d%27%C3%A9trave",
+     "selected": true
+    },
+    {
+     "title": "Bois de marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois_de_marine",
+     "selected": true
+    },
+    {
+     "title": "Calfatage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calfatage",
+     "selected": true
+    },
+    {
+     "title": "Rivetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rivetage",
+     "selected": true
+    },
+    {
+     "title": "Soudage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soudage",
+     "selected": true
+    },
+    {
+     "title": "Acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier",
+     "selected": true
+    },
+    {
+     "title": "Aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium",
+     "selected": true
+    },
+    {
+     "title": "Matériau composite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_composite",
+     "selected": true
+    },
+    {
+     "title": "Fibre de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibre_de_verre",
+     "selected": true
+    },
+    {
+     "title": "Antifouling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antifouling",
+     "selected": true
+    },
+    {
+     "title": "Bordages à clin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bordages_%C3%A0_clin",
+     "selected": true
+    },
+    {
+     "title": "Bordages à franc-bord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bordages_%C3%A0_franc-bord",
+     "selected": true
+    },
+    {
+     "title": "Propulsion (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulsion_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Hélice (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9lice_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Gouvernail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouvernail",
+     "selected": true
+    },
+    {
+     "title": "Machine à vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Moteur Diesel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Turbine à vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turbine_%C3%A0_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Propulsion nucléaire navale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulsion_nucl%C3%A9aire_navale",
+     "selected": true
+    },
+    {
+     "title": "Propulseur d'étrave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulseur_d%27%C3%A9trave",
+     "selected": true
+    },
+    {
+     "title": "Chantiers de l'Atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chantiers_de_l%27Atlantique",
+     "selected": true
+    },
+    {
+     "title": "Chantiers de Penhoët",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chantiers_de_Penho%C3%ABt",
+     "selected": true
+    },
+    {
+     "title": "Forges et chantiers de la Méditerranée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forges_et_chantiers_de_la_M%C3%A9diterran%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Harland and Wolff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harland_and_Wolff",
+     "selected": true
+    },
+    {
+     "title": "Meyer Werft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meyer_Werft",
+     "selected": true
+    },
+    {
+     "title": "Fincantieri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fincantieri",
+     "selected": true
+    },
+    {
+     "title": "Naval Group",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naval_Group",
+     "selected": true
+    },
+    {
+     "title": "Arsenal de Venise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arsenal_de_Venise",
+     "selected": true
+    },
+    {
+     "title": "Corderie royale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corderie_royale",
+     "selected": true
+    },
+    {
+     "title": "Ateliers et chantiers de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ateliers_et_chantiers_de_France",
+     "selected": true
+    },
+    {
+     "title": "Frédéric Sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Sauvage",
+     "selected": true
+    },
+    {
+     "title": "Henri Dupuy de Lôme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Dupuy_de_L%C3%B4me",
+     "selected": true
+    },
+    {
+     "title": "Isambard Kingdom Brunel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+     "selected": true
+    },
+    {
+     "title": "Jacques-Noël Sané",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques-No%C3%ABl_San%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Jean-Charles de Borda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Charles_de_Borda",
+     "selected": true
+    },
+    {
+     "title": "Émile Bertin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Bertin",
+     "selected": true
+    },
+    {
+     "title": "William Froude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Froude",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Construire un navire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:construction navale",
+      "fr:title:chantier naval",
+      "fr:title:architecture navale",
+      "fr:title:architecte naval",
+      "fr:title:cale (maritime)",
+      "fr:title:forme de radoub",
+      "fr:title:lancement d'un navire",
+      "fr:title:génie maritime"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La coque et la science",
+     "level": 1,
+     "article_keys": [
+      "fr:title:coque (bateau)",
+      "fr:title:quille",
+      "fr:title:membrure",
+      "fr:title:bordé",
+      "fr:title:carène",
+      "fr:title:franc-bord",
+      "fr:title:tonnage",
+      "fr:title:déplacement (navire)",
+      "fr:title:équilibre du navire",
+      "fr:title:poussée d'archimède",
+      "fr:title:bulbe d'étrave"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Matériaux et techniques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bois de marine",
+      "fr:title:calfatage",
+      "fr:title:rivetage",
+      "fr:title:soudage",
+      "fr:title:acier",
+      "fr:title:aluminium",
+      "fr:title:matériau composite",
+      "fr:title:fibre de verre",
+      "fr:title:antifouling",
+      "fr:title:bordages à clin",
+      "fr:title:bordages à franc-bord"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Propulsion et équipements",
+     "level": 1,
+     "article_keys": [
+      "fr:title:propulsion (navire)",
+      "fr:title:hélice (navire)",
+      "fr:title:gouvernail",
+      "fr:title:machine à vapeur",
+      "fr:title:moteur diesel",
+      "fr:title:turbine à vapeur",
+      "fr:title:propulsion nucléaire navale",
+      "fr:title:propulseur d'étrave"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les grands chantiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chantiers de l'atlantique",
+      "fr:title:chantiers de penhoët",
+      "fr:title:forges et chantiers de la méditerranée",
+      "fr:title:harland and wolff",
+      "fr:title:meyer werft",
+      "fr:title:fincantieri",
+      "fr:title:naval group",
+      "fr:title:arsenal de venise",
+      "fr:title:corderie royale",
+      "fr:title:ateliers et chantiers de france"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les inventeurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:frédéric sauvage",
+      "fr:title:henri dupuy de lôme",
+      "fr:title:isambard kingdom brunel",
+      "fr:title:jacques-noël sané",
+      "fr:title:jean-charles de borda",
+      "fr:title:émile bertin",
+      "fr:title:william froude"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:construction navale",
+    "fr:title:chantier naval",
+    "fr:title:architecture navale",
+    "fr:title:architecte naval",
+    "fr:title:cale (maritime)",
+    "fr:title:forme de radoub",
+    "fr:title:lancement d'un navire",
+    "fr:title:génie maritime",
+    "fr:title:coque (bateau)",
+    "fr:title:quille",
+    "fr:title:membrure",
+    "fr:title:bordé",
+    "fr:title:carène",
+    "fr:title:franc-bord",
+    "fr:title:tonnage",
+    "fr:title:déplacement (navire)",
+    "fr:title:équilibre du navire",
+    "fr:title:poussée d'archimède",
+    "fr:title:bulbe d'étrave",
+    "fr:title:bois de marine",
+    "fr:title:calfatage",
+    "fr:title:rivetage",
+    "fr:title:soudage",
+    "fr:title:acier",
+    "fr:title:aluminium",
+    "fr:title:matériau composite",
+    "fr:title:fibre de verre",
+    "fr:title:antifouling",
+    "fr:title:bordages à clin",
+    "fr:title:bordages à franc-bord",
+    "fr:title:propulsion (navire)",
+    "fr:title:hélice (navire)",
+    "fr:title:gouvernail",
+    "fr:title:machine à vapeur",
+    "fr:title:moteur diesel",
+    "fr:title:turbine à vapeur",
+    "fr:title:propulsion nucléaire navale",
+    "fr:title:propulseur d'étrave",
+    "fr:title:chantiers de l'atlantique",
+    "fr:title:chantiers de penhoët",
+    "fr:title:forges et chantiers de la méditerranée",
+    "fr:title:harland and wolff",
+    "fr:title:meyer werft",
+    "fr:title:fincantieri",
+    "fr:title:naval group",
+    "fr:title:arsenal de venise",
+    "fr:title:corderie royale",
+    "fr:title:ateliers et chantiers de france",
+    "fr:title:frédéric sauvage",
+    "fr:title:henri dupuy de lôme",
+    "fr:title:isambard kingdom brunel",
+    "fr:title:jacques-noël sané",
+    "fr:title:jean-charles de borda",
+    "fr:title:émile bertin",
+    "fr:title:william froude"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chantiers_Atlantique_vue_a%C3%A9rienne.jpg",
+    "title": "Chantiers_Atlantique_vue_aérienne.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:USS_Halyburton_FFG-40_under_construction.jpg",
+    "title": "USS_Halyburton_FFG-40_under_construction.jpg"
+   }
+  }
+ ]
+}

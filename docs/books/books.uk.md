@@ -52,6 +52,16 @@ title: Книги
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Для дорослих (18+): сексуальність та еротична література</h4></a><p>0 книг</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## Знайти більше книг
+
+- [Довідка: книги у Вікіпедії](https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BA%D0%B0:%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8)
+- [Категорія книг Вікіпедії](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%92%D1%96%D0%BA%D1%96%D0%BF%D0%B5%D0%B4%D1%96%D1%8F:%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8)
+- [Покажчик книг проєкту](https://uk.wikipedia.org/wiki/Special:PrefixIndex/%D0%92%D1%96%D0%BA%D1%96%D0%BF%D0%B5%D0%B4%D1%96%D1%8F:%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8/)
+- [Пошук книг користувачів](https://uk.wikipedia.org/wiki/Special:Search?search=intitle%3A%22%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8%22&ns2=1&fulltext=1)
+- [Вікіпідручник](https://uk.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Створіть власну книгу: [запит для копіювання](prompts.md).
 
 Фото: Wikimedia Commons і Вікіпедія.

@@ -1,0 +1,596 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-speleologie",
+   "name": "La spéléologie",
+   "book_title": "La spéléologie",
+   "book_subtitle": "Gouffres, grottes et rivières souterraines",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Sous nos pieds s'ouvrent des puits, des salles immenses et des rivières sans soleil. Les spéléologues les explorent à la lampe, à la corde et parfois sous l'eau.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre descend sous terre : comment les cavernes se forment, qui les a explorées et ce qu'on y trouve. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente la discipline et ses pionniers, de Martel à Michel Siffre. Le deuxième explique le karst, les gouffres et les concrétions. Le troisième décrit les techniques d'exploration, y compris la plongée et le secours. Le quatrième visite de grands gouffres et des grottes de France, le cinquième des cavités célèbres du monde. Le dernier s'intéresse aux animaux cavernicoles et aux grottes ornées de la Préhistoire.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre l'aven Armand, et la dernière page la grotte de Postojna. La conclusion est « Les Stalactites », de Sully Prudhomme, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les records de profondeur et de longueur changent au fil des explorations, et la pratique demande un encadrement qu'aucun livre ne remplace. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Stalactites — Sully Prudhomme\n\nJ’aime les grottes où la torche\nEnsanglante une épaisse nuit,\nOù l’écho fait, de porche en porche,\nUn grand soupir du moindre bruit.\n\nLes stalactites à la voûte\nPendent en pleurs pétrifiés\nDont l’humidité, goutte à goutte,\nTombe lentement à mes pieds.\n\nIl me semble qu’en ces ténèbres\nRègne une douloureuse paix ;\nEt devant ces longs pleurs funèbres\nSuspendus sans sécher jamais,\n\nJe pense aux âmes affligées\nOù dorment d’anciennes amours :\nToutes les larmes sont figées,\nQuelque chose y pleure toujours.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Stalactites_(Prudhomme)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Spéléologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sp%C3%A9l%C3%A9ologie",
+     "selected": true
+    },
+    {
+     "title": "Édouard-Alfred Martel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard-Alfred_Martel",
+     "selected": true
+    },
+    {
+     "title": "Norbert Casteret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norbert_Casteret",
+     "selected": true
+    },
+    {
+     "title": "Haroun Tazieff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haroun_Tazieff",
+     "selected": true
+    },
+    {
+     "title": "Michel Siffre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Siffre",
+     "selected": true
+    },
+    {
+     "title": "Robert de Joly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_de_Joly",
+     "selected": true
+    },
+    {
+     "title": "Guy de Lavaur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guy_de_Lavaur",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de spéléologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_sp%C3%A9l%C3%A9ologie",
+     "selected": true
+    },
+    {
+     "title": "Grotte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte",
+     "selected": true
+    },
+    {
+     "title": "Gouffre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouffre",
+     "selected": true
+    },
+    {
+     "title": "Karst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karst",
+     "selected": true
+    },
+    {
+     "title": "Calcaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calcaire",
+     "selected": true
+    },
+    {
+     "title": "Aven",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aven",
+     "selected": true
+    },
+    {
+     "title": "Doline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doline",
+     "selected": true
+    },
+    {
+     "title": "Lapiaz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lapiaz",
+     "selected": true
+    },
+    {
+     "title": "Siphon (spéléologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siphon_%28sp%C3%A9l%C3%A9ologie%29",
+     "selected": true
+    },
+    {
+     "title": "Rivière souterraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rivi%C3%A8re_souterraine",
+     "selected": true
+    },
+    {
+     "title": "Stalactite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stalactite",
+     "selected": true
+    },
+    {
+     "title": "Stalagmite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stalagmite",
+     "selected": true
+    },
+    {
+     "title": "Concrétion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concr%C3%A9tion",
+     "selected": true
+    },
+    {
+     "title": "Aragonite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aragonite",
+     "selected": true
+    },
+    {
+     "title": "Tunnel de lave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_de_lave",
+     "selected": true
+    },
+    {
+     "title": "Lampe à acétylène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampe_%C3%A0_ac%C3%A9tyl%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Système d'assurage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27assurage",
+     "selected": true
+    },
+    {
+     "title": "Jumar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jumar",
+     "selected": true
+    },
+    {
+     "title": "Plongée souterraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plong%C3%A9e_souterraine",
+     "selected": true
+    },
+    {
+     "title": "Topographie spéléologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Topographie_sp%C3%A9l%C3%A9ologique",
+     "selected": true
+    },
+    {
+     "title": "Canyoning",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canyoning",
+     "selected": true
+    },
+    {
+     "title": "Spéléométrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sp%C3%A9l%C3%A9om%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Réseau du gouffre Berger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_du_gouffre_Berger",
+     "selected": true
+    },
+    {
+     "title": "Gouffre de La Pierre Saint-Martin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouffre_de_La_Pierre_Saint-Martin",
+     "selected": true
+    },
+    {
+     "title": "Gouffre Mirolda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouffre_Mirolda",
+     "selected": true
+    },
+    {
+     "title": "Gouffre Jean-Bernard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouffre_Jean-Bernard",
+     "selected": true
+    },
+    {
+     "title": "Gouffre de Padirac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouffre_de_Padirac",
+     "selected": true
+    },
+    {
+     "title": "Aven Armand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aven_Armand",
+     "selected": true
+    },
+    {
+     "title": "Grotte de Clamouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_de_Clamouse",
+     "selected": true
+    },
+    {
+     "title": "Grotte des Demoiselles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_des_Demoiselles",
+     "selected": true
+    },
+    {
+     "title": "Grotte de la Luire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_de_la_Luire",
+     "selected": true
+    },
+    {
+     "title": "Aven d'Orgnac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aven_d%27Orgnac",
+     "selected": true
+    },
+    {
+     "title": "Grottes de Bétharram",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_de_B%C3%A9tharram",
+     "selected": true
+    },
+    {
+     "title": "Fontaine de Vaucluse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fontaine_de_Vaucluse",
+     "selected": true
+    },
+    {
+     "title": "Mammoth Cave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammoth_Cave",
+     "selected": true
+    },
+    {
+     "title": "Grotte de Postojna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_de_Postojna",
+     "selected": true
+    },
+    {
+     "title": "Grottes de Škocjan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_de_%C5%A0kocjan",
+     "selected": true
+    },
+    {
+     "title": "Grotte aux Cristaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_aux_Cristaux",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Phong Nha-Kẻ Bàng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Phong_Nha-K%E1%BA%BB_B%C3%A0ng",
+     "selected": true
+    },
+    {
+     "title": "Grotte de Fingal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_de_Fingal",
+     "selected": true
+    },
+    {
+     "title": "Krubera-Voronja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Krubera-Voronja",
+     "selected": true
+    },
+    {
+     "title": "Cénote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9note",
+     "selected": true
+    },
+    {
+     "title": "Parc national des grottes de Carlsbad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_des_grottes_de_Carlsbad",
+     "selected": true
+    },
+    {
+     "title": "Troglobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troglobie",
+     "selected": true
+    },
+    {
+     "title": "Protée anguillard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9e_anguillard",
+     "selected": true
+    },
+    {
+     "title": "Chiroptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chiroptera",
+     "selected": true
+    },
+    {
+     "title": "Biospéologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biosp%C3%A9ologie",
+     "selected": true
+    },
+    {
+     "title": "Grotte de Lascaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux",
+     "selected": true
+    },
+    {
+     "title": "Grotte Chauvet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_Chauvet",
+     "selected": true
+    },
+    {
+     "title": "Grotte Cosquer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_Cosquer",
+     "selected": true
+    },
+    {
+     "title": "Art pariétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_pari%C3%A9tal",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La discipline et ses pionniers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:spéléologie",
+      "fr:title:édouard-alfred martel",
+      "fr:title:norbert casteret",
+      "fr:title:haroun tazieff",
+      "fr:title:michel siffre",
+      "fr:title:robert de joly",
+      "fr:title:guy de lavaur",
+      "fr:title:fédération française de spéléologie"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Comment naissent les cavernes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grotte",
+      "fr:title:gouffre",
+      "fr:title:karst",
+      "fr:title:calcaire",
+      "fr:title:aven",
+      "fr:title:doline",
+      "fr:title:lapiaz",
+      "fr:title:siphon (spéléologie)",
+      "fr:title:rivière souterraine",
+      "fr:title:stalactite",
+      "fr:title:stalagmite",
+      "fr:title:concrétion",
+      "fr:title:aragonite",
+      "fr:title:tunnel de lave"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Explorer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lampe à acétylène",
+      "fr:title:système d'assurage",
+      "fr:title:jumar",
+      "fr:title:plongée souterraine",
+      "fr:title:topographie spéléologique",
+      "fr:title:canyoning",
+      "fr:title:spéléométrie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Grands gouffres de France",
+     "level": 1,
+     "article_keys": [
+      "fr:title:réseau du gouffre berger",
+      "fr:title:gouffre de la pierre saint-martin",
+      "fr:title:gouffre mirolda",
+      "fr:title:gouffre jean-bernard",
+      "fr:title:gouffre de padirac",
+      "fr:title:aven armand",
+      "fr:title:grotte de clamouse",
+      "fr:title:grotte des demoiselles",
+      "fr:title:grotte de la luire",
+      "fr:title:aven d'orgnac",
+      "fr:title:grottes de bétharram",
+      "fr:title:fontaine de vaucluse"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Merveilles du monde souterrain",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mammoth cave",
+      "fr:title:grotte de postojna",
+      "fr:title:grottes de škocjan",
+      "fr:title:grotte aux cristaux",
+      "fr:title:parc national de phong nha-kẻ bàng",
+      "fr:title:grotte de fingal",
+      "fr:title:krubera-voronja",
+      "fr:title:cénote",
+      "fr:title:parc national des grottes de carlsbad"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "La vie et la préhistoire sous terre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:troglobie",
+      "fr:title:protée anguillard",
+      "fr:title:chiroptera",
+      "fr:title:biospéologie",
+      "fr:title:grotte de lascaux",
+      "fr:title:grotte chauvet",
+      "fr:title:grotte cosquer",
+      "fr:title:art pariétal"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:spéléologie",
+    "fr:title:édouard-alfred martel",
+    "fr:title:norbert casteret",
+    "fr:title:haroun tazieff",
+    "fr:title:michel siffre",
+    "fr:title:robert de joly",
+    "fr:title:guy de lavaur",
+    "fr:title:fédération française de spéléologie",
+    "fr:title:grotte",
+    "fr:title:gouffre",
+    "fr:title:karst",
+    "fr:title:calcaire",
+    "fr:title:aven",
+    "fr:title:doline",
+    "fr:title:lapiaz",
+    "fr:title:siphon (spéléologie)",
+    "fr:title:rivière souterraine",
+    "fr:title:stalactite",
+    "fr:title:stalagmite",
+    "fr:title:concrétion",
+    "fr:title:aragonite",
+    "fr:title:tunnel de lave",
+    "fr:title:lampe à acétylène",
+    "fr:title:système d'assurage",
+    "fr:title:jumar",
+    "fr:title:plongée souterraine",
+    "fr:title:topographie spéléologique",
+    "fr:title:canyoning",
+    "fr:title:spéléométrie",
+    "fr:title:réseau du gouffre berger",
+    "fr:title:gouffre de la pierre saint-martin",
+    "fr:title:gouffre mirolda",
+    "fr:title:gouffre jean-bernard",
+    "fr:title:gouffre de padirac",
+    "fr:title:aven armand",
+    "fr:title:grotte de clamouse",
+    "fr:title:grotte des demoiselles",
+    "fr:title:grotte de la luire",
+    "fr:title:aven d'orgnac",
+    "fr:title:grottes de bétharram",
+    "fr:title:fontaine de vaucluse",
+    "fr:title:mammoth cave",
+    "fr:title:grotte de postojna",
+    "fr:title:grottes de škocjan",
+    "fr:title:grotte aux cristaux",
+    "fr:title:parc national de phong nha-kẻ bàng",
+    "fr:title:grotte de fingal",
+    "fr:title:krubera-voronja",
+    "fr:title:cénote",
+    "fr:title:parc national des grottes de carlsbad",
+    "fr:title:troglobie",
+    "fr:title:protée anguillard",
+    "fr:title:chiroptera",
+    "fr:title:biospéologie",
+    "fr:title:grotte de lascaux",
+    "fr:title:grotte chauvet",
+    "fr:title:grotte cosquer",
+    "fr:title:art pariétal"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Aven_Armand_01.JPG",
+    "title": "Aven_Armand_01.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Postojnska_jama05072008.jpg",
+    "title": "Postojnska_jama05072008.jpg"
+   }
+  }
+ ]
+}

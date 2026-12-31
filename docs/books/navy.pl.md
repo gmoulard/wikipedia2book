@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FWojna_na_Pacyfiku"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/First_wave_of_LVTs_moves_toward_the_invasion_beaches_-_Peleliu.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Wojna na Pacyfiku</h4><p class="sub">Ofensywa aliancka 1942–1945</p><p class="note">Od szlaku Kokoda i Guadalcanalu po Manilę.</p><p class="note count">12 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedia:Ksi%C4%85%C5%BCki/Wojna_na_Pacyfiku">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FWojna_na_Pacyfiku">Otwórz</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADonatus_Polonorum%2FKsi%25C4%2585%25C5%25BCki%2FMarynarka_Wojenna_II_RP"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/ORP_B%C5%82yskawica_w_nowym_kamufla%C5%BCu_-_02-01-2012.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Marynarka Wojenna II RP</h4><p class="sub">Dywizjony, porty i okręty</p><p class="note">Polska flota wojenna okresu międzywojennego.</p><p class="note count">35 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Donatus_Polonorum/Ksi%C4%85%C5%BCki/Marynarka_Wojenna_II_RP">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADonatus_Polonorum%2FKsi%25C4%2585%25C5%25BCki%2FMarynarka_Wojenna_II_RP">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACansan42%2FKitaplar%2F%25C4%25B0mal_Usulleri"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Heat-Treating-Furnace.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>İmal Usulleri</h4><p class="sub">Metaller ve üretim teknikleri</p><p class="note">Alaşımlar, lehimleme ve ısıl işlem üzerine ders derlemesi.</p><p class="note count">31 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Cansan42/Kitaplar/%C4%B0mal_Usulleri">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACansan42%2FKitaplar%2F%25C4%25B0mal_Usulleri">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

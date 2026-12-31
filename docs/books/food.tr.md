@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AArturo_Ungaro%2FKitaplar%2FPasta_Bah%25C3%25A7esi"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Alinazik.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Pasta Bahçesi</h4><p class="sub">Mutfak sözlüğü</p><p class="note">Yemekler, tatlılar, malzemeler ve yöresel mutfak.</p><p class="note count">191 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Arturo_Ungaro/Kitaplar/Pasta_Bah%C3%A7esi">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AArturo_Ungaro%2FKitaplar%2FPasta_Bah%25C3%25A7esi">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

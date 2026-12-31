@@ -11,6 +11,14 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAnilaras%2FKitaplar%2Fbilgisayar1"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Babbage_Difference_Engine_(Setting_the_input_parameters).jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Bilgisayar</h4><p class="sub">Makineler ve işletim sistemleri</p><p class="note">Kişisel bilgisayarlar, Amiga, MS-DOS, Linux ve ötesi.</p><p class="note count">100 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Anilaras/Kitaplar/bilgisayar1">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAnilaras%2FKitaplar%2Fbilgisayar1">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABulutonem%2FKitaplar%2Fbili%25C5%259Fim"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Internet_map_1024.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Bilişim ve Ağlar</h4><p class="sub">Ağlardan bulut bilişime</p><p class="note">Ağ türleri, Ethernet, depolama ağları ve bulut.</p><p class="note count">25 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Bulutonem/Kitaplar/bili%C5%9Fim">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABulutonem%2FKitaplar%2Fbili%25C5%259Fim">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABagcivan%2FKitaplar%2FTeknoloji_Ge%25C3%25A7mi%25C5%259Fi"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Steve_Wozniak_by_Gage_Skidmore_3_(cropped).jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Teknoloji Geçmişi</h4><p class="sub">Şirketler ve kurucuları</p><p class="note">Microsoft, Apple, Google ve arkalarındaki isimler.</p><p class="note count">18 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Bagcivan/Kitaplar/Teknoloji_Ge%C3%A7mi%C5%9Fi">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABagcivan%2FKitaplar%2FTeknoloji_Ge%25C3%25A7mi%25C5%259Fi">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.
