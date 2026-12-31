@@ -49,6 +49,13 @@ TEXTS = {
         "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
     },
+    "es": {
+        "portal": "books.es.md", "suffix": ".es", "title": "Los libros de los colaboradores", "generated_title": "Libros generados",
+        "generated": "Generado (MCP)", "wikibooks": "Wikilibros", "wikipedia": "Wikipedia", "articles": ("artículo", "artículos"),
+        "pages": ("página", "páginas"), "source": "Página de origen y autores", "open": "Abrir", "soon": "Pronto habrá libros.",
+        "photos": "Fotos", "books": ("libro", "libros"), "stats_generated": "generados", "stats_contributors": "de colaboradores",
+        "total": " en total",
+    },
     "de": {
         "portal": "books.de.md", "suffix": ".de", "title": "Bücher von Mitwirkenden", "generated_title": "Erzeugte Bücher",
         "generated": "Erzeugt (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("Artikel",),
