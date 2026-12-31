@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id")))
 TEXTS = {
     "fa": {
         "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
@@ -117,6 +117,13 @@ TEXTS = {
         "soon": "Knihy se teprve připravují.", "photos": "Obrázky: ", "books": ("kniha", "knihy", "knih"),
         "stats_generated": "generovaných", "stats_contributors": "od přispěvatelů", "total": " celkem",
     },
+    "id": {
+        "portal": "books.id.md", "suffix": ".id", "title": "Buku karya kontributor", "generated_title": "Buku buatan",
+        "generated": "Dibuat (MCP)", "wikibooks": "Wikibuku", "wikipedia": "Wikipedia", "articles": ("artikel",),
+        "pages": ("halaman",), "source": "Halaman asli dan penulis", "open": "Buka", "soon": "Buku akan segera hadir.",
+        "photos": "Foto", "books": ("buku",), "stats_generated": "dibuat dengan MCP",
+        "stats_contributors": "dari kontributor", "total": "",
+    },
 }
 PLURALS = {
     "ar": lambda count: 1 if 3 <= count % 100 <= 10 else 2 if count % 100 >= 11 else 0,
@@ -138,6 +145,7 @@ DONUT_LANGUAGES = (
     ("ar", "Arabe", "#0b7285"),
     ("fa", "Persan", "#7a1f5c"),
     ("cs", "Tchèque", "#b0413e"),
+    ("id", "Indonésien", "#c2410c"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
