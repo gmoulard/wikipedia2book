@@ -1,0 +1,623 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-series-televisees",
+   "name": "Les séries télévisées",
+   "book_title": "Les séries télévisées",
+   "book_subtitle": "Feuilletons marquants",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Épisode après épisode, les séries accompagnent des millions de vies. Du feuilleton d'autrefois aux plateformes, voici les formes et les titres qui ont compté.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte la fiction à épisodes, ses formats et une soixantaine de titres qui ont marqué le petit écran. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier explique les genres et les métiers. Le deuxième revoit des classiques américains et britanniques. Le troisième regarde la production française. Le quatrième suit le renouveau des années 1990 et du début des années 2000. Le cinquième réunit des succès plus récents, et le dernier les chaînes à péage et les plateformes.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le Tardis de la série Doctor Who, et la dernière page les costumes des compagnons du Docteur, exposés à Cardiff. La conclusion est « Roman », d’Arthur Rimbaud, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Chacun a sa liste de séries préférées : celle-ci laisse de côté bien des titres, et les articles dévoilent souvent les intrigues. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Roman — Arthur Rimbaud\n\nOn n’est pas sérieux, quand on a dix-sept ans.\n— Un beau soir, foin des bocks et de la limonade,\nDes cafés tapageurs aux lustres éclatants !\n— On va sous les tilleuls verts de la promenade.\n\nLes tilleuls sentent bon dans les bons soirs de juin !\nL’air est parfois si doux, qu’on ferme la paupière ;\nLe vent chargé de bruits, — la ville n’est pas loin, —\nA des parfums de vigne et des parfums de bière…\n\n— Voilà qu’on aperçoit un tout petit chiffon\nD’azur sombre, encadré d’une petite branche,\nPiqué d’une mauvaise étoile, qui se fond\nAvec de doux frissons, petite et toute blanche…\n\nNuit de juin ! Dix-sept ans ! — On se laisse griser.\nLa sève est du champagne et vous monte à la tête…\nOn divague ; on se sent aux lèvres un baiser\nQui palpite là, comme une petite bête…\n\nLe cœur fou Robinsonne à travers les romans,\n— Lorsque, dans la clarté d’un pâle réverbère,\nPasse une demoiselle aux petits airs charmants,\nSous l’ombre du faux-col effrayant de son père…\n\nEt, comme elle vous trouve immensément naïf,\nTout en faisant trotter ses petites bottines,\nElle se tourne, alerte et d’un mouvement vif…\n— Sur vos lèvres alors meurent les cavatines…\n\nVous êtes amoureux. Loué jusqu’au mois d’août.\nVous êtes amoureux. — Vos sonnets la font rire.\nTous vos amis s’en vont, vous êtes mauvais goût.\n— Puis l’adorée, un soir, a daigné vous écrire… !\n\n— Ce soir-là,… — vous rentrez aux cafés éclatants,\nVous demandez des bocks ou de la limonade…\n— On n’est pas sérieux, quand on a dix-sept ans\nEt qu’on a des tilleuls verts sur la promenade.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_(Rimbaud)/%C3%A9d._Vanier%2C_1895/Roman",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Série télévisée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Feuilleton télévisé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuilleton_t%C3%A9l%C3%A9vis%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sitcom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sitcom",
+     "selected": true
+    },
+    {
+     "title": "Mini-série",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mini-s%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Soap opera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soap_opera",
+     "selected": true
+    },
+    {
+     "title": "Telenovela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Telenovela",
+     "selected": true
+    },
+    {
+     "title": "Scénariste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sc%C3%A9nariste",
+     "selected": true
+    },
+    {
+     "title": "Show runner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Show_runner",
+     "selected": true
+    },
+    {
+     "title": "Générique (œuvre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9rique_%28%C5%93uvre%29",
+     "selected": true
+    },
+    {
+     "title": "Cliffhanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cliffhanger",
+     "selected": true
+    },
+    {
+     "title": "Vidéo à la demande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vid%C3%A9o_%C3%A0_la_demande",
+     "selected": true
+    },
+    {
+     "title": "I Love Lucy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/I_Love_Lucy",
+     "selected": true
+    },
+    {
+     "title": "La Quatrième Dimension (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Quatri%C3%A8me_Dimension_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Chapeau melon et bottes de cuir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chapeau_melon_et_bottes_de_cuir",
+     "selected": true
+    },
+    {
+     "title": "Le Prisonnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Prisonnier",
+     "selected": true
+    },
+    {
+     "title": "Star Trek (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Star_Trek_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Columbo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Columbo",
+     "selected": true
+    },
+    {
+     "title": "Dallas (série télévisée, 1978)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dallas_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%2C_1978%29",
+     "selected": true
+    },
+    {
+     "title": "Doctor Who",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doctor_Who",
+     "selected": true
+    },
+    {
+     "title": "Thierry la Fronde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thierry_la_Fronde",
+     "selected": true
+    },
+    {
+     "title": "Belphégor ou le Fantôme du Louvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belph%C3%A9gor_ou_le_Fant%C3%B4me_du_Louvre",
+     "selected": true
+    },
+    {
+     "title": "Les Brigades du Tigre (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Brigades_du_Tigre_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Les Cinq Dernières Minutes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Cinq_Derni%C3%A8res_Minutes",
+     "selected": true
+    },
+    {
+     "title": "Navarro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navarro",
+     "selected": true
+    },
+    {
+     "title": "Julie Lescaut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Julie_Lescaut",
+     "selected": true
+    },
+    {
+     "title": "Plus belle la vie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plus_belle_la_vie",
+     "selected": true
+    },
+    {
+     "title": "Kaamelott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaamelott",
+     "selected": true
+    },
+    {
+     "title": "Un gars, une fille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Un_gars%2C_une_fille",
+     "selected": true
+    },
+    {
+     "title": "Engrenages (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engrenages_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Le Bureau des légendes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bureau_des_l%C3%A9gendes",
+     "selected": true
+    },
+    {
+     "title": "Dix pour cent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dix_pour_cent",
+     "selected": true
+    },
+    {
+     "title": "Twin Peaks (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Twin_Peaks_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "X-Files : Aux frontières du réel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/X-Files_%3A_Aux_fronti%C3%A8res_du_r%C3%A9el",
+     "selected": true
+    },
+    {
+     "title": "Friends",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friends",
+     "selected": true
+    },
+    {
+     "title": "Seinfeld",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seinfeld",
+     "selected": true
+    },
+    {
+     "title": "Urgences (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urgences_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Buffy contre les vampires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buffy_contre_les_vampires",
+     "selected": true
+    },
+    {
+     "title": "Les Soprano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Soprano",
+     "selected": true
+    },
+    {
+     "title": "Sex and the City",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sex_and_the_City",
+     "selected": true
+    },
+    {
+     "title": "Sur écoute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sur_%C3%A9coute",
+     "selected": true
+    },
+    {
+     "title": "Six Feet Under",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Six_Feet_Under",
+     "selected": true
+    },
+    {
+     "title": "Lost : Les Disparus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lost_%3A_Les_Disparus",
+     "selected": true
+    },
+    {
+     "title": "24 Heures chrono",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/24_Heures_chrono",
+     "selected": true
+    },
+    {
+     "title": "Dr House",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dr_House",
+     "selected": true
+    },
+    {
+     "title": "Mad Men",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mad_Men",
+     "selected": true
+    },
+    {
+     "title": "Breaking Bad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Breaking_Bad",
+     "selected": true
+    },
+    {
+     "title": "Game of Thrones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Game_of_Thrones",
+     "selected": true
+    },
+    {
+     "title": "The Walking Dead (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Walking_Dead_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Downton Abbey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Downton_Abbey",
+     "selected": true
+    },
+    {
+     "title": "Sherlock (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sherlock_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Black Mirror (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Black_Mirror_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Netflix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Netflix",
+     "selected": true
+    },
+    {
+     "title": "HBO",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HBO",
+     "selected": true
+    },
+    {
+     "title": "House of Cards (série télévisée, 2013)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/House_of_Cards_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%2C_2013%29",
+     "selected": true
+    },
+    {
+     "title": "Stranger Things",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stranger_Things",
+     "selected": true
+    },
+    {
+     "title": "The Crown (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Crown_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "La casa de papel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_casa_de_papel",
+     "selected": true
+    },
+    {
+     "title": "Lupin (série télévisée, 2021)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lupin_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%2C_2021%29",
+     "selected": true
+    },
+    {
+     "title": "Squid Game",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squid_Game",
+     "selected": true
+    },
+    {
+     "title": "Borgen, une femme au pouvoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Borgen%2C_une_femme_au_pouvoir",
+     "selected": true
+    },
+    {
+     "title": "Chernobyl (mini-série)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chernobyl_%28mini-s%C3%A9rie%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le feuilleton et ses formes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:série télévisée",
+      "fr:title:feuilleton télévisé",
+      "fr:title:sitcom",
+      "fr:title:mini-série",
+      "fr:title:soap opera",
+      "fr:title:telenovela",
+      "fr:title:scénariste",
+      "fr:title:show runner",
+      "fr:title:générique (œuvre)",
+      "fr:title:cliffhanger",
+      "fr:title:vidéo à la demande"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les classiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:i love lucy",
+      "fr:title:la quatrième dimension (série télévisée)",
+      "fr:title:chapeau melon et bottes de cuir",
+      "fr:title:le prisonnier",
+      "fr:title:star trek (série télévisée)",
+      "fr:title:columbo",
+      "fr:title:dallas (série télévisée, 1978)",
+      "fr:title:doctor who"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La télévision française",
+     "level": 1,
+     "article_keys": [
+      "fr:title:thierry la fronde",
+      "fr:title:belphégor ou le fantôme du louvre",
+      "fr:title:les brigades du tigre (série télévisée)",
+      "fr:title:les cinq dernières minutes",
+      "fr:title:navarro",
+      "fr:title:julie lescaut",
+      "fr:title:plus belle la vie",
+      "fr:title:kaamelott",
+      "fr:title:un gars, une fille",
+      "fr:title:engrenages (série télévisée)",
+      "fr:title:le bureau des légendes",
+      "fr:title:dix pour cent"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le tournant des années 1990",
+     "level": 1,
+     "article_keys": [
+      "fr:title:twin peaks (série télévisée)",
+      "fr:title:x-files : aux frontières du réel",
+      "fr:title:friends",
+      "fr:title:seinfeld",
+      "fr:title:urgences (série télévisée)",
+      "fr:title:buffy contre les vampires",
+      "fr:title:les soprano",
+      "fr:title:sex and the city",
+      "fr:title:sur écoute",
+      "fr:title:six feet under"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "L'âge d'or récent",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lost : les disparus",
+      "fr:title:24 heures chrono",
+      "fr:title:dr house",
+      "fr:title:mad men",
+      "fr:title:breaking bad",
+      "fr:title:game of thrones",
+      "fr:title:the walking dead (série télévisée)",
+      "fr:title:downton abbey",
+      "fr:title:sherlock (série télévisée)",
+      "fr:title:black mirror (série télévisée)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "À l'heure des plateformes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:netflix",
+      "fr:title:hbo",
+      "fr:title:house of cards (série télévisée, 2013)",
+      "fr:title:stranger things",
+      "fr:title:the crown (série télévisée)",
+      "fr:title:la casa de papel",
+      "fr:title:lupin (série télévisée, 2021)",
+      "fr:title:squid game",
+      "fr:title:borgen, une femme au pouvoir",
+      "fr:title:chernobyl (mini-série)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:série télévisée",
+    "fr:title:feuilleton télévisé",
+    "fr:title:sitcom",
+    "fr:title:mini-série",
+    "fr:title:soap opera",
+    "fr:title:telenovela",
+    "fr:title:scénariste",
+    "fr:title:show runner",
+    "fr:title:générique (œuvre)",
+    "fr:title:cliffhanger",
+    "fr:title:vidéo à la demande",
+    "fr:title:i love lucy",
+    "fr:title:la quatrième dimension (série télévisée)",
+    "fr:title:chapeau melon et bottes de cuir",
+    "fr:title:le prisonnier",
+    "fr:title:star trek (série télévisée)",
+    "fr:title:columbo",
+    "fr:title:dallas (série télévisée, 1978)",
+    "fr:title:doctor who",
+    "fr:title:thierry la fronde",
+    "fr:title:belphégor ou le fantôme du louvre",
+    "fr:title:les brigades du tigre (série télévisée)",
+    "fr:title:les cinq dernières minutes",
+    "fr:title:navarro",
+    "fr:title:julie lescaut",
+    "fr:title:plus belle la vie",
+    "fr:title:kaamelott",
+    "fr:title:un gars, une fille",
+    "fr:title:engrenages (série télévisée)",
+    "fr:title:le bureau des légendes",
+    "fr:title:dix pour cent",
+    "fr:title:twin peaks (série télévisée)",
+    "fr:title:x-files : aux frontières du réel",
+    "fr:title:friends",
+    "fr:title:seinfeld",
+    "fr:title:urgences (série télévisée)",
+    "fr:title:buffy contre les vampires",
+    "fr:title:les soprano",
+    "fr:title:sex and the city",
+    "fr:title:sur écoute",
+    "fr:title:six feet under",
+    "fr:title:lost : les disparus",
+    "fr:title:24 heures chrono",
+    "fr:title:dr house",
+    "fr:title:mad men",
+    "fr:title:breaking bad",
+    "fr:title:game of thrones",
+    "fr:title:the walking dead (série télévisée)",
+    "fr:title:downton abbey",
+    "fr:title:sherlock (série télévisée)",
+    "fr:title:black mirror (série télévisée)",
+    "fr:title:netflix",
+    "fr:title:hbo",
+    "fr:title:house of cards (série télévisée, 2013)",
+    "fr:title:stranger things",
+    "fr:title:the crown (série télévisée)",
+    "fr:title:la casa de papel",
+    "fr:title:lupin (série télévisée, 2021)",
+    "fr:title:squid game",
+    "fr:title:borgen, une femme au pouvoir",
+    "fr:title:chernobyl (mini-série)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:TARDIS1.jpg",
+    "title": "TARDIS1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Doctor_Who_Experience_Cardiff_-_The_Doctor%27s_Companions_(14601905611).jpg",
+    "title": "Doctor_Who_Experience_Cardiff_-_The_Doctor's_Companions_(14601905611).jpg"
+   }
+  }
+ ]
+}
