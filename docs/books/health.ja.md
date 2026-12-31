@@ -31,5 +31,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2FWikipedia%3A%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E5%2586%2585%25E5%2588%2586%25E6%25B3%258C%25E5%25AD%25A6"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">ウィキペディア</span><h4>内分泌学</h4><p class="sub">ホルモンと代謝</p><p class="note">糖尿病、甲状腺、副腎の病気と治療薬を集めた一冊。</p><p class="note count">18 記事</p><p class="note"><a href="https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%96%E3%83%83%E3%82%AF/%E5%86%85%E5%88%86%E6%B3%8C%E5%AD%A6">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2FWikipedia%3A%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E5%2586%2585%25E5%2588%2586%25E6%25B3%258C%25E5%25AD%25A6">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fno-to-shinkei-kagaku.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>脳と神経科学</h4><p class="sub">健康と身体：神経細胞、記憶、アルツハイマー病……</p><p class="note">脳のつくり、神経細胞とシナプス、記憶と意識、画像検査、病気、研究者と有名な症例。脳のすがたと、それを知ろうとした歩みを集めました。</p><p class="note count">239 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fno-to-shinkei-kagaku.json">開く</a><a class="yaml" href="catalogue/ja/no-to-shinkei-kagaku.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

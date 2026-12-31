@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3AAndersonpaivamaciel%2FLivros%2Festudosdapanifica%25C3%25A7%25C3%25A3o"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Wheat_field.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Ingredientes da panificação</h4><p class="sub">Culinária e bebidas: Trigo, Farinha, Açúcar, …</p><p class="note">Farinhas, fermentos, açúcar, sal e gorduras do pão.</p><p class="note count">16 artigos</p><p class="note"><a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio%28a%29:Andersonpaivamaciel/Livros/estudosdapanifica%C3%A7%C3%A3o">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3AAndersonpaivamaciel%2FLivros%2Festudosdapanifica%25C3%25A7%25C3%25A3o">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-culinaria-italiana.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>A culinária italiana</h4><p class="sub">Massas, pizas, queijos e vinhos</p><p class="note">Das receitas de Apício às mesas de hoje: as massas e os seus molhos, a piza, o risoto e a polenta, os queijos e os enchidos, as sobremesas, o café e os vinhos de Itália.</p><p class="note count">140 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-culinaria-italiana.json">Abrir</a><a class="yaml" href="catalogue/pt/a-culinaria-italiana.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.

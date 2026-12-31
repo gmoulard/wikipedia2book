@@ -1,0 +1,883 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-hashi",
+   "name": "橋",
+   "book_title": "橋",
+   "book_subtitle": "工学と技術：アーチ橋、吊橋、明石海峡大橋……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "橋は岸と岸を、そして人と人を結びます。ローマ時代のポン・デュ・ガールから明石海峡大橋まで、谷や海峡を越える工夫をたどります。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。さらに主題と関係の薄い記事を外し、86本の記事にまとめました。\n\n前半では、橋の種類、橋にはたらく力、コンクリートなどの材料、部材の名前を見ていきます。つづいて、動く橋や浮く橋、インカの吊り橋を紹介し、橋をつくった技術者たちに触れます。後半は実在の橋をめぐる旅です。古代ローマの水道橋から始まり、鉄道の高架橋、フランス、ヨーロッパ、北アメリカ、アジアの橋へと進みます。最初から順に読んでも、気になる地域から開いてもかまいません。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙は都市鉄道の高架橋、最後のページは南フランスのポン・デュ・ガールです。結びには、武島羽衣が作詞した「花」を選びました。春の隅田川を行き来する舟と、花の咲く土手をうたっています。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 もとの本がフランスで編まれたため、フランスの橋が多く、日本の橋は明石海峡大橋などごく一部です。錦帯橋のような古い橋は、ご自分で加えてください。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "花 — 武島羽衣\n\n春のうらゝの隅田川　のぼりくだりの船人が\n櫂（かい）のしづくも花と散る　ながめを何にたとふべき\n\n見ずやあけぼの露（つゆ）浴（あ）びて　われにもの言ふ櫻木（さくらぎ）を\n見ずや夕ぐれ手をのべて　われさしまねく青柳を\n\n錦おりなす長堤（ちょうてい）に　くるればのぼるおぼろ月\nげに一刻（いつこく）も千金の　ながめを何にたとふべき\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E8%8A%B1_(%E7%80%A7%E5%BB%89%E5%A4%AA%E9%83%8E)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "土木工学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%9C%A8%E5%B7%A5%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "高架橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9E%B6%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "人道橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E9%81%93%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "アーチ橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%81%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "吊橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%8A%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "斜張橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%9C%E5%BC%B5%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "可動橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E5%8B%95%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "鉄道橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%81%93%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "屋根付橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E6%A0%B9%E4%BB%98%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "プレストレストコンクリート橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "木橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "共鳴",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%B1%E9%B3%B4",
+     "selected": true
+    },
+    {
+     "title": "風洞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E6%B4%9E",
+     "selected": true
+    },
+    {
+     "title": "パスカル (単位)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B9%E3%82%AB%E3%83%AB_%28%E5%8D%98%E4%BD%8D%29",
+     "selected": true
+    },
+    {
+     "title": "腐食",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%85%90%E9%A3%9F",
+     "selected": true
+    },
+    {
+     "title": "コンクリート",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "セメント",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%A1%E3%83%B3%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "鉄筋コンクリート",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%89%84%E7%AD%8B%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "橋台",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E5%8F%B0",
+     "selected": true
+    },
+    {
+     "title": "はり部材",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%AF%E3%82%8A%E9%83%A8%E6%9D%90",
+     "selected": true
+    },
+    {
+     "title": "迫石",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%BF%AB%E7%9F%B3",
+     "selected": true
+    },
+    {
+     "title": "床版",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%8A%E7%89%88",
+     "selected": true
+    },
+    {
+     "title": "ワイヤーロープ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "歩道",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%A9%E9%81%93",
+     "selected": true
+    },
+    {
+     "title": "ゲルバー橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%AB%E3%83%90%E3%83%BC%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "トラス橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%B9%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "フィーレンディール橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "運搬橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%81%8B%E6%90%AC%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "舟橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%88%9F%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ベイリー橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%82%A4%E3%83%AA%E3%83%BC%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ペガサス橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "インカ吊り橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%AB%E5%90%8A%E3%82%8A%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "インフラストラクチャー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%83%81%E3%83%A3%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "足場",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%A0%B4",
+     "selected": true
+    },
+    {
+     "title": "建築家",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BB%BA%E7%AF%89%E5%AE%B6",
+     "selected": true
+    },
+    {
+     "title": "ルイ・ヴィカー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%B4%E3%82%A3%E3%82%AB%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "アンリ・ナビエ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%BB%E3%83%8A%E3%83%93%E3%82%A8",
+     "selected": true
+    },
+    {
+     "title": "トーマス・テルフォード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E3%83%BB%E3%83%86%E3%83%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "ジョン・ローブリング",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AD%E3%83%BC%E3%83%96%E3%83%AA%E3%83%B3%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "アルベール・カコー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%AB%E3%82%B3%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ポン・デュ・ガール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%B3%E3%83%BB%E3%83%87%E3%83%A5%E3%83%BB%E3%82%AC%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ポンヌフ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%B3%E3%83%8C%E3%83%95",
+     "selected": true
+    },
+    {
+     "title": "リアルト橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%88%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "オステルリッツ高架橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%B9%E3%83%86%E3%83%AB%E3%83%AA%E3%83%83%E3%83%84%E9%AB%98%E6%9E%B6%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ガラビ橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%A9%E3%83%93%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ヴィオール橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AA%E3%83%BC%E3%83%AB%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "天津特大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E7%89%B9%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "渭南渭河特大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B8%AD%E5%8D%97%E6%B8%AD%E6%B2%B3%E7%89%B9%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ミヨー橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A8%E3%83%BC%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ドゥビリ橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%A5%E3%83%93%E3%83%AA%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "レオポール・セダール・サンゴール橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AA%E3%83%9D%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%BB%E3%83%80%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B5%E3%83%B3%E3%82%B4%E3%83%BC%E3%83%AB%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "三カ国橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E3%82%AB%E5%9B%BD%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ノルマンディー橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%AB%E3%83%9E%E3%83%B3%E3%83%87%E3%82%A3%E3%83%BC%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "メナイ吊橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%8A%E3%82%A4%E5%90%8A%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "コンウィ吊橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%A6%E3%82%A3%E5%90%8A%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "フォース橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ハンバー橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "グレートベルト・リンク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%83%AA%E3%83%B3%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "リオン・アンティリオン橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%AA%E3%82%AA%E3%83%B3%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ケベック橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%99%E3%83%83%E3%82%AF%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "サンフランシスコ・オークランド・ベイブリッジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9%E3%82%B3%E3%83%BB%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%89%E3%83%BB%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "ジョージ・ワシントン・ブリッジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3%E3%83%BB%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "ヴェラザノ＝ナローズ・ブリッジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%A9%E3%82%B6%E3%83%8E%EF%BC%9D%E3%83%8A%E3%83%AD%E3%83%BC%E3%82%BA%E3%83%BB%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "ブルックリン橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%83%E3%82%AF%E3%83%AA%E3%83%B3%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ゴールデン・ゲート・ブリッジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%83%BB%E3%82%B2%E3%83%BC%E3%83%88%E3%83%BB%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "ゴールデンゲート海峡",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%88%E6%B5%B7%E5%B3%A1",
+     "selected": true
+    },
+    {
+     "title": "落橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%90%BD%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ハウラー橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A6%E3%83%A9%E3%83%BC%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "明石海峡大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "多々羅大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E3%80%85%E7%BE%85%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "港大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "東京ゲートブリッジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%B2%E3%83%BC%E3%83%88%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "李舜臣大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%8E%E8%88%9C%E8%87%A3%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "仁川大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BB%81%E5%B7%9D%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ヤウズ・スルタン・セリム橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%82%A6%E3%82%BA%E3%83%BB%E3%82%B9%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%BB%E3%82%BB%E3%83%AA%E3%83%A0%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "チャナッカレ1915橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%8A%E3%83%83%E3%82%AB%E3%83%AC1915%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ルースキー島連絡橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%BC%E3%82%B9%E3%82%AD%E3%83%BC%E5%B3%B6%E9%80%A3%E7%B5%A1%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "青馬大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E9%A6%AC%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "ストーンカッターズ橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "江陰長江大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E9%99%B0%E9%95%B7%E6%B1%9F%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "蘇通長江公路大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%98%87%E9%80%9A%E9%95%B7%E6%B1%9F%E5%85%AC%E8%B7%AF%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "新光大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%85%89%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "上海長江隧橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%95%B7%E6%B1%9F%E9%9A%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "杭州湾海上大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%B9%BE%E6%B5%B7%E4%B8%8A%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    },
+    {
+     "title": "丹陽-昆山特大橋",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E9%99%BD-%E6%98%86%E5%B1%B1%E7%89%B9%E5%A4%A7%E6%A9%8B",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "橋を知る",
+     "level": 1,
+     "article_keys": [
+      "ja:title:橋",
+      "ja:title:土木工学",
+      "ja:title:高架橋",
+      "ja:title:人道橋",
+      "ja:title:アーチ橋",
+      "ja:title:吊橋",
+      "ja:title:斜張橋",
+      "ja:title:可動橋",
+      "ja:title:鉄道橋",
+      "ja:title:屋根付橋",
+      "ja:title:プレストレストコンクリート橋",
+      "ja:title:木橋"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "力と材料",
+     "level": 1,
+     "article_keys": [
+      "ja:title:共鳴",
+      "ja:title:風洞",
+      "ja:title:パスカル (単位)",
+      "ja:title:腐食",
+      "ja:title:コンクリート",
+      "ja:title:セメント",
+      "ja:title:鉄筋コンクリート"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "橋の部材と桁・トラス",
+     "level": 1,
+     "article_keys": [
+      "ja:title:橋台",
+      "ja:title:はり部材",
+      "ja:title:迫石",
+      "ja:title:床版",
+      "ja:title:ワイヤーロープ",
+      "ja:title:歩道",
+      "ja:title:ゲルバー橋",
+      "ja:title:トラス橋",
+      "ja:title:フィーレンディール橋"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "動く橋、浮く橋、縄の橋",
+     "level": 1,
+     "article_keys": [
+      "ja:title:運搬橋",
+      "ja:title:舟橋",
+      "ja:title:ベイリー橋",
+      "ja:title:ペガサス橋",
+      "ja:title:インカ吊り橋"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "つくる人びと",
+     "level": 1,
+     "article_keys": [
+      "ja:title:インフラストラクチャー",
+      "ja:title:足場",
+      "ja:title:建築家",
+      "ja:title:ルイ・ヴィカー",
+      "ja:title:アンリ・ナビエ",
+      "ja:title:トーマス・テルフォード",
+      "ja:title:ジョン・ローブリング",
+      "ja:title:アルベール・カコー"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "古代ローマからルネサンスへ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ポン・デュ・ガール",
+      "ja:title:ポンヌフ",
+      "ja:title:リアルト橋"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "鉄道の高架橋",
+     "level": 1,
+     "article_keys": [
+      "ja:title:オステルリッツ高架橋",
+      "ja:title:ガラビ橋",
+      "ja:title:ヴィオール橋",
+      "ja:title:天津特大橋",
+      "ja:title:渭南渭河特大橋"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "フランスの橋",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ミヨー橋",
+      "ja:title:ドゥビリ橋",
+      "ja:title:レオポール・セダール・サンゴール橋",
+      "ja:title:三カ国橋",
+      "ja:title:ノルマンディー橋"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "ヨーロッパの橋",
+     "level": 1,
+     "article_keys": [
+      "ja:title:メナイ吊橋",
+      "ja:title:コンウィ吊橋",
+      "ja:title:フォース橋",
+      "ja:title:ハンバー橋",
+      "ja:title:グレートベルト・リンク",
+      "ja:title:リオン・アンティリオン橋"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "北アメリカの橋",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ケベック橋",
+      "ja:title:サンフランシスコ・オークランド・ベイブリッジ",
+      "ja:title:ジョージ・ワシントン・ブリッジ",
+      "ja:title:ヴェラザノ＝ナローズ・ブリッジ",
+      "ja:title:ブルックリン橋",
+      "ja:title:ゴールデン・ゲート・ブリッジ",
+      "ja:title:ゴールデンゲート海峡",
+      "ja:title:落橋"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "アジアの橋",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ハウラー橋",
+      "ja:title:明石海峡大橋",
+      "ja:title:多々羅大橋",
+      "ja:title:港大橋",
+      "ja:title:東京ゲートブリッジ",
+      "ja:title:李舜臣大橋",
+      "ja:title:仁川大橋",
+      "ja:title:ヤウズ・スルタン・セリム橋",
+      "ja:title:チャナッカレ1915橋",
+      "ja:title:ルースキー島連絡橋",
+      "ja:title:青馬大橋",
+      "ja:title:ストーンカッターズ橋",
+      "ja:title:江陰長江大橋",
+      "ja:title:蘇通長江公路大橋",
+      "ja:title:新光大橋",
+      "ja:title:上海長江隧橋",
+      "ja:title:杭州湾海上大橋",
+      "ja:title:丹陽-昆山特大橋"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:橋",
+    "ja:title:土木工学",
+    "ja:title:高架橋",
+    "ja:title:人道橋",
+    "ja:title:アーチ橋",
+    "ja:title:吊橋",
+    "ja:title:斜張橋",
+    "ja:title:可動橋",
+    "ja:title:鉄道橋",
+    "ja:title:屋根付橋",
+    "ja:title:プレストレストコンクリート橋",
+    "ja:title:木橋",
+    "ja:title:共鳴",
+    "ja:title:風洞",
+    "ja:title:パスカル (単位)",
+    "ja:title:腐食",
+    "ja:title:コンクリート",
+    "ja:title:セメント",
+    "ja:title:鉄筋コンクリート",
+    "ja:title:橋台",
+    "ja:title:はり部材",
+    "ja:title:迫石",
+    "ja:title:床版",
+    "ja:title:ワイヤーロープ",
+    "ja:title:歩道",
+    "ja:title:ゲルバー橋",
+    "ja:title:トラス橋",
+    "ja:title:フィーレンディール橋",
+    "ja:title:運搬橋",
+    "ja:title:舟橋",
+    "ja:title:ベイリー橋",
+    "ja:title:ペガサス橋",
+    "ja:title:インカ吊り橋",
+    "ja:title:インフラストラクチャー",
+    "ja:title:足場",
+    "ja:title:建築家",
+    "ja:title:ルイ・ヴィカー",
+    "ja:title:アンリ・ナビエ",
+    "ja:title:トーマス・テルフォード",
+    "ja:title:ジョン・ローブリング",
+    "ja:title:アルベール・カコー",
+    "ja:title:ポン・デュ・ガール",
+    "ja:title:ポンヌフ",
+    "ja:title:リアルト橋",
+    "ja:title:オステルリッツ高架橋",
+    "ja:title:ガラビ橋",
+    "ja:title:ヴィオール橋",
+    "ja:title:天津特大橋",
+    "ja:title:渭南渭河特大橋",
+    "ja:title:ミヨー橋",
+    "ja:title:ドゥビリ橋",
+    "ja:title:レオポール・セダール・サンゴール橋",
+    "ja:title:三カ国橋",
+    "ja:title:ノルマンディー橋",
+    "ja:title:メナイ吊橋",
+    "ja:title:コンウィ吊橋",
+    "ja:title:フォース橋",
+    "ja:title:ハンバー橋",
+    "ja:title:グレートベルト・リンク",
+    "ja:title:リオン・アンティリオン橋",
+    "ja:title:ケベック橋",
+    "ja:title:サンフランシスコ・オークランド・ベイブリッジ",
+    "ja:title:ジョージ・ワシントン・ブリッジ",
+    "ja:title:ヴェラザノ＝ナローズ・ブリッジ",
+    "ja:title:ブルックリン橋",
+    "ja:title:ゴールデン・ゲート・ブリッジ",
+    "ja:title:ゴールデンゲート海峡",
+    "ja:title:落橋",
+    "ja:title:ハウラー橋",
+    "ja:title:明石海峡大橋",
+    "ja:title:多々羅大橋",
+    "ja:title:港大橋",
+    "ja:title:東京ゲートブリッジ",
+    "ja:title:李舜臣大橋",
+    "ja:title:仁川大橋",
+    "ja:title:ヤウズ・スルタン・セリム橋",
+    "ja:title:チャナッカレ1915橋",
+    "ja:title:ルースキー島連絡橋",
+    "ja:title:青馬大橋",
+    "ja:title:ストーンカッターズ橋",
+    "ja:title:江陰長江大橋",
+    "ja:title:蘇通長江公路大橋",
+    "ja:title:新光大橋",
+    "ja:title:上海長江隧橋",
+    "ja:title:杭州湾海上大橋",
+    "ja:title:丹陽-昆山特大橋"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

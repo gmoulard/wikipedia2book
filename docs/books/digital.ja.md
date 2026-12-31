@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3A%25E3%2582%25B7%25E3%2583%25A7%25EF%25BD%259E%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F2018020501_%25E8%2581%25B7%25E6%25A5%25AD%25E9%2596%25A2%25E9%2580%25A3"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">ウィキペディア</span><h4>ITの仕事</h4><p class="sub">技術者とコンピュータの基礎</p><p class="note">ITの職業と、コンピュータやソフトウェアの基礎用語。</p><p class="note count">22 記事</p><p class="note"><a href="https://ja.wikipedia.org/wiki/%E5%88%A9%E7%94%A8%E8%80%85:%E3%82%B7%E3%83%A7%EF%BD%9E/%E3%83%96%E3%83%83%E3%82%AF/2018020501_%E8%81%B7%E6%A5%AD%E9%96%A2%E9%80%A3">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3A%25E3%2582%25B7%25E3%2583%25A7%25EF%25BD%259E%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F2018020501_%25E8%2581%25B7%25E6%25A5%25AD%25E9%2596%25A2%25E9%2580%25A3">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fdenshi-kogaku.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>電子工学</h4><p class="sub">コンピュータと電子工学：トランジスタ、ダイオード、集積回路……</p><p class="note">電子の流れを操り、信号を増幅し、計算し、通信する。トランジスタからチップまで、身のまわりの機器を支える技術を紹介します。</p><p class="note count">206 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fdenshi-kogaku.json">開く</a><a class="yaml" href="catalogue/ja/denshi-kogaku.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

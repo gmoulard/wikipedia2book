@@ -475,7 +475,8 @@ def adapt(source, path, language, root=ROOT):
     }
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("BOOK = " + pformat(definition, sort_dicts=False, width=140) + "\n", encoding="utf-8")
-    checked = {title: row for title, row in ((row["title"], row) for row in rows.values()) if title in seen}
+    # NE PAS garder les lignes refusées : une redirection vers une section de l'article porte le même titre que lui et le ferait écarter.
+    checked = {row["title"]: row for row in rows.values() if not refusal(row)}
     path.with_suffix(".resolved.json").write_text(
         json.dumps({"names": {}, "articles": {language: checked}}, ensure_ascii=False, indent=1), encoding="utf-8"
     )
