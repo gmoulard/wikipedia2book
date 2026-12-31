@@ -31,7 +31,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-44 | Bibliothèque des livres existants : coréen (ko) | TODO-30dec26-09:54-592 | LOT-29 | [~] agent-lot44-ko-7c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
-| LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [~] agent-lot45-vi-9c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
+| LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-46 | Bibliothèque des livres existants : ukrainien (uk) | TODO-30dec26-09:54-482 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-47 | Bibliothèque des livres existants : hongrois (hu) | TODO-30dec26-09:54-316 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-4 | Livres : Géographie et destinations | TODO-30dec26-00:25-511, TODO-30dec26-00:25-450, TODO-30dec26-00:25-337, TODO-30dec26-00:25-163, TODO-30dec26-00:25-159, TODO-30dec26-00:25-105, TODO-30dec26-00:25-861, TODO-30dec26-00:25-856, TODO-30dec26-00:25-903, TODO-30dec26-00:25-183, TODO-30dec26-00:25-270, TODO-30dec26-00:25-312, TODO-30dec26-00:25-247, TODO-30dec26-00:25-248, TODO-30dec26-00:25-975 | aucun | [~] agent-915-lot4 · claude/pensive-cray-1zau6l · 2026-12-30 09:59 |
