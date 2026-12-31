@@ -37,5 +37,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FSchaken_voor_gevorderden"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Schaken voor gevorderden</h4><p class="sub">Sterker spelen</p><p class="note">Visualisatie, concentratie en de stukken.</p><p class="note count">10 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Schaken_voor_gevorderden">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FSchaken_voor_gevorderden">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fbasketbal.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>Basketbal</h4><p class="sub">Regels, clubs en grote spelers</p><p class="note">Basketbal ontstond in 1891 in een Amerikaanse gymzaal en werd een wereldsport. De regels, de NBA, de grote spelers, de toernooien en het basketbal in Nederland en België.</p><p class="note count">91 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fbasketbal.json">Openen</a><a class="yaml" href="catalogue/nl/basketbal.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.

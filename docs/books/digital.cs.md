@@ -53,5 +53,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FSkriptov%25C3%25A1n%25C3%25AD_v_Bournov%25C4%259B_shellu"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>Skriptování v Bournově shellu</h4><p class="sub">Unixový shell</p><p class="note">Skripty od základů.</p><p class="note count">12 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/Skriptov%C3%A1n%C3%AD_v_Bournov%C4%9B_shellu">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FSkriptov%25C3%25A1n%25C3%25AD_v_Bournov%25C4%259B_shellu">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Felektronika.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Elektronika</h4><p class="sub">Od elektronu k mikroprocesoru</p><p class="note">Proud, polovodiče, tranzistory, čipy a počítače: jak elektronika funguje, z čeho se skládá a kdo ji vytvořil.</p><p class="note count">198 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Felektronika.json">Otevřít</a><a class="yaml" href="catalogue/cs/elektronika.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

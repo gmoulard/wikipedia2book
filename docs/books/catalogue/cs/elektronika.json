@@ -1,0 +1,1898 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-elektronika",
+   "name": "Elektronika",
+   "book_title": "Elektronika",
+   "book_subtitle": "Od elektronu k mikroprocesoru",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Proud, polovodiče, tranzistory, čipy a počítače: jak elektronika funguje, z čeho se skládá a kdo ji vytvořil.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha představuje elektroniku na 198 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat. Vyřazeny byly stránky mimo téma, například francouzská města.\n\nPrvní tři kapitoly vysvětlují základy: co je elektronika, proud a napětí, elektrony a polovodiče. Další popisují součástky, od rezistorů a kondenzátorů po diody a tranzistory, a výkonovou elektroniku. Potom přicházejí signály a měření, číslicové obvody, čipy, procesory a počítače, zdroje světla a displeje. Závěr patří komunikaci, využití, vynálezcům a firmám.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce je několik tranzistorů, na poslední straně diody a můstkový usměrňovač vedle pravítka. Báseň o elektronice jsme na Wikizdrojích nenašli; knihu uzavírají verše Elišky Krásnohorské Za tichých blesků o jiném projevu elektřiny.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Technika i firmy se rychle mění.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "Za tichých blesků — Eliška Krásnohorská\n\nTy němé blesky na obzoru sivém,\njež bledostí svou příšernou\nnoc projíždějí bezměrnou\nvždy zas a zase, v spěchu náruživém:\n\nCo chtějí říci? Proč tak tiše hasnou?\nČím bylo noci tajemné\njich zaplanutí daremné?\nProč mihnuvše se jedva — mlčky žasnou?\n\nKmit záhadný těch duchovitých blesků —\nco zapírá svou němotou?\nProč stírá náhlou temnotou,\nco letmo vžehly v nekonečna desku?\n\nCo zamlčují? Jsou jak očí žehy,\nkdyž prozrazují srdce vznět,\njejž vyznat nechce hrdý ret,\nty blesky chvělé, plné hrůz i něhy.\n\nČí oči jsou to? Jaká bytosť tajná\npal mocný, v skrytu hořící,\nmi nechtíc jeví, mlčící\na nedostupná, velká, nepodajná?\n\nZda zřídlem, odkud srší blesky tyto,\nje nesmírného srdce žár,\nv němž oheň božský vede svár\ns tmou démonickou, v níž je mlčky skryto?\n\nZda plane láska v prsou všehomíra,\nzda soucit němý, plamenný,\nv taj majestátný vhalený\njak tyto blesky z hlubin věčna zírá?\n\nZda věje těcha smírná, bezezvuká\nz těch tiše zářných přeludů\nnám v hořkosť zemských osudů,\nó, zda to pravda, co ten jas nám vnuká?\n\nV tom letí blesk — a v odvěť na otázky\nhřmí temná dálka blankytu:\nVěz, krutosť v patách soucitu,\nhrom zkázy v jedno slit jest s ohněm lásky!\n\nJsme rány z bouří zemského jen světa -\na takové jest v srdce v něm!\nJeť člověk zaklet na svou zem,\nnechť dál jej vábí tajná, věčná meta …\n\nCo blesk je němý, jenž ti přetajemně\nv mih rozhaluje temnou výš?\nHrom v dálce, jehož neslyšíš!\na sudeb věčných nezná hluchá země.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/Rozpom%C3%ADnky/Za_tich%C3%BDch_blesk%C5%AF",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Elektronika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronika",
+     "selected": true
+    },
+    {
+     "title": "Elektrotechnika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrotechnika",
+     "selected": true
+    },
+    {
+     "title": "Analogový obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Analogov%C3%BD_obvod",
+     "selected": true
+    },
+    {
+     "title": "Výkonová elektronika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/V%C3%BDkonov%C3%A1_elektronika",
+     "selected": true
+    },
+    {
+     "title": "Optoelektronika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Optoelektronika",
+     "selected": true
+    },
+    {
+     "title": "Spotřební elektronika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Spot%C5%99ebn%C3%AD_elektronika",
+     "selected": true
+    },
+    {
+     "title": "Vestavěný systém",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vestav%C4%9Bn%C3%BD_syst%C3%A9m",
+     "selected": true
+    },
+    {
+     "title": "Digitální data",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Digit%C3%A1ln%C3%AD_data",
+     "selected": true
+    },
+    {
+     "title": "Analogový signál",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Analogov%C3%BD_sign%C3%A1l",
+     "selected": true
+    },
+    {
+     "title": "Elektřina",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elekt%C5%99ina",
+     "selected": true
+    },
+    {
+     "title": "Elektrický proud",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%BD_proud",
+     "selected": true
+    },
+    {
+     "title": "Elektrické napětí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%A9_nap%C4%9Bt%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Elektrické pole",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%A9_pole",
+     "selected": true
+    },
+    {
+     "title": "Jednobran",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jednobran",
+     "selected": true
+    },
+    {
+     "title": "Elektromagnetismus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektromagnetismus",
+     "selected": true
+    },
+    {
+     "title": "Střídavý proud",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/St%C5%99%C3%ADdav%C3%BD_proud",
+     "selected": true
+    },
+    {
+     "title": "Stejnosměrný proud",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Stejnosm%C4%9Brn%C3%BD_proud",
+     "selected": true
+    },
+    {
+     "title": "Frekvence",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Frekvence",
+     "selected": true
+    },
+    {
+     "title": "Elektrický odpor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%BD_odpor",
+     "selected": true
+    },
+    {
+     "title": "Elektrická vodivost",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%A1_vodivost",
+     "selected": true
+    },
+    {
+     "title": "Konduktivita",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Konduktivita",
+     "selected": true
+    },
+    {
+     "title": "Elektrický vodič",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%BD_vodi%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Elektrický izolant",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%BD_izolant",
+     "selected": true
+    },
+    {
+     "title": "Elektrická kapacita",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%A1_kapacita",
+     "selected": true
+    },
+    {
+     "title": "Impedance",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Impedance",
+     "selected": true
+    },
+    {
+     "title": "Reaktance",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Reaktance",
+     "selected": true
+    },
+    {
+     "title": "Admitance",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Admitance",
+     "selected": true
+    },
+    {
+     "title": "Indukčnost",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Induk%C4%8Dnost",
+     "selected": true
+    },
+    {
+     "title": "Volt",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Volt",
+     "selected": true
+    },
+    {
+     "title": "Hertz",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hertz",
+     "selected": true
+    },
+    {
+     "title": "Elektrický zkrat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%BD_zkrat",
+     "selected": true
+    },
+    {
+     "title": "Elektron",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektron",
+     "selected": true
+    },
+    {
+     "title": "Elektronový obal",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronov%C3%BD_obal",
+     "selected": true
+    },
+    {
+     "title": "Elektronová konfigurace",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronov%C3%A1_konfigurace",
+     "selected": true
+    },
+    {
+     "title": "Elektronová afinita",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronov%C3%A1_afinita",
+     "selected": true
+    },
+    {
+     "title": "Elektronová díra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronov%C3%A1_d%C3%ADra",
+     "selected": true
+    },
+    {
+     "title": "Záchyt elektronu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Z%C3%A1chyt_elektronu",
+     "selected": true
+    },
+    {
+     "title": "Tunelový jev",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tunelov%C3%BD_jev",
+     "selected": true
+    },
+    {
+     "title": "Kvantová mechanika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kvantov%C3%A1_mechanika",
+     "selected": true
+    },
+    {
+     "title": "Kovy",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kovy",
+     "selected": true
+    },
+    {
+     "title": "Elektrochemie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrochemie",
+     "selected": true
+    },
+    {
+     "title": "Elektroda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektroda",
+     "selected": true
+    },
+    {
+     "title": "Anoda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Anoda",
+     "selected": true
+    },
+    {
+     "title": "Katoda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Katoda",
+     "selected": true
+    },
+    {
+     "title": "Polovodič",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Polovodi%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Dotování",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dotov%C3%A1n%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "PN přechod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/PN_p%C5%99echod",
+     "selected": true
+    },
+    {
+     "title": "Křemík",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/K%C5%99em%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Germanium",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Germanium",
+     "selected": true
+    },
+    {
+     "title": "Oxid křemičitý",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Oxid_k%C5%99emi%C4%8Dit%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Arsenid gallitý",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Arsenid_gallit%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Karbid křemíku",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Karbid_k%C5%99em%C3%ADku",
+     "selected": true
+    },
+    {
+     "title": "Sulfid molybdeničitý",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sulfid_molybdeni%C4%8Dit%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Galenit",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Galenit",
+     "selected": true
+    },
+    {
+     "title": "Měď",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/M%C4%9B%C4%8F",
+     "selected": true
+    },
+    {
+     "title": "Elektrický obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%BD_obvod",
+     "selected": true
+    },
+    {
+     "title": "Elektronický obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronick%C3%BD_obvod",
+     "selected": true
+    },
+    {
+     "title": "Paralelní zapojení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Paraleln%C3%AD_zapojen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Sériové zapojení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/S%C3%A9riov%C3%A9_zapojen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Logický obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Logick%C3%BD_obvod",
+     "selected": true
+    },
+    {
+     "title": "RC článek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/RC_%C4%8Dl%C3%A1nek",
+     "selected": true
+    },
+    {
+     "title": "Rezonanční obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rezonan%C4%8Dn%C3%AD_obvod",
+     "selected": true
+    },
+    {
+     "title": "Obvod RLC",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Obvod_RLC",
+     "selected": true
+    },
+    {
+     "title": "Elektronická součástka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronick%C3%A1_sou%C4%8D%C3%A1stka",
+     "selected": true
+    },
+    {
+     "title": "Polovodičová součástka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Polovodi%C4%8Dov%C3%A1_sou%C4%8D%C3%A1stka",
+     "selected": true
+    },
+    {
+     "title": "Spínač",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sp%C3%ADna%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Rezistor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rezistor",
+     "selected": true
+    },
+    {
+     "title": "Barevné značení elektronických součástek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Barevn%C3%A9_zna%C4%8Den%C3%AD_elektronick%C3%BDch_sou%C4%8D%C3%A1stek",
+     "selected": true
+    },
+    {
+     "title": "Pull up rezistor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pull_up_rezistor",
+     "selected": true
+    },
+    {
+     "title": "Bočník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bo%C4%8Dn%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Potenciometr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Potenciometr",
+     "selected": true
+    },
+    {
+     "title": "Reostat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Reostat",
+     "selected": true
+    },
+    {
+     "title": "Termistor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Termistor",
+     "selected": true
+    },
+    {
+     "title": "Kondenzátor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kondenz%C3%A1tor",
+     "selected": true
+    },
+    {
+     "title": "Blokovací kondenzátor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Blokovac%C3%AD_kondenz%C3%A1tor",
+     "selected": true
+    },
+    {
+     "title": "Cívka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/C%C3%ADvka",
+     "selected": true
+    },
+    {
+     "title": "Dioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dioda",
+     "selected": true
+    },
+    {
+     "title": "Usměrňovací můstek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Usm%C4%9Br%C5%88ovac%C3%AD_m%C5%AFstek",
+     "selected": true
+    },
+    {
+     "title": "Schottkyho dioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Schottkyho_dioda",
+     "selected": true
+    },
+    {
+     "title": "Zenerova dioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zenerova_dioda",
+     "selected": true
+    },
+    {
+     "title": "Kapacitní dioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kapacitn%C3%AD_dioda",
+     "selected": true
+    },
+    {
+     "title": "Tunelová dioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tunelov%C3%A1_dioda",
+     "selected": true
+    },
+    {
+     "title": "Transil",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Transil",
+     "selected": true
+    },
+    {
+     "title": "PIN dioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/PIN_dioda",
+     "selected": true
+    },
+    {
+     "title": "Tranzistor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tranzistor",
+     "selected": true
+    },
+    {
+     "title": "Bipolární tranzistor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bipol%C3%A1rn%C3%AD_tranzistor",
+     "selected": true
+    },
+    {
+     "title": "Unipolární tranzistor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Unipol%C3%A1rn%C3%AD_tranzistor",
+     "selected": true
+    },
+    {
+     "title": "JFET",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/JFET",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "Darlingtonovo zapojení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Darlingtonovo_zapojen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "IGBT",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/IGBT",
+     "selected": true
+    },
+    {
+     "title": "Tyristor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tyristor",
+     "selected": true
+    },
+    {
+     "title": "Triak",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Triak",
+     "selected": true
+    },
+    {
+     "title": "Elektrický zdroj",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%BD_zdroj",
+     "selected": true
+    },
+    {
+     "title": "Akumulátor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Akumul%C3%A1tor",
+     "selected": true
+    },
+    {
+     "title": "Elektrická baterie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektrick%C3%A1_baterie",
+     "selected": true
+    },
+    {
+     "title": "Elektronka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronka",
+     "selected": true
+    },
+    {
+     "title": "Rtuťový usměrňovač",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rtu%C5%A5ov%C3%BD_usm%C4%9Br%C5%88ova%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Zesilovač",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zesilova%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Operační zesilovač",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Opera%C4%8Dn%C3%AD_zesilova%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Elektronický filtr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronick%C3%BD_filtr",
+     "selected": true
+    },
+    {
+     "title": "Detektor obálky",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Detektor_ob%C3%A1lky",
+     "selected": true
+    },
+    {
+     "title": "Signál",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sign%C3%A1l",
+     "selected": true
+    },
+    {
+     "title": "Zpracování signálu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zpracov%C3%A1n%C3%AD_sign%C3%A1lu",
+     "selected": true
+    },
+    {
+     "title": "Bílý šum",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/B%C3%ADl%C3%BD_%C5%A1um",
+     "selected": true
+    },
+    {
+     "title": "A/D převodník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/A/D_p%C5%99evodn%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "D/A převodník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/D/A_p%C5%99evodn%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Senzor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Senzor",
+     "selected": true
+    },
+    {
+     "title": "Ampérmetr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Amp%C3%A9rmetr",
+     "selected": true
+    },
+    {
+     "title": "Voltmetr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Voltmetr",
+     "selected": true
+    },
+    {
+     "title": "Ohmmetr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ohmmetr",
+     "selected": true
+    },
+    {
+     "title": "Multimetr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Multimetr",
+     "selected": true
+    },
+    {
+     "title": "Průvlečný ampérmetr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pr%C5%AFvle%C4%8Dn%C3%BD_amp%C3%A9rmetr",
+     "selected": true
+    },
+    {
+     "title": "Wattmetr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Wattmetr",
+     "selected": true
+    },
+    {
+     "title": "Logický člen",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Logick%C3%BD_%C4%8Dlen",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Integrovaný obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Integrovan%C3%BD_obvod",
+     "selected": true
+    },
+    {
+     "title": "Moorův zákon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Moor%C5%AFv_z%C3%A1kon",
+     "selected": true
+    },
+    {
+     "title": "Programovatelný logický obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Programovateln%C3%BD_logick%C3%BD_obvod",
+     "selected": true
+    },
+    {
+     "title": "MEMS",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/MEMS",
+     "selected": true
+    },
+    {
+     "title": "Wafer",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Wafer",
+     "selected": true
+    },
+    {
+     "title": "Epitaxe",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Epitaxe",
+     "selected": true
+    },
+    {
+     "title": "Fotolitografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fotolitografie",
+     "selected": true
+    },
+    {
+     "title": "Pouzdro polovodičové součástky",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pouzdro_polovodi%C4%8Dov%C3%A9_sou%C4%8D%C3%A1stky",
+     "selected": true
+    },
+    {
+     "title": "Dual in-line package",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dual_in-line_package",
+     "selected": true
+    },
+    {
+     "title": "Plošný spoj",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Plo%C5%A1n%C3%BD_spoj",
+     "selected": true
+    },
+    {
+     "title": "Konektor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Konektor",
+     "selected": true
+    },
+    {
+     "title": "Tištěná elektronika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ti%C5%A1t%C4%9Bn%C3%A1_elektronika",
+     "selected": true
+    },
+    {
+     "title": "Zákaznický integrovaný obvod",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Z%C3%A1kaznick%C3%BD_integrovan%C3%BD_obvod",
+     "selected": true
+    },
+    {
+     "title": "Mikroprocesor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mikroprocesor",
+     "selected": true
+    },
+    {
+     "title": "Jednočipový počítač",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jedno%C4%8Dipov%C3%BD_po%C4%8D%C3%ADta%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Hardware",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hardware",
+     "selected": true
+    },
+    {
+     "title": "Aritmeticko-logická jednotka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Aritmeticko-logick%C3%A1_jednotka",
+     "selected": true
+    },
+    {
+     "title": "Paralelní výpočty",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Paraleln%C3%AD_v%C3%BDpo%C4%8Dty",
+     "selected": true
+    },
+    {
+     "title": "Víceprocesorový systém",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/V%C3%ADceprocesorov%C3%BD_syst%C3%A9m",
+     "selected": true
+    },
+    {
+     "title": "Vícejádrový procesor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/V%C3%ADcej%C3%A1drov%C3%BD_procesor",
+     "selected": true
+    },
+    {
+     "title": "Distribuovaný výpočet",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Distribuovan%C3%BD_v%C3%BDpo%C4%8Det",
+     "selected": true
+    },
+    {
+     "title": "Digitální signálový procesor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Digit%C3%A1ln%C3%AD_sign%C3%A1lov%C3%BD_procesor",
+     "selected": true
+    },
+    {
+     "title": "GPU",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/GPU",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel 80486",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Intel_80486",
+     "selected": true
+    },
+    {
+     "title": "P5 (mikroarchitektura)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/P5_%28mikroarchitektura%29",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Core 2",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Core_2",
+     "selected": true
+    },
+    {
+     "title": "AMD Athlon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/AMD_Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "Elektronická paměť",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronick%C3%A1_pam%C4%9B%C5%A5",
+     "selected": true
+    },
+    {
+     "title": "RAM",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/RAM",
+     "selected": true
+    },
+    {
+     "title": "Počítač",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Po%C4%8D%C3%ADta%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Notebook",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Notebook",
+     "selected": true
+    },
+    {
+     "title": "Periferie (technika)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Periferie_%28technika%29",
+     "selected": true
+    },
+    {
+     "title": "LED",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/LED",
+     "selected": true
+    },
+    {
+     "title": "LED žárovka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/LED_%C5%BE%C3%A1rovka",
+     "selected": true
+    },
+    {
+     "title": "OLED",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/OLED",
+     "selected": true
+    },
+    {
+     "title": "Laserová dioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Laserov%C3%A1_dioda",
+     "selected": true
+    },
+    {
+     "title": "Optočlen",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Opto%C4%8Dlen",
+     "selected": true
+    },
+    {
+     "title": "Fotočlánek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Foto%C4%8Dl%C3%A1nek",
+     "selected": true
+    },
+    {
+     "title": "Fotodioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fotodioda",
+     "selected": true
+    },
+    {
+     "title": "Fotovoltaický článek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fotovoltaick%C3%BD_%C4%8Dl%C3%A1nek",
+     "selected": true
+    },
+    {
+     "title": "Telekomunikace",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Telekomunikace",
+     "selected": true
+    },
+    {
+     "title": "Radiokomunikace",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Radiokomunikace",
+     "selected": true
+    },
+    {
+     "title": "Anténa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ant%C3%A9na",
+     "selected": true
+    },
+    {
+     "title": "Chytrý telefon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chytr%C3%BD_telefon",
+     "selected": true
+    },
+    {
+     "title": "Elektronická hudba",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronick%C3%A1_hudba",
+     "selected": true
+    },
+    {
+     "title": "Robotika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Robotika",
+     "selected": true
+    },
+    {
+     "title": "Radioelektronický boj",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Radioelektronick%C3%BD_boj",
+     "selected": true
+    },
+    {
+     "title": "Elektronový mikroskop",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektronov%C3%BD_mikroskop",
+     "selected": true
+    },
+    {
+     "title": "Julius Edgar Lilienfeld",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Julius_Edgar_Lilienfeld",
+     "selected": true
+    },
+    {
+     "title": "John Bardeen",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/John_Bardeen",
+     "selected": true
+    },
+    {
+     "title": "Walter Houser Brattain",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Walter_Houser_Brattain",
+     "selected": true
+    },
+    {
+     "title": "Jack Kilby",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jack_Kilby",
+     "selected": true
+    },
+    {
+     "title": "Bellovy laboratoře",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bellovy_laborato%C5%99e",
+     "selected": true
+    },
+    {
+     "title": "Fairchild Semiconductor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fairchild_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "Advanced Micro Devices",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Advanced_Micro_Devices",
+     "selected": true
+    },
+    {
+     "title": "Atmel",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Atmel",
+     "selected": true
+    },
+    {
+     "title": "Broadcom",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Broadcom",
+     "selected": true
+    },
+    {
+     "title": "Freescale Semiconductor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Freescale_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Infineon Technologies",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Infineon_Technologies",
+     "selected": true
+    },
+    {
+     "title": "Micron Technology",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Micron_Technology",
+     "selected": true
+    },
+    {
+     "title": "Motorola",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Motorola",
+     "selected": true
+    },
+    {
+     "title": "National Semiconductor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/National_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Nvidia",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nvidia",
+     "selected": true
+    },
+    {
+     "title": "NXP Semiconductors",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/NXP_Semiconductors",
+     "selected": true
+    },
+    {
+     "title": "ON Semiconductor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/ON_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Philips",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Philips",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Samsung",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Samsung",
+     "selected": true
+    },
+    {
+     "title": "SK Hynix",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/SK_Hynix",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    },
+    {
+     "title": "Mezinárodní elektrotechnická komise",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mezin%C3%A1rodn%C3%AD_elektrotechnick%C3%A1_komise",
+     "selected": true
+    },
+    {
+     "title": "Nobelova cena za fyziku",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nobelova_cena_za_fyziku",
+     "selected": true
+    },
+    {
+     "title": "William Bradford Shockley",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/William_Bradford_Shockley",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Co je elektronika",
+     "level": 1,
+     "article_keys": [
+      "cs:title:elektronika",
+      "cs:title:elektrotechnika",
+      "cs:title:analogový obvod",
+      "cs:title:výkonová elektronika",
+      "cs:title:optoelektronika",
+      "cs:title:spotřební elektronika",
+      "cs:title:vestavěný systém",
+      "cs:title:digitální data",
+      "cs:title:analogový signál"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Základy elektřiny",
+     "level": 1,
+     "article_keys": [
+      "cs:title:elektřina",
+      "cs:title:elektrický proud",
+      "cs:title:elektrické napětí",
+      "cs:title:elektrické pole",
+      "cs:title:jednobran",
+      "cs:title:elektromagnetismus",
+      "cs:title:střídavý proud",
+      "cs:title:stejnosměrný proud",
+      "cs:title:frekvence",
+      "cs:title:elektrický odpor",
+      "cs:title:elektrická vodivost",
+      "cs:title:konduktivita",
+      "cs:title:elektrický vodič",
+      "cs:title:elektrický izolant",
+      "cs:title:elektrická kapacita",
+      "cs:title:impedance",
+      "cs:title:reaktance",
+      "cs:title:admitance",
+      "cs:title:indukčnost",
+      "cs:title:volt",
+      "cs:title:hertz",
+      "cs:title:elektrický zkrat"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Atomy, elektrony a polovodiče",
+     "level": 1,
+     "article_keys": [
+      "cs:title:elektron",
+      "cs:title:elektronový obal",
+      "cs:title:elektronová konfigurace",
+      "cs:title:elektronová afinita",
+      "cs:title:elektronová díra",
+      "cs:title:záchyt elektronu",
+      "cs:title:tunelový jev",
+      "cs:title:kvantová mechanika",
+      "cs:title:kovy",
+      "cs:title:elektrochemie",
+      "cs:title:elektroda",
+      "cs:title:anoda",
+      "cs:title:katoda",
+      "cs:title:polovodič",
+      "cs:title:dotování",
+      "cs:title:pn přechod",
+      "cs:title:křemík",
+      "cs:title:germanium",
+      "cs:title:oxid křemičitý",
+      "cs:title:arsenid gallitý",
+      "cs:title:karbid křemíku",
+      "cs:title:sulfid molybdeničitý",
+      "cs:title:galenit",
+      "cs:title:měď"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Obvody a pasivní součástky",
+     "level": 1,
+     "article_keys": [
+      "cs:title:elektrický obvod",
+      "cs:title:elektronický obvod",
+      "cs:title:paralelní zapojení",
+      "cs:title:sériové zapojení",
+      "cs:title:logický obvod",
+      "cs:title:rc článek",
+      "cs:title:rezonanční obvod",
+      "cs:title:obvod rlc",
+      "cs:title:elektronická součástka",
+      "cs:title:polovodičová součástka",
+      "cs:title:spínač",
+      "cs:title:rezistor",
+      "cs:title:barevné značení elektronických součástek",
+      "cs:title:pull up rezistor",
+      "cs:title:bočník",
+      "cs:title:potenciometr",
+      "cs:title:reostat",
+      "cs:title:termistor",
+      "cs:title:kondenzátor",
+      "cs:title:blokovací kondenzátor",
+      "cs:title:cívka"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Diody a tranzistory",
+     "level": 1,
+     "article_keys": [
+      "cs:title:dioda",
+      "cs:title:usměrňovací můstek",
+      "cs:title:schottkyho dioda",
+      "cs:title:zenerova dioda",
+      "cs:title:kapacitní dioda",
+      "cs:title:tunelová dioda",
+      "cs:title:transil",
+      "cs:title:pin dioda",
+      "cs:title:tranzistor",
+      "cs:title:bipolární tranzistor",
+      "cs:title:unipolární tranzistor",
+      "cs:title:jfet",
+      "cs:title:mosfet",
+      "cs:title:darlingtonovo zapojení",
+      "cs:title:igbt"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Výkonová elektronika a elektronky",
+     "level": 1,
+     "article_keys": [
+      "cs:title:tyristor",
+      "cs:title:triak",
+      "cs:title:elektrický zdroj",
+      "cs:title:akumulátor",
+      "cs:title:elektrická baterie",
+      "cs:title:elektronka",
+      "cs:title:rtuťový usměrňovač"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Signály a měření",
+     "level": 1,
+     "article_keys": [
+      "cs:title:zesilovač",
+      "cs:title:operační zesilovač",
+      "cs:title:elektronický filtr",
+      "cs:title:detektor obálky",
+      "cs:title:signál",
+      "cs:title:zpracování signálu",
+      "cs:title:bílý šum",
+      "cs:title:a/d převodník",
+      "cs:title:d/a převodník",
+      "cs:title:senzor",
+      "cs:title:ampérmetr",
+      "cs:title:voltmetr",
+      "cs:title:ohmmetr",
+      "cs:title:multimetr",
+      "cs:title:průvlečný ampérmetr",
+      "cs:title:wattmetr"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Číslicové a integrované obvody",
+     "level": 1,
+     "article_keys": [
+      "cs:title:logický člen",
+      "cs:title:cmos",
+      "cs:title:integrovaný obvod",
+      "cs:title:moorův zákon",
+      "cs:title:programovatelný logický obvod",
+      "cs:title:mems",
+      "cs:title:wafer",
+      "cs:title:epitaxe",
+      "cs:title:fotolitografie",
+      "cs:title:pouzdro polovodičové součástky",
+      "cs:title:dual in-line package",
+      "cs:title:plošný spoj",
+      "cs:title:konektor",
+      "cs:title:tištěná elektronika",
+      "cs:title:zákaznický integrovaný obvod"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Mikroprocesory a počítače",
+     "level": 1,
+     "article_keys": [
+      "cs:title:mikroprocesor",
+      "cs:title:jednočipový počítač",
+      "cs:title:hardware",
+      "cs:title:aritmeticko-logická jednotka",
+      "cs:title:paralelní výpočty",
+      "cs:title:víceprocesorový systém",
+      "cs:title:vícejádrový procesor",
+      "cs:title:distribuovaný výpočet",
+      "cs:title:digitální signálový procesor",
+      "cs:title:gpu",
+      "cs:title:intel 4004",
+      "cs:title:intel 80386",
+      "cs:title:intel 80486",
+      "cs:title:p5 (mikroarchitektura)",
+      "cs:title:pentium 4",
+      "cs:title:core 2",
+      "cs:title:amd athlon",
+      "cs:title:sparc",
+      "cs:title:elektronická paměť",
+      "cs:title:ram",
+      "cs:title:počítač",
+      "cs:title:notebook",
+      "cs:title:periferie (technika)"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Světlo, displeje a fotočlánky",
+     "level": 1,
+     "article_keys": [
+      "cs:title:led",
+      "cs:title:led žárovka",
+      "cs:title:oled",
+      "cs:title:laserová dioda",
+      "cs:title:optočlen",
+      "cs:title:fotočlánek",
+      "cs:title:fotodioda",
+      "cs:title:fotovoltaický článek"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Komunikace a využití",
+     "level": 1,
+     "article_keys": [
+      "cs:title:telekomunikace",
+      "cs:title:radiokomunikace",
+      "cs:title:anténa",
+      "cs:title:chytrý telefon",
+      "cs:title:elektronická hudba",
+      "cs:title:robotika",
+      "cs:title:radioelektronický boj",
+      "cs:title:elektronový mikroskop"
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "Vynálezci, firmy a instituce",
+     "level": 1,
+     "article_keys": [
+      "cs:title:julius edgar lilienfeld",
+      "cs:title:john bardeen",
+      "cs:title:walter houser brattain",
+      "cs:title:jack kilby",
+      "cs:title:bellovy laboratoře",
+      "cs:title:fairchild semiconductor",
+      "cs:title:ibm",
+      "cs:title:intel",
+      "cs:title:advanced micro devices",
+      "cs:title:atmel",
+      "cs:title:broadcom",
+      "cs:title:freescale semiconductor",
+      "cs:title:infineon technologies",
+      "cs:title:micron technology",
+      "cs:title:motorola",
+      "cs:title:national semiconductor",
+      "cs:title:nvidia",
+      "cs:title:nxp semiconductors",
+      "cs:title:on semiconductor",
+      "cs:title:philips",
+      "cs:title:qualcomm",
+      "cs:title:samsung",
+      "cs:title:sk hynix",
+      "cs:title:sony",
+      "cs:title:stmicroelectronics",
+      "cs:title:texas instruments",
+      "cs:title:toshiba",
+      "cs:title:mezinárodní elektrotechnická komise",
+      "cs:title:nobelova cena za fyziku",
+      "cs:title:william bradford shockley"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:elektronika",
+    "cs:title:elektrotechnika",
+    "cs:title:analogový obvod",
+    "cs:title:výkonová elektronika",
+    "cs:title:optoelektronika",
+    "cs:title:spotřební elektronika",
+    "cs:title:vestavěný systém",
+    "cs:title:digitální data",
+    "cs:title:analogový signál",
+    "cs:title:elektřina",
+    "cs:title:elektrický proud",
+    "cs:title:elektrické napětí",
+    "cs:title:elektrické pole",
+    "cs:title:jednobran",
+    "cs:title:elektromagnetismus",
+    "cs:title:střídavý proud",
+    "cs:title:stejnosměrný proud",
+    "cs:title:frekvence",
+    "cs:title:elektrický odpor",
+    "cs:title:elektrická vodivost",
+    "cs:title:konduktivita",
+    "cs:title:elektrický vodič",
+    "cs:title:elektrický izolant",
+    "cs:title:elektrická kapacita",
+    "cs:title:impedance",
+    "cs:title:reaktance",
+    "cs:title:admitance",
+    "cs:title:indukčnost",
+    "cs:title:volt",
+    "cs:title:hertz",
+    "cs:title:elektrický zkrat",
+    "cs:title:elektron",
+    "cs:title:elektronový obal",
+    "cs:title:elektronová konfigurace",
+    "cs:title:elektronová afinita",
+    "cs:title:elektronová díra",
+    "cs:title:záchyt elektronu",
+    "cs:title:tunelový jev",
+    "cs:title:kvantová mechanika",
+    "cs:title:kovy",
+    "cs:title:elektrochemie",
+    "cs:title:elektroda",
+    "cs:title:anoda",
+    "cs:title:katoda",
+    "cs:title:polovodič",
+    "cs:title:dotování",
+    "cs:title:pn přechod",
+    "cs:title:křemík",
+    "cs:title:germanium",
+    "cs:title:oxid křemičitý",
+    "cs:title:arsenid gallitý",
+    "cs:title:karbid křemíku",
+    "cs:title:sulfid molybdeničitý",
+    "cs:title:galenit",
+    "cs:title:měď",
+    "cs:title:elektrický obvod",
+    "cs:title:elektronický obvod",
+    "cs:title:paralelní zapojení",
+    "cs:title:sériové zapojení",
+    "cs:title:logický obvod",
+    "cs:title:rc článek",
+    "cs:title:rezonanční obvod",
+    "cs:title:obvod rlc",
+    "cs:title:elektronická součástka",
+    "cs:title:polovodičová součástka",
+    "cs:title:spínač",
+    "cs:title:rezistor",
+    "cs:title:barevné značení elektronických součástek",
+    "cs:title:pull up rezistor",
+    "cs:title:bočník",
+    "cs:title:potenciometr",
+    "cs:title:reostat",
+    "cs:title:termistor",
+    "cs:title:kondenzátor",
+    "cs:title:blokovací kondenzátor",
+    "cs:title:cívka",
+    "cs:title:dioda",
+    "cs:title:usměrňovací můstek",
+    "cs:title:schottkyho dioda",
+    "cs:title:zenerova dioda",
+    "cs:title:kapacitní dioda",
+    "cs:title:tunelová dioda",
+    "cs:title:transil",
+    "cs:title:pin dioda",
+    "cs:title:tranzistor",
+    "cs:title:bipolární tranzistor",
+    "cs:title:unipolární tranzistor",
+    "cs:title:jfet",
+    "cs:title:mosfet",
+    "cs:title:darlingtonovo zapojení",
+    "cs:title:igbt",
+    "cs:title:tyristor",
+    "cs:title:triak",
+    "cs:title:elektrický zdroj",
+    "cs:title:akumulátor",
+    "cs:title:elektrická baterie",
+    "cs:title:elektronka",
+    "cs:title:rtuťový usměrňovač",
+    "cs:title:zesilovač",
+    "cs:title:operační zesilovač",
+    "cs:title:elektronický filtr",
+    "cs:title:detektor obálky",
+    "cs:title:signál",
+    "cs:title:zpracování signálu",
+    "cs:title:bílý šum",
+    "cs:title:a/d převodník",
+    "cs:title:d/a převodník",
+    "cs:title:senzor",
+    "cs:title:ampérmetr",
+    "cs:title:voltmetr",
+    "cs:title:ohmmetr",
+    "cs:title:multimetr",
+    "cs:title:průvlečný ampérmetr",
+    "cs:title:wattmetr",
+    "cs:title:logický člen",
+    "cs:title:cmos",
+    "cs:title:integrovaný obvod",
+    "cs:title:moorův zákon",
+    "cs:title:programovatelný logický obvod",
+    "cs:title:mems",
+    "cs:title:wafer",
+    "cs:title:epitaxe",
+    "cs:title:fotolitografie",
+    "cs:title:pouzdro polovodičové součástky",
+    "cs:title:dual in-line package",
+    "cs:title:plošný spoj",
+    "cs:title:konektor",
+    "cs:title:tištěná elektronika",
+    "cs:title:zákaznický integrovaný obvod",
+    "cs:title:mikroprocesor",
+    "cs:title:jednočipový počítač",
+    "cs:title:hardware",
+    "cs:title:aritmeticko-logická jednotka",
+    "cs:title:paralelní výpočty",
+    "cs:title:víceprocesorový systém",
+    "cs:title:vícejádrový procesor",
+    "cs:title:distribuovaný výpočet",
+    "cs:title:digitální signálový procesor",
+    "cs:title:gpu",
+    "cs:title:intel 4004",
+    "cs:title:intel 80386",
+    "cs:title:intel 80486",
+    "cs:title:p5 (mikroarchitektura)",
+    "cs:title:pentium 4",
+    "cs:title:core 2",
+    "cs:title:amd athlon",
+    "cs:title:sparc",
+    "cs:title:elektronická paměť",
+    "cs:title:ram",
+    "cs:title:počítač",
+    "cs:title:notebook",
+    "cs:title:periferie (technika)",
+    "cs:title:led",
+    "cs:title:led žárovka",
+    "cs:title:oled",
+    "cs:title:laserová dioda",
+    "cs:title:optočlen",
+    "cs:title:fotočlánek",
+    "cs:title:fotodioda",
+    "cs:title:fotovoltaický článek",
+    "cs:title:telekomunikace",
+    "cs:title:radiokomunikace",
+    "cs:title:anténa",
+    "cs:title:chytrý telefon",
+    "cs:title:elektronická hudba",
+    "cs:title:robotika",
+    "cs:title:radioelektronický boj",
+    "cs:title:elektronový mikroskop",
+    "cs:title:julius edgar lilienfeld",
+    "cs:title:john bardeen",
+    "cs:title:walter houser brattain",
+    "cs:title:jack kilby",
+    "cs:title:bellovy laboratoře",
+    "cs:title:fairchild semiconductor",
+    "cs:title:ibm",
+    "cs:title:intel",
+    "cs:title:advanced micro devices",
+    "cs:title:atmel",
+    "cs:title:broadcom",
+    "cs:title:freescale semiconductor",
+    "cs:title:infineon technologies",
+    "cs:title:micron technology",
+    "cs:title:motorola",
+    "cs:title:national semiconductor",
+    "cs:title:nvidia",
+    "cs:title:nxp semiconductors",
+    "cs:title:on semiconductor",
+    "cs:title:philips",
+    "cs:title:qualcomm",
+    "cs:title:samsung",
+    "cs:title:sk hynix",
+    "cs:title:sony",
+    "cs:title:stmicroelectronics",
+    "cs:title:texas instruments",
+    "cs:title:toshiba",
+    "cs:title:mezinárodní elektrotechnická komise",
+    "cs:title:nobelova cena za fyziku",
+    "cs:title:william bradford shockley"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}

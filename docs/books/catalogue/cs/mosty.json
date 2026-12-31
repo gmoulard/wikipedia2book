@@ -1,0 +1,880 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-mosty",
+   "name": "Mosty",
+   "book_title": "Mosty",
+   "book_subtitle": "Oblouky, lana a velká přemostění",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Jak se mosty stavějí, z čeho jsou a které patří k nejslavnějším, od římských akvaduktů po dnešní visuté mosty, s kapitolou o českých mostech.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha představuje mosty na 88 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat. Stránky, které se mostů dotýkaly jen okrajově, byly vyřazeny a přibyla kapitola o českých mostech.\n\nPrvní kapitola rozlišuje druhy mostů, druhá vysvětluje materiály, části a síly, které na most působí. Třetí se týká stavby a stavitelů. Potom kniha cestuje: české mosty od Karlova mostu po Mariánský most v Ústí nad Labem, mosty a viadukty ve Francii, další evropské stavby, Severní Amerika a nakonec Asie s nejdelšími přemostěními.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce je nadzemní trať metra nad kanálem v Nizozemsku, na poslední straně římský Pont du Gard ve Francii. Knihu uzavírá úryvek z básně Josefa Hory Most ze sbírky Strom v květu.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Rekordy v délce a výšce se rychle mění.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "Most — Josef Hora (úryvek)\n\nKdyž opru se o mostní zábradlí,\njak krásné a rozličné věci zřím všady!\nStředohor modrých kruh vychladlý,\nrovinu hladkou jak dlaň, lesy, silnice, sady.\n\nZřím rychlík, jenž rozsívá po trati\nkotouče dýmu, v dál uháněje.\nZřím nákladní vlaky se loudati\ns tunami uhlí a petroleje.\nZřím, slyším takt a zdvih\npece, jíž lidský duch rozžhavil léta a zimy.\nZřím továrny do noci svítící. Most, bratr jich,\npne k nim své železné ruce a spolupracuje s nimi.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/Strom_v_kv%C4%9Btu/Most",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most",
+     "selected": true
+    },
+    {
+     "title": "Stavebnictví",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Stavebnictv%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Viadukt",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Viadukt",
+     "selected": true
+    },
+    {
+     "title": "Lávka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/L%C3%A1vka",
+     "selected": true
+    },
+    {
+     "title": "Obloukový most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Obloukov%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Visutý most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Visut%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Zavěšený most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zav%C4%9B%C5%A1en%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Železniční most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%BDelezni%C4%8Dn%C3%AD_most",
+     "selected": true
+    },
+    {
+     "title": "Silniční most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Silni%C4%8Dn%C3%AD_most",
+     "selected": true
+    },
+    {
+     "title": "Dřevěný most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/D%C5%99ev%C4%9Bn%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Langerův trám",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Langer%C5%AFv_tr%C3%A1m",
+     "selected": true
+    },
+    {
+     "title": "Konzolový most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Konzolov%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Příhradový most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADhradov%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Vierendeelův nosník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vierendeel%C5%AFv_nosn%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Gondolový most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gondolov%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Most konstrukce Bailey",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_konstrukce_Bailey",
+     "selected": true
+    },
+    {
+     "title": "Akvadukt",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Akvadukt",
+     "selected": true
+    },
+    {
+     "title": "Rezonance",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rezonance",
+     "selected": true
+    },
+    {
+     "title": "Aerodynamický tunel",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Aerodynamick%C3%BD_tunel",
+     "selected": true
+    },
+    {
+     "title": "Koroze",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Koroze",
+     "selected": true
+    },
+    {
+     "title": "Beton",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Beton",
+     "selected": true
+    },
+    {
+     "title": "Cement",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Cement",
+     "selected": true
+    },
+    {
+     "title": "Železobeton",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%BDelezobeton",
+     "selected": true
+    },
+    {
+     "title": "Mostní opěra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mostn%C3%AD_op%C4%9Bra",
+     "selected": true
+    },
+    {
+     "title": "Nosník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nosn%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Klenák",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Klen%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Mostovka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mostovka",
+     "selected": true
+    },
+    {
+     "title": "Drátěné lano",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dr%C3%A1t%C4%9Bn%C3%A9_lano",
+     "selected": true
+    },
+    {
+     "title": "Lešení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Le%C5%A1en%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Ramenát",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ramen%C3%A1t",
+     "selected": true
+    },
+    {
+     "title": "Mýtné",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/M%C3%BDtn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Faust Vrančić",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Faust_Vran%C4%8Di%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Louis Vicat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Louis_Vicat",
+     "selected": true
+    },
+    {
+     "title": "Claude-Louis Navier",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Claude-Louis_Navier",
+     "selected": true
+    },
+    {
+     "title": "Thomas Telford",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Thomas_Telford",
+     "selected": true
+    },
+    {
+     "title": "Othmar Ammann",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Othmar_Ammann",
+     "selected": true
+    },
+    {
+     "title": "Josef Melan",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Josef_Melan",
+     "selected": true
+    },
+    {
+     "title": "Karlův most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Karl%C5%AFv_most",
+     "selected": true
+    },
+    {
+     "title": "Kamenný most v Písku",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kamenn%C3%BD_most_v_P%C3%ADsku",
+     "selected": true
+    },
+    {
+     "title": "Stádlecký most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/St%C3%A1dleck%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Negrelliho viadukt",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Negrelliho_viadukt",
+     "selected": true
+    },
+    {
+     "title": "Palackého most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Palack%C3%A9ho_most",
+     "selected": true
+    },
+    {
+     "title": "Most Legií",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_Legi%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Vyšehradský železniční most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vy%C5%A1ehradsk%C3%BD_%C5%BEelezni%C4%8Dn%C3%AD_most",
+     "selected": true
+    },
+    {
+     "title": "Čechův most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8Cech%C5%AFv_most",
+     "selected": true
+    },
+    {
+     "title": "Branický most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Branick%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Žďákovský most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%BD%C4%8F%C3%A1kovsk%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Nuselský most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nuselsk%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Mariánský most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mari%C3%A1nsk%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Pont du Gard",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pont_du_Gard",
+     "selected": true
+    },
+    {
+     "title": "Pont Neuf",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pont_Neuf",
+     "selected": true
+    },
+    {
+     "title": "Viaduc d’Austerlitz",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Viaduc_d%E2%80%99Austerlitz",
+     "selected": true
+    },
+    {
+     "title": "Viadukt Morlaix",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Viadukt_Morlaix",
+     "selected": true
+    },
+    {
+     "title": "Viadukt Garabit",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Viadukt_Garabit",
+     "selected": true
+    },
+    {
+     "title": "Viadukt Millau",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Viadukt_Millau",
+     "selected": true
+    },
+    {
+     "title": "Passerelle Debilly",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Passerelle_Debilly",
+     "selected": true
+    },
+    {
+     "title": "Passerelle Léopold-Sédar-Senghor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Passerelle_L%C3%A9opold-S%C3%A9dar-Senghor",
+     "selected": true
+    },
+    {
+     "title": "Most tří zemí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_t%C5%99%C3%AD_zem%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Pont de Chaulière",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pont_de_Chauli%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Most Saint-Nazaire",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_Saint-Nazaire",
+     "selected": true
+    },
+    {
+     "title": "Pegasus Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pegasus_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Most Rialto",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_Rialto",
+     "selected": true
+    },
+    {
+     "title": "Menai Suspension Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Menai_Suspension_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Conwy Suspension Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Conwy_Suspension_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Forth Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Forth_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Humber Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Humber_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Most přes Velký Belt",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_p%C5%99es_Velk%C3%BD_Belt",
+     "selected": true
+    },
+    {
+     "title": "Most Rio-Antirio",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_Rio-Antirio",
+     "selected": true
+    },
+    {
+     "title": "Kochertalbrücke",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kochertalbr%C3%BCcke",
+     "selected": true
+    },
+    {
+     "title": "Commodore Barry Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Commodore_Barry_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Bay Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bay_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Most George Washingtona",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_George_Washingtona",
+     "selected": true
+    },
+    {
+     "title": "Verrazano-Narrows Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Verrazano-Narrows_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Crescent City Connection",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Crescent_City_Connection",
+     "selected": true
+    },
+    {
+     "title": "Puente Baluarte",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Puente_Baluarte",
+     "selected": true
+    },
+    {
+     "title": "Brooklynský most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Brooklynsk%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate Bridge",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Golden_Gate_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate (průliv)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Golden_Gate_%28pr%C5%AFliv%29",
+     "selected": true
+    },
+    {
+     "title": "Rabíndra setu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rab%C3%ADndra_setu",
+     "selected": true
+    },
+    {
+     "title": "Most Akaši-Kaikjó",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_Aka%C5%A1i-Kaikj%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Most sultána Selima I. Hrozného",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_sult%C3%A1na_Selima_I._Hrozn%C3%A9ho",
+     "selected": true
+    },
+    {
+     "title": "Most 1915 Çanakkale",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_1915_%C3%87anakkale",
+     "selected": true
+    },
+    {
+     "title": "Ruský most",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rusk%C3%BD_most",
+     "selected": true
+    },
+    {
+     "title": "Čching-ma",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8Cching-ma",
+     "selected": true
+    },
+    {
+     "title": "Most přes S'-tu-che",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_p%C5%99es_S%27-tu-che",
+     "selected": true
+    },
+    {
+     "title": "Most Čchao-tchien-men",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_%C4%8Cchao-tchien-men",
+     "selected": true
+    },
+    {
+     "title": "Most přes zátoku Chang-čou",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Most_p%C5%99es_z%C3%A1toku_Chang-%C4%8Dou",
+     "selected": true
+    },
+    {
+     "title": "Viadukt Tan-jang-Kchun-šan",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Viadukt_Tan-jang-Kchun-%C5%A1an",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Druhy mostů",
+     "level": 1,
+     "article_keys": [
+      "cs:title:most",
+      "cs:title:stavebnictví",
+      "cs:title:viadukt",
+      "cs:title:lávka",
+      "cs:title:obloukový most",
+      "cs:title:visutý most",
+      "cs:title:zavěšený most",
+      "cs:title:železniční most",
+      "cs:title:silniční most",
+      "cs:title:dřevěný most",
+      "cs:title:langerův trám",
+      "cs:title:konzolový most",
+      "cs:title:příhradový most",
+      "cs:title:vierendeelův nosník",
+      "cs:title:gondolový most",
+      "cs:title:most konstrukce bailey",
+      "cs:title:akvadukt"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Materiály, části a síly",
+     "level": 1,
+     "article_keys": [
+      "cs:title:rezonance",
+      "cs:title:aerodynamický tunel",
+      "cs:title:koroze",
+      "cs:title:beton",
+      "cs:title:cement",
+      "cs:title:železobeton",
+      "cs:title:mostní opěra",
+      "cs:title:nosník",
+      "cs:title:klenák",
+      "cs:title:mostovka",
+      "cs:title:drátěné lano"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Stavba a stavitelé",
+     "level": 1,
+     "article_keys": [
+      "cs:title:lešení",
+      "cs:title:ramenát",
+      "cs:title:mýtné",
+      "cs:title:faust vrančić",
+      "cs:title:louis vicat",
+      "cs:title:claude-louis navier",
+      "cs:title:thomas telford",
+      "cs:title:othmar ammann",
+      "cs:title:josef melan"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "České mosty",
+     "level": 1,
+     "article_keys": [
+      "cs:title:karlův most",
+      "cs:title:kamenný most v písku",
+      "cs:title:stádlecký most",
+      "cs:title:negrelliho viadukt",
+      "cs:title:palackého most",
+      "cs:title:most legií",
+      "cs:title:vyšehradský železniční most",
+      "cs:title:čechův most",
+      "cs:title:branický most",
+      "cs:title:žďákovský most",
+      "cs:title:nuselský most",
+      "cs:title:mariánský most"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Mosty ve Francii",
+     "level": 1,
+     "article_keys": [
+      "cs:title:pont du gard",
+      "cs:title:pont neuf",
+      "cs:title:viaduc d’austerlitz",
+      "cs:title:viadukt morlaix",
+      "cs:title:viadukt garabit",
+      "cs:title:viadukt millau",
+      "cs:title:passerelle debilly",
+      "cs:title:passerelle léopold-sédar-senghor",
+      "cs:title:most tří zemí",
+      "cs:title:pont de chaulière",
+      "cs:title:most saint-nazaire",
+      "cs:title:pegasus bridge"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Další evropské mosty",
+     "level": 1,
+     "article_keys": [
+      "cs:title:most rialto",
+      "cs:title:menai suspension bridge",
+      "cs:title:conwy suspension bridge",
+      "cs:title:forth bridge",
+      "cs:title:humber bridge",
+      "cs:title:most přes velký belt",
+      "cs:title:most rio-antirio",
+      "cs:title:kochertalbrücke"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Mosty v Severní Americe",
+     "level": 1,
+     "article_keys": [
+      "cs:title:commodore barry bridge",
+      "cs:title:bay bridge",
+      "cs:title:most george washingtona",
+      "cs:title:verrazano-narrows bridge",
+      "cs:title:crescent city connection",
+      "cs:title:puente baluarte",
+      "cs:title:brooklynský most",
+      "cs:title:golden gate bridge",
+      "cs:title:golden gate (průliv)"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Mosty v Asii",
+     "level": 1,
+     "article_keys": [
+      "cs:title:rabíndra setu",
+      "cs:title:most akaši-kaikjó",
+      "cs:title:most sultána selima i. hrozného",
+      "cs:title:most 1915 çanakkale",
+      "cs:title:ruský most",
+      "cs:title:čching-ma",
+      "cs:title:most přes s'-tu-che",
+      "cs:title:most čchao-tchien-men",
+      "cs:title:most přes zátoku chang-čou",
+      "cs:title:viadukt tan-jang-kchun-šan"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:most",
+    "cs:title:stavebnictví",
+    "cs:title:viadukt",
+    "cs:title:lávka",
+    "cs:title:obloukový most",
+    "cs:title:visutý most",
+    "cs:title:zavěšený most",
+    "cs:title:železniční most",
+    "cs:title:silniční most",
+    "cs:title:dřevěný most",
+    "cs:title:langerův trám",
+    "cs:title:konzolový most",
+    "cs:title:příhradový most",
+    "cs:title:vierendeelův nosník",
+    "cs:title:gondolový most",
+    "cs:title:most konstrukce bailey",
+    "cs:title:akvadukt",
+    "cs:title:rezonance",
+    "cs:title:aerodynamický tunel",
+    "cs:title:koroze",
+    "cs:title:beton",
+    "cs:title:cement",
+    "cs:title:železobeton",
+    "cs:title:mostní opěra",
+    "cs:title:nosník",
+    "cs:title:klenák",
+    "cs:title:mostovka",
+    "cs:title:drátěné lano",
+    "cs:title:lešení",
+    "cs:title:ramenát",
+    "cs:title:mýtné",
+    "cs:title:faust vrančić",
+    "cs:title:louis vicat",
+    "cs:title:claude-louis navier",
+    "cs:title:thomas telford",
+    "cs:title:othmar ammann",
+    "cs:title:josef melan",
+    "cs:title:karlův most",
+    "cs:title:kamenný most v písku",
+    "cs:title:stádlecký most",
+    "cs:title:negrelliho viadukt",
+    "cs:title:palackého most",
+    "cs:title:most legií",
+    "cs:title:vyšehradský železniční most",
+    "cs:title:čechův most",
+    "cs:title:branický most",
+    "cs:title:žďákovský most",
+    "cs:title:nuselský most",
+    "cs:title:mariánský most",
+    "cs:title:pont du gard",
+    "cs:title:pont neuf",
+    "cs:title:viaduc d’austerlitz",
+    "cs:title:viadukt morlaix",
+    "cs:title:viadukt garabit",
+    "cs:title:viadukt millau",
+    "cs:title:passerelle debilly",
+    "cs:title:passerelle léopold-sédar-senghor",
+    "cs:title:most tří zemí",
+    "cs:title:pont de chaulière",
+    "cs:title:most saint-nazaire",
+    "cs:title:pegasus bridge",
+    "cs:title:most rialto",
+    "cs:title:menai suspension bridge",
+    "cs:title:conwy suspension bridge",
+    "cs:title:forth bridge",
+    "cs:title:humber bridge",
+    "cs:title:most přes velký belt",
+    "cs:title:most rio-antirio",
+    "cs:title:kochertalbrücke",
+    "cs:title:commodore barry bridge",
+    "cs:title:bay bridge",
+    "cs:title:most george washingtona",
+    "cs:title:verrazano-narrows bridge",
+    "cs:title:crescent city connection",
+    "cs:title:puente baluarte",
+    "cs:title:brooklynský most",
+    "cs:title:golden gate bridge",
+    "cs:title:golden gate (průliv)",
+    "cs:title:rabíndra setu",
+    "cs:title:most akaši-kaikjó",
+    "cs:title:most sultána selima i. hrozného",
+    "cs:title:most 1915 çanakkale",
+    "cs:title:ruský most",
+    "cs:title:čching-ma",
+    "cs:title:most přes s'-tu-che",
+    "cs:title:most čchao-tchien-men",
+    "cs:title:most přes zátoku chang-čou",
+    "cs:title:viadukt tan-jang-kchun-šan"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

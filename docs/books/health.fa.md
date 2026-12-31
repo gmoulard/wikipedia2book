@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25D8%25BA%25D9%2584%25D8%25A8%25D9%2587_%25D8%25A8%25D8%25B1_%25D8%25B3%25D8%25B3%25D8%25AA%25DB%258C"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ویکی‌کتاب</span><h4>غلبه بر سستی</h4><p class="sub">راه‌های چیرگی بر سستی</p><p class="note">نکته‌هایی برای رهایی از سستی و تنبلی.</p><p class="note count">7 صفحه</p><p class="note"><a href="https://fa.wikibooks.org/wiki/%D8%BA%D9%84%D8%A8%D9%87_%D8%A8%D8%B1_%D8%B3%D8%B3%D8%AA%DB%8C">صفحهٔ اصلی و نویسندگان ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25D8%25BA%25D9%2584%25D8%25A8%25D9%2587_%25D8%25A8%25D8%25B1_%25D8%25B3%25D8%25B3%25D8%25AA%25DB%258C">گشودن</a></p></div>
 </div>
 
+## کتاب‌های تولیدشده
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Fmaghz-va-olum-e-asab.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">تولیدشده (MCP)</span><h4>مغز و علوم اعصاب</h4><p class="sub">سلامت و بدن: نورون‌ها، حافظه، بیماری آلزایمر…</p><p class="note">ساختمان مغز، نورون‌ها و سیناپس‌ها، حافظه و آگاهی، تصویربرداری، بیماری‌ها، دانشمندان و بیماران نامدار: مغز چگونه است و چگونه شناخته شد.</p><p class="note count">262 مقاله · 1 جلد</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Fmaghz-va-olum-e-asab.json">گشودن</a><a class="yaml" href="catalogue/fa/maghz-va-olum-e-asab.yaml">YAML</a></p></div>
+</div>
+
 عکس‌ها: ویکی‌انبار و ویکی‌پدیا؛ نام پدیدآور و پروانه در صفحهٔ هر فایل آمده است. متن مقاله‌ها: CC BY-SA 4.0.
