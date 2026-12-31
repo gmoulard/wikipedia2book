@@ -20,40 +20,40 @@ Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et garde
 <style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}.donut figure{flex:0 1 20rem;margin:0 auto;text-align:center}.donut svg{width:100%;height:auto}.donut svg text{fill:currentColor;text-anchor:middle}.donut figcaption{font-size:.8rem}.donut i{display:inline-block;width:.75rem;height:.75rem;border-radius:3px;margin-right:.4rem}.donut .key{display:inline-block;margin:0 .5rem}.main-content .donut table{display:table;flex:1 1 18rem;width:auto;max-width:32rem;margin:0 auto;border-collapse:collapse}.main-content .donut th,.main-content .donut td{min-width:0;border:0;border-bottom:1px solid #d9dfe0;padding:.35rem .4rem;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.main-content .donut th:first-child{text-align:left}.main-content .donut tbody th{font-weight:400}@media (max-width:30rem){.main-content .donut th,.main-content .donut td{font-size:.75rem;padding:.3rem .15rem}}</style>
 <div class="donut">
 <figure>
-<svg viewBox="0 0 200 200" role="img" aria-label="4 859 livres au total, toutes langues ; détail dans le tableau">
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#2a78d6" stroke-width="27" stroke-dasharray="85.02 373.85" stroke-dashoffset="-0.00" transform="rotate(-90 100 100)"><title>Français : 1 118</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#eda100" stroke-width="27" stroke-dasharray="57.78 373.85" stroke-dashoffset="-86.02" transform="rotate(-90 100 100)"><title>Italien : 764</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#eb6834" stroke-width="27" stroke-dasharray="37.62 373.85" stroke-dashoffset="-144.80" transform="rotate(-90 100 100)"><title>Anglais : 502</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#0f7f8c" stroke-width="27" stroke-dasharray="37.39 373.85" stroke-dashoffset="-183.42" transform="rotate(-90 100 100)"><title>Néerlandais : 499</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#1baf7a" stroke-width="27" stroke-dasharray="29.16 373.85" stroke-dashoffset="-221.82" transform="rotate(-90 100 100)"><title>Allemand : 392</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#b0413e" stroke-width="27" stroke-dasharray="27.70 373.85" stroke-dashoffset="-251.98" transform="rotate(-90 100 100)"><title>Tchèque : 373</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#c2410c" stroke-width="27" stroke-dasharray="24.62 373.85" stroke-dashoffset="-280.68" transform="rotate(-90 100 100)"><title>Indonésien : 333</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#5b6b1f" stroke-width="27" stroke-dasharray="13.85 373.85" stroke-dashoffset="-306.30" transform="rotate(-90 100 100)"><title>Hongrois : 193</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#7a1f5c" stroke-width="27" stroke-dasharray="13.77 373.85" stroke-dashoffset="-321.15" transform="rotate(-90 100 100)"><title>Persan : 192</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#e87ba4" stroke-width="27" stroke-dasharray="10.69 373.85" stroke-dashoffset="-335.92" transform="rotate(-90 100 100)"><title>Espagnol : 152</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#1d5fb4" stroke-width="27" stroke-dasharray="9.69 373.85" stroke-dashoffset="-347.61" transform="rotate(-90 100 100)"><title>Ukrainien : 139</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#0b7285" stroke-width="27" stroke-dasharray="5.46 373.85" stroke-dashoffset="-358.31" transform="rotate(-90 100 100)"><title>Arabe : 84</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#008300" stroke-width="27" stroke-dasharray="3.92 373.85" stroke-dashoffset="-364.77" transform="rotate(-90 100 100)"><title>Japonais : 64</title></circle>
-<circle r="59.5" cx="100" cy="100" fill="none" stroke="#4a3aa7" stroke-width="27" stroke-dasharray="3.15 373.85" stroke-dashoffset="-369.69" transform="rotate(-90 100 100)"><title>Coréen : 54</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#2a78d6" stroke-width="24" stroke-dasharray="84.34 552.92" stroke-dashoffset="-0.00" transform="rotate(-90 100 100)"><title>Français, contributeurs : 750</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#9fc2ed" stroke-width="24" stroke-dasharray="40.88 552.92" stroke-dashoffset="-85.34" transform="rotate(-90 100 100)"><title>Français, générés : 368</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#eda100" stroke-width="24" stroke-dasharray="68.64 552.92" stroke-dashoffset="-127.22" transform="rotate(-90 100 100)"><title>Italien, contributeurs : 612</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#f7d58c" stroke-width="24" stroke-dasharray="16.30 552.92" stroke-dashoffset="-196.86" transform="rotate(-90 100 100)"><title>Italien, générés : 152</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#eb6834" stroke-width="24" stroke-dasharray="34.16 552.92" stroke-dashoffset="-214.16" transform="rotate(-90 100 100)"><title>Anglais, contributeurs : 309</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#f6bba4" stroke-width="24" stroke-dasharray="20.96 552.92" stroke-dashoffset="-249.32" transform="rotate(-90 100 100)"><title>Anglais, générés : 193</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#0f7f8c" stroke-width="24" stroke-dasharray="55.78 552.92" stroke-dashoffset="-271.28" transform="rotate(-90 100 100)"><title>Néerlandais, contributeurs : 499</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#1baf7a" stroke-width="24" stroke-dasharray="26.31 552.92" stroke-dashoffset="-328.07" transform="rotate(-90 100 100)"><title>Allemand, contributeurs : 240</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#98dbc3" stroke-width="24" stroke-dasharray="16.30 552.92" stroke-dashoffset="-355.38" transform="rotate(-90 100 100)"><title>Allemand, générés : 152</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#b0413e" stroke-width="24" stroke-dasharray="41.44 552.92" stroke-dashoffset="-372.67" transform="rotate(-90 100 100)"><title>Tchèque, contributeurs : 373</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#c2410c" stroke-width="24" stroke-dasharray="36.89 552.92" stroke-dashoffset="-415.12" transform="rotate(-90 100 100)"><title>Indonésien, contributeurs : 333</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#5b6b1f" stroke-width="24" stroke-dasharray="20.96 552.92" stroke-dashoffset="-453.01" transform="rotate(-90 100 100)"><title>Hongrois, contributeurs : 193</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#7a1f5c" stroke-width="24" stroke-dasharray="20.85 552.92" stroke-dashoffset="-474.97" transform="rotate(-90 100 100)"><title>Persan, contributeurs : 192</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#f5c4d6" stroke-width="24" stroke-dasharray="16.30 552.92" stroke-dashoffset="-496.82" transform="rotate(-90 100 100)"><title>Espagnol, générés : 152</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#1d5fb4" stroke-width="24" stroke-dasharray="14.82 552.92" stroke-dashoffset="-514.12" transform="rotate(-90 100 100)"><title>Ukrainien, contributeurs : 139</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#0b7285" stroke-width="24" stroke-dasharray="8.56 552.92" stroke-dashoffset="-529.93" transform="rotate(-90 100 100)"><title>Arabe, contributeurs : 84</title></circle>
-<circle r="88" cx="100" cy="100" fill="none" stroke="#008300" stroke-width="24" stroke-dasharray="6.28 552.92" stroke-dashoffset="-539.49" transform="rotate(-90 100 100)"><title>Japonais, contributeurs : 64</title></circle>
+<svg viewBox="0 0 200 200" role="img" aria-label="4 864 livres au total, toutes langues ; détail dans le tableau">
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#2a78d6" stroke-width="27" stroke-dasharray="84.93 373.85" stroke-dashoffset="-0.00" transform="rotate(-90 100 100)"><title>Français : 1 118</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#eda100" stroke-width="27" stroke-dasharray="57.72 373.85" stroke-dashoffset="-85.93" transform="rotate(-90 100 100)"><title>Italien : 764</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#eb6834" stroke-width="27" stroke-dasharray="37.97 373.85" stroke-dashoffset="-144.65" transform="rotate(-90 100 100)"><title>Anglais : 507</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#0f7f8c" stroke-width="27" stroke-dasharray="37.35 373.85" stroke-dashoffset="-183.62" transform="rotate(-90 100 100)"><title>Néerlandais : 499</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#1baf7a" stroke-width="27" stroke-dasharray="29.13 373.85" stroke-dashoffset="-221.97" transform="rotate(-90 100 100)"><title>Allemand : 392</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#b0413e" stroke-width="27" stroke-dasharray="27.67 373.85" stroke-dashoffset="-252.10" transform="rotate(-90 100 100)"><title>Tchèque : 373</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#c2410c" stroke-width="27" stroke-dasharray="24.59 373.85" stroke-dashoffset="-280.77" transform="rotate(-90 100 100)"><title>Indonésien : 333</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#5b6b1f" stroke-width="27" stroke-dasharray="13.83 373.85" stroke-dashoffset="-306.37" transform="rotate(-90 100 100)"><title>Hongrois : 193</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#7a1f5c" stroke-width="27" stroke-dasharray="13.76 373.85" stroke-dashoffset="-321.20" transform="rotate(-90 100 100)"><title>Persan : 192</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#e87ba4" stroke-width="27" stroke-dasharray="10.68 373.85" stroke-dashoffset="-335.96" transform="rotate(-90 100 100)"><title>Espagnol : 152</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#1d5fb4" stroke-width="27" stroke-dasharray="9.68 373.85" stroke-dashoffset="-347.64" transform="rotate(-90 100 100)"><title>Ukrainien : 139</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#0b7285" stroke-width="27" stroke-dasharray="5.46 373.85" stroke-dashoffset="-358.32" transform="rotate(-90 100 100)"><title>Arabe : 84</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#008300" stroke-width="27" stroke-dasharray="3.92 373.85" stroke-dashoffset="-364.78" transform="rotate(-90 100 100)"><title>Japonais : 64</title></circle>
+<circle r="59.5" cx="100" cy="100" fill="none" stroke="#4a3aa7" stroke-width="27" stroke-dasharray="3.15 373.85" stroke-dashoffset="-369.70" transform="rotate(-90 100 100)"><title>Coréen : 54</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#2a78d6" stroke-width="24" stroke-dasharray="84.26 552.92" stroke-dashoffset="-0.00" transform="rotate(-90 100 100)"><title>Français, contributeurs : 750</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#9fc2ed" stroke-width="24" stroke-dasharray="40.83 552.92" stroke-dashoffset="-85.26" transform="rotate(-90 100 100)"><title>Français, générés : 368</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#eda100" stroke-width="24" stroke-dasharray="68.57 552.92" stroke-dashoffset="-127.09" transform="rotate(-90 100 100)"><title>Italien, contributeurs : 612</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#f7d58c" stroke-width="24" stroke-dasharray="16.28 552.92" stroke-dashoffset="-196.66" transform="rotate(-90 100 100)"><title>Italien, générés : 152</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#eb6834" stroke-width="24" stroke-dasharray="34.13 552.92" stroke-dashoffset="-213.94" transform="rotate(-90 100 100)"><title>Anglais, contributeurs : 309</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#f6bba4" stroke-width="24" stroke-dasharray="21.51 552.92" stroke-dashoffset="-249.06" transform="rotate(-90 100 100)"><title>Anglais, générés : 198</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#0f7f8c" stroke-width="24" stroke-dasharray="55.72 552.92" stroke-dashoffset="-271.57" transform="rotate(-90 100 100)"><title>Néerlandais, contributeurs : 499</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#1baf7a" stroke-width="24" stroke-dasharray="26.28 552.92" stroke-dashoffset="-328.30" transform="rotate(-90 100 100)"><title>Allemand, contributeurs : 240</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#98dbc3" stroke-width="24" stroke-dasharray="16.28 552.92" stroke-dashoffset="-355.58" transform="rotate(-90 100 100)"><title>Allemand, générés : 152</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#b0413e" stroke-width="24" stroke-dasharray="41.40 552.92" stroke-dashoffset="-372.86" transform="rotate(-90 100 100)"><title>Tchèque, contributeurs : 373</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#c2410c" stroke-width="24" stroke-dasharray="36.85 552.92" stroke-dashoffset="-415.26" transform="rotate(-90 100 100)"><title>Indonésien, contributeurs : 333</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#5b6b1f" stroke-width="24" stroke-dasharray="20.94 552.92" stroke-dashoffset="-453.11" transform="rotate(-90 100 100)"><title>Hongrois, contributeurs : 193</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#7a1f5c" stroke-width="24" stroke-dasharray="20.83 552.92" stroke-dashoffset="-475.05" transform="rotate(-90 100 100)"><title>Persan, contributeurs : 192</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#f5c4d6" stroke-width="24" stroke-dasharray="16.28 552.92" stroke-dashoffset="-496.88" transform="rotate(-90 100 100)"><title>Espagnol, générés : 152</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#1d5fb4" stroke-width="24" stroke-dasharray="14.80 552.92" stroke-dashoffset="-514.16" transform="rotate(-90 100 100)"><title>Ukrainien, contributeurs : 139</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#0b7285" stroke-width="24" stroke-dasharray="8.55 552.92" stroke-dashoffset="-529.96" transform="rotate(-90 100 100)"><title>Arabe, contributeurs : 84</title></circle>
+<circle r="88" cx="100" cy="100" fill="none" stroke="#008300" stroke-width="24" stroke-dasharray="6.28 552.92" stroke-dashoffset="-539.51" transform="rotate(-90 100 100)"><title>Japonais, contributeurs : 64</title></circle>
 <circle r="88" cx="100" cy="100" fill="none" stroke="#4a3aa7" stroke-width="24" stroke-dasharray="5.14 552.92" stroke-dashoffset="-546.78" transform="rotate(-90 100 100)"><title>Coréen, contributeurs : 54</title></circle>
-<text x="100" y="101" font-size="24" font-weight="700">4 859</text>
+<text x="100" y="101" font-size="24" font-weight="700">4 864</text>
 <text x="100" y="115" font-size="8.5">livres au total</text>
 </svg>
 <figcaption>Couronne intérieure : langue<br>Couronne extérieure :<br><span class="key"><i style="background:#55545a" aria-hidden="true"></i>contributeurs (foncé)</span><span class="key"><i style="background:#c5c4ca" aria-hidden="true"></i>générés (clair)</span></figcaption>
@@ -63,7 +63,7 @@ Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et garde
 <tbody>
 <tr><th scope="row"><i style="background:#2a78d6" aria-hidden="true"></i>Français</th><td>750</td><td>368</td><td><strong>1 118</strong></td></tr>
 <tr><th scope="row"><i style="background:#eda100" aria-hidden="true"></i>Italien</th><td>612</td><td>152</td><td><strong>764</strong></td></tr>
-<tr><th scope="row"><i style="background:#eb6834" aria-hidden="true"></i>Anglais</th><td>309</td><td>193</td><td><strong>502</strong></td></tr>
+<tr><th scope="row"><i style="background:#eb6834" aria-hidden="true"></i>Anglais</th><td>309</td><td>198</td><td><strong>507</strong></td></tr>
 <tr><th scope="row"><i style="background:#0f7f8c" aria-hidden="true"></i>Néerlandais</th><td>499</td><td>0</td><td><strong>499</strong></td></tr>
 <tr><th scope="row"><i style="background:#1baf7a" aria-hidden="true"></i>Allemand</th><td>240</td><td>152</td><td><strong>392</strong></td></tr>
 <tr><th scope="row"><i style="background:#b0413e" aria-hidden="true"></i>Tchèque</th><td>373</td><td>0</td><td><strong>373</strong></td></tr>
@@ -76,7 +76,7 @@ Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et garde
 <tr><th scope="row"><i style="background:#008300" aria-hidden="true"></i>Japonais</th><td>64</td><td>0</td><td><strong>64</strong></td></tr>
 <tr><th scope="row"><i style="background:#4a3aa7" aria-hidden="true"></i>Coréen</th><td>54</td><td>0</td><td><strong>54</strong></td></tr>
 </tbody>
-<tfoot><tr><th scope="row"><strong>Toutes</strong></th><td>3 842</td><td>1 017</td><td><strong>4 859</strong></td></tr></tfoot>
+<tfoot><tr><th scope="row"><strong>Toutes</strong></th><td>3 842</td><td>1 022</td><td><strong>4 864</strong></td></tr></tfoot>
 </table>
 </div>
 <!-- /anneau -->

@@ -145,7 +145,7 @@ class FromJsonEndpointTest(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content, b"%PDF-1.7")
         fetched.assert_awaited_once_with("https://books.example.org/livre.json")
-        created.assert_awaited_once_with(project, "en")
+        created.assert_awaited_once_with(project, "en", progress=False)
 
     def test_download_errors_keep_their_status(self):
         with patch.object(main, "fetch_project", AsyncMock(side_effect=JsonSourceError(422, "Hôte refusé."))):
