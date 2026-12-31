@@ -16,7 +16,7 @@ Perpustakaan ini memuat dua jenis buku.
 Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi yang sama); setiap foto memiliki lisensi yang tercantum di halaman berkasnya. Pilih tema.
 
 <div class="stats">
-<div markdown="span">**5 buku** dibuat dengan MCP</div>
+<div markdown="span">**6 buku** dibuat dengan MCP</div>
 <div markdown="span">**333 buku** dari kontributor</div>
 </div>
 
@@ -31,7 +31,7 @@ Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Sains</h4></a><p>31 buku</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Kesehatan dan tubuh</h4></a><p>8 buku</p></div>
 <div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Komputer dan elektronika</h4></a><p>16 buku</p></div>
-<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Rekayasa dan teknik</h4></a><p>2 buku</p></div>
+<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Rekayasa dan teknik</h4></a><p>3 buku</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Transportasi</h4></a><p>10 buku</p></div>
 <div class="card"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Angkatan laut</h4></a><p>1 buku</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Zaman kuno dan mitologi</h4></a><p>9 buku</p></div>
