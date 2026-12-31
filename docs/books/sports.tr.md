@@ -24,5 +24,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3A%25C4%25B0fyavuz%2FKitaplar%2FFifa_d%25C3%25BCnya_kupalar%25C4%25B1"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Uruguay_1930_World_Cup.jpg?width=420" alt="" loading="lazy" style="object-position:50% 20%"></a><span class="badge wp">Vikipedi</span><h4>FIFA Dünya Kupaları</h4><p class="sub">1930’dan 2022’ye</p><p class="note">Futbolun dünya kupaları turnuva turnuva.</p><p class="note count">23 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:%C4%B0fyavuz/Kitaplar/Fifa_d%C3%BCnya_kupalar%C4%B1">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3A%25C4%25B0fyavuz%2FKitaplar%2FFifa_d%25C3%25BCnya_kupalar%25C4%25B1">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fbasketbol.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Basketbol</h4><p class="sub">Kurallardan NBA’e ve büyük turnuvalara</p><p class="note">Basketbol 1891’de bir Amerikan spor salonunda doğdu ve dünya sporu oldu. Oyun, NBA, efsaneler, turnuvalar ve Türkiye’de basketbol.</p><p class="note count">101 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fbasketbol.json">Aç</a><a class="yaml" href="catalogue/tr/basketbol.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.
