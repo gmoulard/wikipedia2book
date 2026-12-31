@@ -17,7 +17,7 @@ Kitaplıkta iki tür kitap bulunur.
 Madde metinleri CC BY-SA 4.0 lisansı altındadır (kaynağı belirtin ve aynı lisansı koruyun); her fotoğrafın lisansı dosya sayfasında yazar. Bir konu seçin.
 
 <div class="stats">
-<div markdown="span">**7 kitap** MCP ile üretilen</div>
+<div markdown="span">**8 kitap** MCP ile üretilen</div>
 <div markdown="span">**204 kitap** katkıcılardan</div>
 </div>
 
@@ -46,7 +46,7 @@ Madde metinleri CC BY-SA 4.0 lisansı altındadır (kaynağı belirtin ve aynı 
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Edebiyat ve diller</h4></a><p>17 kitap</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Sanatlar</h4></a><p>7 kitap</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Müzik ve sahne sanatları</h4></a><p>7 kitap</p></div>
-<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Yiyecek ve içecekler</h4></a><p>1 kitap</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Yiyecek ve içecekler</h4></a><p>2 kitap</p></div>
 <div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Spor ve oyunlar</h4></a><p>7 kitap</p></div>
 <div class="card" style="display:none"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Boş zaman ve koleksiyonlar</h4></a><p>0 kitap</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>İcatlar, zanaatlar ve meslekler</h4></a><p>0 kitap</p></div>
