@@ -16,14 +16,14 @@ Perpustakaan ini memuat dua jenis buku.
 Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi yang sama); setiap foto memiliki lisensi yang tercantum di halaman berkasnya. Pilih tema.
 
 <div class="stats">
-<div markdown="span">**0 buku** dibuat dengan MCP</div>
+<div markdown="span">**1 buku** dibuat dengan MCP</div>
 <div markdown="span">**333 buku** dari kontributor</div>
 </div>
 
 ## Semua tema
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Hewan</h4></a><p>7 buku</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Hewan</h4></a><p>8 buku</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Tumbuhan dan kebun</h4></a><p>3 buku</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Laut dan air</h4></a><p>0 buku</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Bumi dan lingkungan</h4></a><p>5 buku</p></div>
