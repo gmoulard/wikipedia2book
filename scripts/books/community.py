@@ -26,6 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
+FIND_BOOKS = Path(__file__).with_name("find_books.json")
 PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "pt", "uk", "vi", "ru")))
 TEXTS = {
     "fa": {
@@ -211,6 +212,7 @@ DONUT_STYLE = (
     "@media (max-width:30rem){.main-content .donut th,.main-content .donut td{font-size:.75rem;padding:.3rem .15rem}}</style>"
 )
 DONUT = re.compile(r'<!-- anneau -->\n.*?<!-- /anneau -->\n|<div class="stats">\n.*?\n</div>\n', re.S)
+MORE = re.compile(r"<!-- plus-de-livres -->\n.*?<!-- /plus-de-livres -->\n\n", re.S)
 BLOCK = re.compile(r"<!-- contributeurs -->\n.*?<!-- /contributeurs -->\n", re.S)
 
 
@@ -301,6 +303,23 @@ def portal_page(page, books, counts, language="fr"):
     pattern = rf'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ [^*]+\*\*{words["total"]}\.\n)\n*'
     page = re.sub(pattern, lambda found: f"{stats}\n", page, count=1, flags=re.S)
     return add_style(page)
+
+
+def more_books(page, language):
+    section = json.loads(FIND_BOOKS.read_text(encoding="utf-8")).get(language)
+    if not section:
+        return page
+    links = "".join(f"- [{label}]({url})\n" for label, url in section["links"])
+    block = f"<!-- plus-de-livres -->\n## {section['title']}\n\n{links}<!-- /plus-de-livres -->\n\n"
+    return re.sub(r"(?m)^(?=.*\]\(prompts\.md\))", lambda found: block, MORE.sub("", page), count=1)
+
+
+def add_more_books(folder=BOOKS, languages=None):
+    for name, suffix in PORTALS:
+        language = suffix[1:] or "en"
+        path = folder / name
+        if path.exists() and (not languages or language in languages):
+            path.write_text(more_books(path.read_text(encoding="utf-8"), language), encoding="utf-8")
 
 
 def library_books(folder=BOOKS):
@@ -445,6 +464,7 @@ def apply(folder=BOOKS, languages=None):
         if (not languages or language in languages) and contributor_books(language):
             apply_language(folder, language)
     hide_empty_tiles(folder, languages)
+    add_more_books(folder, languages)
     update_donut(folder)
 
 

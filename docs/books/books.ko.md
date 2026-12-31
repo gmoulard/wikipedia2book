@@ -52,6 +52,16 @@ title: 책
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>성인(18세 이상): 성과 관능 문학</h4></a><p>0 권</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## 더 많은 책 찾기
+
+- [도움말: 위키백과의 책](https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%B1%85_%EB%A7%8C%EB%93%A4%EA%B8%B0)
+- [위키백과 책 분류](https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC_%EC%B1%85)
+- [프로젝트 책 색인](https://ko.wikipedia.org/wiki/Special:PrefixIndex/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%B1%85/)
+- [사용자가 만든 책 검색](https://ko.wikipedia.org/wiki/Special:Search?search=intitle%3A%22%EC%B1%85%22&ns2=1&fulltext=1)
+- [위키책](https://ko.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 나만의 책 만들기: [복사해서 쓰는 프롬프트](prompts.md).
 
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.

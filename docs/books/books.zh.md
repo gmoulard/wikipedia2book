@@ -53,6 +53,13 @@ title: 图书
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>成人（18+）：性与情色文学</h4></a><p>0 本书</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## 查找更多图书
+
+- [帮助：维基百科图书](https://zh.wikipedia.org/wiki/Help:%E5%9C%96%E6%9B%B8)
+- [维基教科书](https://zh.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 制作您自己的书：[可复制的提示词](prompts.md)。
 
 照片：维基共享资源和维基百科。
