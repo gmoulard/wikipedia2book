@@ -1,0 +1,2743 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-meteorologie",
+   "name": "La météorologie",
+   "book_title": "La météorologie",
+   "book_subtitle": "Des nuages à la prévision du temps",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "L'atmosphère, les genres de nuages, la pluie et la neige, les vents, les orages et les tempêtes, les instruments, la prévision et ceux qui ont fait cette science.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre explique le temps qu'il fait, comment on l'observe et comment on le prévoit. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nHuit chapitres se suivent. Le premier décrit l'atmosphère, sa chaleur et son humidité. Le deuxième passe en revue les nuages, du cirrus au cumulonimbus, et le troisième ce qui en tombe. Viennent ensuite les anticyclones, les fronts et les vents, puis les orages, les tornades, les cyclones et quelques épisodes restés dans les mémoires. Les deux chapitres suivants présentent les instruments, les satellites, les modèles et les services météorologiques. Le dernier réunit des savants, de Torricelli à Lorenz, et des visages de la météo.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un cumulonimbus en forme d'enclume au-dessus de Varsovie, la dernière page une station météorologique d'aéroport, en Australie. La conclusion est « Le Nuage » de Louise Ackermann, pris sur Wikisource : un nuage y raconte le cycle de l'eau.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre informe : il ne remplace ni un bulletin à jour, ni la vigilance officielle, ni les consignes de sécurité. La météo marine et le changement climatique ont leurs propres livres.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Nuage — Louise Ackermann\n\nLevez les yeux ! C’est moi qui passe sur vos têtes,\nDiaphane et léger, libre dans le ciel pur ;\nL’aile ouverte, attendant le souffle des tempêtes,\nJe plonge et nage en plein azur.\n\nComme un mirage errant, je flotte et je voyage.\nColoré par l’aurore et le soir tour à tour,\nMiroir aérien, je reflète au passage\nLes sourires changeants du jour.\n\nLe soleil me rencontre au bout de sa carrière\nCouché sur l’horizon dont j’enflamme le bord ;\nDans mes flancs transparents le roi de la lumière\nLance en fuyant ses flèches d’or.\n\nQuand la lune, écartant son cortège d’étoiles,\nJette un regard pensif sur le monde endormi,\nDevant son front glacé je fais courir mes voiles,\nOu je les soulève à demi.\n\nOn croirait voir au loin une flotte qui sombre,\nQuand, d’un bond furieux fendant l’air ébranlé,\nL’ouragan sur ma proue inaccessible et sombre\nS’assied comme un pilote ailé.\n\nDans les champs de l’éther je livre des batailles ;\nLa ruine et la mort ne sont pour moi qu’un jeu.\nJe me charge de grêle, et porte en mes entrailles\nLa foudre et ses hydres de feu.\n\nSur le sol altéré je m’épanche en ondées.\nLa terre rit ; je tiens sa vie entre mes mains.\nC’est moi qui gonfle, au sein des terres fécondées,\nL’épi qui nourrit les humains.\n\nOù j’ai passé, soudain tout verdit, tout pullule ;\nLe sillon que j’enivre enfante avec ardeur.\nJe suis onde et je cours, je suis sève et circule,\nCaché dans la source ou la fleur.\n\nUn fleuve me recueille, il m’emporte, et je coule\nComme une veine au cœur des continents profonds.\nSur les longs pays plats ma nappe se déroule,\nOu s’engouffre à travers les monts.\n\nRien ne m’arrête plus ; dans mon élan rapide\nJ’obéis au courant, par le désir poussé,\nEt je vole à mon but comme un grand trait liquide\nQu’un bras invisible a lancé.\n\nOcéan, ô mon père ! Ouvre ton sein, j’arrive !\nTes flots tumultueux m’ont déjà répondu ;\nIls accourent ; mon onde a reculé, craintive,\nDevant leur accueil éperdu.\n\nEn ton lit mugissant ton amour nous rassemble.\nAutour des noirs écueils ou sur le sable fin\nNous allons, confondus, recommencer ensemble\nNos fureurs et nos jeux sans fin.\n\nMais le soleil, baissant vers toi son œil splendide,\nM’a découvert bientôt dans tes gouffres amers.\nSon rayon tout puissant baise mon front limpide :\nJ’ai repris le chemin des airs !\n\nAinsi, jamais d’arrêt. L’immortelle matière\nUn seul instant encor n’a pu se reposer.\nLa Nature ne fait, patiente ouvrière,\nQue dissoudre et recomposer.\n\nTout se métamorphose entre ses mains actives ;\nPartout le mouvement incessant et divers,\nDans le cercle éternel des formes fugitives,\nAgitant l’immense univers.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Nuage_(Ackermann)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Météorologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologie",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la météorologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_m%C3%A9t%C3%A9orologie",
+     "selected": true
+    },
+    {
+     "title": "Atmosphère terrestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atmosph%C3%A8re_terrestre",
+     "selected": true
+    },
+    {
+     "title": "Troposphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troposph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Stratosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stratosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Mésosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9sosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Thermosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Tropopause",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tropopause",
+     "selected": true
+    },
+    {
+     "title": "Couche d'ozone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couche_d%27ozone",
+     "selected": true
+    },
+    {
+     "title": "Temps (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temps_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Climat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Climat",
+     "selected": true
+    },
+    {
+     "title": "Climatologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Climatologie",
+     "selected": true
+    },
+    {
+     "title": "Air",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Air",
+     "selected": true
+    },
+    {
+     "title": "Sciences de l'atmosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sciences_de_l%27atmosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Micrométéorologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9t%C3%A9orologie",
+     "selected": true
+    },
+    {
+     "title": "Gradient adiabatique dans l'atmosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gradient_adiabatique_dans_l%27atmosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Cycle de l'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_de_l%27eau",
+     "selected": true
+    },
+    {
+     "title": "Rayonnement solaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rayonnement_solaire",
+     "selected": true
+    },
+    {
+     "title": "Effet de serre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_de_serre",
+     "selected": true
+    },
+    {
+     "title": "Saison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saison",
+     "selected": true
+    },
+    {
+     "title": "Albédo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alb%C3%A9do",
+     "selected": true
+    },
+    {
+     "title": "Humidité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humidit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Humidité relative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humidit%C3%A9_relative",
+     "selected": true
+    },
+    {
+     "title": "Point de rosée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_de_ros%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Vapeur d'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vapeur_d%27eau",
+     "selected": true
+    },
+    {
+     "title": "Refroidissement éolien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Refroidissement_%C3%A9olien",
+     "selected": true
+    },
+    {
+     "title": "Indice de chaleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indice_de_chaleur",
+     "selected": true
+    },
+    {
+     "title": "Masse d'air",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masse_d%27air",
+     "selected": true
+    },
+    {
+     "title": "Couche d'inversion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couche_d%27inversion",
+     "selected": true
+    },
+    {
+     "title": "Aérologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%A9rologie",
+     "selected": true
+    },
+    {
+     "title": "Météorologie agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologie_agricole",
+     "selected": true
+    },
+    {
+     "title": "Couche limite atmosphérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couche_limite_atmosph%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Température ressentie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%A9rature_ressentie",
+     "selected": true
+    },
+    {
+     "title": "Nuage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuage",
+     "selected": true
+    },
+    {
+     "title": "Physique des nuages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Physique_des_nuages",
+     "selected": true
+    },
+    {
+     "title": "Noyau de condensation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyau_de_condensation",
+     "selected": true
+    },
+    {
+     "title": "Luke Howard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luke_Howard",
+     "selected": true
+    },
+    {
+     "title": "Atlas international des nuages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atlas_international_des_nuages",
+     "selected": true
+    },
+    {
+     "title": "Cirrus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cirrus",
+     "selected": true
+    },
+    {
+     "title": "Cirrocumulus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cirrocumulus",
+     "selected": true
+    },
+    {
+     "title": "Cirrostratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cirrostratus",
+     "selected": true
+    },
+    {
+     "title": "Altocumulus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Altocumulus",
+     "selected": true
+    },
+    {
+     "title": "Altostratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Altostratus",
+     "selected": true
+    },
+    {
+     "title": "Nimbostratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nimbostratus",
+     "selected": true
+    },
+    {
+     "title": "Stratocumulus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stratocumulus",
+     "selected": true
+    },
+    {
+     "title": "Stratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stratus",
+     "selected": true
+    },
+    {
+     "title": "Cumulus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cumulus",
+     "selected": true
+    },
+    {
+     "title": "Cumulus humilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cumulus_humilis",
+     "selected": true
+    },
+    {
+     "title": "Cumulus congestus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cumulus_congestus",
+     "selected": true
+    },
+    {
+     "title": "Cumulonimbus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cumulonimbus",
+     "selected": true
+    },
+    {
+     "title": "Altocumulus lenticularis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Altocumulus_lenticularis",
+     "selected": true
+    },
+    {
+     "title": "Mamma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mamma",
+     "selected": true
+    },
+    {
+     "title": "Mur de nuages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mur_de_nuages",
+     "selected": true
+    },
+    {
+     "title": "Asperitas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asperitas",
+     "selected": true
+    },
+    {
+     "title": "Instabilité de Kelvin-Helmholtz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instabilit%C3%A9_de_Kelvin-Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "Nuage noctulescent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuage_noctulescent",
+     "selected": true
+    },
+    {
+     "title": "Nuage nacré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuage_nacr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cavum (nuage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavum_%28nuage%29",
+     "selected": true
+    },
+    {
+     "title": "Traînée de condensation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tra%C3%AEn%C3%A9e_de_condensation",
+     "selected": true
+    },
+    {
+     "title": "Virga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virga",
+     "selected": true
+    },
+    {
+     "title": "Brouillard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brouillard",
+     "selected": true
+    },
+    {
+     "title": "Brume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brume",
+     "selected": true
+    },
+    {
+     "title": "Brume sèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brume_s%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Pyrocumulus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrocumulus",
+     "selected": true
+    },
+    {
+     "title": "Ensemencement des nuages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ensemencement_des_nuages",
+     "selected": true
+    },
+    {
+     "title": "Mer de nuages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_de_nuages",
+     "selected": true
+    },
+    {
+     "title": "Rue de nuages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rue_de_nuages",
+     "selected": true
+    },
+    {
+     "title": "Nuage orographique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuage_orographique",
+     "selected": true
+    },
+    {
+     "title": "Précipitations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9cipitations",
+     "selected": true
+    },
+    {
+     "title": "Pluie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pluie",
+     "selected": true
+    },
+    {
+     "title": "Bruine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruine",
+     "selected": true
+    },
+    {
+     "title": "Neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neige",
+     "selected": true
+    },
+    {
+     "title": "Flocon de neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flocon_de_neige",
+     "selected": true
+    },
+    {
+     "title": "Grêle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%AAle",
+     "selected": true
+    },
+    {
+     "title": "Grésil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A9sil",
+     "selected": true
+    },
+    {
+     "title": "Neige roulée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neige_roul%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Granule de glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granule_de_glace",
+     "selected": true
+    },
+    {
+     "title": "Pluie verglaçante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pluie_vergla%C3%A7ante",
+     "selected": true
+    },
+    {
+     "title": "Verglas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verglas",
+     "selected": true
+    },
+    {
+     "title": "Givre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Givre",
+     "selected": true
+    },
+    {
+     "title": "Gelée blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gel%C3%A9e_blanche",
+     "selected": true
+    },
+    {
+     "title": "Rosée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ros%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Poudrin de glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poudrin_de_glace",
+     "selected": true
+    },
+    {
+     "title": "Effet Bergeron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_Bergeron",
+     "selected": true
+    },
+    {
+     "title": "Wilson Bentley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilson_Bentley",
+     "selected": true
+    },
+    {
+     "title": "Ombre pluviométrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ombre_pluviom%C3%A9trique",
+     "selected": true
+    },
+    {
+     "title": "Soulèvement orographique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_orographique",
+     "selected": true
+    },
+    {
+     "title": "Bourrasque de neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourrasque_de_neige",
+     "selected": true
+    },
+    {
+     "title": "Arc-en-ciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arc-en-ciel",
+     "selected": true
+    },
+    {
+     "title": "Pétrichor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9trichor",
+     "selected": true
+    },
+    {
+     "title": "Pluie acide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pluie_acide",
+     "selected": true
+    },
+    {
+     "title": "Averse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Averse",
+     "selected": true
+    },
+    {
+     "title": "Saison humide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saison_humide",
+     "selected": true
+    },
+    {
+     "title": "Sécheresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9cheresse",
+     "selected": true
+    },
+    {
+     "title": "Inondation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inondation",
+     "selected": true
+    },
+    {
+     "title": "Épisode méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pisode_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Épisode cévenol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pisode_c%C3%A9venol",
+     "selected": true
+    },
+    {
+     "title": "Pluie de sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pluie_de_sang",
+     "selected": true
+    },
+    {
+     "title": "Mawsynram",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mawsynram",
+     "selected": true
+    },
+    {
+     "title": "Giboulée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giboul%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vent",
+     "selected": true
+    },
+    {
+     "title": "Pression atmosphérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pression_atmosph%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Anticyclone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anticyclone",
+     "selected": true
+    },
+    {
+     "title": "Dépression (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9pression_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Cyclone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclone",
+     "selected": true
+    },
+    {
+     "title": "Cyclone extratropical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclone_extratropical",
+     "selected": true
+    },
+    {
+     "title": "Cyclogénèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclog%C3%A9n%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Front (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Front_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Front froid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Front_froid",
+     "selected": true
+    },
+    {
+     "title": "Front chaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Front_chaud",
+     "selected": true
+    },
+    {
+     "title": "Front occlus et trowal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Front_occlus_et_trowal",
+     "selected": true
+    },
+    {
+     "title": "Front stationnaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Front_stationnaire",
+     "selected": true
+    },
+    {
+     "title": "Courant-jet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courant-jet",
+     "selected": true
+    },
+    {
+     "title": "Onde de Rossby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onde_de_Rossby",
+     "selected": true
+    },
+    {
+     "title": "Circulation atmosphérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulation_atmosph%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Vortex polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vortex_polaire",
+     "selected": true
+    },
+    {
+     "title": "Force de Coriolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Force_de_Coriolis",
+     "selected": true
+    },
+    {
+     "title": "Vent géostrophique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vent_g%C3%A9ostrophique",
+     "selected": true
+    },
+    {
+     "title": "Alizé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliz%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Vents d'ouest (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vents_d%27ouest_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Zone de convergence intertropicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_de_convergence_intertropicale",
+     "selected": true
+    },
+    {
+     "title": "Mousson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mousson",
+     "selected": true
+    },
+    {
+     "title": "El Niño",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_Ni%C3%B1o",
+     "selected": true
+    },
+    {
+     "title": "Oscillation nord-atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oscillation_nord-atlantique",
+     "selected": true
+    },
+    {
+     "title": "Anticyclone des Açores",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anticyclone_des_A%C3%A7ores",
+     "selected": true
+    },
+    {
+     "title": "Dépression d'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9pression_d%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Anticyclone de Sibérie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anticyclone_de_Sib%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Régime de brise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_de_brise",
+     "selected": true
+    },
+    {
+     "title": "Foehn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foehn",
+     "selected": true
+    },
+    {
+     "title": "Effet de foehn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_de_foehn",
+     "selected": true
+    },
+    {
+     "title": "Vent catabatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vent_catabatique",
+     "selected": true
+    },
+    {
+     "title": "Mistral (vent)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mistral_%28vent%29",
+     "selected": true
+    },
+    {
+     "title": "Tramontane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramontane",
+     "selected": true
+    },
+    {
+     "title": "Vent d'autan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vent_d%27autan",
+     "selected": true
+    },
+    {
+     "title": "Bise (vent)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bise_%28vent%29",
+     "selected": true
+    },
+    {
+     "title": "Cers (vent)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cers_%28vent%29",
+     "selected": true
+    },
+    {
+     "title": "Lombarde (vent)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lombarde_%28vent%29",
+     "selected": true
+    },
+    {
+     "title": "Ascendance thermique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascendance_thermique",
+     "selected": true
+    },
+    {
+     "title": "Cisaillement (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cisaillement_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Goutte froide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goutte_froide",
+     "selected": true
+    },
+    {
+     "title": "Blocage (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blocage_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Rivière atmosphérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rivi%C3%A8re_atmosph%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Convection atmosphérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convection_atmosph%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Effet papillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_papillon",
+     "selected": true
+    },
+    {
+     "title": "Onde orographique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onde_orographique",
+     "selected": true
+    },
+    {
+     "title": "Orage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orage",
+     "selected": true
+    },
+    {
+     "title": "Foudre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foudre",
+     "selected": true
+    },
+    {
+     "title": "Orage supercellulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orage_supercellulaire",
+     "selected": true
+    },
+    {
+     "title": "Grain (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grain_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Système convectif de méso-échelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_convectif_de_m%C3%A9so-%C3%A9chelle",
+     "selected": true
+    },
+    {
+     "title": "Foudre en boule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foudre_en_boule",
+     "selected": true
+    },
+    {
+     "title": "Tonnerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonnerre",
+     "selected": true
+    },
+    {
+     "title": "Phénomène lumineux transitoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nom%C3%A8ne_lumineux_transitoire",
+     "selected": true
+    },
+    {
+     "title": "Feu de Saint-Elme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_de_Saint-Elme",
+     "selected": true
+    },
+    {
+     "title": "Tornade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tornade",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Fujita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Fujita",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Fujita améliorée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Fujita_am%C3%A9lior%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Trombe marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trombe_marine",
+     "selected": true
+    },
+    {
+     "title": "Tourbillon de poussière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourbillon_de_poussi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Rafale descendante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rafale_descendante",
+     "selected": true
+    },
+    {
+     "title": "Derecho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Derecho",
+     "selected": true
+    },
+    {
+     "title": "Cyclone tropical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclone_tropical",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Saffir-Simpson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Saffir-Simpson",
+     "selected": true
+    },
+    {
+     "title": "Œil (cyclone)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92il_%28cyclone%29",
+     "selected": true
+    },
+    {
+     "title": "Nomenclature des cyclones tropicaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nomenclature_des_cyclones_tropicaux",
+     "selected": true
+    },
+    {
+     "title": "Onde de tempête",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onde_de_temp%C3%AAte",
+     "selected": true
+    },
+    {
+     "title": "Ouragan Katrina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouragan_Katrina",
+     "selected": true
+    },
+    {
+     "title": "Typhon Tip",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Typhon_Tip",
+     "selected": true
+    },
+    {
+     "title": "Verglas massif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verglas_massif",
+     "selected": true
+    },
+    {
+     "title": "Tempête de neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_de_neige",
+     "selected": true
+    },
+    {
+     "title": "Vague de froid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vague_de_froid",
+     "selected": true
+    },
+    {
+     "title": "Canicule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canicule",
+     "selected": true
+    },
+    {
+     "title": "Dôme de chaleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%B4me_de_chaleur",
+     "selected": true
+    },
+    {
+     "title": "Canicule d'août 2003 en Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canicule_d%27ao%C3%BBt_2003_en_Europe",
+     "selected": true
+    },
+    {
+     "title": "Tempête de sable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_de_sable",
+     "selected": true
+    },
+    {
+     "title": "Haboob",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haboob",
+     "selected": true
+    },
+    {
+     "title": "Dust Bowl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dust_Bowl",
+     "selected": true
+    },
+    {
+     "title": "Tempête",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte",
+     "selected": true
+    },
+    {
+     "title": "Tempêtes de fin décembre 1999 en Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAtes_de_fin_d%C3%A9cembre_1999_en_Europe",
+     "selected": true
+    },
+    {
+     "title": "Tempête Xynthia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_Xynthia",
+     "selected": true
+    },
+    {
+     "title": "Chasseur d'orages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasseur_d%27orages",
+     "selected": true
+    },
+    {
+     "title": "Canon anti-grêle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canon_anti-gr%C3%AAle",
+     "selected": true
+    },
+    {
+     "title": "Année sans été",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_sans_%C3%A9t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Front de rafales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Front_de_rafales",
+     "selected": true
+    },
+    {
+     "title": "Paratonnerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paratonnerre",
+     "selected": true
+    },
+    {
+     "title": "Grand hiver de 1709",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_hiver_de_1709",
+     "selected": true
+    },
+    {
+     "title": "Chasseurs de cyclones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasseurs_de_cyclones",
+     "selected": true
+    },
+    {
+     "title": "Bombe (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombe_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Station météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Station_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Baromètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Thermomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Hygromètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hygrom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Anémomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9mom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Manche à air",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manche_%C3%A0_air",
+     "selected": true
+    },
+    {
+     "title": "Girouette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Girouette",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Beaufort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Beaufort",
+     "selected": true
+    },
+    {
+     "title": "Pluviomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pluviom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Abri Stevenson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abri_Stevenson",
+     "selected": true
+    },
+    {
+     "title": "Célomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9lom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Héliographe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9liographe",
+     "selected": true
+    },
+    {
+     "title": "Ballon-sonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon-sonde",
+     "selected": true
+    },
+    {
+     "title": "Radiosonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiosonde",
+     "selected": true
+    },
+    {
+     "title": "Bouée météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bou%C3%A9e_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Navire météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navire_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Radar météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radar_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Radar Doppler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radar_Doppler",
+     "selected": true
+    },
+    {
+     "title": "Profileur de vents",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Profileur_de_vents",
+     "selected": true
+    },
+    {
+     "title": "Satellite météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Satellite_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "TIROS-1",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/TIROS-1",
+     "selected": true
+    },
+    {
+     "title": "Météosat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9osat",
+     "selected": true
+    },
+    {
+     "title": "Organisation européenne pour l'exploitation des satellites météorologiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_europ%C3%A9enne_pour_l%27exploitation_des_satellites_m%C3%A9t%C3%A9orologiques",
+     "selected": true
+    },
+    {
+     "title": "Capteur de gouttelettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capteur_de_gouttelettes",
+     "selected": true
+    },
+    {
+     "title": "METAR",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/METAR",
+     "selected": true
+    },
+    {
+     "title": "Code SYNOP",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_SYNOP",
+     "selected": true
+    },
+    {
+     "title": "Nivomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nivom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Observatoire météorologique du mont Aigoual",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Observatoire_m%C3%A9t%C3%A9orologique_du_mont_Aigoual",
+     "selected": true
+    },
+    {
+     "title": "Observatoire météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Observatoire_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Pic du Midi de Bigorre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pic_du_Midi_de_Bigorre",
+     "selected": true
+    },
+    {
+     "title": "Rose des vents",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_des_vents",
+     "selected": true
+    },
+    {
+     "title": "Détecteur de foudre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9tecteur_de_foudre",
+     "selected": true
+    },
+    {
+     "title": "Catasonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catasonde",
+     "selected": true
+    },
+    {
+     "title": "Degré Celsius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Degr%C3%A9_Celsius",
+     "selected": true
+    },
+    {
+     "title": "Degré Fahrenheit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Degr%C3%A9_Fahrenheit",
+     "selected": true
+    },
+    {
+     "title": "Pascal (unité)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pascal_%28unit%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Prévision météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9vision_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Prévision numérique du temps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9vision_num%C3%A9rique_du_temps",
+     "selected": true
+    },
+    {
+     "title": "Prévision d'ensemble",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9vision_d%27ensemble",
+     "selected": true
+    },
+    {
+     "title": "Carte météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Prévision immédiate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9vision_imm%C3%A9diate",
+     "selected": true
+    },
+    {
+     "title": "Centre européen pour les prévisions météorologiques à moyen terme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_europ%C3%A9en_pour_les_pr%C3%A9visions_m%C3%A9t%C3%A9orologiques_%C3%A0_moyen_terme",
+     "selected": true
+    },
+    {
+     "title": "Global Forecast System",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Global_Forecast_System",
+     "selected": true
+    },
+    {
+     "title": "Météo-France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9o-France",
+     "selected": true
+    },
+    {
+     "title": "Organisation météorologique mondiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_m%C3%A9t%C3%A9orologique_mondiale",
+     "selected": true
+    },
+    {
+     "title": "Institut royal météorologique de Belgique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_royal_m%C3%A9t%C3%A9orologique_de_Belgique",
+     "selected": true
+    },
+    {
+     "title": "Office fédéral de météorologie et de climatologie MétéoSuisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_f%C3%A9d%C3%A9ral_de_m%C3%A9t%C3%A9orologie_et_de_climatologie_M%C3%A9t%C3%A9oSuisse",
+     "selected": true
+    },
+    {
+     "title": "Service météorologique du Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Service_m%C3%A9t%C3%A9orologique_du_Canada",
+     "selected": true
+    },
+    {
+     "title": "National Weather Service",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/National_Weather_Service",
+     "selected": true
+    },
+    {
+     "title": "Met Office",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Met_Office",
+     "selected": true
+    },
+    {
+     "title": "Vigilance météorologique de Météo-France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vigilance_m%C3%A9t%C3%A9orologique_de_M%C3%A9t%C3%A9o-France",
+     "selected": true
+    },
+    {
+     "title": "Météorologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologue",
+     "selected": true
+    },
+    {
+     "title": "Météorologie aéronautique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologie_a%C3%A9ronautique",
+     "selected": true
+    },
+    {
+     "title": "Dictons météorologiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dictons_m%C3%A9t%C3%A9orologiques",
+     "selected": true
+    },
+    {
+     "title": "Saints de glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saints_de_glace",
+     "selected": true
+    },
+    {
+     "title": "Été indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89t%C3%A9_indien",
+     "selected": true
+    },
+    {
+     "title": "Été de la Saint-Martin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89t%C3%A9_de_la_Saint-Martin",
+     "selected": true
+    },
+    {
+     "title": "Modification du temps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Modification_du_temps",
+     "selected": true
+    },
+    {
+     "title": "Modèle climatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_climatique",
+     "selected": true
+    },
+    {
+     "title": "Journée météorologique mondiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_m%C3%A9t%C3%A9orologique_mondiale",
+     "selected": true
+    },
+    {
+     "title": "École nationale de la météorologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_de_la_m%C3%A9t%C3%A9orologie",
+     "selected": true
+    },
+    {
+     "title": "Société météorologique de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_m%C3%A9t%C3%A9orologique_de_France",
+     "selected": true
+    },
+    {
+     "title": "Infoclimat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infoclimat",
+     "selected": true
+    },
+    {
+     "title": "La Chaîne Météo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cha%C3%AEne_M%C3%A9t%C3%A9o",
+     "selected": true
+    },
+    {
+     "title": "Réanalyse météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9analyse_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Centre national de recherches météorologiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_national_de_recherches_m%C3%A9t%C3%A9orologiques",
+     "selected": true
+    },
+    {
+     "title": "Assimilation de données",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assimilation_de_donn%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Evangelista Torricelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Evangelista_Torricelli",
+     "selected": true
+    },
+    {
+     "title": "Blaise Pascal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blaise_Pascal",
+     "selected": true
+    },
+    {
+     "title": "Edmond Halley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmond_Halley",
+     "selected": true
+    },
+    {
+     "title": "George Hadley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Hadley",
+     "selected": true
+    },
+    {
+     "title": "Benjamin Franklin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benjamin_Franklin",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Fahrenheit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriel_Fahrenheit",
+     "selected": true
+    },
+    {
+     "title": "Anders Celsius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anders_Celsius",
+     "selected": true
+    },
+    {
+     "title": "Francis Beaufort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Beaufort",
+     "selected": true
+    },
+    {
+     "title": "Gaspard-Gustave de Coriolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaspard-Gustave_de_Coriolis",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste de Lamarck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_de_Lamarck",
+     "selected": true
+    },
+    {
+     "title": "John Dalton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Dalton",
+     "selected": true
+    },
+    {
+     "title": "Horace Bénédict de Saussure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horace_B%C3%A9n%C3%A9dict_de_Saussure",
+     "selected": true
+    },
+    {
+     "title": "Louis Cotte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Cotte",
+     "selected": true
+    },
+    {
+     "title": "Robert FitzRoy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_FitzRoy",
+     "selected": true
+    },
+    {
+     "title": "Urbain Le Verrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urbain_Le_Verrier",
+     "selected": true
+    },
+    {
+     "title": "Hippolyte Marié-Davy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippolyte_Mari%C3%A9-Davy",
+     "selected": true
+    },
+    {
+     "title": "Émilien Renou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89milien_Renou",
+     "selected": true
+    },
+    {
+     "title": "William Ferrel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Ferrel",
+     "selected": true
+    },
+    {
+     "title": "Léon Teisserenc de Bort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Teisserenc_de_Bort",
+     "selected": true
+    },
+    {
+     "title": "Wilhelm Bjerknes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilhelm_Bjerknes",
+     "selected": true
+    },
+    {
+     "title": "Jacob Bjerknes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacob_Bjerknes",
+     "selected": true
+    },
+    {
+     "title": "Tor Bergeron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tor_Bergeron",
+     "selected": true
+    },
+    {
+     "title": "Lewis Fry Richardson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lewis_Fry_Richardson",
+     "selected": true
+    },
+    {
+     "title": "Carl-Gustaf Rossby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl-Gustaf_Rossby",
+     "selected": true
+    },
+    {
+     "title": "Alfred Wegener",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Wegener",
+     "selected": true
+    },
+    {
+     "title": "Jule Charney",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jule_Charney",
+     "selected": true
+    },
+    {
+     "title": "Edward Lorenz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Lorenz",
+     "selected": true
+    },
+    {
+     "title": "Tetsuya Théodore Fujita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetsuya_Th%C3%A9odore_Fujita",
+     "selected": true
+    },
+    {
+     "title": "Joanne Simpson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joanne_Simpson",
+     "selected": true
+    },
+    {
+     "title": "Syukuro Manabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syukuro_Manabe",
+     "selected": true
+    },
+    {
+     "title": "Alfred Angot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Angot",
+     "selected": true
+    },
+    {
+     "title": "Éleuthère Mascart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89leuth%C3%A8re_Mascart",
+     "selected": true
+    },
+    {
+     "title": "Aristote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristote",
+     "selected": true
+    },
+    {
+     "title": "Jean André Deluc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Andr%C3%A9_Deluc",
+     "selected": true
+    },
+    {
+     "title": "Alain Gillot-Pétré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Gillot-P%C3%A9tr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Louis Bodin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Bodin",
+     "selected": true
+    },
+    {
+     "title": "Évelyne Dhéliat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89velyne_Dh%C3%A9liat",
+     "selected": true
+    },
+    {
+     "title": "Camille Flammarion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camille_Flammarion",
+     "selected": true
+    },
+    {
+     "title": "James Glaisher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Glaisher",
+     "selected": true
+    },
+    {
+     "title": "Wladimir Peter Köppen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wladimir_Peter_K%C3%B6ppen",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'atmosphère et le climat",
+     "level": 1,
+     "article_keys": [
+      "fr:title:météorologie",
+      "fr:title:histoire de la météorologie",
+      "fr:title:atmosphère terrestre",
+      "fr:title:troposphère",
+      "fr:title:stratosphère",
+      "fr:title:mésosphère",
+      "fr:title:thermosphère",
+      "fr:title:tropopause",
+      "fr:title:couche d'ozone",
+      "fr:title:temps (météorologie)",
+      "fr:title:climat",
+      "fr:title:climatologie",
+      "fr:title:air",
+      "fr:title:sciences de l'atmosphère",
+      "fr:title:micrométéorologie",
+      "fr:title:gradient adiabatique dans l'atmosphère",
+      "fr:title:cycle de l'eau",
+      "fr:title:rayonnement solaire",
+      "fr:title:effet de serre",
+      "fr:title:saison",
+      "fr:title:albédo",
+      "fr:title:humidité",
+      "fr:title:humidité relative",
+      "fr:title:point de rosée",
+      "fr:title:vapeur d'eau",
+      "fr:title:refroidissement éolien",
+      "fr:title:indice de chaleur",
+      "fr:title:masse d'air",
+      "fr:title:couche d'inversion",
+      "fr:title:aérologie",
+      "fr:title:météorologie agricole",
+      "fr:title:couche limite atmosphérique",
+      "fr:title:température ressentie"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les nuages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nuage",
+      "fr:title:physique des nuages",
+      "fr:title:noyau de condensation",
+      "fr:title:luke howard",
+      "fr:title:atlas international des nuages",
+      "fr:title:cirrus",
+      "fr:title:cirrocumulus",
+      "fr:title:cirrostratus",
+      "fr:title:altocumulus",
+      "fr:title:altostratus",
+      "fr:title:nimbostratus",
+      "fr:title:stratocumulus",
+      "fr:title:stratus",
+      "fr:title:cumulus",
+      "fr:title:cumulus humilis",
+      "fr:title:cumulus congestus",
+      "fr:title:cumulonimbus",
+      "fr:title:altocumulus lenticularis",
+      "fr:title:mamma",
+      "fr:title:mur de nuages",
+      "fr:title:asperitas",
+      "fr:title:instabilité de kelvin-helmholtz",
+      "fr:title:nuage noctulescent",
+      "fr:title:nuage nacré",
+      "fr:title:cavum (nuage)",
+      "fr:title:traînée de condensation",
+      "fr:title:virga",
+      "fr:title:brouillard",
+      "fr:title:brume",
+      "fr:title:brume sèche",
+      "fr:title:pyrocumulus",
+      "fr:title:ensemencement des nuages",
+      "fr:title:mer de nuages",
+      "fr:title:rue de nuages",
+      "fr:title:nuage orographique"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La pluie, la neige et le gel",
+     "level": 1,
+     "article_keys": [
+      "fr:title:précipitations",
+      "fr:title:pluie",
+      "fr:title:bruine",
+      "fr:title:neige",
+      "fr:title:flocon de neige",
+      "fr:title:grêle",
+      "fr:title:grésil",
+      "fr:title:neige roulée",
+      "fr:title:granule de glace",
+      "fr:title:pluie verglaçante",
+      "fr:title:verglas",
+      "fr:title:givre",
+      "fr:title:gelée blanche",
+      "fr:title:rosée",
+      "fr:title:poudrin de glace",
+      "fr:title:effet bergeron",
+      "fr:title:wilson bentley",
+      "fr:title:ombre pluviométrique",
+      "fr:title:soulèvement orographique",
+      "fr:title:bourrasque de neige",
+      "fr:title:arc-en-ciel",
+      "fr:title:pétrichor",
+      "fr:title:pluie acide",
+      "fr:title:averse",
+      "fr:title:saison humide",
+      "fr:title:sécheresse",
+      "fr:title:inondation",
+      "fr:title:épisode méditerranéen",
+      "fr:title:épisode cévenol",
+      "fr:title:pluie de sang",
+      "fr:title:mawsynram",
+      "fr:title:giboulée"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La pression et les vents",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vent",
+      "fr:title:pression atmosphérique",
+      "fr:title:anticyclone",
+      "fr:title:dépression (météorologie)",
+      "fr:title:cyclone",
+      "fr:title:cyclone extratropical",
+      "fr:title:cyclogénèse",
+      "fr:title:front (météorologie)",
+      "fr:title:front froid",
+      "fr:title:front chaud",
+      "fr:title:front occlus et trowal",
+      "fr:title:front stationnaire",
+      "fr:title:courant-jet",
+      "fr:title:onde de rossby",
+      "fr:title:circulation atmosphérique",
+      "fr:title:vortex polaire",
+      "fr:title:force de coriolis",
+      "fr:title:vent géostrophique",
+      "fr:title:alizé",
+      "fr:title:vents d'ouest (météorologie)",
+      "fr:title:zone de convergence intertropicale",
+      "fr:title:mousson",
+      "fr:title:el niño",
+      "fr:title:oscillation nord-atlantique",
+      "fr:title:anticyclone des açores",
+      "fr:title:dépression d'islande",
+      "fr:title:anticyclone de sibérie",
+      "fr:title:régime de brise",
+      "fr:title:foehn",
+      "fr:title:effet de foehn",
+      "fr:title:vent catabatique",
+      "fr:title:mistral (vent)",
+      "fr:title:tramontane",
+      "fr:title:vent d'autan",
+      "fr:title:bise (vent)",
+      "fr:title:cers (vent)",
+      "fr:title:lombarde (vent)",
+      "fr:title:ascendance thermique",
+      "fr:title:cisaillement (météorologie)",
+      "fr:title:goutte froide",
+      "fr:title:blocage (météorologie)",
+      "fr:title:rivière atmosphérique",
+      "fr:title:convection atmosphérique",
+      "fr:title:effet papillon",
+      "fr:title:onde orographique"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les orages, les tempêtes et les extrêmes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:orage",
+      "fr:title:foudre",
+      "fr:title:orage supercellulaire",
+      "fr:title:grain (météorologie)",
+      "fr:title:système convectif de méso-échelle",
+      "fr:title:foudre en boule",
+      "fr:title:tonnerre",
+      "fr:title:phénomène lumineux transitoire",
+      "fr:title:feu de saint-elme",
+      "fr:title:tornade",
+      "fr:title:échelle de fujita",
+      "fr:title:échelle de fujita améliorée",
+      "fr:title:trombe marine",
+      "fr:title:tourbillon de poussière",
+      "fr:title:rafale descendante",
+      "fr:title:derecho",
+      "fr:title:cyclone tropical",
+      "fr:title:échelle de saffir-simpson",
+      "fr:title:œil (cyclone)",
+      "fr:title:nomenclature des cyclones tropicaux",
+      "fr:title:onde de tempête",
+      "fr:title:ouragan katrina",
+      "fr:title:typhon tip",
+      "fr:title:verglas massif",
+      "fr:title:tempête de neige",
+      "fr:title:vague de froid",
+      "fr:title:canicule",
+      "fr:title:dôme de chaleur",
+      "fr:title:canicule d'août 2003 en europe",
+      "fr:title:tempête de sable",
+      "fr:title:haboob",
+      "fr:title:dust bowl",
+      "fr:title:tempête",
+      "fr:title:tempêtes de fin décembre 1999 en europe",
+      "fr:title:tempête xynthia",
+      "fr:title:chasseur d'orages",
+      "fr:title:canon anti-grêle",
+      "fr:title:année sans été",
+      "fr:title:front de rafales",
+      "fr:title:paratonnerre",
+      "fr:title:grand hiver de 1709",
+      "fr:title:chasseurs de cyclones",
+      "fr:title:bombe (météorologie)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Mesurer et observer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:station météorologique",
+      "fr:title:baromètre",
+      "fr:title:thermomètre",
+      "fr:title:hygromètre",
+      "fr:title:anémomètre",
+      "fr:title:manche à air",
+      "fr:title:girouette",
+      "fr:title:échelle de beaufort",
+      "fr:title:pluviomètre",
+      "fr:title:abri stevenson",
+      "fr:title:célomètre",
+      "fr:title:héliographe",
+      "fr:title:ballon-sonde",
+      "fr:title:radiosonde",
+      "fr:title:bouée météorologique",
+      "fr:title:navire météorologique",
+      "fr:title:radar météorologique",
+      "fr:title:radar doppler",
+      "fr:title:profileur de vents",
+      "fr:title:satellite météorologique",
+      "fr:title:tiros-1",
+      "fr:title:météosat",
+      "fr:title:organisation européenne pour l'exploitation des satellites météorologiques",
+      "fr:title:capteur de gouttelettes",
+      "fr:title:metar",
+      "fr:title:code synop",
+      "fr:title:nivomètre",
+      "fr:title:observatoire météorologique du mont aigoual",
+      "fr:title:observatoire météorologique",
+      "fr:title:pic du midi de bigorre",
+      "fr:title:rose des vents",
+      "fr:title:détecteur de foudre",
+      "fr:title:catasonde",
+      "fr:title:degré celsius",
+      "fr:title:degré fahrenheit",
+      "fr:title:pascal (unité)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Prévoir le temps",
+     "level": 1,
+     "article_keys": [
+      "fr:title:prévision météorologique",
+      "fr:title:prévision numérique du temps",
+      "fr:title:prévision d'ensemble",
+      "fr:title:carte météorologique",
+      "fr:title:prévision immédiate",
+      "fr:title:centre européen pour les prévisions météorologiques à moyen terme",
+      "fr:title:global forecast system",
+      "fr:title:météo-france",
+      "fr:title:organisation météorologique mondiale",
+      "fr:title:institut royal météorologique de belgique",
+      "fr:title:office fédéral de météorologie et de climatologie météosuisse",
+      "fr:title:service météorologique du canada",
+      "fr:title:national weather service",
+      "fr:title:met office",
+      "fr:title:vigilance météorologique de météo-france",
+      "fr:title:météorologue",
+      "fr:title:météorologie aéronautique",
+      "fr:title:dictons météorologiques",
+      "fr:title:saints de glace",
+      "fr:title:été indien",
+      "fr:title:été de la saint-martin",
+      "fr:title:modification du temps",
+      "fr:title:modèle climatique",
+      "fr:title:journée météorologique mondiale",
+      "fr:title:école nationale de la météorologie",
+      "fr:title:société météorologique de france",
+      "fr:title:infoclimat",
+      "fr:title:la chaîne météo",
+      "fr:title:réanalyse météorologique",
+      "fr:title:centre national de recherches météorologiques",
+      "fr:title:assimilation de données"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les hommes et les femmes de la météorologie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:evangelista torricelli",
+      "fr:title:blaise pascal",
+      "fr:title:edmond halley",
+      "fr:title:george hadley",
+      "fr:title:benjamin franklin",
+      "fr:title:gabriel fahrenheit",
+      "fr:title:anders celsius",
+      "fr:title:francis beaufort",
+      "fr:title:gaspard-gustave de coriolis",
+      "fr:title:jean-baptiste de lamarck",
+      "fr:title:john dalton",
+      "fr:title:horace bénédict de saussure",
+      "fr:title:louis cotte",
+      "fr:title:robert fitzroy",
+      "fr:title:urbain le verrier",
+      "fr:title:hippolyte marié-davy",
+      "fr:title:émilien renou",
+      "fr:title:william ferrel",
+      "fr:title:léon teisserenc de bort",
+      "fr:title:wilhelm bjerknes",
+      "fr:title:jacob bjerknes",
+      "fr:title:tor bergeron",
+      "fr:title:lewis fry richardson",
+      "fr:title:carl-gustaf rossby",
+      "fr:title:alfred wegener",
+      "fr:title:jule charney",
+      "fr:title:edward lorenz",
+      "fr:title:tetsuya théodore fujita",
+      "fr:title:joanne simpson",
+      "fr:title:syukuro manabe",
+      "fr:title:alfred angot",
+      "fr:title:éleuthère mascart",
+      "fr:title:aristote",
+      "fr:title:jean andré deluc",
+      "fr:title:alain gillot-pétré",
+      "fr:title:louis bodin",
+      "fr:title:évelyne dhéliat",
+      "fr:title:camille flammarion",
+      "fr:title:james glaisher",
+      "fr:title:wladimir peter köppen"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:météorologie",
+    "fr:title:histoire de la météorologie",
+    "fr:title:atmosphère terrestre",
+    "fr:title:troposphère",
+    "fr:title:stratosphère",
+    "fr:title:mésosphère",
+    "fr:title:thermosphère",
+    "fr:title:tropopause",
+    "fr:title:couche d'ozone",
+    "fr:title:temps (météorologie)",
+    "fr:title:climat",
+    "fr:title:climatologie",
+    "fr:title:air",
+    "fr:title:sciences de l'atmosphère",
+    "fr:title:micrométéorologie",
+    "fr:title:gradient adiabatique dans l'atmosphère",
+    "fr:title:cycle de l'eau",
+    "fr:title:rayonnement solaire",
+    "fr:title:effet de serre",
+    "fr:title:saison",
+    "fr:title:albédo",
+    "fr:title:humidité",
+    "fr:title:humidité relative",
+    "fr:title:point de rosée",
+    "fr:title:vapeur d'eau",
+    "fr:title:refroidissement éolien",
+    "fr:title:indice de chaleur",
+    "fr:title:masse d'air",
+    "fr:title:couche d'inversion",
+    "fr:title:aérologie",
+    "fr:title:météorologie agricole",
+    "fr:title:couche limite atmosphérique",
+    "fr:title:température ressentie",
+    "fr:title:nuage",
+    "fr:title:physique des nuages",
+    "fr:title:noyau de condensation",
+    "fr:title:luke howard",
+    "fr:title:atlas international des nuages",
+    "fr:title:cirrus",
+    "fr:title:cirrocumulus",
+    "fr:title:cirrostratus",
+    "fr:title:altocumulus",
+    "fr:title:altostratus",
+    "fr:title:nimbostratus",
+    "fr:title:stratocumulus",
+    "fr:title:stratus",
+    "fr:title:cumulus",
+    "fr:title:cumulus humilis",
+    "fr:title:cumulus congestus",
+    "fr:title:cumulonimbus",
+    "fr:title:altocumulus lenticularis",
+    "fr:title:mamma",
+    "fr:title:mur de nuages",
+    "fr:title:asperitas",
+    "fr:title:instabilité de kelvin-helmholtz",
+    "fr:title:nuage noctulescent",
+    "fr:title:nuage nacré",
+    "fr:title:cavum (nuage)",
+    "fr:title:traînée de condensation",
+    "fr:title:virga",
+    "fr:title:brouillard",
+    "fr:title:brume",
+    "fr:title:brume sèche",
+    "fr:title:pyrocumulus",
+    "fr:title:ensemencement des nuages",
+    "fr:title:mer de nuages",
+    "fr:title:rue de nuages",
+    "fr:title:nuage orographique",
+    "fr:title:précipitations",
+    "fr:title:pluie",
+    "fr:title:bruine",
+    "fr:title:neige",
+    "fr:title:flocon de neige",
+    "fr:title:grêle",
+    "fr:title:grésil",
+    "fr:title:neige roulée",
+    "fr:title:granule de glace",
+    "fr:title:pluie verglaçante",
+    "fr:title:verglas",
+    "fr:title:givre",
+    "fr:title:gelée blanche",
+    "fr:title:rosée",
+    "fr:title:poudrin de glace",
+    "fr:title:effet bergeron",
+    "fr:title:wilson bentley",
+    "fr:title:ombre pluviométrique",
+    "fr:title:soulèvement orographique",
+    "fr:title:bourrasque de neige",
+    "fr:title:arc-en-ciel",
+    "fr:title:pétrichor",
+    "fr:title:pluie acide",
+    "fr:title:averse",
+    "fr:title:saison humide",
+    "fr:title:sécheresse",
+    "fr:title:inondation",
+    "fr:title:épisode méditerranéen",
+    "fr:title:épisode cévenol",
+    "fr:title:pluie de sang",
+    "fr:title:mawsynram",
+    "fr:title:giboulée",
+    "fr:title:vent",
+    "fr:title:pression atmosphérique",
+    "fr:title:anticyclone",
+    "fr:title:dépression (météorologie)",
+    "fr:title:cyclone",
+    "fr:title:cyclone extratropical",
+    "fr:title:cyclogénèse",
+    "fr:title:front (météorologie)",
+    "fr:title:front froid",
+    "fr:title:front chaud",
+    "fr:title:front occlus et trowal",
+    "fr:title:front stationnaire",
+    "fr:title:courant-jet",
+    "fr:title:onde de rossby",
+    "fr:title:circulation atmosphérique",
+    "fr:title:vortex polaire",
+    "fr:title:force de coriolis",
+    "fr:title:vent géostrophique",
+    "fr:title:alizé",
+    "fr:title:vents d'ouest (météorologie)",
+    "fr:title:zone de convergence intertropicale",
+    "fr:title:mousson",
+    "fr:title:el niño",
+    "fr:title:oscillation nord-atlantique",
+    "fr:title:anticyclone des açores",
+    "fr:title:dépression d'islande",
+    "fr:title:anticyclone de sibérie",
+    "fr:title:régime de brise",
+    "fr:title:foehn",
+    "fr:title:effet de foehn",
+    "fr:title:vent catabatique",
+    "fr:title:mistral (vent)",
+    "fr:title:tramontane",
+    "fr:title:vent d'autan",
+    "fr:title:bise (vent)",
+    "fr:title:cers (vent)",
+    "fr:title:lombarde (vent)",
+    "fr:title:ascendance thermique",
+    "fr:title:cisaillement (météorologie)",
+    "fr:title:goutte froide",
+    "fr:title:blocage (météorologie)",
+    "fr:title:rivière atmosphérique",
+    "fr:title:convection atmosphérique",
+    "fr:title:effet papillon",
+    "fr:title:onde orographique",
+    "fr:title:orage",
+    "fr:title:foudre",
+    "fr:title:orage supercellulaire",
+    "fr:title:grain (météorologie)",
+    "fr:title:système convectif de méso-échelle",
+    "fr:title:foudre en boule",
+    "fr:title:tonnerre",
+    "fr:title:phénomène lumineux transitoire",
+    "fr:title:feu de saint-elme",
+    "fr:title:tornade",
+    "fr:title:échelle de fujita",
+    "fr:title:échelle de fujita améliorée",
+    "fr:title:trombe marine",
+    "fr:title:tourbillon de poussière",
+    "fr:title:rafale descendante",
+    "fr:title:derecho",
+    "fr:title:cyclone tropical",
+    "fr:title:échelle de saffir-simpson",
+    "fr:title:œil (cyclone)",
+    "fr:title:nomenclature des cyclones tropicaux",
+    "fr:title:onde de tempête",
+    "fr:title:ouragan katrina",
+    "fr:title:typhon tip",
+    "fr:title:verglas massif",
+    "fr:title:tempête de neige",
+    "fr:title:vague de froid",
+    "fr:title:canicule",
+    "fr:title:dôme de chaleur",
+    "fr:title:canicule d'août 2003 en europe",
+    "fr:title:tempête de sable",
+    "fr:title:haboob",
+    "fr:title:dust bowl",
+    "fr:title:tempête",
+    "fr:title:tempêtes de fin décembre 1999 en europe",
+    "fr:title:tempête xynthia",
+    "fr:title:chasseur d'orages",
+    "fr:title:canon anti-grêle",
+    "fr:title:année sans été",
+    "fr:title:front de rafales",
+    "fr:title:paratonnerre",
+    "fr:title:grand hiver de 1709",
+    "fr:title:chasseurs de cyclones",
+    "fr:title:bombe (météorologie)",
+    "fr:title:station météorologique",
+    "fr:title:baromètre",
+    "fr:title:thermomètre",
+    "fr:title:hygromètre",
+    "fr:title:anémomètre",
+    "fr:title:manche à air",
+    "fr:title:girouette",
+    "fr:title:échelle de beaufort",
+    "fr:title:pluviomètre",
+    "fr:title:abri stevenson",
+    "fr:title:célomètre",
+    "fr:title:héliographe",
+    "fr:title:ballon-sonde",
+    "fr:title:radiosonde",
+    "fr:title:bouée météorologique",
+    "fr:title:navire météorologique",
+    "fr:title:radar météorologique",
+    "fr:title:radar doppler",
+    "fr:title:profileur de vents",
+    "fr:title:satellite météorologique",
+    "fr:title:tiros-1",
+    "fr:title:météosat",
+    "fr:title:organisation européenne pour l'exploitation des satellites météorologiques",
+    "fr:title:capteur de gouttelettes",
+    "fr:title:metar",
+    "fr:title:code synop",
+    "fr:title:nivomètre",
+    "fr:title:observatoire météorologique du mont aigoual",
+    "fr:title:observatoire météorologique",
+    "fr:title:pic du midi de bigorre",
+    "fr:title:rose des vents",
+    "fr:title:détecteur de foudre",
+    "fr:title:catasonde",
+    "fr:title:degré celsius",
+    "fr:title:degré fahrenheit",
+    "fr:title:pascal (unité)",
+    "fr:title:prévision météorologique",
+    "fr:title:prévision numérique du temps",
+    "fr:title:prévision d'ensemble",
+    "fr:title:carte météorologique",
+    "fr:title:prévision immédiate",
+    "fr:title:centre européen pour les prévisions météorologiques à moyen terme",
+    "fr:title:global forecast system",
+    "fr:title:météo-france",
+    "fr:title:organisation météorologique mondiale",
+    "fr:title:institut royal météorologique de belgique",
+    "fr:title:office fédéral de météorologie et de climatologie météosuisse",
+    "fr:title:service météorologique du canada",
+    "fr:title:national weather service",
+    "fr:title:met office",
+    "fr:title:vigilance météorologique de météo-france",
+    "fr:title:météorologue",
+    "fr:title:météorologie aéronautique",
+    "fr:title:dictons météorologiques",
+    "fr:title:saints de glace",
+    "fr:title:été indien",
+    "fr:title:été de la saint-martin",
+    "fr:title:modification du temps",
+    "fr:title:modèle climatique",
+    "fr:title:journée météorologique mondiale",
+    "fr:title:école nationale de la météorologie",
+    "fr:title:société météorologique de france",
+    "fr:title:infoclimat",
+    "fr:title:la chaîne météo",
+    "fr:title:réanalyse météorologique",
+    "fr:title:centre national de recherches météorologiques",
+    "fr:title:assimilation de données",
+    "fr:title:evangelista torricelli",
+    "fr:title:blaise pascal",
+    "fr:title:edmond halley",
+    "fr:title:george hadley",
+    "fr:title:benjamin franklin",
+    "fr:title:gabriel fahrenheit",
+    "fr:title:anders celsius",
+    "fr:title:francis beaufort",
+    "fr:title:gaspard-gustave de coriolis",
+    "fr:title:jean-baptiste de lamarck",
+    "fr:title:john dalton",
+    "fr:title:horace bénédict de saussure",
+    "fr:title:louis cotte",
+    "fr:title:robert fitzroy",
+    "fr:title:urbain le verrier",
+    "fr:title:hippolyte marié-davy",
+    "fr:title:émilien renou",
+    "fr:title:william ferrel",
+    "fr:title:léon teisserenc de bort",
+    "fr:title:wilhelm bjerknes",
+    "fr:title:jacob bjerknes",
+    "fr:title:tor bergeron",
+    "fr:title:lewis fry richardson",
+    "fr:title:carl-gustaf rossby",
+    "fr:title:alfred wegener",
+    "fr:title:jule charney",
+    "fr:title:edward lorenz",
+    "fr:title:tetsuya théodore fujita",
+    "fr:title:joanne simpson",
+    "fr:title:syukuro manabe",
+    "fr:title:alfred angot",
+    "fr:title:éleuthère mascart",
+    "fr:title:aristote",
+    "fr:title:jean andré deluc",
+    "fr:title:alain gillot-pétré",
+    "fr:title:louis bodin",
+    "fr:title:évelyne dhéliat",
+    "fr:title:camille flammarion",
+    "fr:title:james glaisher",
+    "fr:title:wladimir peter köppen"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Cumulonimbus_incus_over_Warsaw%2C_Poland.jpg",
+    "title": "Cumulonimbus_incus_over_Warsaw,_Poland.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mildura_Airport_Weatherstation.jpg",
+    "title": "Mildura_Airport_Weatherstation.jpg"
+   }
+  }
+ ]
+}
