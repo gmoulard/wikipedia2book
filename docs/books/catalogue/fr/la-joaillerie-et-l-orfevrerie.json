@@ -1,0 +1,434 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-joaillerie-et-l-orfevrerie",
+   "name": "La joaillerie et l'orfèvrerie",
+   "book_title": "La joaillerie et l'orfèvrerie",
+   "book_subtitle": "Métaux précieux et pierres",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "L'orfèvre façonne l'or et l'argent, le joaillier met les pierres en lumière, le lapidaire les taille. Trois regards sur des matières rares et des gestes minutieux.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre réunit l'orfèvrerie et la joaillerie : les métiers, les métaux, les gestes, les gemmes et quelques chefs-d'œuvre. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les métiers et le poinçon qui garantit le métal. Le deuxième compare l'or, l'argent et le platine. Le troisième décrit la fonte, la ciselure, le filigrane et l'émail. Le quatrième est consacré aux pierres et à leur taille. Le cinquième rencontre des maîtres et de grandes maisons. Le dernier ouvre des trésors royaux et archéologiques.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un orfèvre au travail et la dernière page un collier de diamants. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « Le Vieil Orfèvre » de José-Maria de Heredia, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La bijouterie de fantaisie et les conditions d'extraction des pierres sont peu abordées.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Vieil Orfèvre — José-Maria de Heredia\n\nMieux qu’aucun maître inscrit au livre de maîtrise,\nQu’il ait nom Ruyz, Arphé, Ximeniz, Becerril,\nJ’ai serti le rubis, la perle et le béryl,\nTordu l’anse d’un vase et martelé sa frise.\n\nDans l’argent, sur l’émail où le paillon s’irise,\nJ’ai peint et j’ai sculpté, mettant l’âme en péril,\nAu lieu de Christ en croix et du Saint sur le gril,\nÔ honte ! Bacchus ivre ou Danaé surprise.\n\nJ’ai de plus d’un estoc damasquiné le fer\nEt, pour le vain orgueil de ces œuvres d’Enfer,\nAventuré ma part de l’éternelle Vie.\n\nAussi, voyant mon âge incliner vers le soir,\nJe veux, ainsi que fit Fray Juan de Ségovie,\nMourir en ciselant dans l’or un ostensoir.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Le_vieil_Orf%C3%A8vre",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Orfèvrerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orf%C3%A8vrerie",
+     "selected": true
+    },
+    {
+     "title": "Orfèvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orf%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Joaillerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joaillerie",
+     "selected": true
+    },
+    {
+     "title": "Diamantaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diamantaire",
+     "selected": true
+    },
+    {
+     "title": "Sertissage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sertissage",
+     "selected": true
+    },
+    {
+     "title": "Poinçon (métal précieux)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poin%C3%A7on_%28m%C3%A9tal_pr%C3%A9cieux%29",
+     "selected": true
+    },
+    {
+     "title": "Or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Or",
+     "selected": true
+    },
+    {
+     "title": "Argent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argent",
+     "selected": true
+    },
+    {
+     "title": "Platine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Platine",
+     "selected": true
+    },
+    {
+     "title": "Alliage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliage",
+     "selected": true
+    },
+    {
+     "title": "Carat (pureté)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carat_%28puret%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Vermeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vermeil",
+     "selected": true
+    },
+    {
+     "title": "Dorure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorure",
+     "selected": true
+    },
+    {
+     "title": "Cire perdue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cire_perdue",
+     "selected": true
+    },
+    {
+     "title": "Ciselure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciselure",
+     "selected": true
+    },
+    {
+     "title": "Granulation (orfèvrerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granulation_%28orf%C3%A8vrerie%29",
+     "selected": true
+    },
+    {
+     "title": "Émail (verre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mail_%28verre%29",
+     "selected": true
+    },
+    {
+     "title": "Nielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nielle",
+     "selected": true
+    },
+    {
+     "title": "Brasage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brasage",
+     "selected": true
+    },
+    {
+     "title": "Gemme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gemme",
+     "selected": true
+    },
+    {
+     "title": "Diamant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diamant",
+     "selected": true
+    },
+    {
+     "title": "Rubis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rubis",
+     "selected": true
+    },
+    {
+     "title": "Saphir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saphir",
+     "selected": true
+    },
+    {
+     "title": "Émeraude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89meraude",
+     "selected": true
+    },
+    {
+     "title": "Perle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perle",
+     "selected": true
+    },
+    {
+     "title": "Ambre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambre",
+     "selected": true
+    },
+    {
+     "title": "Taille de diamant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_de_diamant",
+     "selected": true
+    },
+    {
+     "title": "Carat (gemmologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carat_%28gemmologie%29",
+     "selected": true
+    },
+    {
+     "title": "Benvenuto Cellini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benvenuto_Cellini",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Karl Fabergé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Karl_Faberg%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Œuf de Fabergé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uf_de_Faberg%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "René Lalique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Lalique",
+     "selected": true
+    },
+    {
+     "title": "Cartier (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cartier_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Boucheron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boucheron",
+     "selected": true
+    },
+    {
+     "title": "Éloi de Noyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89loi_de_Noyon",
+     "selected": true
+    },
+    {
+     "title": "Joyaux de la Couronne de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joyaux_de_la_Couronne_de_France",
+     "selected": true
+    },
+    {
+     "title": "Joyaux de la Couronne britannique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joyaux_de_la_Couronne_britannique",
+     "selected": true
+    },
+    {
+     "title": "Régent (diamant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gent_%28diamant%29",
+     "selected": true
+    },
+    {
+     "title": "Koh-i Nor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koh-i_Nor",
+     "selected": true
+    },
+    {
+     "title": "Tombe de Vix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombe_de_Vix",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les métiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:orfèvrerie",
+      "fr:title:orfèvre",
+      "fr:title:joaillerie",
+      "fr:title:diamantaire",
+      "fr:title:sertissage",
+      "fr:title:poinçon (métal précieux)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les métaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:or",
+      "fr:title:argent",
+      "fr:title:platine",
+      "fr:title:alliage",
+      "fr:title:carat (pureté)",
+      "fr:title:vermeil",
+      "fr:title:dorure"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les techniques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cire perdue",
+      "fr:title:ciselure",
+      "fr:title:granulation (orfèvrerie)",
+      "fr:title:émail (verre)",
+      "fr:title:nielle",
+      "fr:title:brasage"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les pierres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gemme",
+      "fr:title:diamant",
+      "fr:title:rubis",
+      "fr:title:saphir",
+      "fr:title:émeraude",
+      "fr:title:perle",
+      "fr:title:ambre",
+      "fr:title:taille de diamant",
+      "fr:title:carat (gemmologie)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Maîtres et maisons",
+     "level": 1,
+     "article_keys": [
+      "fr:title:benvenuto cellini",
+      "fr:title:pierre-karl fabergé",
+      "fr:title:œuf de fabergé",
+      "fr:title:rené lalique",
+      "fr:title:cartier (entreprise)",
+      "fr:title:boucheron",
+      "fr:title:éloi de noyon"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Trésors",
+     "level": 1,
+     "article_keys": [
+      "fr:title:joyaux de la couronne de france",
+      "fr:title:joyaux de la couronne britannique",
+      "fr:title:régent (diamant)",
+      "fr:title:koh-i nor",
+      "fr:title:tombe de vix"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:orfèvrerie",
+    "fr:title:orfèvre",
+    "fr:title:joaillerie",
+    "fr:title:diamantaire",
+    "fr:title:sertissage",
+    "fr:title:poinçon (métal précieux)",
+    "fr:title:or",
+    "fr:title:argent",
+    "fr:title:platine",
+    "fr:title:alliage",
+    "fr:title:carat (pureté)",
+    "fr:title:vermeil",
+    "fr:title:dorure",
+    "fr:title:cire perdue",
+    "fr:title:ciselure",
+    "fr:title:granulation (orfèvrerie)",
+    "fr:title:émail (verre)",
+    "fr:title:nielle",
+    "fr:title:brasage",
+    "fr:title:gemme",
+    "fr:title:diamant",
+    "fr:title:rubis",
+    "fr:title:saphir",
+    "fr:title:émeraude",
+    "fr:title:perle",
+    "fr:title:ambre",
+    "fr:title:taille de diamant",
+    "fr:title:carat (gemmologie)",
+    "fr:title:benvenuto cellini",
+    "fr:title:pierre-karl fabergé",
+    "fr:title:œuf de fabergé",
+    "fr:title:rené lalique",
+    "fr:title:cartier (entreprise)",
+    "fr:title:boucheron",
+    "fr:title:éloi de noyon",
+    "fr:title:joyaux de la couronne de france",
+    "fr:title:joyaux de la couronne britannique",
+    "fr:title:régent (diamant)",
+    "fr:title:koh-i nor",
+    "fr:title:tombe de vix"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Goldsmith_at_work_DSCN4626.JPG",
+    "title": "Goldsmith_at_work_DSCN4626.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Napoleon_Diamond_Necklace.jpg",
+    "title": "Napoleon_Diamond_Necklace.jpg"
+   }
+  }
+ ]
+}
