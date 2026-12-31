@@ -1,0 +1,533 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-explorateurs-de-l-afrique",
+   "name": "Les explorateurs de l'Afrique",
+   "book_title": "Les explorateurs de l'Afrique",
+   "book_subtitle": "Sources du Nil et traversées",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Où naît le Nil ? Où coule le Niger ? Des voyageurs partirent le chercher à pied et en pirogue, portés et guidés par des Africains dont l'histoire retient moins les noms.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte les voyages des Européens qui ont cherché les fleuves et les lacs de l'Afrique, et ce qui a suivi. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier pose les questions qui attiraient les voyageurs. Le deuxième suit le Niger et le Sahara jusqu'à Tombouctou. Le troisième mène la quête des sources du Nil. Le quatrième accompagne les grandes traversées, de Livingstone à Mary Kingsley. Le cinquième rend leur place aux guides, aux porteurs et aux souverains africains. Le dernier montre comment l'exploration a préparé la conquête coloniale.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre les chutes Victoria, et la dernière page un portrait de David Livingstone. La conclusion est « Les Éléphants », de Leconte de Lisle, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le livre suit surtout le point de vue des voyageurs européens ; les savoirs géographiques africains et arabes mériteraient un volume à part.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Éléphants — Leconte de Lisle\n\nLe sable rouge est comme une mer sans limite,\nEt qui flambe, muette, affaissée en son lit.\nUne ondulation immobile remplit\nL’horizon aux vapeurs de cuivre où l’homme habite.\n\nNulle vie et nul bruit. Tous les lions repus\nDorment au fond de l’antre éloigné de cent lieues,\nEt la girafe boit dans les fontaines bleues,\nLà-bas, sous les dattiers des panthères connus.\n\nPas un oiseau ne passe en fouettant de son aile\nL’air épais, où circule un immense soleil.\nParfois quelque boa, chauffé dans son sommeil,\nFait onduler son dos dont l’écaille étincelle.\n\nTel l’espace enflammé brûle sous les cieux clairs.\nMais, tandis que tout dort aux mornes solitudes,\nLes éléphants rugueux, voyageurs lents et rudes\nVont au pays natal à travers les déserts.\n\nD’un point de l’horizon, comme des masses brunes,\nIls viennent, soulevant la poussière, et l’on voit,\nPour ne point dévier du chemin le plus droit,\nSous leur pied large et sûr crouler au loin les dunes.\n\nCelui qui tient la tête est un vieux chef. Son corps\nEst gercé comme un tronc que le temps ronge et mine\nSa tête est comme un roc, et l’arc de son échine\nSe voûte puissamment à ses moindres efforts.\n\nSans ralentir jamais et sans hâter sa marche,\nIl guide au but certain ses compagnons poudreux ;\nEt, creusant par derrière un sillon sablonneux,\nLes pèlerins massifs suivent leur patriarche.\n\nL’oreille en éventail, la trompe entre les dents,\nIls cheminent, l’œil clos. Leur ventre bat et fume,\nEt leur sueur dans l’air embrasé monte en brume ;\nEt bourdonnent autour mille insectes ardents.\n\nMais qu’importent la soif et la mouche vorace,\nEt le soleil cuisant leur dos noir et plissé ?\nIls rêvent en marchant du pays délaissé,\nDes forêts de figuiers où s’abrita leur race.\n\nIls reverront le fleuve échappé des grands monts,\nOù nage en mugissant l’hippopotame énorme,\nOù, blanchis par la Lune et projetant leur forme,\nIls descendaient pour boire en écrasant les joncs.\n\nAussi, pleins de courage et de lenteur, ils passent\nComme une ligne noire, au sable illimité ;\nEt le désert reprend son immobilité\nQuand les lourds voyageurs à l’horizon s’effacent.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_%C3%89l%C3%A9phants",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Exploration européenne de l'Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exploration_europ%C3%A9enne_de_l%27Afrique",
+     "selected": true
+    },
+    {
+     "title": "African Association",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/African_Association",
+     "selected": true
+    },
+    {
+     "title": "Royal Geographical Society",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royal_Geographical_Society",
+     "selected": true
+    },
+    {
+     "title": "Nil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nil",
+     "selected": true
+    },
+    {
+     "title": "Source du Nil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Source_du_Nil",
+     "selected": true
+    },
+    {
+     "title": "Niger (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Niger_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Congo (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Congo_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Zambèze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zamb%C3%A8ze",
+     "selected": true
+    },
+    {
+     "title": "Tombouctou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombouctou",
+     "selected": true
+    },
+    {
+     "title": "Traites négrières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traites_n%C3%A9gri%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Mungo Park",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mungo_Park",
+     "selected": true
+    },
+    {
+     "title": "Hugh Clapperton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugh_Clapperton",
+     "selected": true
+    },
+    {
+     "title": "Richard Lemon Lander",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Lemon_Lander",
+     "selected": true
+    },
+    {
+     "title": "Alexander Gordon Laing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexander_Gordon_Laing",
+     "selected": true
+    },
+    {
+     "title": "René Caillié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Cailli%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Heinrich Barth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heinrich_Barth",
+     "selected": true
+    },
+    {
+     "title": "Friedrich Gerhard Rohlfs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friedrich_Gerhard_Rohlfs",
+     "selected": true
+    },
+    {
+     "title": "Gustav Nachtigal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustav_Nachtigal",
+     "selected": true
+    },
+    {
+     "title": "Henri Duveyrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Duveyrier",
+     "selected": true
+    },
+    {
+     "title": "Louis-Gustave Binger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Gustave_Binger",
+     "selected": true
+    },
+    {
+     "title": "Parfait-Louis Monteil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parfait-Louis_Monteil",
+     "selected": true
+    },
+    {
+     "title": "James Bruce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Bruce",
+     "selected": true
+    },
+    {
+     "title": "John Hanning Speke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Hanning_Speke",
+     "selected": true
+    },
+    {
+     "title": "Richard Francis Burton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Francis_Burton",
+     "selected": true
+    },
+    {
+     "title": "James Augustus Grant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Augustus_Grant",
+     "selected": true
+    },
+    {
+     "title": "Samuel White Baker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_White_Baker",
+     "selected": true
+    },
+    {
+     "title": "Florence Baker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Florence_Baker",
+     "selected": true
+    },
+    {
+     "title": "Lac Victoria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Victoria",
+     "selected": true
+    },
+    {
+     "title": "Lac Tanganyika",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Tanganyika",
+     "selected": true
+    },
+    {
+     "title": "Alexine Tinne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexine_Tinne",
+     "selected": true
+    },
+    {
+     "title": "David Livingstone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Livingstone",
+     "selected": true
+    },
+    {
+     "title": "Chutes Victoria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chutes_Victoria",
+     "selected": true
+    },
+    {
+     "title": "Henry Morton Stanley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Morton_Stanley",
+     "selected": true
+    },
+    {
+     "title": "Verney Lovett Cameron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verney_Lovett_Cameron",
+     "selected": true
+    },
+    {
+     "title": "Alexandre de Serpa Pinto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_de_Serpa_Pinto",
+     "selected": true
+    },
+    {
+     "title": "Pierre Savorgnan de Brazza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Savorgnan_de_Brazza",
+     "selected": true
+    },
+    {
+     "title": "Georg August Schweinfurth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georg_August_Schweinfurth",
+     "selected": true
+    },
+    {
+     "title": "Mary Kingsley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Kingsley",
+     "selected": true
+    },
+    {
+     "title": "Wilhelm Junker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilhelm_Junker",
+     "selected": true
+    },
+    {
+     "title": "Joseph Thomson (explorateur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Thomson_%28explorateur%29",
+     "selected": true
+    },
+    {
+     "title": "Sidi Mubarak Bombay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sidi_Mubarak_Bombay",
+     "selected": true
+    },
+    {
+     "title": "Sergent Malamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sergent_Malamine",
+     "selected": true
+    },
+    {
+     "title": "Tippo Tip",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tippo_Tip",
+     "selected": true
+    },
+    {
+     "title": "Muteesa Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muteesa_Ier",
+     "selected": true
+    },
+    {
+     "title": "Conférence de Berlin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Berlin",
+     "selected": true
+    },
+    {
+     "title": "Partage de l'Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Partage_de_l%27Afrique",
+     "selected": true
+    },
+    {
+     "title": "État indépendant du Congo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_ind%C3%A9pendant_du_Congo",
+     "selected": true
+    },
+    {
+     "title": "Léopold II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_II",
+     "selected": true
+    },
+    {
+     "title": "Mission Foureau-Lamy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mission_Foureau-Lamy",
+     "selected": true
+    },
+    {
+     "title": "Crise de Fachoda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_de_Fachoda",
+     "selected": true
+    },
+    {
+     "title": "Croisière noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisi%C3%A8re_noire",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les grandes questions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:exploration européenne de l'afrique",
+      "fr:title:african association",
+      "fr:title:royal geographical society",
+      "fr:title:nil",
+      "fr:title:source du nil",
+      "fr:title:niger (fleuve)",
+      "fr:title:congo (fleuve)",
+      "fr:title:zambèze",
+      "fr:title:tombouctou",
+      "fr:title:traites négrières"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le Niger, le Sahara et Tombouctou",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mungo park",
+      "fr:title:hugh clapperton",
+      "fr:title:richard lemon lander",
+      "fr:title:alexander gordon laing",
+      "fr:title:rené caillié",
+      "fr:title:heinrich barth",
+      "fr:title:friedrich gerhard rohlfs",
+      "fr:title:gustav nachtigal",
+      "fr:title:henri duveyrier",
+      "fr:title:louis-gustave binger",
+      "fr:title:parfait-louis monteil"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les sources du Nil",
+     "level": 1,
+     "article_keys": [
+      "fr:title:james bruce",
+      "fr:title:john hanning speke",
+      "fr:title:richard francis burton",
+      "fr:title:james augustus grant",
+      "fr:title:samuel white baker",
+      "fr:title:florence baker",
+      "fr:title:lac victoria",
+      "fr:title:lac tanganyika",
+      "fr:title:alexine tinne"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les traversées",
+     "level": 1,
+     "article_keys": [
+      "fr:title:david livingstone",
+      "fr:title:chutes victoria",
+      "fr:title:henry morton stanley",
+      "fr:title:verney lovett cameron",
+      "fr:title:alexandre de serpa pinto",
+      "fr:title:pierre savorgnan de brazza",
+      "fr:title:georg august schweinfurth",
+      "fr:title:mary kingsley",
+      "fr:title:wilhelm junker",
+      "fr:title:joseph thomson (explorateur)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Guides, porteurs et intermédiaires",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sidi mubarak bombay",
+      "fr:title:sergent malamine",
+      "fr:title:tippo tip",
+      "fr:title:muteesa ier"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Après les explorateurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:conférence de berlin",
+      "fr:title:partage de l'afrique",
+      "fr:title:état indépendant du congo",
+      "fr:title:léopold ii",
+      "fr:title:mission foureau-lamy",
+      "fr:title:crise de fachoda",
+      "fr:title:croisière noire"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:exploration européenne de l'afrique",
+    "fr:title:african association",
+    "fr:title:royal geographical society",
+    "fr:title:nil",
+    "fr:title:source du nil",
+    "fr:title:niger (fleuve)",
+    "fr:title:congo (fleuve)",
+    "fr:title:zambèze",
+    "fr:title:tombouctou",
+    "fr:title:traites négrières",
+    "fr:title:mungo park",
+    "fr:title:hugh clapperton",
+    "fr:title:richard lemon lander",
+    "fr:title:alexander gordon laing",
+    "fr:title:rené caillié",
+    "fr:title:heinrich barth",
+    "fr:title:friedrich gerhard rohlfs",
+    "fr:title:gustav nachtigal",
+    "fr:title:henri duveyrier",
+    "fr:title:louis-gustave binger",
+    "fr:title:parfait-louis monteil",
+    "fr:title:james bruce",
+    "fr:title:john hanning speke",
+    "fr:title:richard francis burton",
+    "fr:title:james augustus grant",
+    "fr:title:samuel white baker",
+    "fr:title:florence baker",
+    "fr:title:lac victoria",
+    "fr:title:lac tanganyika",
+    "fr:title:alexine tinne",
+    "fr:title:david livingstone",
+    "fr:title:chutes victoria",
+    "fr:title:henry morton stanley",
+    "fr:title:verney lovett cameron",
+    "fr:title:alexandre de serpa pinto",
+    "fr:title:pierre savorgnan de brazza",
+    "fr:title:georg august schweinfurth",
+    "fr:title:mary kingsley",
+    "fr:title:wilhelm junker",
+    "fr:title:joseph thomson (explorateur)",
+    "fr:title:sidi mubarak bombay",
+    "fr:title:sergent malamine",
+    "fr:title:tippo tip",
+    "fr:title:muteesa ier",
+    "fr:title:conférence de berlin",
+    "fr:title:partage de l'afrique",
+    "fr:title:état indépendant du congo",
+    "fr:title:léopold ii",
+    "fr:title:mission foureau-lamy",
+    "fr:title:crise de fachoda",
+    "fr:title:croisière noire"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:VictoriaFalls3.JPG",
+    "title": "VictoriaFalls3.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:David_Livingstone_by_Thomas_Annan.jpg",
+    "title": "David_Livingstone_by_Thomas_Annan.jpg"
+   }
+  }
+ ]
+}

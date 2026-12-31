@@ -18,25 +18,25 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [~] claude/pensive-cray-1zau6l |
 | LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
 | LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [~] agent-lot32-de-b71 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
+| LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
 | LOT-34 | Bibliothèque des livres existants : néerlandais (nl) | TODO-30dec26-09:54-230 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [~] agent-lot35-tr-7k3 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
+| LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot35 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
 | LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
-| LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [~] agent-ja-lot37 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
+| LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
-| LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [~] agent-lot41-pl-7c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
+| LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot41 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
 | LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-44 | Bibliothèque des livres existants : coréen (ko) | TODO-30dec26-09:54-592 | LOT-29 | [~] agent-lot44-ko-7c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
-| LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [~] agent-lot45-vi-9c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
+| LOT-44 | Bibliothèque des livres existants : coréen (ko) | TODO-30dec26-09:54-592 | LOT-29 | [~] claude/pensive-cray-1zau6l |
+| LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot45 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
 | LOT-46 | Bibliothèque des livres existants : ukrainien (uk) | TODO-30dec26-09:54-482 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-47 | Bibliothèque des livres existants : hongrois (hu) | TODO-30dec26-09:54-316 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-4 | Livres : Géographie et destinations | TODO-30dec26-00:25-511, TODO-30dec26-00:25-450, TODO-30dec26-00:25-337, TODO-30dec26-00:25-163, TODO-30dec26-00:25-159, TODO-30dec26-00:25-105, TODO-30dec26-00:25-861, TODO-30dec26-00:25-856, TODO-30dec26-00:25-903, TODO-30dec26-00:25-183, TODO-30dec26-00:25-270, TODO-30dec26-00:25-312, TODO-30dec26-00:25-247, TODO-30dec26-00:25-248, TODO-30dec26-00:25-975 | aucun | [~] agent-915-lot4 · claude/pensive-cray-1zau6l · 2026-12-30 09:59 |
-| LOT-5 | Livres : Exploration et aventure | TODO-30dec26-00:25-573, TODO-30dec26-00:25-233, TODO-30dec26-00:25-99, TODO-30dec26-00:25-181, TODO-30dec26-00:25-636, TODO-30dec26-00:25-276, TODO-30dec26-00:25-649, TODO-30dec26-00:25-767, TODO-30dec26-00:25-532, TODO-30dec26-00:25-929, TODO-30dec26-00:25-438, TODO-30dec26-00:25-180, TODO-30dec26-00:25-898, TODO-30dec26-00:25-835, TODO-30dec26-00:25-565 | aucun | [~] agent-3179-lot5 · claude/pensive-cray-1zau6l · 2026-12-30 09:58 |
-| LOT-6 | Livres : Mer et navigation | TODO-30dec26-00:25-633, TODO-30dec26-00:25-988, TODO-30dec26-00:25-174, TODO-30dec26-00:25-591, TODO-30dec26-00:25-634, TODO-30dec26-00:25-569, TODO-30dec26-00:25-519, TODO-30dec26-00:25-738, TODO-30dec26-00:25-216, TODO-30dec26-00:25-652, TODO-30dec26-00:25-103, TODO-30dec26-00:25-187, TODO-30dec26-00:25-928, TODO-30dec26-00:25-719, TODO-30dec26-00:25-944 | aucun | [~] agent-lot6-7c41 · claude/pensive-cray-1zau6l · 2026-12-30 09:58 |
+| LOT-4 | Livres : Géographie et destinations | TODO-30dec26-00:25-511, TODO-30dec26-00:25-450, TODO-30dec26-00:25-337, TODO-30dec26-00:25-163, TODO-30dec26-00:25-159, TODO-30dec26-00:25-105, TODO-30dec26-00:25-861, TODO-30dec26-00:25-856, TODO-30dec26-00:25-903, TODO-30dec26-00:25-183, TODO-30dec26-00:25-270, TODO-30dec26-00:25-312, TODO-30dec26-00:25-247, TODO-30dec26-00:25-248, TODO-30dec26-00:25-975 | aucun | [~] claude/pensive-cray-1zau6l |
+| LOT-5 | Livres : Exploration et aventure | TODO-30dec26-00:25-573, TODO-30dec26-00:25-233, TODO-30dec26-00:25-99, TODO-30dec26-00:25-181, TODO-30dec26-00:25-636, TODO-30dec26-00:25-276, TODO-30dec26-00:25-649, TODO-30dec26-00:25-767, TODO-30dec26-00:25-532, TODO-30dec26-00:25-929, TODO-30dec26-00:25-438, TODO-30dec26-00:25-180, TODO-30dec26-00:25-898, TODO-30dec26-00:25-835, TODO-30dec26-00:25-565 | aucun | [~] claude/pensive-cray-1zau6l |
+| LOT-6 | Livres : Mer et navigation | TODO-30dec26-00:25-633, TODO-30dec26-00:25-988, TODO-30dec26-00:25-174, TODO-30dec26-00:25-591, TODO-30dec26-00:25-634, TODO-30dec26-00:25-569, TODO-30dec26-00:25-519, TODO-30dec26-00:25-738, TODO-30dec26-00:25-216, TODO-30dec26-00:25-652, TODO-30dec26-00:25-103, TODO-30dec26-00:25-187, TODO-30dec26-00:25-928, TODO-30dec26-00:25-719, TODO-30dec26-00:25-944 | aucun | [~] claude/pensive-cray-1zau6l |
 | LOT-7 | Livres : Sports | TODO-30dec26-00:25-324, TODO-30dec26-00:25-881, TODO-30dec26-00:25-200, TODO-30dec26-00:25-535, TODO-30dec26-00:25-765, TODO-30dec26-00:25-443, TODO-30dec26-00:25-985, TODO-30dec26-00:25-475, TODO-30dec26-00:25-786, TODO-30dec26-00:25-733, TODO-30dec26-00:25-29, TODO-30dec26-00:25-579, TODO-30dec26-00:25-218, TODO-30dec26-00:25-434, TODO-30dec26-00:25-20, TODO-30dec26-01:28-236, TODO-30dec26-06:16-203, TODO-30dec26-06:16-686 | aucun | [~] session_01GwDBoWBNAFPDVsV5rYX6xu-lot7 · main · 2026-12-30 10:20 |
 | LOT-8 | Livres : Physique et chimie | TODO-30dec26-00:25-137, TODO-30dec26-00:25-967, TODO-30dec26-00:25-562, TODO-30dec26-00:25-196, TODO-30dec26-00:25-127, TODO-30dec26-00:25-104, TODO-30dec26-00:25-354, TODO-30dec26-00:25-517, TODO-30dec26-00:25-958, TODO-30dec26-00:25-886, TODO-30dec26-00:25-515, TODO-30dec26-00:25-281, TODO-30dec26-00:25-244, TODO-30dec26-00:25-152, TODO-30dec26-00:25-326 | aucun | [~] session_01GwDBoWBNAFPDVsV5rYX6xu-lot8 · main · 2026-12-30 10:20 |
 | LOT-9 | Livres : Terre, roches et climat | TODO-30dec26-00:25-397, TODO-30dec26-00:25-430, TODO-30dec26-00:25-102, TODO-30dec26-00:25-966, TODO-30dec26-00:25-109, TODO-30dec26-00:25-756, TODO-30dec26-00:25-776, TODO-30dec26-00:25-393, TODO-30dec26-00:25-883, TODO-30dec26-00:25-868, TODO-30dec26-00:25-908, TODO-30dec26-00:25-616, TODO-30dec26-00:25-22, TODO-30dec26-00:25-882, TODO-30dec26-00:25-972 | aucun | [~] session_01GwDBoWBNAFPDVsV5rYX6xu-lot9 · main · 2026-12-30 10:20 |
@@ -54,23 +54,23 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-21 | Livres : Personnages marquants | TODO-30dec26-00:25-666, TODO-30dec26-00:25-568, TODO-30dec26-00:25-474, TODO-30dec26-00:25-758, TODO-30dec26-00:25-396, TODO-30dec26-00:25-53, TODO-30dec26-00:25-273, TODO-30dec26-00:25-413, TODO-30dec26-00:25-186, TODO-30dec26-00:25-949, TODO-30dec26-00:25-188, TODO-30dec26-00:25-371, TODO-30dec26-00:25-217, TODO-30dec26-00:25-184, TODO-30dec26-00:25-207 | aucun | [~] ouverture depuis le site publié à vérifier |
 | LOT-22 | Livres : Métiers et savoir-faire | TODO-30dec26-00:25-523, TODO-30dec26-00:25-844, TODO-30dec26-00:25-357, TODO-30dec26-00:25-999, TODO-30dec26-00:25-558, TODO-30dec26-00:25-387, TODO-30dec26-00:25-915, TODO-30dec26-00:25-873, TODO-30dec26-00:25-117, TODO-30dec26-00:25-442, TODO-30dec26-00:25-446, TODO-30dec26-00:25-667, TODO-30dec26-00:25-108, TODO-30dec26-00:25-76, TODO-30dec26-00:25-74 | aucun | [ ] |
 | LOT-24 | Livres : Sexualité et érotisme (adultes) | TODO-30dec26-00:26-562, TODO-30dec26-00:26-316, TODO-30dec26-00:26-21, TODO-30dec26-09:40-200 | aucun | [~] ouverture depuis le site publié à vérifier |
-| LOT-25 | Livres : plan de lecture et doublons (1/4) | TODO-30dec26-06:49-182, TODO-30dec26-06:49-850, TODO-30dec26-06:49-343, TODO-30dec26-06:49-193, TODO-30dec26-06:49-504, TODO-30dec26-06:49-567, TODO-30dec26-06:49-378 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot25 · claude/sharp-bell-xprhl5 · 2026-12-30 09:38 |
+| LOT-25 | Livres : plan de lecture et doublons (1/4) | TODO-30dec26-06:49-182, TODO-30dec26-06:49-850, TODO-30dec26-06:49-343, TODO-30dec26-06:49-193, TODO-30dec26-06:49-504, TODO-30dec26-06:49-567, TODO-30dec26-06:49-378 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-50 | Livres générés (MCP) en portugais : 10 livres (pt) | TODO-30dec26-16:50-170 | LOT-49, LOT-33 | [?] claude/zealous-fermi-gzczyj |
 | LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [?] claude/zealous-fermi-gzczyj |
-| LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [ ] |
+| LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot52 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
 | LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [?] claude/zealous-fermi-gzczyj |
 | LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [?] claude/zealous-fermi-gzczyj |
 | LOT-55 | Livres générés (MCP) en arabe : 10 livres (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [?] claude/zealous-fermi-gzczyj |
 | LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [?] claude/zealous-fermi-gzczyj |
 | LOT-57 | Livres générés (MCP) en russe : 10 livres (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [?] claude/zealous-fermi-gzczyj |
-| LOT-58 | Livres générés (MCP) en polonais : 10 livres (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [ ] |
+| LOT-58 | Livres générés (MCP) en polonais : 10 livres (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot58 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
 | LOT-59 | Livres générés (MCP) en indonésien : 10 livres (id) | TODO-30dec26-16:50-773 | LOT-49, LOT-42 | [?] claude/zealous-fermi-gzczyj |
 | LOT-60 | Livres générés (MCP) en tchèque : 10 livres (cs) | TODO-30dec26-16:50-633 | LOT-49, LOT-43 | [?] claude/zealous-fermi-gzczyj |
 | LOT-61 | Livres générés (MCP) en coréen : 10 livres (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [?] claude/zealous-fermi-gzczyj |
-| LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [ ] |
+| LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot62 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
 | LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [?] claude/zealous-fermi-gzczyj |
 | LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [?] claude/zealous-fermi-gzczyj |
 
@@ -80,19 +80,19 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 1. Nouvelles fonctionnalités
 
+- [~] **[TODO-30dec26-00:25-975](item/TODO-30dec26-00h25-975.md)**: Livre « La Méditerranée » dans la bibliothèque des livres (demande du 30/12/2026) : français fait, anglais à faire. Dépend de : aucune.
 - [~] **[TODO-30dec26-10:03-935](item/TODO-30dec26-10h03-935.md)**: Bibliothèque en français : d'autres livres des pages personnelles de contributeurs (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié (210 livres ajoutés).
 - [~] **[TODO-30dec26-10:03-674](item/TODO-30dec26-10h03-674.md)**: Bibliothèque en français : photos manquantes des livres des contributeurs (demande du 30/12/2026). Dépend de : aucune. Reste : photo de 8 livres (255 changées).
-- [ ] **[TODO-30dec26-00:25-975](item/TODO-30dec26-00h25-975.md)**: Livre « La Méditerranée » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-767](item/TODO-30dec26-00h25-767.md)**: Livre « Les navigateurs solitaires » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-898](item/TODO-30dec26-00h25-898.md)**: Livre « Les trésors engloutis » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-633](item/TODO-30dec26-00h25-633.md)**: Livre « La météo marine » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-174](item/TODO-30dec26-00h25-174.md)**: Livre « Les nœuds et le matelotage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-591](item/TODO-30dec26-00h25-591.md)**: Livre « La navigation astronomique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-569](item/TODO-30dec26-00h25-569.md)**: Livre « La course au large » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-519](item/TODO-30dec26-00h25-519.md)**: Livre « La marine marchande » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-216](item/TODO-30dec26-00h25-216.md)**: Livre « La construction navale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-652](item/TODO-30dec26-00h25-652.md)**: Livre « Les vieux gréements » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-719](item/TODO-30dec26-00h25-719.md)**: Livre « Le sauvetage en mer » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-633](item/TODO-30dec26-00h25-633.md)**: Livre « La météo marine » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-174](item/TODO-30dec26-00h25-174.md)**: Livre « Les nœuds et le matelotage » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-591](item/TODO-30dec26-00h25-591.md)**: Livre « La navigation astronomique » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-569](item/TODO-30dec26-00h25-569.md)**: Livre « La course au large » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-519](item/TODO-30dec26-00h25-519.md)**: Livre « La marine marchande » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-216](item/TODO-30dec26-00h25-216.md)**: Livre « La construction navale » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-652](item/TODO-30dec26-00h25-652.md)**: Livre « Les vieux gréements » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-719](item/TODO-30dec26-00h25-719.md)**: Livre « Le sauvetage en mer » dans la bibliothèque des livres (demande du 30/12/2026). Français fait ; reste l'anglais. Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-515](item/TODO-30dec26-00h25-515.md)**: Livre « La météorologie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-39](item/TODO-30dec26-00h25-39.md)**: Livre « Les chevaux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-969](item/TODO-30dec26-00h25-969.md)**: Livre « Les insectes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.

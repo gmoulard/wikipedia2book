@@ -53,6 +53,16 @@ title: الكتب
 </div>
 
 
+<!-- plus-de-livres -->
+## العثور على المزيد من الكتب
+
+- [مساعدة: الكتب في ويكيبيديا](https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9:%D9%83%D8%AA%D8%A8)
+- [تصنيف كتب ويكيبيديا](https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%86%D9%8A%D9%81:%D9%83%D8%AA%D8%A8_%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7)
+- [فهرس كتب المشروع](https://ar.wikipedia.org/wiki/Special:PrefixIndex/%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7:%D9%83%D8%AA%D8%A8/)
+- [البحث في كتب المستخدمين](https://ar.wikipedia.org/wiki/Special:Search?search=intitle%3A%22%D9%83%D8%AA%D8%A8%22&ns2=1&fulltext=1)
+- [ويكي الكتب](https://ar.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 لصنع كتابك: [نصوص الطلب الجاهزة للنسخ](prompts.md).
 
 الصور: ويكيميديا كومنز وويكيبيديا؛ راجع صفحة كل ملف لمعرفة المؤلف والترخيص. نصوص المقالات: CC BY-SA 4.0.

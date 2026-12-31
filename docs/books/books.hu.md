@@ -52,6 +52,16 @@ A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Felnőtteknek (18+): szexualitás és erotikus irodalom</h4></a><p>0 könyv</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## További könyvek keresése
+
+- [Segítség: könyvek a Wikipédián](https://hu.wikipedia.org/wiki/Wikip%C3%A9dia:K%C3%B6nyvek)
+- [A Wikipédia-könyvek kategóriája](https://hu.wikipedia.org/wiki/Kateg%C3%B3ria:Wikip%C3%A9dia-k%C3%B6nyvek)
+- [A projekt könyveinek listája](https://hu.wikipedia.org/wiki/Special:PrefixIndex/Wikip%C3%A9dia:K%C3%B6nyvek/)
+- [Felhasználók könyveinek keresése](https://hu.wikipedia.org/wiki/Special:Search?search=intitle%3A%22K%C3%B6nyvek%22&ns2=1&fulltext=1)
+- [Wikikönyvek](https://hu.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Készítse el a saját könyvét: [másolható utasítás](prompts.md).
 
 Fotók: Wikimedia Commons és Wikipédia.

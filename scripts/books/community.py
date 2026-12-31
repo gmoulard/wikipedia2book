@@ -26,7 +26,8 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "pt", "ru", "uk")))
+FIND_BOOKS = Path(__file__).with_name("find_books.json")
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "pt", "uk", "vi", "ru")))
 TEXTS = {
     "fa": {
         "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
@@ -49,19 +50,19 @@ TEXTS = {
         "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
     },
-    "pt": {
-        "portal": "books.pt.md", "suffix": ".pt", "title": "Livros dos contribuidores", "generated_title": "Livros gerados",
-        "generated": "Gerado (MCP)", "wikibooks": "Wikilivros", "wikipedia": "Wikipédia", "articles": ("artigo", "artigos"),
-        "pages": ("página", "páginas"), "source": "Página de origem e autores", "open": "Abrir",
-        "soon": "Em breve haverá livros.", "photos": "Fotos:", "books": ("livro", "livros"),
-        "stats_generated": "gerados (MCP)", "stats_contributors": "de contribuidores", "total": "",
-    },
     "es": {
         "portal": "books.es.md", "suffix": ".es", "title": "Los libros de los colaboradores", "generated_title": "Libros generados",
         "generated": "Generado (MCP)", "wikibooks": "Wikilibros", "wikipedia": "Wikipedia", "articles": ("artículo", "artículos"),
         "pages": ("página", "páginas"), "source": "Página de origen y autores", "open": "Abrir", "soon": "Pronto habrá libros.",
         "photos": "Fotos", "books": ("libro", "libros"), "stats_generated": "generados", "stats_contributors": "de colaboradores",
         "total": " en total",
+    },
+    "pt": {
+        "portal": "books.pt.md", "suffix": ".pt", "title": "Livros dos contribuidores", "generated_title": "Livros gerados",
+        "generated": "Gerado (MCP)", "wikibooks": "Wikilivros", "wikipedia": "Wikipédia", "articles": ("artigo", "artigos"),
+        "pages": ("página", "páginas"), "source": "Página de origem e autores", "open": "Abrir",
+        "soon": "Em breve haverá livros.", "photos": "Fotos:", "books": ("livro", "livros"),
+        "stats_generated": "gerados (MCP)", "stats_contributors": "de contribuidores", "total": "",
     },
     "de": {
         "portal": "books.de.md", "suffix": ".de", "title": "Bücher von Mitwirkenden", "generated_title": "Erzeugte Bücher",
@@ -145,14 +146,6 @@ TEXTS = {
         "soon": "Hamarosan érkeznek a könyvek.", "photos": "Fotók", "books": ("könyv",), "stats_generated": "generált",
         "stats_contributors": "a közreműködőktől", "total": " összesen",
     },
-    "ru": {
-        "portal": "books.ru.md", "suffix": ".ru", "title": "Книги участников", "generated_title": "Созданные книги",
-        "generated": "Создано (MCP)", "wikibooks": "Викиучебник", "wikipedia": "Википедия",
-        "articles": ("статья", "статьи", "статей"), "pages": ("страница", "страницы", "страниц"),
-        "source": "Исходная страница и авторы", "open": "Открыть", "soon": "Книги скоро появятся.", "photos": "Фотографии",
-        "books": ("книга", "книги", "книг"), "stats_generated": "создано (MCP)", "stats_contributors": "от участников",
-        "total": " всего",
-    },
     "uk": {
         "portal": "books.uk.md", "suffix": ".uk", "title": "Книги учасників", "generated_title": "Згенеровані книги",
         "generated": "Згенеровано (MCP)", "wikibooks": "Вікіпідручник", "wikipedia": "Вікіпедія",
@@ -160,6 +153,21 @@ TEXTS = {
         "source": "Оригінальна сторінка та автори", "open": "Відкрити", "soon": "Книги незабаром з’являться.", "photos": "Фото",
         "books": ("книга", "книги", "книг"), "stats_generated": "створено за допомогою MCP",
         "stats_contributors": "від учасників", "total": "",
+    },
+    "vi": {
+        "portal": "books.vi.md", "suffix": ".vi", "title": "Sách của người đóng góp", "generated_title": "Sách được tạo",
+        "generated": "Được tạo (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("bài viết",),
+        "pages": ("trang",), "source": "Trang gốc và tác giả", "open": "Mở", "soon": "Sách sắp ra mắt.",
+        "photos": "Ảnh", "books": ("cuốn sách",), "stats_generated": "được tạo",
+        "stats_contributors": "của người đóng góp", "total": "",
+    },
+    "ru": {
+        "portal": "books.ru.md", "suffix": ".ru", "title": "Книги участников", "generated_title": "Созданные книги",
+        "generated": "Создано (MCP)", "wikibooks": "Викиучебник", "wikipedia": "Википедия",
+        "articles": ("статья", "статьи", "статей"), "pages": ("страница", "страницы", "страниц"),
+        "source": "Исходная страница и авторы", "open": "Открыть", "soon": "Книги скоро появятся.", "photos": "Фотографии",
+        "books": ("книга", "книги", "книг"), "stats_generated": "создано (MCP)", "stats_contributors": "от участников",
+        "total": " всего",
     },
 }
 PLURALS = {
@@ -188,7 +196,8 @@ DONUT_LANGUAGES = (
     ("hu", "Hongrois", "#5b6b1f"),
     ("pt", "Portugais", "#5c7cfa"),
     ("uk", "Ukrainien", "#1d5fb4"),
-    ("ru", "Russe", "#9c36b5"),
+    ("vi", "Vietnamien", "#9d174d"),
+    ("ru", "Russe", "#6d4c9f"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
@@ -203,6 +212,7 @@ DONUT_STYLE = (
     "@media (max-width:30rem){.main-content .donut th,.main-content .donut td{font-size:.75rem;padding:.3rem .15rem}}</style>"
 )
 DONUT = re.compile(r'<!-- anneau -->\n.*?<!-- /anneau -->\n|<div class="stats">\n.*?\n</div>\n', re.S)
+MORE = re.compile(r"<!-- plus-de-livres -->\n.*?<!-- /plus-de-livres -->\n\n", re.S)
 BLOCK = re.compile(r"<!-- contributeurs -->\n.*?<!-- /contributeurs -->\n", re.S)
 
 
@@ -293,6 +303,23 @@ def portal_page(page, books, counts, language="fr"):
     pattern = rf'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ [^*]+\*\*{words["total"]}\.\n)\n*'
     page = re.sub(pattern, lambda found: f"{stats}\n", page, count=1, flags=re.S)
     return add_style(page)
+
+
+def more_books(page, language):
+    section = json.loads(FIND_BOOKS.read_text(encoding="utf-8")).get(language)
+    if not section:
+        return page
+    links = "".join(f"- [{label}]({url})\n" for label, url in section["links"])
+    block = f"<!-- plus-de-livres -->\n## {section['title']}\n\n{links}<!-- /plus-de-livres -->\n\n"
+    return re.sub(r"(?m)^(?=.*\]\(prompts\.md\))", lambda found: block, MORE.sub("", page), count=1)
+
+
+def add_more_books(folder=BOOKS, languages=None):
+    for name, suffix in PORTALS:
+        language = suffix[1:] or "en"
+        path = folder / name
+        if path.exists() and (not languages or language in languages):
+            path.write_text(more_books(path.read_text(encoding="utf-8"), language), encoding="utf-8")
 
 
 def library_books(folder=BOOKS):
@@ -437,6 +464,7 @@ def apply(folder=BOOKS, languages=None):
         if (not languages or language in languages) and contributor_books(language):
             apply_language(folder, language)
     hide_empty_tiles(folder, languages)
+    add_more_books(folder, languages)
     update_donut(folder)
 
 

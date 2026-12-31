@@ -53,6 +53,16 @@ Los textos de los artículos tienen licencia CC BY-SA 4.0 (cite la fuente y mant
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Adultos (18+): sexualidad y literatura erótica</h4></a><p>0 libros</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## Encontrar más libros
+
+- [Ayuda: los libros en Wikipedia](https://es.wikipedia.org/wiki/Ayuda:Libros)
+- [Categoría de libros de Wikipedia](https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Libros)
+- [Índice de libros del proyecto](https://es.wikipedia.org/wiki/Special:PrefixIndex/Wikipedia:Libros/)
+- [Buscar los libros de los usuarios](https://es.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Libros%22&ns2=1&fulltext=1)
+- [Wikilibros](https://es.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Cree su propio libro: [instrucciones para copiar](prompts.md).
 
 Fotos: Wikimedia Commons y Wikipedia; autor y licencia en la página de cada archivo. Textos de los artículos: CC BY-SA 4.0.

@@ -54,6 +54,15 @@ Article texts are under CC BY-SA 4.0 (credit the source and keep the same licenc
 
 Each generated book is built from Wikipedia and Wikisource: **Open** loads it in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), where you can generate the PDF; **YAML** lists its contents.
 
+<!-- plus-de-livres -->
+## Find more books
+
+- [Help: books on Wikipedia](https://en.wikipedia.org/wiki/Help:Books)
+- [Wikipedia’s books page](https://en.wikipedia.org/wiki/Wikipedia:Books)
+- [Search the books made by users](https://en.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Books%22&ns2=1&fulltext=1)
+- [Wikibooks](https://en.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Make your own book: [prompts to copy](prompts.md).
 
 Photos: Wikimedia Commons and Wikipedia; author and licence on the page of each file. Article texts: CC BY-SA 4.0.
