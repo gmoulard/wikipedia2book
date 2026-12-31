@@ -26,8 +26,15 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "id")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id")))
 TEXTS = {
+    "fa": {
+        "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
+        "generated": "تولیدشده (MCP)", "wikibooks": "ویکی‌کتاب", "wikipedia": "ویکی‌پدیا", "articles": ("مقاله",),
+        "pages": ("صفحه",), "source": "صفحهٔ اصلی و نویسندگان", "open": "گشودن", "soon": "کتاب‌ها به‌زودی می‌رسند.",
+        "photos": "عکس‌ها", "books": ("کتاب",), "stats_generated": "تولیدشده", "stats_contributors": "ساختهٔ کاربران",
+        "total": " در مجموع",
+    },
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
         "generated": "Généré (MCP)", "wikibooks": "Wikilivres", "wikipedia": "Wikipédia", "articles": ("article", "articles"),
@@ -103,6 +110,13 @@ TEXTS = {
         "soon": "Binnenkort komen hier boeken.", "photos": "Foto’s: ", "books": ("boek", "boeken"),
         "stats_generated": "gegenereerd", "stats_contributors": "van gebruikers", "total": " in totaal",
     },
+    "cs": {
+        "portal": "books.cs.md", "suffix": ".cs", "title": "Knihy od přispěvatelů", "generated_title": "Generované knihy",
+        "generated": "Generováno (MCP)", "wikibooks": "Wikiknihy", "wikipedia": "Wikipedie", "articles": ("článek", "články", "článků"),
+        "pages": ("strana", "strany", "stran"), "source": "Původní stránka a autoři", "open": "Otevřít",
+        "soon": "Knihy se teprve připravují.", "photos": "Obrázky: ", "books": ("kniha", "knihy", "knih"),
+        "stats_generated": "generovaných", "stats_contributors": "od přispěvatelů", "total": " celkem",
+    },
     "id": {
         "portal": "books.id.md", "suffix": ".id", "title": "Buku karya kontributor", "generated_title": "Buku buatan",
         "generated": "Dibuat (MCP)", "wikibooks": "Wikibuku", "wikipedia": "Wikipedia", "articles": ("artikel",),
@@ -129,6 +143,8 @@ DONUT_LANGUAGES = (
     ("ko", "Coréen", "#4a3aa7"), ("zh", "Chinois", "#e34948"), ("pl", "Polonais", "#8a4b08"), ("tr", "Turc", "#6b7775"),
     ("nl", "Néerlandais", "#0f7f8c"),
     ("ar", "Arabe", "#0b7285"),
+    ("fa", "Persan", "#7a1f5c"),
+    ("cs", "Tchèque", "#b0413e"),
     ("id", "Indonésien", "#c2410c"),
 )
 DONUT_STYLE = (
