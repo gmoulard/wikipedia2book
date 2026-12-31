@@ -1,0 +1,1393 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-senshi-jidai",
+   "name": "先史時代",
+   "book_title": "先史時代",
+   "book_subtitle": "歴史：人類の進化、洞窟壁画、ストーンヘンジ……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "文字のない長い時代に、人類は石を割り、火を使い、洞窟に絵を描き、巨石を立てました。文字が生まれるまでの物語です。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。残った145本の記事を、時代の流れに沿って並べています。\n\n第1章では、放射性炭素年代測定や年輪年代学など、文字に頼らずに過去を知る方法を紹介します。第2章は人類の進化で、アウストラロピテクスからネアンデルタール人、ホモ・サピエンスまでをたどります。そのあとは、旧石器時代の道具と暮らし、洞窟壁画、最初の村、巨石の建造物、銅と青銅と鉄という順に進みます。最後の章では、粘土板や甲骨文字など、文字の始まりを取り上げます。はじめての方は「先史時代」と「石器時代」から読むとよいでしょう。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙はスペインの洞窟壁画に描かれたバイソン、最後のページはイギリスのストーンヘンジです。結びには、高村光太郎の「道程」を選びました。前に道はなく、歩いたあとに道ができる、とうたう詩です。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 もとの本はヨーロッパと西アジアの遺跡が中心で、日本については「縄文時代」の記事しかありません。年代は新しい発見によって変わるため、記事によって数字が異なることがあります。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "道程 — 高村光太郎\n\n僕の前に道はない\n僕の後ろに道は出來る\nああ、自然よ\n父よ\n僕を一人立ちにさせた廣大な父よ\n僕から目を離さないで守る事をせよ\n常に父の氣魄を僕に充たせよ\nこの遠い道程のため\nこの遠い道程のため\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E9%81%93%E7%A8%8B",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "先史時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%88%E5%8F%B2%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "石器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "考古学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%80%83%E5%8F%A4%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "古人類学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BA%BA%E9%A1%9E%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "放射性炭素年代測定",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%94%BE%E5%B0%84%E6%80%A7%E7%82%AD%E7%B4%A0%E5%B9%B4%E4%BB%A3%E6%B8%AC%E5%AE%9A",
+     "selected": true
+    },
+    {
+     "title": "年輪年代学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B9%B4%E8%BC%AA%E5%B9%B4%E4%BB%A3%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "花粉学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E7%B2%89%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "実験考古学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%9F%E9%A8%93%E8%80%83%E5%8F%A4%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "動物考古学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8B%95%E7%89%A9%E8%80%83%E5%8F%A4%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "クリスチャン・トムセン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%BB%E3%83%88%E3%83%A0%E3%82%BB%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ジョン・ラボック",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%A9%E3%83%9C%E3%83%83%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "アンドレ・ルロワ＝グーラン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC%E3%83%BB%E3%83%AB%E3%83%AD%E3%83%AF%EF%BC%9D%E3%82%B0%E3%83%BC%E3%83%A9%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ルイス・リーキー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%82%B9%E3%83%BB%E3%83%AA%E3%83%BC%E3%82%AD%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "マリヤ・ギンブタス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%A4%E3%83%BB%E3%82%AE%E3%83%B3%E3%83%96%E3%82%BF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "層序学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B1%A4%E5%BA%8F%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "人類の進化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E3%81%AE%E9%80%B2%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ヒト族",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%88%E6%97%8F",
+     "selected": true
+    },
+    {
+     "title": "二足歩行",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%B6%B3%E6%AD%A9%E8%A1%8C",
+     "selected": true
+    },
+    {
+     "title": "サヘラントロプス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%98%E3%83%A9%E3%83%B3%E3%83%88%E3%83%AD%E3%83%97%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "アルディピテクス属",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%83%94%E3%83%86%E3%82%AF%E3%82%B9%E5%B1%9E",
+     "selected": true
+    },
+    {
+     "title": "アウストラロピテクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A6%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AD%E3%83%94%E3%83%86%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "アウストラロピテクス・アファレンシス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A6%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AD%E3%83%94%E3%83%86%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B7%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ルーシー (アウストラロピテクス)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%BC%E3%82%B7%E3%83%BC_%28%E3%82%A2%E3%82%A6%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AD%E3%83%94%E3%83%86%E3%82%AF%E3%82%B9%29",
+     "selected": true
+    },
+    {
+     "title": "パラントロプス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%A9%E3%83%B3%E3%83%88%E3%83%AD%E3%83%97%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ヒト属",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%88%E5%B1%9E",
+     "selected": true
+    },
+    {
+     "title": "ホモ・ハビリス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%83%8F%E3%83%93%E3%83%AA%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ホモ・エルガステル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%82%A8%E3%83%AB%E3%82%AC%E3%82%B9%E3%83%86%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ホモ・エレクトス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "トゥルカナ・ボーイ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A5%E3%83%AB%E3%82%AB%E3%83%8A%E3%83%BB%E3%83%9C%E3%83%BC%E3%82%A4",
+     "selected": true
+    },
+    {
+     "title": "北京原人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%8E%9F%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "ホモ・アンテセッサー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%86%E3%82%BB%E3%83%83%E3%82%B5%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ホモ・ハイデルベルゲンシス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%83%8F%E3%82%A4%E3%83%87%E3%83%AB%E3%83%99%E3%83%AB%E3%82%B2%E3%83%B3%E3%82%B7%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ネアンデルタール人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%A2%E3%83%B3%E3%83%87%E3%83%AB%E3%82%BF%E3%83%BC%E3%83%AB%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "デニソワ人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%8B%E3%82%BD%E3%83%AF%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "ホモ・フローレシエンシス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%83%95%E3%83%AD%E3%83%BC%E3%83%AC%E3%82%B7%E3%82%A8%E3%83%B3%E3%82%B7%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ホモ・ナレディ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%83%8A%E3%83%AC%E3%83%87%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "クロマニョン人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%9E%E3%83%8B%E3%83%A7%E3%83%B3%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "アフリカ単一起源説",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E5%8D%98%E4%B8%80%E8%B5%B7%E6%BA%90%E8%AA%AC",
+     "selected": true
+    },
+    {
+     "title": "ホモ・サピエンス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%BB%E3%82%B5%E3%83%94%E3%82%A8%E3%83%B3%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "旧石器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "前期旧石器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E6%9C%9F%E6%97%A7%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "中期旧石器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9C%9F%E6%97%A7%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "後期旧石器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%9C%9F%E6%97%A7%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "石器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "燧石",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%87%A7%E7%9F%B3",
+     "selected": true
+    },
+    {
+     "title": "オルドワン石器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AB%E3%83%89%E3%83%AF%E3%83%B3%E7%9F%B3%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "ムスティエ文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%82%B9%E3%83%86%E3%82%A3%E3%82%A8%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "シャテルペロン文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%86%E3%83%AB%E3%83%9A%E3%83%AD%E3%83%B3%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "オーリニャック文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AA%E3%83%8B%E3%83%A3%E3%83%83%E3%82%AF%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "初期のヒト属による火の利用",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%9D%E6%9C%9F%E3%81%AE%E3%83%92%E3%83%88%E5%B1%9E%E3%81%AB%E3%82%88%E3%82%8B%E7%81%AB%E3%81%AE%E5%88%A9%E7%94%A8",
+     "selected": true
+    },
+    {
+     "title": "狩猟採集社会",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8B%A9%E7%8C%9F%E6%8E%A1%E9%9B%86%E7%A4%BE%E4%BC%9A",
+     "selected": true
+    },
+    {
+     "title": "アトラトル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%88%E3%83%A9%E3%83%88%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "イシャンゴの骨",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%B4%E3%81%AE%E9%AA%A8",
+     "selected": true
+    },
+    {
+     "title": "最終氷期",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E7%B5%82%E6%B0%B7%E6%9C%9F",
+     "selected": true
+    },
+    {
+     "title": "最終氷期極大期",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E7%B5%82%E6%B0%B7%E6%9C%9F%E6%A5%B5%E5%A4%A7%E6%9C%9F",
+     "selected": true
+    },
+    {
+     "title": "ケナガマンモス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%8A%E3%82%AC%E3%83%9E%E3%83%B3%E3%83%A2%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ホラアナグマ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A9%E3%82%A2%E3%83%8A%E3%82%B0%E3%83%9E",
+     "selected": true
+    },
+    {
+     "title": "オルドヴァイ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AB%E3%83%89%E3%83%B4%E3%82%A1%E3%82%A4",
+     "selected": true
+    },
+    {
+     "title": "先史美術",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%88%E5%8F%B2%E7%BE%8E%E8%A1%93",
+     "selected": true
+    },
+    {
+     "title": "洞窟壁画",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E7%AA%9F%E5%A3%81%E7%94%BB",
+     "selected": true
+    },
+    {
+     "title": "ペトログリフ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%88%E3%83%AD%E3%82%B0%E3%83%AA%E3%83%95",
+     "selected": true
+    },
+    {
+     "title": "ラスコー洞窟",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%BC%E6%B4%9E%E7%AA%9F",
+     "selected": true
+    },
+    {
+     "title": "アルタミラ洞窟",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%BF%E3%83%9F%E3%83%A9%E6%B4%9E%E7%AA%9F",
+     "selected": true
+    },
+    {
+     "title": "ショーヴェ洞窟",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%B4%E3%82%A7%E6%B4%9E%E7%AA%9F",
+     "selected": true
+    },
+    {
+     "title": "コスケール洞窟",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB%E6%B4%9E%E7%AA%9F",
+     "selected": true
+    },
+    {
+     "title": "コア渓谷とシエガ・ベルデの先史時代の岩絵遺跡群",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E6%B8%93%E8%B0%B7%E3%81%A8%E3%82%B7%E3%82%A8%E3%82%AC%E3%83%BB%E3%83%99%E3%83%AB%E3%83%87%E3%81%AE%E5%85%88%E5%8F%B2%E6%99%82%E4%BB%A3%E3%81%AE%E5%B2%A9%E7%B5%B5%E9%81%BA%E8%B7%A1%E7%BE%A4",
+     "selected": true
+    },
+    {
+     "title": "ヴィーナス小像",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9%E5%B0%8F%E5%83%8F",
+     "selected": true
+    },
+    {
+     "title": "ホーレ・フェルスのヴィーナス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BC%E3%83%AC%E3%83%BB%E3%83%95%E3%82%A7%E3%83%AB%E3%82%B9%E3%81%AE%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ヴィレンドルフのヴィーナス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AB%E3%83%95%E3%81%AE%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "レスピューグのヴィーナス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%B9%E3%83%94%E3%83%A5%E3%83%BC%E3%82%B0%E3%81%AE%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ライオンマン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%9E%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "タッシリ・ナジェール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%83%E3%82%B7%E3%83%AA%E3%83%BB%E3%83%8A%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "クエバ・デ・ラス・マノス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A8%E3%83%90%E3%83%BB%E3%83%87%E3%83%BB%E3%83%A9%E3%82%B9%E3%83%BB%E3%83%9E%E3%83%8E%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "イベリア半島の地中海沿岸の岩絵",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%99%E3%83%AA%E3%82%A2%E5%8D%8A%E5%B3%B6%E3%81%AE%E5%9C%B0%E4%B8%AD%E6%B5%B7%E6%B2%BF%E5%B2%B8%E3%81%AE%E5%B2%A9%E7%B5%B5",
+     "selected": true
+    },
+    {
+     "title": "ヴァルカモニカの岩絵群",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A1%E3%83%AB%E3%82%AB%E3%83%A2%E3%83%8B%E3%82%AB%E3%81%AE%E5%B2%A9%E7%B5%B5%E7%BE%A4",
+     "selected": true
+    },
+    {
+     "title": "中石器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "ナトゥーフ文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%88%E3%82%A5%E3%83%BC%E3%83%95%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "新石器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "新石器革命",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%9F%B3%E5%99%A8%E9%9D%A9%E5%91%BD",
+     "selected": true
+    },
+    {
+     "title": "家畜化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%B6%E7%95%9C%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "イヌの起源",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%8C%E3%81%AE%E8%B5%B7%E6%BA%90",
+     "selected": true
+    },
+    {
+     "title": "肥沃な三日月地帯",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%B2%83%E3%81%AA%E4%B8%89%E6%97%A5%E6%9C%88%E5%9C%B0%E5%B8%AF",
+     "selected": true
+    },
+    {
+     "title": "ギョベクリ・テペ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A7%E3%83%99%E3%82%AF%E3%83%AA%E3%83%BB%E3%83%86%E3%83%9A",
+     "selected": true
+    },
+    {
+     "title": "エリコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "チャタル・ヒュユク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%82%BF%E3%83%AB%E3%83%BB%E3%83%92%E3%83%A5%E3%83%A6%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "陶磁器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%99%B6%E7%A3%81%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "カルディウム土器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%87%E3%82%A3%E3%82%A6%E3%83%A0%E5%9C%9F%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "線帯文土器文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B7%9A%E5%B8%AF%E6%96%87%E5%9C%9F%E5%99%A8%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ククテニ文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%AF%E3%83%86%E3%83%8B%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "漏斗状ビーカー文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%BC%8F%E6%96%97%E7%8A%B6%E3%83%93%E3%83%BC%E3%82%AB%E3%83%BC%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ドッガーランド",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%83%E3%82%AC%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "高床式住居",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%BA%8A%E5%BC%8F%E4%BD%8F%E5%B1%85",
+     "selected": true
+    },
+    {
+     "title": "アルプス山脈周辺の先史時代の杭上住居群",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E5%B1%B1%E8%84%88%E5%91%A8%E8%BE%BA%E3%81%AE%E5%85%88%E5%8F%B2%E6%99%82%E4%BB%A3%E3%81%AE%E6%9D%AD%E4%B8%8A%E4%BD%8F%E5%B1%85%E7%BE%A4",
+     "selected": true
+    },
+    {
+     "title": "スカラ・ブレイ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AB%E3%83%A9%E3%83%BB%E3%83%96%E3%83%AC%E3%82%A4",
+     "selected": true
+    },
+    {
+     "title": "メヘルガル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%98%E3%83%AB%E3%82%AC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "縄文時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "仰韶文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BB%B0%E9%9F%B6%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "巨石記念物",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B7%A8%E7%9F%B3%E8%A8%98%E5%BF%B5%E7%89%A9",
+     "selected": true
+    },
+    {
+     "title": "メンヒル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%B3%E3%83%92%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "支石墓",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%94%AF%E7%9F%B3%E5%A2%93",
+     "selected": true
+    },
+    {
+     "title": "ケルン (石積み)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%AB%E3%83%B3_%28%E7%9F%B3%E7%A9%8D%E3%81%BF%29",
+     "selected": true
+    },
+    {
+     "title": "墳丘墓",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A2%B3%E4%B8%98%E5%A2%93",
+     "selected": true
+    },
+    {
+     "title": "ストーンサークル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%82%B5%E3%83%BC%E3%82%AF%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ストーンヘンジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%83%98%E3%83%B3%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "エーヴベリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%BC%E3%83%B4%E3%83%99%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "シルベリー・ヒル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AB%E3%83%99%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%92%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ニューグレンジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B0%E3%83%AC%E3%83%B3%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "メイズハウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%82%BA%E3%83%8F%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "カルナック列石",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%8A%E3%83%83%E3%82%AF%E5%88%97%E7%9F%B3",
+     "selected": true
+    },
+    {
+     "title": "マルタの巨石神殿群",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%BF%E3%81%AE%E5%B7%A8%E7%9F%B3%E7%A5%9E%E6%AE%BF%E7%BE%A4",
+     "selected": true
+    },
+    {
+     "title": "ハル・サフリエニの地下墳墓",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AB%E3%83%BB%E3%82%B5%E3%83%95%E3%83%AA%E3%82%A8%E3%83%8B%E3%81%AE%E5%9C%B0%E4%B8%8B%E5%A2%B3%E5%A2%93",
+     "selected": true
+    },
+    {
+     "title": "メンガ支石墓",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%B3%E3%82%AC%E6%94%AF%E7%9F%B3%E5%A2%93",
+     "selected": true
+    },
+    {
+     "title": "ヌラーゲ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8C%E3%83%A9%E3%83%BC%E3%82%B2",
+     "selected": true
+    },
+    {
+     "title": "銅器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%8A%85%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "青銅器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E9%8A%85%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "鉄器時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%89%84%E5%99%A8%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "銅",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%8A%85",
+     "selected": true
+    },
+    {
+     "title": "青銅",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E9%8A%85",
+     "selected": true
+    },
+    {
+     "title": "アイスマン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%9E%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "鐘状ビーカー文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%90%98%E7%8A%B6%E3%83%93%E3%83%BC%E3%82%AB%E3%83%BC%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "縄目文土器文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E7%9B%AE%E6%96%87%E5%9C%9F%E5%99%A8%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ヤムナ文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%A0%E3%83%8A%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "クルガン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AB%E3%82%AC%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "馬の家畜化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E3%81%AE%E5%AE%B6%E7%95%9C%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "車輪",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%BB%8A%E8%BC%AA",
+     "selected": true
+    },
+    {
+     "title": "ウーニェチツェ文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%BC%E3%83%8B%E3%82%A7%E3%83%81%E3%83%84%E3%82%A7%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ネブラ・ディスク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%96%E3%83%A9%E3%83%BB%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "墳墓文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A2%B3%E5%A2%93%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "骨壺墓地文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AA%A8%E5%A3%BA%E5%A2%93%E5%9C%B0%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ハルシュタット文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%A5%E3%82%BF%E3%83%83%E3%83%88%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "原史時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%8F%B2%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "原文字",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E6%96%87%E5%AD%97",
+     "selected": true
+    },
+    {
+     "title": "ウルク文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%82%AF%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ウルク (メソポタミア)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%82%AF_%28%E3%83%A1%E3%82%BD%E3%83%9D%E3%82%BF%E3%83%9F%E3%82%A2%29",
+     "selected": true
+    },
+    {
+     "title": "シュメール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "粘土板",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B2%98%E5%9C%9F%E6%9D%BF",
+     "selected": true
+    },
+    {
+     "title": "原楔形文字",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E6%A5%94%E5%BD%A2%E6%96%87%E5%AD%97",
+     "selected": true
+    },
+    {
+     "title": "楔形文字",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A5%94%E5%BD%A2%E6%96%87%E5%AD%97",
+     "selected": true
+    },
+    {
+     "title": "エジプト先王朝時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88%E5%85%88%E7%8E%8B%E6%9C%9D%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "ヒエログリフ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%82%A8%E3%83%AD%E3%82%B0%E3%83%AA%E3%83%95",
+     "selected": true
+    },
+    {
+     "title": "インダス文字",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%80%E3%82%B9%E6%96%87%E5%AD%97",
+     "selected": true
+    },
+    {
+     "title": "甲骨文字",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E9%AA%A8%E6%96%87%E5%AD%97",
+     "selected": true
+    },
+    {
+     "title": "線文字A",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B7%9A%E6%96%87%E5%AD%97A",
+     "selected": true
+    },
+    {
+     "title": "原シナイ文字",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E3%82%B7%E3%83%8A%E3%82%A4%E6%96%87%E5%AD%97",
+     "selected": true
+    },
+    {
+     "title": "文字の歴史",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E5%AD%97%E3%81%AE%E6%AD%B4%E5%8F%B2",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "文字のない過去を読む",
+     "level": 1,
+     "article_keys": [
+      "ja:title:先史時代",
+      "ja:title:石器時代",
+      "ja:title:考古学",
+      "ja:title:古人類学",
+      "ja:title:放射性炭素年代測定",
+      "ja:title:年輪年代学",
+      "ja:title:花粉学",
+      "ja:title:実験考古学",
+      "ja:title:動物考古学",
+      "ja:title:クリスチャン・トムセン",
+      "ja:title:ジョン・ラボック",
+      "ja:title:アンドレ・ルロワ＝グーラン",
+      "ja:title:ルイス・リーキー",
+      "ja:title:マリヤ・ギンブタス",
+      "ja:title:層序学"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "人類の系譜",
+     "level": 1,
+     "article_keys": [
+      "ja:title:人類の進化",
+      "ja:title:ヒト族",
+      "ja:title:二足歩行",
+      "ja:title:サヘラントロプス",
+      "ja:title:アルディピテクス属",
+      "ja:title:アウストラロピテクス",
+      "ja:title:アウストラロピテクス・アファレンシス",
+      "ja:title:ルーシー (アウストラロピテクス)",
+      "ja:title:パラントロプス",
+      "ja:title:ヒト属",
+      "ja:title:ホモ・ハビリス",
+      "ja:title:ホモ・エルガステル",
+      "ja:title:ホモ・エレクトス",
+      "ja:title:トゥルカナ・ボーイ",
+      "ja:title:北京原人",
+      "ja:title:ホモ・アンテセッサー",
+      "ja:title:ホモ・ハイデルベルゲンシス",
+      "ja:title:ネアンデルタール人",
+      "ja:title:デニソワ人",
+      "ja:title:ホモ・フローレシエンシス",
+      "ja:title:ホモ・ナレディ",
+      "ja:title:クロマニョン人",
+      "ja:title:アフリカ単一起源説",
+      "ja:title:ホモ・サピエンス"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "旧石器時代、狩人たちの時代",
+     "level": 1,
+     "article_keys": [
+      "ja:title:旧石器時代",
+      "ja:title:前期旧石器時代",
+      "ja:title:中期旧石器時代",
+      "ja:title:後期旧石器時代",
+      "ja:title:石器",
+      "ja:title:燧石",
+      "ja:title:オルドワン石器",
+      "ja:title:ムスティエ文化",
+      "ja:title:シャテルペロン文化",
+      "ja:title:オーリニャック文化",
+      "ja:title:初期のヒト属による火の利用",
+      "ja:title:狩猟採集社会",
+      "ja:title:アトラトル",
+      "ja:title:イシャンゴの骨",
+      "ja:title:最終氷期",
+      "ja:title:最終氷期極大期",
+      "ja:title:ケナガマンモス",
+      "ja:title:ホラアナグマ",
+      "ja:title:オルドヴァイ"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "洞窟と岩壁の芸術",
+     "level": 1,
+     "article_keys": [
+      "ja:title:先史美術",
+      "ja:title:洞窟壁画",
+      "ja:title:ペトログリフ",
+      "ja:title:ラスコー洞窟",
+      "ja:title:アルタミラ洞窟",
+      "ja:title:ショーヴェ洞窟",
+      "ja:title:コスケール洞窟",
+      "ja:title:コア渓谷とシエガ・ベルデの先史時代の岩絵遺跡群",
+      "ja:title:ヴィーナス小像",
+      "ja:title:ホーレ・フェルスのヴィーナス",
+      "ja:title:ヴィレンドルフのヴィーナス",
+      "ja:title:レスピューグのヴィーナス",
+      "ja:title:ライオンマン",
+      "ja:title:タッシリ・ナジェール",
+      "ja:title:クエバ・デ・ラス・マノス",
+      "ja:title:イベリア半島の地中海沿岸の岩絵",
+      "ja:title:ヴァルカモニカの岩絵群"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "最初の村",
+     "level": 1,
+     "article_keys": [
+      "ja:title:中石器時代",
+      "ja:title:ナトゥーフ文化",
+      "ja:title:新石器時代",
+      "ja:title:新石器革命",
+      "ja:title:家畜化",
+      "ja:title:イヌの起源",
+      "ja:title:肥沃な三日月地帯",
+      "ja:title:ギョベクリ・テペ",
+      "ja:title:エリコ",
+      "ja:title:チャタル・ヒュユク",
+      "ja:title:陶磁器",
+      "ja:title:カルディウム土器",
+      "ja:title:線帯文土器文化",
+      "ja:title:ククテニ文化",
+      "ja:title:漏斗状ビーカー文化",
+      "ja:title:ドッガーランド",
+      "ja:title:高床式住居",
+      "ja:title:アルプス山脈周辺の先史時代の杭上住居群",
+      "ja:title:スカラ・ブレイ",
+      "ja:title:メヘルガル",
+      "ja:title:縄文時代",
+      "ja:title:仰韶文化"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "巨石の時代",
+     "level": 1,
+     "article_keys": [
+      "ja:title:巨石記念物",
+      "ja:title:メンヒル",
+      "ja:title:支石墓",
+      "ja:title:ケルン (石積み)",
+      "ja:title:墳丘墓",
+      "ja:title:ストーンサークル",
+      "ja:title:ストーンヘンジ",
+      "ja:title:エーヴベリー",
+      "ja:title:シルベリー・ヒル",
+      "ja:title:ニューグレンジ",
+      "ja:title:メイズハウ",
+      "ja:title:カルナック列石",
+      "ja:title:マルタの巨石神殿群",
+      "ja:title:ハル・サフリエニの地下墳墓",
+      "ja:title:メンガ支石墓",
+      "ja:title:ヌラーゲ"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "銅から鉄へ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:銅器時代",
+      "ja:title:青銅器時代",
+      "ja:title:鉄器時代",
+      "ja:title:銅",
+      "ja:title:青銅",
+      "ja:title:アイスマン",
+      "ja:title:鐘状ビーカー文化",
+      "ja:title:縄目文土器文化",
+      "ja:title:ヤムナ文化",
+      "ja:title:クルガン",
+      "ja:title:馬の家畜化",
+      "ja:title:車輪",
+      "ja:title:ウーニェチツェ文化",
+      "ja:title:ネブラ・ディスク",
+      "ja:title:墳墓文化",
+      "ja:title:骨壺墓地文化",
+      "ja:title:ハルシュタット文化"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "文字へ向かって",
+     "level": 1,
+     "article_keys": [
+      "ja:title:原史時代",
+      "ja:title:原文字",
+      "ja:title:ウルク文化",
+      "ja:title:ウルク (メソポタミア)",
+      "ja:title:シュメール",
+      "ja:title:粘土板",
+      "ja:title:原楔形文字",
+      "ja:title:楔形文字",
+      "ja:title:エジプト先王朝時代",
+      "ja:title:ヒエログリフ",
+      "ja:title:インダス文字",
+      "ja:title:甲骨文字",
+      "ja:title:線文字a",
+      "ja:title:原シナイ文字",
+      "ja:title:文字の歴史"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:先史時代",
+    "ja:title:石器時代",
+    "ja:title:考古学",
+    "ja:title:古人類学",
+    "ja:title:放射性炭素年代測定",
+    "ja:title:年輪年代学",
+    "ja:title:花粉学",
+    "ja:title:実験考古学",
+    "ja:title:動物考古学",
+    "ja:title:クリスチャン・トムセン",
+    "ja:title:ジョン・ラボック",
+    "ja:title:アンドレ・ルロワ＝グーラン",
+    "ja:title:ルイス・リーキー",
+    "ja:title:マリヤ・ギンブタス",
+    "ja:title:層序学",
+    "ja:title:人類の進化",
+    "ja:title:ヒト族",
+    "ja:title:二足歩行",
+    "ja:title:サヘラントロプス",
+    "ja:title:アルディピテクス属",
+    "ja:title:アウストラロピテクス",
+    "ja:title:アウストラロピテクス・アファレンシス",
+    "ja:title:ルーシー (アウストラロピテクス)",
+    "ja:title:パラントロプス",
+    "ja:title:ヒト属",
+    "ja:title:ホモ・ハビリス",
+    "ja:title:ホモ・エルガステル",
+    "ja:title:ホモ・エレクトス",
+    "ja:title:トゥルカナ・ボーイ",
+    "ja:title:北京原人",
+    "ja:title:ホモ・アンテセッサー",
+    "ja:title:ホモ・ハイデルベルゲンシス",
+    "ja:title:ネアンデルタール人",
+    "ja:title:デニソワ人",
+    "ja:title:ホモ・フローレシエンシス",
+    "ja:title:ホモ・ナレディ",
+    "ja:title:クロマニョン人",
+    "ja:title:アフリカ単一起源説",
+    "ja:title:ホモ・サピエンス",
+    "ja:title:旧石器時代",
+    "ja:title:前期旧石器時代",
+    "ja:title:中期旧石器時代",
+    "ja:title:後期旧石器時代",
+    "ja:title:石器",
+    "ja:title:燧石",
+    "ja:title:オルドワン石器",
+    "ja:title:ムスティエ文化",
+    "ja:title:シャテルペロン文化",
+    "ja:title:オーリニャック文化",
+    "ja:title:初期のヒト属による火の利用",
+    "ja:title:狩猟採集社会",
+    "ja:title:アトラトル",
+    "ja:title:イシャンゴの骨",
+    "ja:title:最終氷期",
+    "ja:title:最終氷期極大期",
+    "ja:title:ケナガマンモス",
+    "ja:title:ホラアナグマ",
+    "ja:title:オルドヴァイ",
+    "ja:title:先史美術",
+    "ja:title:洞窟壁画",
+    "ja:title:ペトログリフ",
+    "ja:title:ラスコー洞窟",
+    "ja:title:アルタミラ洞窟",
+    "ja:title:ショーヴェ洞窟",
+    "ja:title:コスケール洞窟",
+    "ja:title:コア渓谷とシエガ・ベルデの先史時代の岩絵遺跡群",
+    "ja:title:ヴィーナス小像",
+    "ja:title:ホーレ・フェルスのヴィーナス",
+    "ja:title:ヴィレンドルフのヴィーナス",
+    "ja:title:レスピューグのヴィーナス",
+    "ja:title:ライオンマン",
+    "ja:title:タッシリ・ナジェール",
+    "ja:title:クエバ・デ・ラス・マノス",
+    "ja:title:イベリア半島の地中海沿岸の岩絵",
+    "ja:title:ヴァルカモニカの岩絵群",
+    "ja:title:中石器時代",
+    "ja:title:ナトゥーフ文化",
+    "ja:title:新石器時代",
+    "ja:title:新石器革命",
+    "ja:title:家畜化",
+    "ja:title:イヌの起源",
+    "ja:title:肥沃な三日月地帯",
+    "ja:title:ギョベクリ・テペ",
+    "ja:title:エリコ",
+    "ja:title:チャタル・ヒュユク",
+    "ja:title:陶磁器",
+    "ja:title:カルディウム土器",
+    "ja:title:線帯文土器文化",
+    "ja:title:ククテニ文化",
+    "ja:title:漏斗状ビーカー文化",
+    "ja:title:ドッガーランド",
+    "ja:title:高床式住居",
+    "ja:title:アルプス山脈周辺の先史時代の杭上住居群",
+    "ja:title:スカラ・ブレイ",
+    "ja:title:メヘルガル",
+    "ja:title:縄文時代",
+    "ja:title:仰韶文化",
+    "ja:title:巨石記念物",
+    "ja:title:メンヒル",
+    "ja:title:支石墓",
+    "ja:title:ケルン (石積み)",
+    "ja:title:墳丘墓",
+    "ja:title:ストーンサークル",
+    "ja:title:ストーンヘンジ",
+    "ja:title:エーヴベリー",
+    "ja:title:シルベリー・ヒル",
+    "ja:title:ニューグレンジ",
+    "ja:title:メイズハウ",
+    "ja:title:カルナック列石",
+    "ja:title:マルタの巨石神殿群",
+    "ja:title:ハル・サフリエニの地下墳墓",
+    "ja:title:メンガ支石墓",
+    "ja:title:ヌラーゲ",
+    "ja:title:銅器時代",
+    "ja:title:青銅器時代",
+    "ja:title:鉄器時代",
+    "ja:title:銅",
+    "ja:title:青銅",
+    "ja:title:アイスマン",
+    "ja:title:鐘状ビーカー文化",
+    "ja:title:縄目文土器文化",
+    "ja:title:ヤムナ文化",
+    "ja:title:クルガン",
+    "ja:title:馬の家畜化",
+    "ja:title:車輪",
+    "ja:title:ウーニェチツェ文化",
+    "ja:title:ネブラ・ディスク",
+    "ja:title:墳墓文化",
+    "ja:title:骨壺墓地文化",
+    "ja:title:ハルシュタット文化",
+    "ja:title:原史時代",
+    "ja:title:原文字",
+    "ja:title:ウルク文化",
+    "ja:title:ウルク (メソポタミア)",
+    "ja:title:シュメール",
+    "ja:title:粘土板",
+    "ja:title:原楔形文字",
+    "ja:title:楔形文字",
+    "ja:title:エジプト先王朝時代",
+    "ja:title:ヒエログリフ",
+    "ja:title:インダス文字",
+    "ja:title:甲骨文字",
+    "ja:title:線文字a",
+    "ja:title:原シナイ文字",
+    "ja:title:文字の歴史"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+    "title": "9_Bisonte_Magdaleniense_polícromo.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Stonehenge2007_07_30.jpg",
+    "title": "Stonehenge2007_07_30.jpg"
+   }
+  }
+ ]
+}
