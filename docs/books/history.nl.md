@@ -54,5 +54,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FNederlandse_geschiedenis"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Nederlandse geschiedenis</h4><p class="sub">Van prehistorie tot nu</p><p class="note">De Nederlanden door de eeuwen heen.</p><p class="note count">16 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Nederlandse_geschiedenis">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FNederlandse_geschiedenis">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-prehistorie.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>De prehistorie</h4><p class="sub">Van de eerste stenen werktuigen tot het eerste schrift</p><p class="note">Bijna drie miljoen jaar lang, zonder één geschreven woord, bewerkten mensen steen, temden zij het vuur, beschilderden zij grotten en richtten zij megalieten op.</p><p class="note count">168 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-prehistorie.json">Openen</a><a class="yaml" href="catalogue/nl/de-prehistorie.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.
