@@ -1,0 +1,633 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fa-pol-ha",
+   "name": "پل‌ها",
+   "book_title": "پل‌ها",
+   "book_subtitle": "مهندسی و فنون: پل‌های قوسی، معلق، متحرک…",
+   "book_author": "ساخته‌شده با Wikipedia2Book - MCP",
+   "description": "پل‌ها کرانه‌ها و مردم را به هم می‌رسانند. از پون دو گار رومی تا پل آکاشی کای‌کیو، داستان پل‌های نامدار و فن ساختن آن‌ها.",
+   "introduction": "مقاله‌های این کتاب چگونه انتخاب شده‌اند\nاین کتاب از روی کتابی ساخته شده است که از ویکی‌پدیای فرانسوی فراهم آمده بود. برای هر مقالهٔ فرانسوی، مقالهٔ فارسی متناظر در ویکی‌داده جست‌وجو شد؛ سپس موضوع‌های بدون مقالهٔ فارسی، مقاله‌های بسیار کوتاه و مقاله‌های تکراری کنار گذاشته شدند. مقاله‌های دور از موضوع نیز حذف شدند. 59 مقاله باقی مانده است.\n\nبخش نخست کتاب گونه‌های پل، نیروهایی که پل باید تاب بیاورد، مصالحی چون بتن و نام اجزای پل را معرفی می‌کند. سپس نوبت پل‌های متحرک و شناور و مهندسانی چون توماس تلفورد، جان روبلینگ و اوتمار آمان می‌رسد. بخش دوم سفری است میان پل‌های واقعی: از آبراهه‌های رومی و پل ریالتو در ونیز آغاز می‌شود، از اروپا و آمریکای شمالی می‌گذرد و در آسیا با پل‌های ژاپن، ترکیه، روسیه و چین پایان می‌یابد. می‌توانید کتاب را به ترتیب بخوانید یا از منطقهٔ دلخواه خود آغاز کنید.\n\nمحتوای هر مقاله\nهر مقاله همان فایل رسمی PDF ویکی‌پدیا در روز ساخت کتاب است؛ بنابراین دو نسخه با تاریخ‌های متفاوت ممکن است با هم فرق داشته باشند. فهرست مطالب به صفحهٔ نخست هر مقاله می‌رسد و صفحه‌ها شماره‌گذاری شده‌اند.\n\nعکس‌ها و شعر\nروی جلد پلی برای قطار شهری دیده می‌شود و در صفحهٔ آخر، پون دو گار در جنوب فرانسه. شعر پایانی قصیده‌ای از پروین اعتصامی است دربارهٔ کاخی که شالوده‌اش بر آب است.\n\nمحدودیت‌هایی که باید بدانید\nاین گزیده کامل نیست و مقاله‌ها از آغاز تا پایان خوانده نشده‌اند. ویکی‌پدیا را داوطلبان می‌نویسند: اطلاعاتی را که برایتان مهم است با منابع ذکرشده بسنجید. کتاب اصلی در فرانسه تهیه شده است و مقاله‌ای دربارهٔ پل‌های ایران ندارد. اگر خواستید، سی‌وسه‌پل و پل خواجو را به آن بیفزایید. رکوردهای طول و ارتفاع هم با هر پل تازه تغییر می‌کنند.\n\nتغییر دادن این کتاب\nآن را در Wikipedia2Book باز کنید تا مقاله‌ها را حذف، اضافه یا جابه‌جا کنید؛ سپس PDF خود را بسازید و برای نگهداری، فایل JSON را برون‌بری کنید. متن مقاله‌ها با مجوز CC BY-SA 4.0 منتشر شده است و هر عکس مجوز خود را دارد که در صفحهٔ پرونده‌اش آمده است.",
+   "conclusion": "شالودهٔ کاخ جهان بر آب است — پروین اعتصامی\n\nشالوده‌ی کاخ جهان بر آبست\nتا چشم بهم بر زنی خرابست\n\nایمن چه نشینی درین سفینه\nکاین بحر همیشه در انقلابست\n\nافسونگر چرخ کبود هر شب\nدر فکرت افسون شیخ و شابست\n\nای تشنه مرو، کاندرین بیابان\nگر یک سر آبست، صد سرابست\n\nسیمرغ که هرگز بدام نیاد\nدر دام زمانه کم از ذبابست\n\nچشمت بخط و خال دلفریب است\nگوشت بنوای دف و ربابست\n\nتو بیخود و ایام در تکاپو است\nتو خفته و ره پر ز پیچ و تابست\n\nآبی بکش از چاه زندگانی\nهمواره نه این دلو را طنابست\n\nبگذشت مه و سال وین عجب نیست\nاین قافله عمریست در شتابست\n\nبیدار شو، ای بخت خفته چوپان\nکاین بادیه راحتگه ذئابست\n\nبر گرد از آنره که دیو گوید\nکای راهنورد، این ره صوابست\n\nز انوار حق از اهرمن چه پرسی\nزیراک سوال تو بی جوابست\n\nبا چرخ، تو با حیله کی برآئی\nدر پشه کجا نیروی عقابست\n\nبر اسب فساد، از چه زین نهادی\nپای تو چرا اندرین رکابست\n\nدولت نه به افزونی حطام است\nرفعت نه به نیکوئی ثیابست\n\nجز نور خرد، رهنمای مپسند\nخودکام مپندار کامیابست\n\nخواندن نتوانیش چون، چه حاصل\nدر خانه هزارت اگر کتابست\n\nهشدار که توش و توان پیری\nسعی و عمل موسم شبابست\n\nبیهوده چه لرزی ز هر نسیمی\nمانند چراغی که بی حبابست\n\nگر پای نهد بر تو پیل، دانی\nکز پای تو چون مور در عذابست\n\nبی شمع، شب این راه پرخطر را\nمسپر بامیدی که ماهتابست\n\nتا چند و کی این تیره جسم خاکی\nبر چهره‌ی خورشید جان سحابست\n\nدر زمره‌ی پاکیزگان نباشی\nتا بر دلت آلودگی حجابست\n\nپروین، چه حصاد و چه کشتکاری\nآنجا که نه باران نه آفتابست\n\nمنبع: Wikisource, https://fa.wikisource.org/wiki/%D9%BE%D8%B1%D9%88%DB%8C%D9%86_%D8%A7%D8%B9%D8%AA%D8%B5%D8%A7%D9%85%DB%8C_(%D9%82%D8%B5%D8%A7%D8%A6%D8%AF)/%D8%B4%D8%A7%D9%84%D9%88%D8%AF%D9%87%E2%80%8C%DB%8C_%DA%A9%D8%A7%D8%AE_%D8%AC%D9%87%D8%A7%D9%86_%D8%A8%D8%B1_%D8%A2%D8%A8%D8%B3%D8%AA",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "پل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84",
+     "selected": true
+    },
+    {
+     "title": "مهندسی عمران",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%B9%D9%85%D8%B1%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پل دره‌گذر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%AF%D8%B1%D9%87%E2%80%8C%DA%AF%D8%B0%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "پل پیاده‌رو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%BE%DB%8C%D8%A7%D8%AF%D9%87%E2%80%8C%D8%B1%D9%88",
+     "selected": true
+    },
+    {
+     "title": "پل قوسی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%82%D9%88%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "پل معلق",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%85%D8%B9%D9%84%D9%82",
+     "selected": true
+    },
+    {
+     "title": "پل متحرک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%85%D8%AA%D8%AD%D8%B1%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "تشدید (فیزیک)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF_%28%D9%81%DB%8C%D8%B2%DB%8C%DA%A9%29",
+     "selected": true
+    },
+    {
+     "title": "تونل باد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D9%84_%D8%A8%D8%A7%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "خوردگی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AE%D9%88%D8%B1%D8%AF%DA%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "بتن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%AA%D9%86",
+     "selected": true
+    },
+    {
+     "title": "سیمان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%85%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "بتن مسلح",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%AA%D9%86_%D9%85%D8%B3%D9%84%D8%AD",
+     "selected": true
+    },
+    {
+     "title": "تکیه‌گاه (معماری)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%DA%A9%DB%8C%D9%87%E2%80%8C%DA%AF%D8%A7%D9%87_%28%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "تیر (سازه)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%DB%8C%D8%B1_%28%D8%B3%D8%A7%D8%B2%D9%87%29",
+     "selected": true
+    },
+    {
+     "title": "دهنه (معماری)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%87%D9%86%D9%87_%28%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "طناب فولادی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B7%D9%86%D8%A7%D8%A8_%D9%81%D9%88%D9%84%D8%A7%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "پیاده‌رو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%DB%8C%D8%A7%D8%AF%D9%87%E2%80%8C%D8%B1%D9%88",
+     "selected": true
+    },
+    {
+     "title": "پل طره‌ای",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%B7%D8%B1%D9%87%E2%80%8C%D8%A7%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "پل خرپایی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%AE%D8%B1%D9%BE%D8%A7%DB%8C%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "قوسی پایه‌کمان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D9%88%D8%B3%DB%8C_%D9%BE%D8%A7%DB%8C%D9%87%E2%80%8C%DA%A9%D9%85%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پل بالارو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%A8%D8%A7%D9%84%D8%A7%D8%B1%D9%88",
+     "selected": true
+    },
+    {
+     "title": "پل گردان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%DA%AF%D8%B1%D8%AF%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پل نقاله",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%86%D9%82%D8%A7%D9%84%D9%87",
+     "selected": true
+    },
+    {
+     "title": "پل شناور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%B4%D9%86%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "معمار",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B9%D9%85%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "کلود-لویی ناویه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D9%88%D8%AF-%D9%84%D9%88%DB%8C%DB%8C_%D9%86%D8%A7%D9%88%DB%8C%D9%87",
+     "selected": true
+    },
+    {
+     "title": "توماس تلفورد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%88%D9%85%D8%A7%D8%B3_%D8%AA%D9%84%D9%81%D9%88%D8%B1%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "جان روبلینگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86_%D8%B1%D9%88%D8%A8%D9%84%DB%8C%D9%86%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "اوتمار اچ. آمان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D8%AA%D9%85%D8%A7%D8%B1_%D8%A7%DA%86._%D8%A2%D9%85%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "زیرساخت",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "داربست",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A8%D8%B3%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "عوارض جاده‌ای",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B9%D9%88%D8%A7%D8%B1%D8%B6_%D8%AC%D8%A7%D8%AF%D9%87%E2%80%8C%D8%A7%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ترافیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%81%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "آباره",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%A8%D8%A7%D8%B1%D9%87",
+     "selected": true
+    },
+    {
+     "title": "پون دو گار",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%88%D9%86_%D8%AF%D9%88_%DA%AF%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "پون نوف",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%88%D9%86_%D9%86%D9%88%D9%81",
+     "selected": true
+    },
+    {
+     "title": "پل ریالتو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%B1%DB%8C%D8%A7%D9%84%D8%AA%D9%88",
+     "selected": true
+    },
+    {
+     "title": "ریالتو (ونیز)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%DB%8C%D8%A7%D9%84%D8%AA%D9%88_%28%D9%88%D9%86%DB%8C%D8%B2%29",
+     "selected": true
+    },
+    {
+     "title": "پل میو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%85%DB%8C%D9%88",
+     "selected": true
+    },
+    {
+     "title": "پل معلق منای",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%85%D8%B9%D9%84%D9%82_%D9%85%D9%86%D8%A7%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "پل فورث",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%81%D9%88%D8%B1%D8%AB",
+     "selected": true
+    },
+    {
+     "title": "پل هامبر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%87%D8%A7%D9%85%D8%A8%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "پل ثابت کمربندی بزرگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%AB%D8%A7%D8%A8%D8%AA_%DA%A9%D9%85%D8%B1%D8%A8%D9%86%D8%AF%DB%8C_%D8%A8%D8%B2%D8%B1%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "پل خلیج سان‌فرانسیسکو-اوکلند",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%AE%D9%84%DB%8C%D8%AC_%D8%B3%D8%A7%D9%86%E2%80%8C%D9%81%D8%B1%D8%A7%D9%86%D8%B3%DB%8C%D8%B3%DA%A9%D9%88-%D8%A7%D9%88%DA%A9%D9%84%D9%86%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "پل نیو ریور گرج",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%86%DB%8C%D9%88_%D8%B1%DB%8C%D9%88%D8%B1_%DA%AF%D8%B1%D8%AC",
+     "selected": true
+    },
+    {
+     "title": "پل جرج واشینگتن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%AC%D8%B1%D8%AC_%D9%88%D8%A7%D8%B4%DB%8C%D9%86%DA%AF%D8%AA%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پل ورازانو نروز",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%88%D8%B1%D8%A7%D8%B2%D8%A7%D9%86%D9%88_%D9%86%D8%B1%D9%88%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "پل بروکلین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%A8%D8%B1%D9%88%DA%A9%D9%84%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پل گلدن گیت",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%DA%AF%D9%84%D8%AF%D9%86_%DA%AF%DB%8C%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "گلدن گیت",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%84%D8%AF%D9%86_%DA%AF%DB%8C%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "پل آکاشی کای کیو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%A2%DA%A9%D8%A7%D8%B4%DB%8C_%DA%A9%D8%A7%DB%8C_%DA%A9%DB%8C%D9%88",
+     "selected": true
+    },
+    {
+     "title": "پل سلطان سلیم یاووز",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%B3%D9%84%DB%8C%D9%85_%DB%8C%D8%A7%D9%88%D9%88%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "پل چناق‌قلعه ۱۹۱۵",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%DA%86%D9%86%D8%A7%D9%82%E2%80%8C%D9%82%D9%84%D8%B9%D9%87_%DB%B1%DB%B9%DB%B1%DB%B5",
+     "selected": true
+    },
+    {
+     "title": "پل روسکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%B1%D9%88%D8%B3%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "پل سیدو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%B3%DB%8C%D8%AF%D9%88",
+     "selected": true
+    },
+    {
+     "title": "پل ونکسین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D9%88%D9%86%DA%A9%D8%B3%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پل بزرگ دانی یانگ کانشان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%A8%D8%B2%D8%B1%DA%AF_%D8%AF%D8%A7%D9%86%DB%8C_%DB%8C%D8%A7%D9%86%DA%AF_%DA%A9%D8%A7%D9%86%D8%B4%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پل بزرگ تیانجین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%A8%D8%B2%D8%B1%DA%AF_%D8%AA%DB%8C%D8%A7%D9%86%D8%AC%DB%8C%D9%86",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "پل چیست؟",
+     "level": 1,
+     "article_keys": [
+      "fa:title:پل",
+      "fa:title:مهندسی عمران",
+      "fa:title:پل دره‌گذر",
+      "fa:title:پل پیاده‌رو",
+      "fa:title:پل قوسی",
+      "fa:title:پل معلق",
+      "fa:title:پل متحرک"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "نیروها و مصالح",
+     "level": 1,
+     "article_keys": [
+      "fa:title:تشدید (فیزیک)",
+      "fa:title:تونل باد",
+      "fa:title:خوردگی",
+      "fa:title:بتن",
+      "fa:title:سیمان",
+      "fa:title:بتن مسلح"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "اجزای پل",
+     "level": 1,
+     "article_keys": [
+      "fa:title:تکیه‌گاه (معماری)",
+      "fa:title:تیر (سازه)",
+      "fa:title:دهنه (معماری)",
+      "fa:title:طناب فولادی",
+      "fa:title:پیاده‌رو"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "پل‌های طره‌ای، خرپایی و قوسی",
+     "level": 1,
+     "article_keys": [
+      "fa:title:پل طره‌ای",
+      "fa:title:پل خرپایی",
+      "fa:title:قوسی پایه‌کمان"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "پل‌های متحرک و شناور",
+     "level": 1,
+     "article_keys": [
+      "fa:title:پل بالارو",
+      "fa:title:پل گردان",
+      "fa:title:پل نقاله",
+      "fa:title:پل شناور"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "مهندسان، ساخت و رفت‌وآمد",
+     "level": 1,
+     "article_keys": [
+      "fa:title:معمار",
+      "fa:title:کلود-لویی ناویه",
+      "fa:title:توماس تلفورد",
+      "fa:title:جان روبلینگ",
+      "fa:title:اوتمار اچ. آمان",
+      "fa:title:زیرساخت",
+      "fa:title:داربست",
+      "fa:title:عوارض جاده‌ای",
+      "fa:title:ترافیک"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "از روم باستان تا ونیز",
+     "level": 1,
+     "article_keys": [
+      "fa:title:آباره",
+      "fa:title:پون دو گار",
+      "fa:title:پون نوف",
+      "fa:title:پل ریالتو",
+      "fa:title:ریالتو (ونیز)"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "پل‌های اروپا",
+     "level": 1,
+     "article_keys": [
+      "fa:title:پل میو",
+      "fa:title:پل معلق منای",
+      "fa:title:پل فورث",
+      "fa:title:پل هامبر",
+      "fa:title:پل ثابت کمربندی بزرگ"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "پل‌های آمریکای شمالی",
+     "level": 1,
+     "article_keys": [
+      "fa:title:پل خلیج سان‌فرانسیسکو-اوکلند",
+      "fa:title:پل نیو ریور گرج",
+      "fa:title:پل جرج واشینگتن",
+      "fa:title:پل ورازانو نروز",
+      "fa:title:پل بروکلین",
+      "fa:title:پل گلدن گیت",
+      "fa:title:گلدن گیت"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "پل‌های آسیا",
+     "level": 1,
+     "article_keys": [
+      "fa:title:پل آکاشی کای کیو",
+      "fa:title:پل سلطان سلیم یاووز",
+      "fa:title:پل چناق‌قلعه ۱۹۱۵",
+      "fa:title:پل روسکی",
+      "fa:title:پل سیدو",
+      "fa:title:پل ونکسین",
+      "fa:title:پل بزرگ دانی یانگ کانشان",
+      "fa:title:پل بزرگ تیانجین"
+     ]
+    }
+   ],
+   "article_order": [
+    "fa:title:پل",
+    "fa:title:مهندسی عمران",
+    "fa:title:پل دره‌گذر",
+    "fa:title:پل پیاده‌رو",
+    "fa:title:پل قوسی",
+    "fa:title:پل معلق",
+    "fa:title:پل متحرک",
+    "fa:title:تشدید (فیزیک)",
+    "fa:title:تونل باد",
+    "fa:title:خوردگی",
+    "fa:title:بتن",
+    "fa:title:سیمان",
+    "fa:title:بتن مسلح",
+    "fa:title:تکیه‌گاه (معماری)",
+    "fa:title:تیر (سازه)",
+    "fa:title:دهنه (معماری)",
+    "fa:title:طناب فولادی",
+    "fa:title:پیاده‌رو",
+    "fa:title:پل طره‌ای",
+    "fa:title:پل خرپایی",
+    "fa:title:قوسی پایه‌کمان",
+    "fa:title:پل بالارو",
+    "fa:title:پل گردان",
+    "fa:title:پل نقاله",
+    "fa:title:پل شناور",
+    "fa:title:معمار",
+    "fa:title:کلود-لویی ناویه",
+    "fa:title:توماس تلفورد",
+    "fa:title:جان روبلینگ",
+    "fa:title:اوتمار اچ. آمان",
+    "fa:title:زیرساخت",
+    "fa:title:داربست",
+    "fa:title:عوارض جاده‌ای",
+    "fa:title:ترافیک",
+    "fa:title:آباره",
+    "fa:title:پون دو گار",
+    "fa:title:پون نوف",
+    "fa:title:پل ریالتو",
+    "fa:title:ریالتو (ونیز)",
+    "fa:title:پل میو",
+    "fa:title:پل معلق منای",
+    "fa:title:پل فورث",
+    "fa:title:پل هامبر",
+    "fa:title:پل ثابت کمربندی بزرگ",
+    "fa:title:پل خلیج سان‌فرانسیسکو-اوکلند",
+    "fa:title:پل نیو ریور گرج",
+    "fa:title:پل جرج واشینگتن",
+    "fa:title:پل ورازانو نروز",
+    "fa:title:پل بروکلین",
+    "fa:title:پل گلدن گیت",
+    "fa:title:گلدن گیت",
+    "fa:title:پل آکاشی کای کیو",
+    "fa:title:پل سلطان سلیم یاووز",
+    "fa:title:پل چناق‌قلعه ۱۹۱۵",
+    "fa:title:پل روسکی",
+    "fa:title:پل سیدو",
+    "fa:title:پل ونکسین",
+    "fa:title:پل بزرگ دانی یانگ کانشان",
+    "fa:title:پل بزرگ تیانجین"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}
