@@ -1,0 +1,1628 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-id-elektronika",
+   "name": "Elektronika",
+   "book_title": "Elektronika",
+   "book_subtitle": "Dari elektron sampai mikroprosesor",
+   "book_author": "Dibuat oleh Wikipedia2Book - MCP",
+   "description": "Arus, semikonduktor, transistor, cip, dan komputer: cara kerja elektronika, komponennya, serta tokoh dan perusahaan di baliknya.",
+   "introduction": "Cara memilih artikel dalam buku ini\nBuku ini memperkenalkan elektronika melalui 168 artikel Wikipedia bahasa Indonesia. Titik tolaknya adalah sebuah buku berbahasa Prancis dari perpustakaan yang sama, yang disusun secara otomatis; artikel bahasa Indonesianya dicari melalui tautan Wikidata. Halaman di luar pokok bahasan, misalnya kota-kota Prancis, dikeluarkan.\n\nTiga bab pertama menjelaskan dasarnya: apa itu elektronika, arus dan tegangan, elektron dan semikonduktor. Bab-bab berikutnya membahas komponen, dari resistor dan kapasitor sampai dioda dan transistor, lalu elektronika daya. Setelah itu datang sinyal dan pengukuran, sirkuit digital, cip, prosesor dan komputer, serta sumber cahaya. Buku ditutup dengan komunikasi, pemakaian, para penemu, dan perusahaan.\n\nIsi setiap artikel\nSetiap artikel adalah PDF resmi Wikipedia, apa adanya pada hari Anda membuat buku ini, sehingga dua salinan dari tanggal yang berbeda dapat berbeda isinya. Daftar isi mengarah ke halaman pertama setiap artikel, dan halaman-halamannya diberi nomor.\n\nFoto dan puisi\nSampul depan menampilkan beberapa transistor, dan halaman terakhir dioda serta penyearah jembatan di samping penggaris. Kami tidak menemukan puisi tentang elektronika di Wikisource; penutupnya adalah bagian akhir «Siap-Sedia» karya Chairil Anwar, yang berbicara tentang nyala dan cahaya.\n\nBatasan yang perlu diketahui\nPilihan ini tidak lengkap dan artikelnya belum dibaca dari awal sampai akhir. Wikipedia ditulis oleh sukarelawan: periksalah informasi yang penting bagi Anda pada rujukan yang dicantumkan. Teknologi dan perusahaan di bidang ini cepat berubah.\n\nMengubah buku ini\nBukalah di Wikipedia2Book untuk menghapus, menambah, atau memindahkan artikel, lalu buat PDF Anda dan ekspor berkas JSON untuk menyimpannya. Teks artikel berada di bawah lisensi CC BY-SA 4.0; setiap foto memiliki lisensi sendiri yang tercantum di halaman berkasnya.",
+   "conclusion": "Siap-Sedia (bagian akhir) — Chairil Anwar\n\nKawan, kawan\nMenepis segar angin terasa\nLalu menderu menyapu awan\nTerus menembus surya cahaya\nMemancar pencar ke penjuru segala\nRiang menggelombang sawah dan hutan\n\nSegala menyala-nyala!\nSegala menyala-nyala!\n\nKawan, kawan\nDan kita bangkit dengan kesedaran\nMencucuk menerang hingga belulang.\nKawan, kawan\nKita mengayun pedang ke Dunia Terang!\n\nSumber: Wikisource, https://id.wikisource.org/wiki/Siap-Sedia_(Chairil_Anwar)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Elektronika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektronika",
+     "selected": true
+    },
+    {
+     "title": "Teknik elektronika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Teknik_elektronika",
+     "selected": true
+    },
+    {
+     "title": "Teknik listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Teknik_listrik",
+     "selected": true
+    },
+    {
+     "title": "Elektronika digital",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektronika_digital",
+     "selected": true
+    },
+    {
+     "title": "Mikroelektronika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Mikroelektronika",
+     "selected": true
+    },
+    {
+     "title": "Elektronika daya",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektronika_daya",
+     "selected": true
+    },
+    {
+     "title": "Optoelektronika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Optoelektronika",
+     "selected": true
+    },
+    {
+     "title": "Elektronika konsumen",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektronika_konsumen",
+     "selected": true
+    },
+    {
+     "title": "Sistem terbenam",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sistem_terbenam",
+     "selected": true
+    },
+    {
+     "title": "Teknik kendali",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Teknik_kendali",
+     "selected": true
+    },
+    {
+     "title": "Digital",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Digital",
+     "selected": true
+    },
+    {
+     "title": "Isyarat analog",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Isyarat_analog",
+     "selected": true
+    },
+    {
+     "title": "Listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Listrik",
+     "selected": true
+    },
+    {
+     "title": "Arus listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Arus_listrik",
+     "selected": true
+    },
+    {
+     "title": "Tegangan listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tegangan_listrik",
+     "selected": true
+    },
+    {
+     "title": "Medan listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Medan_listrik",
+     "selected": true
+    },
+    {
+     "title": "Elektromagnetisme",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektromagnetisme",
+     "selected": true
+    },
+    {
+     "title": "Arus bolak-balik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Arus_bolak-balik",
+     "selected": true
+    },
+    {
+     "title": "Arus searah",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Arus_searah",
+     "selected": true
+    },
+    {
+     "title": "Frekuensi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Frekuensi",
+     "selected": true
+    },
+    {
+     "title": "Hambatan listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Hambatan_listrik",
+     "selected": true
+    },
+    {
+     "title": "Resistivitas dan konduktivitas listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Resistivitas_dan_konduktivitas_listrik",
+     "selected": true
+    },
+    {
+     "title": "Penghantar listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penghantar_listrik",
+     "selected": true
+    },
+    {
+     "title": "Insulator listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Insulator_listrik",
+     "selected": true
+    },
+    {
+     "title": "Kapasitansi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kapasitansi",
+     "selected": true
+    },
+    {
+     "title": "Impedansi listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Impedansi_listrik",
+     "selected": true
+    },
+    {
+     "title": "Reaktansi listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Reaktansi_listrik",
+     "selected": true
+    },
+    {
+     "title": "Induktansi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Induktansi",
+     "selected": true
+    },
+    {
+     "title": "Volt",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Volt",
+     "selected": true
+    },
+    {
+     "title": "Hertz",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Hertz",
+     "selected": true
+    },
+    {
+     "title": "Elektron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektron",
+     "selected": true
+    },
+    {
+     "title": "Kelopak elektron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kelopak_elektron",
+     "selected": true
+    },
+    {
+     "title": "Konfigurasi elektron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Konfigurasi_elektron",
+     "selected": true
+    },
+    {
+     "title": "Afinitas elektron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Afinitas_elektron",
+     "selected": true
+    },
+    {
+     "title": "Tangkapan elektron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tangkapan_elektron",
+     "selected": true
+    },
+    {
+     "title": "Penerowongan kuantum",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penerowongan_kuantum",
+     "selected": true
+    },
+    {
+     "title": "Mekanika kuantum",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Mekanika_kuantum",
+     "selected": true
+    },
+    {
+     "title": "Logam",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Logam",
+     "selected": true
+    },
+    {
+     "title": "Elektrokimia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektrokimia",
+     "selected": true
+    },
+    {
+     "title": "Elektroda",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektroda",
+     "selected": true
+    },
+    {
+     "title": "Anoda",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Anoda",
+     "selected": true
+    },
+    {
+     "title": "Semikonduktor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Semikonduktor",
+     "selected": true
+    },
+    {
+     "title": "Doping (semikonduktor)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Doping_%28semikonduktor%29",
+     "selected": true
+    },
+    {
+     "title": "Silikon",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Silikon",
+     "selected": true
+    },
+    {
+     "title": "Germanium",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Germanium",
+     "selected": true
+    },
+    {
+     "title": "Silikon–germanium",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Silikon%E2%80%93germanium",
+     "selected": true
+    },
+    {
+     "title": "Silikon dioksida",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Silikon_dioksida",
+     "selected": true
+    },
+    {
+     "title": "Daftar bahan semikonduktor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Daftar_bahan_semikonduktor",
+     "selected": true
+    },
+    {
+     "title": "Galium arsenida",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Galium_arsenida",
+     "selected": true
+    },
+    {
+     "title": "Galium nitrida",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Galium_nitrida",
+     "selected": true
+    },
+    {
+     "title": "Silikon karbida",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Silikon_karbida",
+     "selected": true
+    },
+    {
+     "title": "Galena",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Galena",
+     "selected": true
+    },
+    {
+     "title": "Tembaga",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tembaga",
+     "selected": true
+    },
+    {
+     "title": "Rangkaian listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Rangkaian_listrik",
+     "selected": true
+    },
+    {
+     "title": "Rangkaian elektronik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Rangkaian_elektronik",
+     "selected": true
+    },
+    {
+     "title": "Sirkuit RLC",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sirkuit_RLC",
+     "selected": true
+    },
+    {
+     "title": "Komponen elektronik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Komponen_elektronik",
+     "selected": true
+    },
+    {
+     "title": "Alat semikonduktor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Alat_semikonduktor",
+     "selected": true
+    },
+    {
+     "title": "Sakelar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sakelar",
+     "selected": true
+    },
+    {
+     "title": "Resistor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Resistor",
+     "selected": true
+    },
+    {
+     "title": "Potensiometer",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Potensiometer",
+     "selected": true
+    },
+    {
+     "title": "Kapasitor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kapasitor",
+     "selected": true
+    },
+    {
+     "title": "Dekopling",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dekopling",
+     "selected": true
+    },
+    {
+     "title": "Superkapasitor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Superkapasitor",
+     "selected": true
+    },
+    {
+     "title": "Induktor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Induktor",
+     "selected": true
+    },
+    {
+     "title": "Dioda",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dioda",
+     "selected": true
+    },
+    {
+     "title": "Diode jembatan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Diode_jembatan",
+     "selected": true
+    },
+    {
+     "title": "Dioda Schottky",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dioda_Schottky",
+     "selected": true
+    },
+    {
+     "title": "Dioda Zener",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dioda_Zener",
+     "selected": true
+    },
+    {
+     "title": "Transistor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Transistor",
+     "selected": true
+    },
+    {
+     "title": "Transistor sambungan dwikutub",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Transistor_sambungan_dwikutub",
+     "selected": true
+    },
+    {
+     "title": "Transistor efek–medan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Transistor_efek%E2%80%93medan",
+     "selected": true
+    },
+    {
+     "title": "Transistor efek medan sambungan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Transistor_efek_medan_sambungan",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "Transistor Darlington",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Transistor_Darlington",
+     "selected": true
+    },
+    {
+     "title": "Transistor sambungan tunggal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Transistor_sambungan_tunggal",
+     "selected": true
+    },
+    {
+     "title": "Transistor dwikutub gerbang-terisolasi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Transistor_dwikutub_gerbang-terisolasi",
+     "selected": true
+    },
+    {
+     "title": "TRIAC",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/TRIAC",
+     "selected": true
+    },
+    {
+     "title": "Pencatu daya",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pencatu_daya",
+     "selected": true
+    },
+    {
+     "title": "Baterai isi ulang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Baterai_isi_ulang",
+     "selected": true
+    },
+    {
+     "title": "Baterai listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Baterai_listrik",
+     "selected": true
+    },
+    {
+     "title": "Tabung elektron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tabung_elektron",
+     "selected": true
+    },
+    {
+     "title": "Penguat operasional",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penguat_operasional",
+     "selected": true
+    },
+    {
+     "title": "Osilator elektronik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Osilator_elektronik",
+     "selected": true
+    },
+    {
+     "title": "Sinyal (elektronika)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sinyal_%28elektronika%29",
+     "selected": true
+    },
+    {
+     "title": "Pengolahan sinyal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pengolahan_sinyal",
+     "selected": true
+    },
+    {
+     "title": "Pengubah analog-ke-digital",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pengubah_analog-ke-digital",
+     "selected": true
+    },
+    {
+     "title": "Pengindra",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pengindra",
+     "selected": true
+    },
+    {
+     "title": "Amperemeter",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Amperemeter",
+     "selected": true
+    },
+    {
+     "title": "Voltmeter",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Voltmeter",
+     "selected": true
+    },
+    {
+     "title": "Ohm-meter",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ohm-meter",
+     "selected": true
+    },
+    {
+     "title": "Multimeter",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Multimeter",
+     "selected": true
+    },
+    {
+     "title": "Gerbang logika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Gerbang_logika",
+     "selected": true
+    },
+    {
+     "title": "Logika diode–transistor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Logika_diode%E2%80%93transistor",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Sirkuit terpadu",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sirkuit_terpadu",
+     "selected": true
+    },
+    {
+     "title": "Hukum Moore",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Hukum_Moore",
+     "selected": true
+    },
+    {
+     "title": "MEMS",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/MEMS",
+     "selected": true
+    },
+    {
+     "title": "Fabrikasi semikonduktor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Fabrikasi_semikonduktor",
+     "selected": true
+    },
+    {
+     "title": "Wafer (elektronik)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Wafer_%28elektronik%29",
+     "selected": true
+    },
+    {
+     "title": "Fotolitografi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Fotolitografi",
+     "selected": true
+    },
+    {
+     "title": "Kemasan semikonduktor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kemasan_semikonduktor",
+     "selected": true
+    },
+    {
+     "title": "Kemasan garis ganda",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kemasan_garis_ganda",
+     "selected": true
+    },
+    {
+     "title": "Papan sirkuit cetak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Papan_sirkuit_cetak",
+     "selected": true
+    },
+    {
+     "title": "Konektor listrik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Konektor_listrik",
+     "selected": true
+    },
+    {
+     "title": "Sirkuit terpadu khusus aplikasi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sirkuit_terpadu_khusus_aplikasi",
+     "selected": true
+    },
+    {
+     "title": "Mikroprosesor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Mikroprosesor",
+     "selected": true
+    },
+    {
+     "title": "Pengendali mikro",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pengendali_mikro",
+     "selected": true
+    },
+    {
+     "title": "Perangkat keras",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Perangkat_keras",
+     "selected": true
+    },
+    {
+     "title": "Unit aritmatika dan logika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Unit_aritmatika_dan_logika",
+     "selected": true
+    },
+    {
+     "title": "Komputasi paralel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Komputasi_paralel",
+     "selected": true
+    },
+    {
+     "title": "Komputasi terdistribusi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Komputasi_terdistribusi",
+     "selected": true
+    },
+    {
+     "title": "Prosesor sinyal digital",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Prosesor_sinyal_digital",
+     "selected": true
+    },
+    {
+     "title": "Unit pemroses grafis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Unit_pemroses_grafis",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel 80486",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Intel_80486",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Intel Core 2",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Intel_Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "Penyimpanan data komputer",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penyimpanan_data_komputer",
+     "selected": true
+    },
+    {
+     "title": "Memori akses acak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Memori_akses_acak",
+     "selected": true
+    },
+    {
+     "title": "Komputer",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Komputer",
+     "selected": true
+    },
+    {
+     "title": "Komputer jinjing",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Komputer_jinjing",
+     "selected": true
+    },
+    {
+     "title": "Penyimpanan data optis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penyimpanan_data_optis",
+     "selected": true
+    },
+    {
+     "title": "Dioda pemancar cahaya",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dioda_pemancar_cahaya",
+     "selected": true
+    },
+    {
+     "title": "Lampu LED",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lampu_LED",
+     "selected": true
+    },
+    {
+     "title": "Dioda pemancar cahaya organik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dioda_pemancar_cahaya_organik",
+     "selected": true
+    },
+    {
+     "title": "Dioda laser",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dioda_laser",
+     "selected": true
+    },
+    {
+     "title": "Dioda foto",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dioda_foto",
+     "selected": true
+    },
+    {
+     "title": "Sel surya",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sel_surya",
+     "selected": true
+    },
+    {
+     "title": "Telekomunikasi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Telekomunikasi",
+     "selected": true
+    },
+    {
+     "title": "Radio",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Radio",
+     "selected": true
+    },
+    {
+     "title": "Antena (radio)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Antena_%28radio%29",
+     "selected": true
+    },
+    {
+     "title": "Ponsel cerdas",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ponsel_cerdas",
+     "selected": true
+    },
+    {
+     "title": "Musik elektronik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Musik_elektronik",
+     "selected": true
+    },
+    {
+     "title": "Robotika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Robotika",
+     "selected": true
+    },
+    {
+     "title": "Peperangan elektronik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peperangan_elektronik",
+     "selected": true
+    },
+    {
+     "title": "Mikroskop elektron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Mikroskop_elektron",
+     "selected": true
+    },
+    {
+     "title": "John Bardeen",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/John_Bardeen",
+     "selected": true
+    },
+    {
+     "title": "Bell Labs",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Bell_Labs",
+     "selected": true
+    },
+    {
+     "title": "Fairchild Semiconductor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Fairchild_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "AMD",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/AMD",
+     "selected": true
+    },
+    {
+     "title": "Atmel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Atmel",
+     "selected": true
+    },
+    {
+     "title": "Broadcom Corporation",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Broadcom_Corporation",
+     "selected": true
+    },
+    {
+     "title": "Freescale Semiconductor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Freescale_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Infineon Technologies",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Infineon_Technologies",
+     "selected": true
+    },
+    {
+     "title": "Micron Technology",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Micron_Technology",
+     "selected": true
+    },
+    {
+     "title": "Motorola",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Motorola",
+     "selected": true
+    },
+    {
+     "title": "National Semiconductor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/National_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "NVIDIA",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/NVIDIA",
+     "selected": true
+    },
+    {
+     "title": "NXP Semiconductors",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/NXP_Semiconductors",
+     "selected": true
+    },
+    {
+     "title": "Onsemi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Onsemi",
+     "selected": true
+    },
+    {
+     "title": "Philips",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Philips",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Renesas Electronics",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Renesas_Electronics",
+     "selected": true
+    },
+    {
+     "title": "Samsung Electronics",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Samsung_Electronics",
+     "selected": true
+    },
+    {
+     "title": "SK Hynix",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/SK_Hynix",
+     "selected": true
+    },
+    {
+     "title": "Soitec",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Soitec",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    },
+    {
+     "title": "Penghargaan Nobel Fisika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penghargaan_Nobel_Fisika",
+     "selected": true
+    },
+    {
+     "title": "William Shockley",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/William_Shockley",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Mengenal elektronika",
+     "level": 1,
+     "article_keys": [
+      "id:title:elektronika",
+      "id:title:teknik elektronika",
+      "id:title:teknik listrik",
+      "id:title:elektronika digital",
+      "id:title:mikroelektronika",
+      "id:title:elektronika daya",
+      "id:title:optoelektronika",
+      "id:title:elektronika konsumen",
+      "id:title:sistem terbenam",
+      "id:title:teknik kendali",
+      "id:title:digital",
+      "id:title:isyarat analog"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Dasar-dasar listrik",
+     "level": 1,
+     "article_keys": [
+      "id:title:listrik",
+      "id:title:arus listrik",
+      "id:title:tegangan listrik",
+      "id:title:medan listrik",
+      "id:title:elektromagnetisme",
+      "id:title:arus bolak-balik",
+      "id:title:arus searah",
+      "id:title:frekuensi",
+      "id:title:hambatan listrik",
+      "id:title:resistivitas dan konduktivitas listrik",
+      "id:title:penghantar listrik",
+      "id:title:insulator listrik",
+      "id:title:kapasitansi",
+      "id:title:impedansi listrik",
+      "id:title:reaktansi listrik",
+      "id:title:induktansi",
+      "id:title:volt",
+      "id:title:hertz"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Atom, elektron, dan semikonduktor",
+     "level": 1,
+     "article_keys": [
+      "id:title:elektron",
+      "id:title:kelopak elektron",
+      "id:title:konfigurasi elektron",
+      "id:title:afinitas elektron",
+      "id:title:tangkapan elektron",
+      "id:title:penerowongan kuantum",
+      "id:title:mekanika kuantum",
+      "id:title:logam",
+      "id:title:elektrokimia",
+      "id:title:elektroda",
+      "id:title:anoda",
+      "id:title:semikonduktor",
+      "id:title:doping (semikonduktor)",
+      "id:title:silikon",
+      "id:title:germanium",
+      "id:title:silikon–germanium",
+      "id:title:silikon dioksida",
+      "id:title:daftar bahan semikonduktor",
+      "id:title:galium arsenida",
+      "id:title:galium nitrida",
+      "id:title:silikon karbida",
+      "id:title:galena",
+      "id:title:tembaga"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Rangkaian dan komponen pasif",
+     "level": 1,
+     "article_keys": [
+      "id:title:rangkaian listrik",
+      "id:title:rangkaian elektronik",
+      "id:title:sirkuit rlc",
+      "id:title:komponen elektronik",
+      "id:title:alat semikonduktor",
+      "id:title:sakelar",
+      "id:title:resistor",
+      "id:title:potensiometer",
+      "id:title:kapasitor",
+      "id:title:dekopling",
+      "id:title:superkapasitor",
+      "id:title:induktor"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Dioda dan transistor",
+     "level": 1,
+     "article_keys": [
+      "id:title:dioda",
+      "id:title:diode jembatan",
+      "id:title:dioda schottky",
+      "id:title:dioda zener",
+      "id:title:transistor",
+      "id:title:transistor sambungan dwikutub",
+      "id:title:transistor efek–medan",
+      "id:title:transistor efek medan sambungan",
+      "id:title:mosfet",
+      "id:title:transistor darlington",
+      "id:title:transistor sambungan tunggal",
+      "id:title:transistor dwikutub gerbang-terisolasi"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Elektronika daya dan tabung elektron",
+     "level": 1,
+     "article_keys": [
+      "id:title:triac",
+      "id:title:pencatu daya",
+      "id:title:baterai isi ulang",
+      "id:title:baterai listrik",
+      "id:title:tabung elektron"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Sinyal dan pengukuran",
+     "level": 1,
+     "article_keys": [
+      "id:title:penguat operasional",
+      "id:title:osilator elektronik",
+      "id:title:sinyal (elektronika)",
+      "id:title:pengolahan sinyal",
+      "id:title:pengubah analog-ke-digital",
+      "id:title:pengindra",
+      "id:title:amperemeter",
+      "id:title:voltmeter",
+      "id:title:ohm-meter",
+      "id:title:multimeter"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Sirkuit digital dan terpadu",
+     "level": 1,
+     "article_keys": [
+      "id:title:gerbang logika",
+      "id:title:logika diode–transistor",
+      "id:title:cmos",
+      "id:title:sirkuit terpadu",
+      "id:title:hukum moore",
+      "id:title:mems",
+      "id:title:fabrikasi semikonduktor",
+      "id:title:wafer (elektronik)",
+      "id:title:fotolitografi",
+      "id:title:kemasan semikonduktor",
+      "id:title:kemasan garis ganda",
+      "id:title:papan sirkuit cetak",
+      "id:title:konektor listrik",
+      "id:title:sirkuit terpadu khusus aplikasi"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Mikroprosesor dan komputer",
+     "level": 1,
+     "article_keys": [
+      "id:title:mikroprosesor",
+      "id:title:pengendali mikro",
+      "id:title:perangkat keras",
+      "id:title:unit aritmatika dan logika",
+      "id:title:komputasi paralel",
+      "id:title:komputasi terdistribusi",
+      "id:title:prosesor sinyal digital",
+      "id:title:unit pemroses grafis",
+      "id:title:intel 4004",
+      "id:title:intel 80386",
+      "id:title:intel 80486",
+      "id:title:pentium 4",
+      "id:title:intel core 2",
+      "id:title:athlon",
+      "id:title:sparc",
+      "id:title:penyimpanan data komputer",
+      "id:title:memori akses acak",
+      "id:title:komputer",
+      "id:title:komputer jinjing",
+      "id:title:penyimpanan data optis"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Cahaya dan sel surya",
+     "level": 1,
+     "article_keys": [
+      "id:title:dioda pemancar cahaya",
+      "id:title:lampu led",
+      "id:title:dioda pemancar cahaya organik",
+      "id:title:dioda laser",
+      "id:title:dioda foto",
+      "id:title:sel surya"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Komunikasi dan pemakaian",
+     "level": 1,
+     "article_keys": [
+      "id:title:telekomunikasi",
+      "id:title:radio",
+      "id:title:antena (radio)",
+      "id:title:ponsel cerdas",
+      "id:title:musik elektronik",
+      "id:title:robotika",
+      "id:title:peperangan elektronik",
+      "id:title:mikroskop elektron"
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "Penemu dan perusahaan",
+     "level": 1,
+     "article_keys": [
+      "id:title:john bardeen",
+      "id:title:bell labs",
+      "id:title:fairchild semiconductor",
+      "id:title:ibm",
+      "id:title:intel",
+      "id:title:amd",
+      "id:title:atmel",
+      "id:title:broadcom corporation",
+      "id:title:freescale semiconductor",
+      "id:title:infineon technologies",
+      "id:title:micron technology",
+      "id:title:motorola",
+      "id:title:national semiconductor",
+      "id:title:nvidia",
+      "id:title:nxp semiconductors",
+      "id:title:onsemi",
+      "id:title:philips",
+      "id:title:qualcomm",
+      "id:title:renesas electronics",
+      "id:title:samsung electronics",
+      "id:title:sk hynix",
+      "id:title:soitec",
+      "id:title:sony",
+      "id:title:stmicroelectronics",
+      "id:title:texas instruments",
+      "id:title:toshiba",
+      "id:title:penghargaan nobel fisika",
+      "id:title:william shockley"
+     ]
+    }
+   ],
+   "article_order": [
+    "id:title:elektronika",
+    "id:title:teknik elektronika",
+    "id:title:teknik listrik",
+    "id:title:elektronika digital",
+    "id:title:mikroelektronika",
+    "id:title:elektronika daya",
+    "id:title:optoelektronika",
+    "id:title:elektronika konsumen",
+    "id:title:sistem terbenam",
+    "id:title:teknik kendali",
+    "id:title:digital",
+    "id:title:isyarat analog",
+    "id:title:listrik",
+    "id:title:arus listrik",
+    "id:title:tegangan listrik",
+    "id:title:medan listrik",
+    "id:title:elektromagnetisme",
+    "id:title:arus bolak-balik",
+    "id:title:arus searah",
+    "id:title:frekuensi",
+    "id:title:hambatan listrik",
+    "id:title:resistivitas dan konduktivitas listrik",
+    "id:title:penghantar listrik",
+    "id:title:insulator listrik",
+    "id:title:kapasitansi",
+    "id:title:impedansi listrik",
+    "id:title:reaktansi listrik",
+    "id:title:induktansi",
+    "id:title:volt",
+    "id:title:hertz",
+    "id:title:elektron",
+    "id:title:kelopak elektron",
+    "id:title:konfigurasi elektron",
+    "id:title:afinitas elektron",
+    "id:title:tangkapan elektron",
+    "id:title:penerowongan kuantum",
+    "id:title:mekanika kuantum",
+    "id:title:logam",
+    "id:title:elektrokimia",
+    "id:title:elektroda",
+    "id:title:anoda",
+    "id:title:semikonduktor",
+    "id:title:doping (semikonduktor)",
+    "id:title:silikon",
+    "id:title:germanium",
+    "id:title:silikon–germanium",
+    "id:title:silikon dioksida",
+    "id:title:daftar bahan semikonduktor",
+    "id:title:galium arsenida",
+    "id:title:galium nitrida",
+    "id:title:silikon karbida",
+    "id:title:galena",
+    "id:title:tembaga",
+    "id:title:rangkaian listrik",
+    "id:title:rangkaian elektronik",
+    "id:title:sirkuit rlc",
+    "id:title:komponen elektronik",
+    "id:title:alat semikonduktor",
+    "id:title:sakelar",
+    "id:title:resistor",
+    "id:title:potensiometer",
+    "id:title:kapasitor",
+    "id:title:dekopling",
+    "id:title:superkapasitor",
+    "id:title:induktor",
+    "id:title:dioda",
+    "id:title:diode jembatan",
+    "id:title:dioda schottky",
+    "id:title:dioda zener",
+    "id:title:transistor",
+    "id:title:transistor sambungan dwikutub",
+    "id:title:transistor efek–medan",
+    "id:title:transistor efek medan sambungan",
+    "id:title:mosfet",
+    "id:title:transistor darlington",
+    "id:title:transistor sambungan tunggal",
+    "id:title:transistor dwikutub gerbang-terisolasi",
+    "id:title:triac",
+    "id:title:pencatu daya",
+    "id:title:baterai isi ulang",
+    "id:title:baterai listrik",
+    "id:title:tabung elektron",
+    "id:title:penguat operasional",
+    "id:title:osilator elektronik",
+    "id:title:sinyal (elektronika)",
+    "id:title:pengolahan sinyal",
+    "id:title:pengubah analog-ke-digital",
+    "id:title:pengindra",
+    "id:title:amperemeter",
+    "id:title:voltmeter",
+    "id:title:ohm-meter",
+    "id:title:multimeter",
+    "id:title:gerbang logika",
+    "id:title:logika diode–transistor",
+    "id:title:cmos",
+    "id:title:sirkuit terpadu",
+    "id:title:hukum moore",
+    "id:title:mems",
+    "id:title:fabrikasi semikonduktor",
+    "id:title:wafer (elektronik)",
+    "id:title:fotolitografi",
+    "id:title:kemasan semikonduktor",
+    "id:title:kemasan garis ganda",
+    "id:title:papan sirkuit cetak",
+    "id:title:konektor listrik",
+    "id:title:sirkuit terpadu khusus aplikasi",
+    "id:title:mikroprosesor",
+    "id:title:pengendali mikro",
+    "id:title:perangkat keras",
+    "id:title:unit aritmatika dan logika",
+    "id:title:komputasi paralel",
+    "id:title:komputasi terdistribusi",
+    "id:title:prosesor sinyal digital",
+    "id:title:unit pemroses grafis",
+    "id:title:intel 4004",
+    "id:title:intel 80386",
+    "id:title:intel 80486",
+    "id:title:pentium 4",
+    "id:title:intel core 2",
+    "id:title:athlon",
+    "id:title:sparc",
+    "id:title:penyimpanan data komputer",
+    "id:title:memori akses acak",
+    "id:title:komputer",
+    "id:title:komputer jinjing",
+    "id:title:penyimpanan data optis",
+    "id:title:dioda pemancar cahaya",
+    "id:title:lampu led",
+    "id:title:dioda pemancar cahaya organik",
+    "id:title:dioda laser",
+    "id:title:dioda foto",
+    "id:title:sel surya",
+    "id:title:telekomunikasi",
+    "id:title:radio",
+    "id:title:antena (radio)",
+    "id:title:ponsel cerdas",
+    "id:title:musik elektronik",
+    "id:title:robotika",
+    "id:title:peperangan elektronik",
+    "id:title:mikroskop elektron",
+    "id:title:john bardeen",
+    "id:title:bell labs",
+    "id:title:fairchild semiconductor",
+    "id:title:ibm",
+    "id:title:intel",
+    "id:title:amd",
+    "id:title:atmel",
+    "id:title:broadcom corporation",
+    "id:title:freescale semiconductor",
+    "id:title:infineon technologies",
+    "id:title:micron technology",
+    "id:title:motorola",
+    "id:title:national semiconductor",
+    "id:title:nvidia",
+    "id:title:nxp semiconductors",
+    "id:title:onsemi",
+    "id:title:philips",
+    "id:title:qualcomm",
+    "id:title:renesas electronics",
+    "id:title:samsung electronics",
+    "id:title:sk hynix",
+    "id:title:soitec",
+    "id:title:sony",
+    "id:title:stmicroelectronics",
+    "id:title:texas instruments",
+    "id:title:toshiba",
+    "id:title:penghargaan nobel fisika",
+    "id:title:william shockley"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}
