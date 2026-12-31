@@ -23,5 +23,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikibooks.org%2Fwiki%2FMerkezi_Sinir_Sistemi_T%25C3%25BCm%25C3%25B6rleri"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Glioblastoma_-_MR_coronal_with_contrast.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Vikikitap</span><h4>Merkezî Sinir Sistemi Tümörleri</h4><p class="sub">Tanı ve sınıflandırma</p><p class="note">Glial tümörler, metastazlar, hipofiz adenomu ve ağrı sendromları.</p><p class="note count">19 sayfa</p><p class="note"><a href="https://tr.wikibooks.org/wiki/Merkezi_Sinir_Sistemi_T%C3%BCm%C3%B6rleri">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikibooks.org%2Fwiki%2FMerkezi_Sinir_Sistemi_T%25C3%25BCm%25C3%25B6rleri">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fbeyin-ve-sinirbilim.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Beyin ve Sinirbilim</h4><p class="sub">Sinir hücreleri, bellek ve keşifler</p><p class="note">Beynin yapısı, sinir hücreleri ve sinapslar, bellek ve bilinç, hastalıklar, bilim insanları: beyin nasıl çalışır ve onu nasıl tanıdık?</p><p class="note count">217 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fbeyin-ve-sinirbilim.json">Aç</a><a class="yaml" href="catalogue/tr/beyin-ve-sinirbilim.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

@@ -1,0 +1,2034 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-beyin-ve-sinirbilim",
+   "name": "Beyin ve Sinirbilim",
+   "book_title": "Beyin ve Sinirbilim",
+   "book_subtitle": "Sinir hücreleri, bellek ve keşifler",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Beynin yapısı, sinir hücreleri ve sinapslar, bellek ve bilinç, hastalıklar, bilim insanları: beyin nasıl çalışır ve onu nasıl tanıdık?",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap beyni ve onu inceleyen bilimleri anlatır. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; Türkçe maddeler Vikiveri bağlantıları yardımıyla bulundu; bilim insanları bölümüne İvan Pavlov, Mazhar Osman Usman ve Gazi Yaşargil eklendi.\n\nKitap yedi bölümden oluşur. Birinci bölüm beynin parçalarını, ikincisi sinir hücrelerini, sinapsları, nörotransmitterleri ve beynin değişebilme gücünü anlatır. Üçüncü bölüm belleği, dikkati, duyuları, öğrenmeyi ve uykuyu ele alır. Dördüncüsü elektroensefalografiden optogenetiğe inceleme yöntemlerini tanıtır. Beşinci bölüm hastalıkları ve bozuklukları, altıncısı bilim insanlarını ve kendilerinden çok şey öğrenilen hastaları toplar. Son bölüm yanlış inanışlara, kitaplara ve filmlere ayrılmıştır.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta mikroskop altında beyinciğin Purkinje hücreleri, son sayfada Santiago Ramón y Cajal görülür. Kitap, Ahmet Haşim’in Vikikaynak’ta yer alan “Başım” şiiriyle biter: şair kendi başına, gövdesine konmuş bir yabancıya bakar gibi bakar.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Kitap hekimin yerini tutmaz: bir yakınmanız varsa uzmana başvurun.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Başım — Ahmet Haşim\n\nBî-haber gövdeme gelmiş konmuş,\nMüteheyyiç, mütekallis bir baş;\nAyırır sanki bu baştan etimi\nÖmr-i ehrâma muâdil bir yaş!..\n\nÜrkerim kendi hayâlâtımdan,\nSanki kandır şakağımdan akıyor;\nBir kızıl çehrede âteş gözler\nBana güya ki içimden bakıyor.\n\nBu cehennemde yetişmiş kafaya\nKanlı bir lokmadır ancak mihenim,\nAh ya Rabbî, nasıl birleşti\nBu çetin başla bu suçsuz bedenim?\n\nDişi, tırnakları geçmiş tenime\nGövdem üstünde duran ifrîtin;\nBir küçük lâhza-i ârâma feda\nBütün âlâyîşn nam ü sıytin!..\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Ba%C5%9F%C4%B1m",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Beyin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin",
+     "selected": true
+    },
+    {
+     "title": "İnsan beyni",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni",
+     "selected": true
+    },
+    {
+     "title": "Sinir sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinir_sistemi",
+     "selected": true
+    },
+    {
+     "title": "Merkezî sinir sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Merkez%C3%AE_sinir_sistemi",
+     "selected": true
+    },
+    {
+     "title": "Serebral korteks",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Serebral_korteks",
+     "selected": true
+    },
+    {
+     "title": "Neokorteks",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Neokorteks",
+     "selected": true
+    },
+    {
+     "title": "Frontal lob",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Frontal_lob",
+     "selected": true
+    },
+    {
+     "title": "Temporal lob",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Temporal_lob",
+     "selected": true
+    },
+    {
+     "title": "Oksipital lob",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Oksipital_lob",
+     "selected": true
+    },
+    {
+     "title": "Prefrontal korteks",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Prefrontal_korteks",
+     "selected": true
+    },
+    {
+     "title": "İnsular lob",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0nsular_lob",
+     "selected": true
+    },
+    {
+     "title": "Hipokampus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hipokampus",
+     "selected": true
+    },
+    {
+     "title": "Amigdala",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amigdala",
+     "selected": true
+    },
+    {
+     "title": "Talamus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Talamus",
+     "selected": true
+    },
+    {
+     "title": "Hipotalamus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hipotalamus",
+     "selected": true
+    },
+    {
+     "title": "Substantia nigra",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Substantia_nigra",
+     "selected": true
+    },
+    {
+     "title": "Çekirdek Akumbens",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87ekirdek_Akumbens",
+     "selected": true
+    },
+    {
+     "title": "Beyincik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyincik",
+     "selected": true
+    },
+    {
+     "title": "Beyinsapı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyinsap%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Omurilik soğanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Omurilik_so%C4%9Fan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Orta beyin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Orta_beyin",
+     "selected": true
+    },
+    {
+     "title": "Omurilik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Omurilik",
+     "selected": true
+    },
+    {
+     "title": "Hipofiz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hipofiz",
+     "selected": true
+    },
+    {
+     "title": "Epifiz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Epifiz",
+     "selected": true
+    },
+    {
+     "title": "Beyin zarı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin_zar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Ventriküler sistem",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ventrik%C3%BCler_sistem",
+     "selected": true
+    },
+    {
+     "title": "Kan-beyin bariyeri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kan-beyin_bariyeri",
+     "selected": true
+    },
+    {
+     "title": "Boz madde",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Boz_madde",
+     "selected": true
+    },
+    {
+     "title": "Kraniyal sinir",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kraniyal_sinir",
+     "selected": true
+    },
+    {
+     "title": "Olfaktör bulbus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Olfakt%C3%B6r_bulbus",
+     "selected": true
+    },
+    {
+     "title": "Broca alanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Broca_alan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Wernicke alanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Wernicke_alan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Brodmann alanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Brodmann_alan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Serebral hemisfer",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Serebral_hemisfer",
+     "selected": true
+    },
+    {
+     "title": "Sinir hücresi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi",
+     "selected": true
+    },
+    {
+     "title": "Sinaps",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinaps",
+     "selected": true
+    },
+    {
+     "title": "Akson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akson",
+     "selected": true
+    },
+    {
+     "title": "Dendrit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dendrit",
+     "selected": true
+    },
+    {
+     "title": "Miyelin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Miyelin",
+     "selected": true
+    },
+    {
+     "title": "Ranvier boğumu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ranvier_bo%C4%9Fumu",
+     "selected": true
+    },
+    {
+     "title": "Glia hücresi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Glia_h%C3%BCcresi",
+     "selected": true
+    },
+    {
+     "title": "Astrosit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Astrosit",
+     "selected": true
+    },
+    {
+     "title": "Mikrogliya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mikrogliya",
+     "selected": true
+    },
+    {
+     "title": "Schwann hücresi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Schwann_h%C3%BCcresi",
+     "selected": true
+    },
+    {
+     "title": "Piramidal hücreler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Piramidal_h%C3%BCcreler",
+     "selected": true
+    },
+    {
+     "title": "Purkinje hücreleri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Purkinje_h%C3%BCcreleri",
+     "selected": true
+    },
+    {
+     "title": "İnternöron",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0ntern%C3%B6ron",
+     "selected": true
+    },
+    {
+     "title": "Ayna nöron",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ayna_n%C3%B6ron",
+     "selected": true
+    },
+    {
+     "title": "Motor nöron",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Motor_n%C3%B6ron",
+     "selected": true
+    },
+    {
+     "title": "Izgara hücreleri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Izgara_h%C3%BCcreleri",
+     "selected": true
+    },
+    {
+     "title": "Aksiyon potansiyeli",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aksiyon_potansiyeli",
+     "selected": true
+    },
+    {
+     "title": "İyon kanalları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0yon_kanallar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Nörotransmitter",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6rotransmitter",
+     "selected": true
+    },
+    {
+     "title": "Dopamin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dopamin",
+     "selected": true
+    },
+    {
+     "title": "Serotonin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Serotonin",
+     "selected": true
+    },
+    {
+     "title": "Glutamik asit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Glutamik_asit",
+     "selected": true
+    },
+    {
+     "title": "Gama aminobütirik asit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gama_aminob%C3%BCtirik_asit",
+     "selected": true
+    },
+    {
+     "title": "Asetilkolin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asetilkolin",
+     "selected": true
+    },
+    {
+     "title": "Noradrenalin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Noradrenalin",
+     "selected": true
+    },
+    {
+     "title": "Endorfin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Endorfin",
+     "selected": true
+    },
+    {
+     "title": "Oksitosin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Oksitosin",
+     "selected": true
+    },
+    {
+     "title": "NMDA reseptörü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/NMDA_resept%C3%B6r%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Hodgkin-Huxley modeli",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hodgkin-Huxley_modeli",
+     "selected": true
+    },
+    {
+     "title": "Refleks",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Refleks",
+     "selected": true
+    },
+    {
+     "title": "Beyin-türevli nörotrofik faktör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin-t%C3%BCrevli_n%C3%B6rotrofik_fakt%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Nörojenez",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6rojenez",
+     "selected": true
+    },
+    {
+     "title": "Nöral tüp",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6ral_t%C3%BCp",
+     "selected": true
+    },
+    {
+     "title": "Nöroplastisite",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6roplastisite",
+     "selected": true
+    },
+    {
+     "title": "Hebb teorisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hebb_teorisi",
+     "selected": true
+    },
+    {
+     "title": "Kritik dönem",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kritik_d%C3%B6nem",
+     "selected": true
+    },
+    {
+     "title": "Beyin kitle indeksi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin_kitle_indeksi",
+     "selected": true
+    },
+    {
+     "title": "Beynin evrimi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beynin_evrimi",
+     "selected": true
+    },
+    {
+     "title": "Hafıza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Haf%C4%B1za",
+     "selected": true
+    },
+    {
+     "title": "Kısa süreli bellek",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C4%B1sa_s%C3%BCreli_bellek",
+     "selected": true
+    },
+    {
+     "title": "Çalışma belleği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87al%C4%B1%C5%9Fma_belle%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Uzun süreli bellek",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uzun_s%C3%BCreli_bellek",
+     "selected": true
+    },
+    {
+     "title": "Epizodik bellek",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Epizodik_bellek",
+     "selected": true
+    },
+    {
+     "title": "Semantik hafıza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Semantik_haf%C4%B1za",
+     "selected": true
+    },
+    {
+     "title": "İşlemsel hafıza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9Flemsel_haf%C4%B1za",
+     "selected": true
+    },
+    {
+     "title": "Unutma eğrisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Unutma_e%C4%9Frisi",
+     "selected": true
+    },
+    {
+     "title": "Dikkat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dikkat",
+     "selected": true
+    },
+    {
+     "title": "Bilinç",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bilin%C3%A7",
+     "selected": true
+    },
+    {
+     "title": "Bilincin zor problemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bilincin_zor_problemi",
+     "selected": true
+    },
+    {
+     "title": "Duygu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Duygu",
+     "selected": true
+    },
+    {
+     "title": "Ödül sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%96d%C3%BCl_sistemi",
+     "selected": true
+    },
+    {
+     "title": "Sinirdilbilim",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinirdilbilim",
+     "selected": true
+    },
+    {
+     "title": "Algı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alg%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Propriyosepsiyon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Propriyosepsiyon",
+     "selected": true
+    },
+    {
+     "title": "Ağrı (tıp)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/A%C4%9Fr%C4%B1_%28t%C4%B1p%29",
+     "selected": true
+    },
+    {
+     "title": "Sinestezi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinestezi",
+     "selected": true
+    },
+    {
+     "title": "Bölünmüş beyin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/B%C3%B6l%C3%BCnm%C3%BC%C5%9F_beyin",
+     "selected": true
+    },
+    {
+     "title": "Empati",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Empati",
+     "selected": true
+    },
+    {
+     "title": "Zihin teorisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Zihin_teorisi",
+     "selected": true
+    },
+    {
+     "title": "Uyku",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uyku",
+     "selected": true
+    },
+    {
+     "title": "Biyolojik saat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Biyolojik_saat",
+     "selected": true
+    },
+    {
+     "title": "Varsayılan durum şebekesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Varsay%C4%B1lan_durum_%C5%9Febekesi",
+     "selected": true
+    },
+    {
+     "title": "Hayalet uzuv",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hayalet_uzuv",
+     "selected": true
+    },
+    {
+     "title": "Eidetik bellek",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Eidetik_bellek",
+     "selected": true
+    },
+    {
+     "title": "Hipertimezi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hipertimezi",
+     "selected": true
+    },
+    {
+     "title": "Bilişsel nörobilim",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_n%C3%B6robilim",
+     "selected": true
+    },
+    {
+     "title": "Hesaplamalı nörobilim",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_n%C3%B6robilim",
+     "selected": true
+    },
+    {
+     "title": "Rüya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/R%C3%BCya",
+     "selected": true
+    },
+    {
+     "title": "Öğrenme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme",
+     "selected": true
+    },
+    {
+     "title": "Klasik koşullanma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Klasik_ko%C5%9Fullanma",
+     "selected": true
+    },
+    {
+     "title": "Nörobilim",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6robilim",
+     "selected": true
+    },
+    {
+     "title": "Nöroloji",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6roloji",
+     "selected": true
+    },
+    {
+     "title": "Nöropsikoloji",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6ropsikoloji",
+     "selected": true
+    },
+    {
+     "title": "Nörogörüntüleme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6rog%C3%B6r%C3%BCnt%C3%BCleme",
+     "selected": true
+    },
+    {
+     "title": "Elektroensefalografi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektroensefalografi",
+     "selected": true
+    },
+    {
+     "title": "Manyetik rezonans görüntüleme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Manyetik_rezonans_g%C3%B6r%C3%BCnt%C3%BCleme",
+     "selected": true
+    },
+    {
+     "title": "Diffusion MRI",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Diffusion_MRI",
+     "selected": true
+    },
+    {
+     "title": "Pozitron emisyon tomografisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pozitron_emisyon_tomografisi",
+     "selected": true
+    },
+    {
+     "title": "Manyetik Uyarım Tedavisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Manyetik_Uyar%C4%B1m_Tedavisi",
+     "selected": true
+    },
+    {
+     "title": "Derin beyin stimülasyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Derin_beyin_stim%C3%BClasyonu",
+     "selected": true
+    },
+    {
+     "title": "Elektrofizyoloji",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrofizyoloji",
+     "selected": true
+    },
+    {
+     "title": "Optogenetik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Optogenetik",
+     "selected": true
+    },
+    {
+     "title": "Institut du cerveau et de la moelle épinière",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Institut_du_cerveau_et_de_la_moelle_%C3%A9pini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Beyin-bilgisayar arayüzü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin-bilgisayar_aray%C3%BCz%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Kohlear implant",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kohlear_implant",
+     "selected": true
+    },
+    {
+     "title": "Beyin ve sinir cerrahisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin_ve_sinir_cerrahisi",
+     "selected": true
+    },
+    {
+     "title": "Nörodejenerasyon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%B6rodejenerasyon",
+     "selected": true
+    },
+    {
+     "title": "Alzheimer hastalığı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alzheimer_hastal%C4%B1%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Parkinson hastalığı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Parkinson_hastal%C4%B1%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Huntington hastalığı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Huntington_hastal%C4%B1%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Multipl skleroz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Multipl_skleroz",
+     "selected": true
+    },
+    {
+     "title": "Amyotrofik lateral skleroz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amyotrofik_lateral_skleroz",
+     "selected": true
+    },
+    {
+     "title": "İnme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0nme",
+     "selected": true
+    },
+    {
+     "title": "Epilepsi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Epilepsi",
+     "selected": true
+    },
+    {
+     "title": "Migren",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Migren",
+     "selected": true
+    },
+    {
+     "title": "Travmatik beyin hasarı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Travmatik_beyin_hasar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Beyin sarsıntısı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin_sars%C4%B1nt%C4%B1s%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Koma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Koma",
+     "selected": true
+    },
+    {
+     "title": "Locked-in sendromu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Locked-in_sendromu",
+     "selected": true
+    },
+    {
+     "title": "Beyin ölümü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin_%C3%B6l%C3%BCm%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Afazi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Afazi",
+     "selected": true
+    },
+    {
+     "title": "Apraksi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Apraksi",
+     "selected": true
+    },
+    {
+     "title": "Agnozi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Agnozi",
+     "selected": true
+    },
+    {
+     "title": "Prosopagnozi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Prosopagnozi",
+     "selected": true
+    },
+    {
+     "title": "Amnezi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amnezi",
+     "selected": true
+    },
+    {
+     "title": "Geçici global amnezi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ge%C3%A7ici_global_amnezi",
+     "selected": true
+    },
+    {
+     "title": "Korsakov sendromu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Korsakov_sendromu",
+     "selected": true
+    },
+    {
+     "title": "Demans",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Demans",
+     "selected": true
+    },
+    {
+     "title": "Lewy cisimcikli demans",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lewy_cisimcikli_demans",
+     "selected": true
+    },
+    {
+     "title": "Hemispatial neglect",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hemispatial_neglect",
+     "selected": true
+    },
+    {
+     "title": "Anozognozi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anozognozi",
+     "selected": true
+    },
+    {
+     "title": "Yabancı el sendromu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yabanc%C4%B1_el_sendromu",
+     "selected": true
+    },
+    {
+     "title": "Ataksi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ataksi",
+     "selected": true
+    },
+    {
+     "title": "Tourette sendromu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tourette_sendromu",
+     "selected": true
+    },
+    {
+     "title": "Disleksi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Disleksi",
+     "selected": true
+    },
+    {
+     "title": "Dikkat eksikliği ve hiperaktivite bozukluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dikkat_eksikli%C4%9Fi_ve_hiperaktivite_bozuklu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Otizm spektrum bozukluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Otizm_spektrum_bozuklu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Ensefalit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ensefalit",
+     "selected": true
+    },
+    {
+     "title": "Menenjit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Menenjit",
+     "selected": true
+    },
+    {
+     "title": "Ensefalit lethargica salgını",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ensefalit_lethargica_salg%C4%B1n%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Creutzfeldt-Jakob hastalığı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Creutzfeldt-Jakob_hastal%C4%B1%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Prion",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Prion",
+     "selected": true
+    },
+    {
+     "title": "Hidrosefali",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hidrosefali",
+     "selected": true
+    },
+    {
+     "title": "Beyin tümörü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyin_t%C3%BCm%C3%B6r%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Glioblastom",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Glioblastom",
+     "selected": true
+    },
+    {
+     "title": "İntrakraniyal anevrizma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0ntrakraniyal_anevrizma",
+     "selected": true
+    },
+    {
+     "title": "Narkolepsi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Narkolepsi",
+     "selected": true
+    },
+    {
+     "title": "Lobotomi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lobotomi",
+     "selected": true
+    },
+    {
+     "title": "Santiago Ramón y Cajal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+     "selected": true
+    },
+    {
+     "title": "Camillo Golgi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Camillo_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Paul Broca",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Paul_Broca",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Charcot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Jean-Martin_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Charles Scott Sherrington",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Charles_Scott_Sherrington",
+     "selected": true
+    },
+    {
+     "title": "Edgar Douglas Adrian",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Edgar_Douglas_Adrian",
+     "selected": true
+    },
+    {
+     "title": "Otto Loewi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Otto_Loewi",
+     "selected": true
+    },
+    {
+     "title": "Henry Hallett Dale",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Henry_Hallett_Dale",
+     "selected": true
+    },
+    {
+     "title": "Alan Lloyd Hodgkin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alan_Lloyd_Hodgkin",
+     "selected": true
+    },
+    {
+     "title": "Andrew Huxley",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Andrew_Huxley",
+     "selected": true
+    },
+    {
+     "title": "John Carew Eccles",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/John_Carew_Eccles",
+     "selected": true
+    },
+    {
+     "title": "Bernard Katz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bernard_Katz",
+     "selected": true
+    },
+    {
+     "title": "Arvid Carlsson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Arvid_Carlsson",
+     "selected": true
+    },
+    {
+     "title": "Paul Greengard",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Paul_Greengard",
+     "selected": true
+    },
+    {
+     "title": "Eric Kandel",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Eric_Kandel",
+     "selected": true
+    },
+    {
+     "title": "Roger Wolcott Sperry",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Roger_Wolcott_Sperry",
+     "selected": true
+    },
+    {
+     "title": "David H. Hubel",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/David_H._Hubel",
+     "selected": true
+    },
+    {
+     "title": "Torsten N. Wiesel",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Torsten_N._Wiesel",
+     "selected": true
+    },
+    {
+     "title": "Brenda Milner",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Brenda_Milner",
+     "selected": true
+    },
+    {
+     "title": "Donald O. Hebb",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Donald_O._Hebb",
+     "selected": true
+    },
+    {
+     "title": "Oliver Sacks",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Oliver_Sacks",
+     "selected": true
+    },
+    {
+     "title": "Michel Jouvet",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Michel_Jouvet",
+     "selected": true
+    },
+    {
+     "title": "John O'Keefe",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/John_O%27Keefe",
+     "selected": true
+    },
+    {
+     "title": "Edvard Moser",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Edvard_Moser",
+     "selected": true
+    },
+    {
+     "title": "May-Britt Moser",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/May-Britt_Moser",
+     "selected": true
+    },
+    {
+     "title": "Rita Levi-Montalcini",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Rita_Levi-Montalcini",
+     "selected": true
+    },
+    {
+     "title": "Stanley B. Prusiner",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Stanley_B._Prusiner",
+     "selected": true
+    },
+    {
+     "title": "Frenoloji",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Frenoloji",
+     "selected": true
+    },
+    {
+     "title": "Jean Pierre Flourens",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Jean_Pierre_Flourens",
+     "selected": true
+    },
+    {
+     "title": "Luigi Galvani",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Luigi_Galvani",
+     "selected": true
+    },
+    {
+     "title": "Hermann von Helmholtz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hermann_von_Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "Alois Alzheimer",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alois_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "James Parkinson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/James_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "John Hughlings Jackson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/John_Hughlings_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Cécile Vogt-Mugnier",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/C%C3%A9cile_Vogt-Mugnier",
+     "selected": true
+    },
+    {
+     "title": "António Egas Moniz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ant%C3%B3nio_Egas_Moniz",
+     "selected": true
+    },
+    {
+     "title": "Andreas Vesalius",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Andreas_Vesalius",
+     "selected": true
+    },
+    {
+     "title": "Galen",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Galen",
+     "selected": true
+    },
+    {
+     "title": "Herophilos",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Herophilos",
+     "selected": true
+    },
+    {
+     "title": "Edwin Smith Papirüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Edwin_Smith_Papir%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Phineas Gage",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Phineas_Gage",
+     "selected": true
+    },
+    {
+     "title": "Henry Molaison",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Henry_Molaison",
+     "selected": true
+    },
+    {
+     "title": "Kim Peek",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kim_Peek",
+     "selected": true
+    },
+    {
+     "title": "İvan Pavlov",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0van_Pavlov",
+     "selected": true
+    },
+    {
+     "title": "Mazhar Osman Usman",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mazhar_Osman_Usman",
+     "selected": true
+    },
+    {
+     "title": "Gazi Yaşargil",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gazi_Ya%C5%9Fargil",
+     "selected": true
+    },
+    {
+     "title": "Beynin yüzde onunun kullanıldığı efsanesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beynin_y%C3%BCzde_onunun_kullan%C4%B1ld%C4%B1%C4%9F%C4%B1_efsanesi",
+     "selected": true
+    },
+    {
+     "title": "Karısını Şapka Sanan Adam",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kar%C4%B1s%C4%B1n%C4%B1_%C5%9Eapka_Sanan_Adam",
+     "selected": true
+    },
+    {
+     "title": "Uyanış (film)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uyan%C4%B1%C5%9F_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Kavanozda beyin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kavanozda_beyin",
+     "selected": true
+    },
+    {
+     "title": "Zihin-beden problemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Zihin-beden_problemi",
+     "selected": true
+    },
+    {
+     "title": "Kelebek ve Dalgıç Giysisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kelebek_ve_Dalg%C4%B1%C3%A7_Giysisi",
+     "selected": true
+    },
+    {
+     "title": "Ters Yüz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ters_Y%C3%BCz",
+     "selected": true
+    },
+    {
+     "title": "Nootropik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nootropik",
+     "selected": true
+    },
+    {
+     "title": "Trepanasyon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Trepanasyon",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Beynin yapısı",
+     "level": 1,
+     "article_keys": [
+      "tr:title:beyin",
+      "tr:title:i̇nsan beyni",
+      "tr:title:sinir sistemi",
+      "tr:title:merkezî sinir sistemi",
+      "tr:title:serebral korteks",
+      "tr:title:neokorteks",
+      "tr:title:frontal lob",
+      "tr:title:temporal lob",
+      "tr:title:oksipital lob",
+      "tr:title:prefrontal korteks",
+      "tr:title:i̇nsular lob",
+      "tr:title:hipokampus",
+      "tr:title:amigdala",
+      "tr:title:talamus",
+      "tr:title:hipotalamus",
+      "tr:title:substantia nigra",
+      "tr:title:çekirdek akumbens",
+      "tr:title:beyincik",
+      "tr:title:beyinsapı",
+      "tr:title:omurilik soğanı",
+      "tr:title:orta beyin",
+      "tr:title:omurilik",
+      "tr:title:hipofiz",
+      "tr:title:epifiz",
+      "tr:title:beyin zarı",
+      "tr:title:ventriküler sistem",
+      "tr:title:kan-beyin bariyeri",
+      "tr:title:boz madde",
+      "tr:title:kraniyal sinir",
+      "tr:title:olfaktör bulbus",
+      "tr:title:broca alanı",
+      "tr:title:wernicke alanı",
+      "tr:title:brodmann alanı",
+      "tr:title:serebral hemisfer"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sinir hücreleri, iletileri ve değişimleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:sinir hücresi",
+      "tr:title:sinaps",
+      "tr:title:akson",
+      "tr:title:dendrit",
+      "tr:title:miyelin",
+      "tr:title:ranvier boğumu",
+      "tr:title:glia hücresi",
+      "tr:title:astrosit",
+      "tr:title:mikrogliya",
+      "tr:title:schwann hücresi",
+      "tr:title:piramidal hücreler",
+      "tr:title:purkinje hücreleri",
+      "tr:title:i̇nternöron",
+      "tr:title:ayna nöron",
+      "tr:title:motor nöron",
+      "tr:title:izgara hücreleri",
+      "tr:title:aksiyon potansiyeli",
+      "tr:title:i̇yon kanalları",
+      "tr:title:nörotransmitter",
+      "tr:title:dopamin",
+      "tr:title:serotonin",
+      "tr:title:glutamik asit",
+      "tr:title:gama aminobütirik asit",
+      "tr:title:asetilkolin",
+      "tr:title:noradrenalin",
+      "tr:title:endorfin",
+      "tr:title:oksitosin",
+      "tr:title:nmda reseptörü",
+      "tr:title:hodgkin-huxley modeli",
+      "tr:title:refleks",
+      "tr:title:beyin-türevli nörotrofik faktör",
+      "tr:title:nörojenez",
+      "tr:title:nöral tüp",
+      "tr:title:nöroplastisite",
+      "tr:title:hebb teorisi",
+      "tr:title:kritik dönem",
+      "tr:title:beyin kitle indeksi",
+      "tr:title:beynin evrimi"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Bellek, duyular ve düşünce",
+     "level": 1,
+     "article_keys": [
+      "tr:title:hafıza",
+      "tr:title:kısa süreli bellek",
+      "tr:title:çalışma belleği",
+      "tr:title:uzun süreli bellek",
+      "tr:title:epizodik bellek",
+      "tr:title:semantik hafıza",
+      "tr:title:i̇şlemsel hafıza",
+      "tr:title:unutma eğrisi",
+      "tr:title:dikkat",
+      "tr:title:bilinç",
+      "tr:title:bilincin zor problemi",
+      "tr:title:duygu",
+      "tr:title:ödül sistemi",
+      "tr:title:sinirdilbilim",
+      "tr:title:algı",
+      "tr:title:propriyosepsiyon",
+      "tr:title:ağrı (tıp)",
+      "tr:title:sinestezi",
+      "tr:title:bölünmüş beyin",
+      "tr:title:empati",
+      "tr:title:zihin teorisi",
+      "tr:title:uyku",
+      "tr:title:biyolojik saat",
+      "tr:title:varsayılan durum şebekesi",
+      "tr:title:hayalet uzuv",
+      "tr:title:eidetik bellek",
+      "tr:title:hipertimezi",
+      "tr:title:bilişsel nörobilim",
+      "tr:title:hesaplamalı nörobilim",
+      "tr:title:rüya",
+      "tr:title:öğrenme",
+      "tr:title:klasik koşullanma"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Beyni görmek ve ölçmek",
+     "level": 1,
+     "article_keys": [
+      "tr:title:nörobilim",
+      "tr:title:nöroloji",
+      "tr:title:nöropsikoloji",
+      "tr:title:nörogörüntüleme",
+      "tr:title:elektroensefalografi",
+      "tr:title:manyetik rezonans görüntüleme",
+      "tr:title:diffusion mri",
+      "tr:title:pozitron emisyon tomografisi",
+      "tr:title:manyetik uyarım tedavisi",
+      "tr:title:derin beyin stimülasyonu",
+      "tr:title:elektrofizyoloji",
+      "tr:title:optogenetik",
+      "tr:title:institut du cerveau et de la moelle épinière",
+      "tr:title:beyin-bilgisayar arayüzü",
+      "tr:title:kohlear implant",
+      "tr:title:beyin ve sinir cerrahisi"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Hastalıklar ve bozukluklar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:nörodejenerasyon",
+      "tr:title:alzheimer hastalığı",
+      "tr:title:parkinson hastalığı",
+      "tr:title:huntington hastalığı",
+      "tr:title:multipl skleroz",
+      "tr:title:amyotrofik lateral skleroz",
+      "tr:title:i̇nme",
+      "tr:title:epilepsi",
+      "tr:title:migren",
+      "tr:title:travmatik beyin hasarı",
+      "tr:title:beyin sarsıntısı",
+      "tr:title:koma",
+      "tr:title:locked-in sendromu",
+      "tr:title:beyin ölümü",
+      "tr:title:afazi",
+      "tr:title:apraksi",
+      "tr:title:agnozi",
+      "tr:title:prosopagnozi",
+      "tr:title:amnezi",
+      "tr:title:geçici global amnezi",
+      "tr:title:korsakov sendromu",
+      "tr:title:demans",
+      "tr:title:lewy cisimcikli demans",
+      "tr:title:hemispatial neglect",
+      "tr:title:anozognozi",
+      "tr:title:yabancı el sendromu",
+      "tr:title:ataksi",
+      "tr:title:tourette sendromu",
+      "tr:title:disleksi",
+      "tr:title:dikkat eksikliği ve hiperaktivite bozukluğu",
+      "tr:title:otizm spektrum bozukluğu",
+      "tr:title:ensefalit",
+      "tr:title:menenjit",
+      "tr:title:ensefalit lethargica salgını",
+      "tr:title:creutzfeldt-jakob hastalığı",
+      "tr:title:prion",
+      "tr:title:hidrosefali",
+      "tr:title:beyin tümörü",
+      "tr:title:glioblastom",
+      "tr:title:i̇ntrakraniyal anevrizma",
+      "tr:title:narkolepsi",
+      "tr:title:lobotomi"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Bilim insanları ve ünlü hastalar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:santiago ramón y cajal",
+      "tr:title:camillo golgi",
+      "tr:title:paul broca",
+      "tr:title:jean-martin charcot",
+      "tr:title:charles scott sherrington",
+      "tr:title:edgar douglas adrian",
+      "tr:title:otto loewi",
+      "tr:title:henry hallett dale",
+      "tr:title:alan lloyd hodgkin",
+      "tr:title:andrew huxley",
+      "tr:title:john carew eccles",
+      "tr:title:bernard katz",
+      "tr:title:arvid carlsson",
+      "tr:title:paul greengard",
+      "tr:title:eric kandel",
+      "tr:title:roger wolcott sperry",
+      "tr:title:david h. hubel",
+      "tr:title:torsten n. wiesel",
+      "tr:title:brenda milner",
+      "tr:title:donald o. hebb",
+      "tr:title:oliver sacks",
+      "tr:title:michel jouvet",
+      "tr:title:john o'keefe",
+      "tr:title:edvard moser",
+      "tr:title:may-britt moser",
+      "tr:title:rita levi-montalcini",
+      "tr:title:stanley b. prusiner",
+      "tr:title:frenoloji",
+      "tr:title:jean pierre flourens",
+      "tr:title:luigi galvani",
+      "tr:title:hermann von helmholtz",
+      "tr:title:alois alzheimer",
+      "tr:title:james parkinson",
+      "tr:title:john hughlings jackson",
+      "tr:title:cécile vogt-mugnier",
+      "tr:title:antónio egas moniz",
+      "tr:title:andreas vesalius",
+      "tr:title:galen",
+      "tr:title:herophilos",
+      "tr:title:edwin smith papirüsü",
+      "tr:title:phineas gage",
+      "tr:title:henry molaison",
+      "tr:title:kim peek",
+      "tr:title:i̇van pavlov",
+      "tr:title:mazhar osman usman",
+      "tr:title:gazi yaşargil"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Yanlış inanışlar, kitaplar ve filmler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:beynin yüzde onunun kullanıldığı efsanesi",
+      "tr:title:karısını şapka sanan adam",
+      "tr:title:uyanış (film)",
+      "tr:title:kavanozda beyin",
+      "tr:title:zihin-beden problemi",
+      "tr:title:kelebek ve dalgıç giysisi",
+      "tr:title:ters yüz",
+      "tr:title:nootropik",
+      "tr:title:trepanasyon"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:beyin",
+    "tr:title:i̇nsan beyni",
+    "tr:title:sinir sistemi",
+    "tr:title:merkezî sinir sistemi",
+    "tr:title:serebral korteks",
+    "tr:title:neokorteks",
+    "tr:title:frontal lob",
+    "tr:title:temporal lob",
+    "tr:title:oksipital lob",
+    "tr:title:prefrontal korteks",
+    "tr:title:i̇nsular lob",
+    "tr:title:hipokampus",
+    "tr:title:amigdala",
+    "tr:title:talamus",
+    "tr:title:hipotalamus",
+    "tr:title:substantia nigra",
+    "tr:title:çekirdek akumbens",
+    "tr:title:beyincik",
+    "tr:title:beyinsapı",
+    "tr:title:omurilik soğanı",
+    "tr:title:orta beyin",
+    "tr:title:omurilik",
+    "tr:title:hipofiz",
+    "tr:title:epifiz",
+    "tr:title:beyin zarı",
+    "tr:title:ventriküler sistem",
+    "tr:title:kan-beyin bariyeri",
+    "tr:title:boz madde",
+    "tr:title:kraniyal sinir",
+    "tr:title:olfaktör bulbus",
+    "tr:title:broca alanı",
+    "tr:title:wernicke alanı",
+    "tr:title:brodmann alanı",
+    "tr:title:serebral hemisfer",
+    "tr:title:sinir hücresi",
+    "tr:title:sinaps",
+    "tr:title:akson",
+    "tr:title:dendrit",
+    "tr:title:miyelin",
+    "tr:title:ranvier boğumu",
+    "tr:title:glia hücresi",
+    "tr:title:astrosit",
+    "tr:title:mikrogliya",
+    "tr:title:schwann hücresi",
+    "tr:title:piramidal hücreler",
+    "tr:title:purkinje hücreleri",
+    "tr:title:i̇nternöron",
+    "tr:title:ayna nöron",
+    "tr:title:motor nöron",
+    "tr:title:izgara hücreleri",
+    "tr:title:aksiyon potansiyeli",
+    "tr:title:i̇yon kanalları",
+    "tr:title:nörotransmitter",
+    "tr:title:dopamin",
+    "tr:title:serotonin",
+    "tr:title:glutamik asit",
+    "tr:title:gama aminobütirik asit",
+    "tr:title:asetilkolin",
+    "tr:title:noradrenalin",
+    "tr:title:endorfin",
+    "tr:title:oksitosin",
+    "tr:title:nmda reseptörü",
+    "tr:title:hodgkin-huxley modeli",
+    "tr:title:refleks",
+    "tr:title:beyin-türevli nörotrofik faktör",
+    "tr:title:nörojenez",
+    "tr:title:nöral tüp",
+    "tr:title:nöroplastisite",
+    "tr:title:hebb teorisi",
+    "tr:title:kritik dönem",
+    "tr:title:beyin kitle indeksi",
+    "tr:title:beynin evrimi",
+    "tr:title:hafıza",
+    "tr:title:kısa süreli bellek",
+    "tr:title:çalışma belleği",
+    "tr:title:uzun süreli bellek",
+    "tr:title:epizodik bellek",
+    "tr:title:semantik hafıza",
+    "tr:title:i̇şlemsel hafıza",
+    "tr:title:unutma eğrisi",
+    "tr:title:dikkat",
+    "tr:title:bilinç",
+    "tr:title:bilincin zor problemi",
+    "tr:title:duygu",
+    "tr:title:ödül sistemi",
+    "tr:title:sinirdilbilim",
+    "tr:title:algı",
+    "tr:title:propriyosepsiyon",
+    "tr:title:ağrı (tıp)",
+    "tr:title:sinestezi",
+    "tr:title:bölünmüş beyin",
+    "tr:title:empati",
+    "tr:title:zihin teorisi",
+    "tr:title:uyku",
+    "tr:title:biyolojik saat",
+    "tr:title:varsayılan durum şebekesi",
+    "tr:title:hayalet uzuv",
+    "tr:title:eidetik bellek",
+    "tr:title:hipertimezi",
+    "tr:title:bilişsel nörobilim",
+    "tr:title:hesaplamalı nörobilim",
+    "tr:title:rüya",
+    "tr:title:öğrenme",
+    "tr:title:klasik koşullanma",
+    "tr:title:nörobilim",
+    "tr:title:nöroloji",
+    "tr:title:nöropsikoloji",
+    "tr:title:nörogörüntüleme",
+    "tr:title:elektroensefalografi",
+    "tr:title:manyetik rezonans görüntüleme",
+    "tr:title:diffusion mri",
+    "tr:title:pozitron emisyon tomografisi",
+    "tr:title:manyetik uyarım tedavisi",
+    "tr:title:derin beyin stimülasyonu",
+    "tr:title:elektrofizyoloji",
+    "tr:title:optogenetik",
+    "tr:title:institut du cerveau et de la moelle épinière",
+    "tr:title:beyin-bilgisayar arayüzü",
+    "tr:title:kohlear implant",
+    "tr:title:beyin ve sinir cerrahisi",
+    "tr:title:nörodejenerasyon",
+    "tr:title:alzheimer hastalığı",
+    "tr:title:parkinson hastalığı",
+    "tr:title:huntington hastalığı",
+    "tr:title:multipl skleroz",
+    "tr:title:amyotrofik lateral skleroz",
+    "tr:title:i̇nme",
+    "tr:title:epilepsi",
+    "tr:title:migren",
+    "tr:title:travmatik beyin hasarı",
+    "tr:title:beyin sarsıntısı",
+    "tr:title:koma",
+    "tr:title:locked-in sendromu",
+    "tr:title:beyin ölümü",
+    "tr:title:afazi",
+    "tr:title:apraksi",
+    "tr:title:agnozi",
+    "tr:title:prosopagnozi",
+    "tr:title:amnezi",
+    "tr:title:geçici global amnezi",
+    "tr:title:korsakov sendromu",
+    "tr:title:demans",
+    "tr:title:lewy cisimcikli demans",
+    "tr:title:hemispatial neglect",
+    "tr:title:anozognozi",
+    "tr:title:yabancı el sendromu",
+    "tr:title:ataksi",
+    "tr:title:tourette sendromu",
+    "tr:title:disleksi",
+    "tr:title:dikkat eksikliği ve hiperaktivite bozukluğu",
+    "tr:title:otizm spektrum bozukluğu",
+    "tr:title:ensefalit",
+    "tr:title:menenjit",
+    "tr:title:ensefalit lethargica salgını",
+    "tr:title:creutzfeldt-jakob hastalığı",
+    "tr:title:prion",
+    "tr:title:hidrosefali",
+    "tr:title:beyin tümörü",
+    "tr:title:glioblastom",
+    "tr:title:i̇ntrakraniyal anevrizma",
+    "tr:title:narkolepsi",
+    "tr:title:lobotomi",
+    "tr:title:santiago ramón y cajal",
+    "tr:title:camillo golgi",
+    "tr:title:paul broca",
+    "tr:title:jean-martin charcot",
+    "tr:title:charles scott sherrington",
+    "tr:title:edgar douglas adrian",
+    "tr:title:otto loewi",
+    "tr:title:henry hallett dale",
+    "tr:title:alan lloyd hodgkin",
+    "tr:title:andrew huxley",
+    "tr:title:john carew eccles",
+    "tr:title:bernard katz",
+    "tr:title:arvid carlsson",
+    "tr:title:paul greengard",
+    "tr:title:eric kandel",
+    "tr:title:roger wolcott sperry",
+    "tr:title:david h. hubel",
+    "tr:title:torsten n. wiesel",
+    "tr:title:brenda milner",
+    "tr:title:donald o. hebb",
+    "tr:title:oliver sacks",
+    "tr:title:michel jouvet",
+    "tr:title:john o'keefe",
+    "tr:title:edvard moser",
+    "tr:title:may-britt moser",
+    "tr:title:rita levi-montalcini",
+    "tr:title:stanley b. prusiner",
+    "tr:title:frenoloji",
+    "tr:title:jean pierre flourens",
+    "tr:title:luigi galvani",
+    "tr:title:hermann von helmholtz",
+    "tr:title:alois alzheimer",
+    "tr:title:james parkinson",
+    "tr:title:john hughlings jackson",
+    "tr:title:cécile vogt-mugnier",
+    "tr:title:antónio egas moniz",
+    "tr:title:andreas vesalius",
+    "tr:title:galen",
+    "tr:title:herophilos",
+    "tr:title:edwin smith papirüsü",
+    "tr:title:phineas gage",
+    "tr:title:henry molaison",
+    "tr:title:kim peek",
+    "tr:title:i̇van pavlov",
+    "tr:title:mazhar osman usman",
+    "tr:title:gazi yaşargil",
+    "tr:title:beynin yüzde onunun kullanıldığı efsanesi",
+    "tr:title:karısını şapka sanan adam",
+    "tr:title:uyanış (film)",
+    "tr:title:kavanozda beyin",
+    "tr:title:zihin-beden problemi",
+    "tr:title:kelebek ve dalgıç giysisi",
+    "tr:title:ters yüz",
+    "tr:title:nootropik",
+    "tr:title:trepanasyon"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}
