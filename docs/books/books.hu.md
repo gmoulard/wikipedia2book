@@ -16,14 +16,14 @@ Ez a könyvtár kétféle könyvet tartalmaz.
 A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa meg ugyanezt a licencet); minden fotó licence a saját fájloldalán szerepel. Válasszon témát.
 
 <div class="stats">
-<div markdown="span">**1 könyv** generált</div>
+<div markdown="span">**2 könyv** generált</div>
 <div markdown="span">**193 könyv** a közreműködőktől</div>
 </div>
 
 ## Minden téma
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Állatok</h4></a><p>12 könyv</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Állatok</h4></a><p>13 könyv</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Növények és kert</h4></a><p>6 könyv</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Tenger és víz</h4></a><p>0 könyv</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Föld és környezet</h4></a><p>3 könyv</p></div>
