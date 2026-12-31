@@ -1,0 +1,1391 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-elektronika",
+   "name": "Elektronika",
+   "book_title": "Elektronika",
+   "book_subtitle": "Az elektrontól az integrált áramkörig",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "Az elektronika az elektronok áramát irányítja, hogy erősítsen, számoljon és kapcsolatot teremtsen. Az elektroncsőtől és a tranzisztortól az integrált áramkörig.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv az elektronikáról szól. Alapja ugyanennek a könyvtárnak az automatikusan összeállított francia kötete; itt a szócikkeket újra kiválogattuk: kihagytuk a városokat, az internetes szolgáltatásokat és más távoli témákat, és hozzáadtunk néhány eszközt, magyar tudósokat, valamint a Tungsramot és a Videotont.\n\nA könyv kilenc fejezetből áll. Az első az elektromosság és a jelek alapfogalmait adja meg, a második az elektronokról és a félvezetőkről szól. A harmadik és a negyedik az áramköröket és az alkatrészeket írja le, az ellenállástól az elektroncsőig, a tranzisztorig és a tirisztorig. Az ötödik az erősítést, az átalakítást és a mérést, a hatodik a logikát és az integrált áramköröket, a hetedik a processzorokat és a memóriát mutatja be. A nyolcadik az alkalmazásokról, az utolsó a feltalálókról, tudósokról és cégekről szól.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón tranzisztorok, az utolsó oldalon diódák láthatók. A könyvet Juhász Gyula „Telefon” című verse zárja 1920-ból, a Wikiforrásból: egy távoli hang, amelyet a kagyló hoz közel.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. A technika gyorsan változik, a processzorokról és a cégekről szóló adatok elavulhatnak. A hálózati feszültséggel végzett munka veszélyes.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "Telefon — Juhász Gyula\n\nHallom a hangod messze, mélyből,\nEgy régi nyárból száll felém,\nEgy mámoros és fényes éjből\nDalol, mint álom és remény.\n\nHallom a hangod, selyme simit,\nBársonya borzongat megint,\nA szavaid, e pajkos villik\nCsapata surran szivemig.\n\nA kagyló búg, ó áldott kagyló,\nMely ily dús gyöngyöket terem,\nÚgy érzem, édesbús viharzón\nA tenger zeng, a végtelen.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/Telefon",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Elektronika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektronika",
+     "selected": true
+    },
+    {
+     "title": "Villamosmérnök",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Villamosm%C3%A9rn%C3%B6k",
+     "selected": true
+    },
+    {
+     "title": "Mikroelektronika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mikroelektronika",
+     "selected": true
+    },
+    {
+     "title": "Beágyazott rendszer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Be%C3%A1gyazott_rendszer",
+     "selected": true
+    },
+    {
+     "title": "Analóg műszerek közös szerkezeti elemei",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Anal%C3%B3g_m%C5%B1szerek_k%C3%B6z%C3%B6s_szerkezeti_elemei",
+     "selected": true
+    },
+    {
+     "title": "Digitális",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Digit%C3%A1lis",
+     "selected": true
+    },
+    {
+     "title": "Elektromosság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektromoss%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Elektromos áram",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektromos_%C3%A1ram",
+     "selected": true
+    },
+    {
+     "title": "Elektromos feszültség",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektromos_fesz%C3%BClts%C3%A9g",
+     "selected": true
+    },
+    {
+     "title": "Elektromos mező",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektromos_mez%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Elektromágnesség",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektrom%C3%A1gness%C3%A9g",
+     "selected": true
+    },
+    {
+     "title": "Váltakozó áram",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/V%C3%A1ltakoz%C3%B3_%C3%A1ram",
+     "selected": true
+    },
+    {
+     "title": "Egyenáram",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Egyen%C3%A1ram",
+     "selected": true
+    },
+    {
+     "title": "Frekvencia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Frekvencia",
+     "selected": true
+    },
+    {
+     "title": "Elektromos ellenállás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektromos_ellen%C3%A1ll%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Elektromos vezetés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektromos_vezet%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Villamos szigetelő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Villamos_szigetel%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Joule-hő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Joule-h%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Elektromos kapacitás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektromos_kapacit%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Impedancia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Impedancia",
+     "selected": true
+    },
+    {
+     "title": "Meddő ellenállás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Medd%C5%91_ellen%C3%A1ll%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Volt",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Volt",
+     "selected": true
+    },
+    {
+     "title": "Hertz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hertz",
+     "selected": true
+    },
+    {
+     "title": "Rövidre zárás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%B6vidre_z%C3%A1r%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Elektron",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektron",
+     "selected": true
+    },
+    {
+     "title": "Elektronlyuk",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektronlyuk",
+     "selected": true
+    },
+    {
+     "title": "Alagúthatás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alag%C3%BAthat%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Anód",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/An%C3%B3d",
+     "selected": true
+    },
+    {
+     "title": "Katód",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kat%C3%B3d",
+     "selected": true
+    },
+    {
+     "title": "Félvezető",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%A9lvezet%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Dópolás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/D%C3%B3pol%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "P-n átmenet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/P-n_%C3%A1tmenet",
+     "selected": true
+    },
+    {
+     "title": "Kiürített tartomány",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ki%C3%BCr%C3%ADtett_tartom%C3%A1ny",
+     "selected": true
+    },
+    {
+     "title": "Szilícium",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szil%C3%ADcium",
+     "selected": true
+    },
+    {
+     "title": "Germánium",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Germ%C3%A1nium",
+     "selected": true
+    },
+    {
+     "title": "Szilícium-dioxid",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szil%C3%ADcium-dioxid",
+     "selected": true
+    },
+    {
+     "title": "Szerves félvezető",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szerves_f%C3%A9lvezet%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Gallium-arzenid",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gallium-arzenid",
+     "selected": true
+    },
+    {
+     "title": "Szilícium-karbid",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szil%C3%ADcium-karbid",
+     "selected": true
+    },
+    {
+     "title": "Réz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%A9z",
+     "selected": true
+    },
+    {
+     "title": "Áramkör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%81ramk%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Rezgőkör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rezg%C5%91k%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Kapcsoló",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kapcsol%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Ellenállás (áramköri alkatrész)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ellen%C3%A1ll%C3%A1s_%28%C3%A1ramk%C3%B6ri_alkatr%C3%A9sz%29",
+     "selected": true
+    },
+    {
+     "title": "Söntellenállás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/S%C3%B6ntellen%C3%A1ll%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Potenciométer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Potenciom%C3%A9ter",
+     "selected": true
+    },
+    {
+     "title": "Termisztor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Termisztor",
+     "selected": true
+    },
+    {
+     "title": "Kondenzátor (áramköri alkatrész)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kondenz%C3%A1tor_%28%C3%A1ramk%C3%B6ri_alkatr%C3%A9sz%29",
+     "selected": true
+    },
+    {
+     "title": "Ultrakapacitás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ultrakapacit%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Tekercs (áramköri alkatrész)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tekercs_%28%C3%A1ramk%C3%B6ri_alkatr%C3%A9sz%29",
+     "selected": true
+    },
+    {
+     "title": "Transzformátor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Transzform%C3%A1tor",
+     "selected": true
+    },
+    {
+     "title": "Nyomtatott huzalozású lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nyomtatott_huzaloz%C3%A1s%C3%BA_lemez",
+     "selected": true
+    },
+    {
+     "title": "Forrasztás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Forraszt%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Elektroncső",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektroncs%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Katódsugárcső",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kat%C3%B3dsug%C3%A1rcs%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Dióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Di%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Schottky-dióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Schottky-di%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Z-dióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Z-di%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Varikap dióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Varikap_di%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Alagútdióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alag%C3%BAtdi%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Szupresszor dióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szupresszor_di%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Gunn-dióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gunn-di%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Tranzisztor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tranzisztor",
+     "selected": true
+    },
+    {
+     "title": "IGBT",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/IGBT",
+     "selected": true
+    },
+    {
+     "title": "Tirisztor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tirisztor",
+     "selected": true
+    },
+    {
+     "title": "TRIAC",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/TRIAC",
+     "selected": true
+    },
+    {
+     "title": "Tápegység",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C3%A1pegys%C3%A9g",
+     "selected": true
+    },
+    {
+     "title": "Akkumulátor (energiatároló)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Akkumul%C3%A1tor_%28energiat%C3%A1rol%C3%B3%29",
+     "selected": true
+    },
+    {
+     "title": "Szárazelem",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A1razelem",
+     "selected": true
+    },
+    {
+     "title": "Erősítő áramkör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Er%C5%91s%C3%ADt%C5%91_%C3%A1ramk%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Műveleti erősítő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C5%B1veleti_er%C5%91s%C3%ADt%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Oszcillátor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Oszcill%C3%A1tor",
+     "selected": true
+    },
+    {
+     "title": "Diódás demodulátor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Di%C3%B3d%C3%A1s_demodul%C3%A1tor",
+     "selected": true
+    },
+    {
+     "title": "Fehér zaj (hang)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Feh%C3%A9r_zaj_%28hang%29",
+     "selected": true
+    },
+    {
+     "title": "Analóg-digitális átalakító",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Anal%C3%B3g-digit%C3%A1lis_%C3%A1talak%C3%ADt%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Érzékelő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89rz%C3%A9kel%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Oszcilloszkóp",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Oszcilloszk%C3%B3p",
+     "selected": true
+    },
+    {
+     "title": "Logikai kapu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Logikai_kapu",
+     "selected": true
+    },
+    {
+     "title": "Dióda–tranzisztor logika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Di%C3%B3da%E2%80%93tranzisztor_logika",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Tranzisztor–tranzisztor logika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tranzisztor%E2%80%93tranzisztor_logika",
+     "selected": true
+    },
+    {
+     "title": "Integrált áramkör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Integr%C3%A1lt_%C3%A1ramk%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Moore-törvény",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Moore-t%C3%B6rv%C3%A9ny",
+     "selected": true
+    },
+    {
+     "title": "MEMS",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/MEMS",
+     "selected": true
+    },
+    {
+     "title": "Alkalmazásspecifikus integrált áramkör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alkalmaz%C3%A1sspecifikus_integr%C3%A1lt_%C3%A1ramk%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Fotolitográfia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fotolitogr%C3%A1fia",
+     "selected": true
+    },
+    {
+     "title": "Central processing unit",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Central_processing_unit",
+     "selected": true
+    },
+    {
+     "title": "Mikrovezérlő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mikrovez%C3%A9rl%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Utasításkészlet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Utas%C3%ADt%C3%A1sk%C3%A9szlet",
+     "selected": true
+    },
+    {
+     "title": "Aritmetikai-logikai egység",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Aritmetikai-logikai_egys%C3%A9g",
+     "selected": true
+    },
+    {
+     "title": "Digitális jelprocesszor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Digit%C3%A1lis_jelprocesszor",
+     "selected": true
+    },
+    {
+     "title": "Graphics processing unit",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Graphics_processing_unit",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel 80486",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Intel_80486",
+     "selected": true
+    },
+    {
+     "title": "P5 (mikroarchitektúra)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/P5_%28mikroarchitekt%C3%BAra%29",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Intel Core 2",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Intel_Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "POWER4",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/POWER4",
+     "selected": true
+    },
+    {
+     "title": "Memória (számítástechnika)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mem%C3%B3ria_%28sz%C3%A1m%C3%ADt%C3%A1stechnika%29",
+     "selected": true
+    },
+    {
+     "title": "RAM",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/RAM",
+     "selected": true
+    },
+    {
+     "title": "Flashmemória",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Flashmem%C3%B3ria",
+     "selected": true
+    },
+    {
+     "title": "Számítógép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A1m%C3%ADt%C3%B3g%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Laptop",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Laptop",
+     "selected": true
+    },
+    {
+     "title": "Világító dióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vil%C3%A1g%C3%ADt%C3%B3_di%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "OLED",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/OLED",
+     "selected": true
+    },
+    {
+     "title": "Optocsatoló",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Optocsatol%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Fotocella",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fotocella",
+     "selected": true
+    },
+    {
+     "title": "Fotodióda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fotodi%C3%B3da",
+     "selected": true
+    },
+    {
+     "title": "Napelem",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Napelem",
+     "selected": true
+    },
+    {
+     "title": "Távközlés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C3%A1vk%C3%B6zl%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Rádiózás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%A1di%C3%B3z%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Antenna",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Antenna",
+     "selected": true
+    },
+    {
+     "title": "Okostelefon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Okostelefon",
+     "selected": true
+    },
+    {
+     "title": "Elektronikus zene",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektronikus_zene",
+     "selected": true
+    },
+    {
+     "title": "Robotika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Robotika",
+     "selected": true
+    },
+    {
+     "title": "Elektronmikroszkóp",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektronmikroszk%C3%B3p",
+     "selected": true
+    },
+    {
+     "title": "Jedlik Ányos",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jedlik_%C3%81nyos",
+     "selected": true
+    },
+    {
+     "title": "Lénárd Fülöp",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/L%C3%A9n%C3%A1rd_F%C3%BCl%C3%B6p",
+     "selected": true
+    },
+    {
+     "title": "Mihály Dénes",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mih%C3%A1ly_D%C3%A9nes",
+     "selected": true
+    },
+    {
+     "title": "Bay Zoltán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bay_Zolt%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Neumann János",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neumann_J%C3%A1nos",
+     "selected": true
+    },
+    {
+     "title": "John Bardeen",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/John_Bardeen",
+     "selected": true
+    },
+    {
+     "title": "Walter Brattain",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Walter_Brattain",
+     "selected": true
+    },
+    {
+     "title": "Jack Kilby",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jack_Kilby",
+     "selected": true
+    },
+    {
+     "title": "William Shockley (fizikus)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/William_Shockley_%28fizikus%29",
+     "selected": true
+    },
+    {
+     "title": "Gordon Moore",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gordon_Moore",
+     "selected": true
+    },
+    {
+     "title": "Bell Labs",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bell_Labs",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "Advanced Micro Devices",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Advanced_Micro_Devices",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Motorola, Inc.",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Motorola%2C_Inc.",
+     "selected": true
+    },
+    {
+     "title": "Nvidia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nvidia",
+     "selected": true
+    },
+    {
+     "title": "Philips",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Philips",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Samsung Electronics",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Samsung_Electronics",
+     "selected": true
+    },
+    {
+     "title": "Sony Corporation",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sony_Corporation",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    },
+    {
+     "title": "Tungsram",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tungsram",
+     "selected": true
+    },
+    {
+     "title": "Videoton Holding Zrt.",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Videoton_Holding_Zrt.",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Az elektronika és az elektromosság alapjai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:elektronika",
+      "hu:title:villamosmérnök",
+      "hu:title:mikroelektronika",
+      "hu:title:beágyazott rendszer",
+      "hu:title:analóg műszerek közös szerkezeti elemei",
+      "hu:title:digitális",
+      "hu:title:elektromosság",
+      "hu:title:elektromos áram",
+      "hu:title:elektromos feszültség",
+      "hu:title:elektromos mező",
+      "hu:title:elektromágnesség",
+      "hu:title:váltakozó áram",
+      "hu:title:egyenáram",
+      "hu:title:frekvencia",
+      "hu:title:elektromos ellenállás",
+      "hu:title:elektromos vezetés",
+      "hu:title:villamos szigetelő",
+      "hu:title:joule-hő",
+      "hu:title:elektromos kapacitás",
+      "hu:title:impedancia",
+      "hu:title:meddő ellenállás",
+      "hu:title:volt",
+      "hu:title:hertz",
+      "hu:title:rövidre zárás"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Elektronok és félvezetők",
+     "level": 1,
+     "article_keys": [
+      "hu:title:elektron",
+      "hu:title:elektronlyuk",
+      "hu:title:alagúthatás",
+      "hu:title:anód",
+      "hu:title:katód",
+      "hu:title:félvezető",
+      "hu:title:dópolás",
+      "hu:title:p-n átmenet",
+      "hu:title:kiürített tartomány",
+      "hu:title:szilícium",
+      "hu:title:germánium",
+      "hu:title:szilícium-dioxid",
+      "hu:title:szerves félvezető",
+      "hu:title:gallium-arzenid",
+      "hu:title:szilícium-karbid",
+      "hu:title:réz"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Áramkörök, alkatrészek és panelek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:áramkör",
+      "hu:title:rezgőkör",
+      "hu:title:kapcsoló",
+      "hu:title:ellenállás (áramköri alkatrész)",
+      "hu:title:söntellenállás",
+      "hu:title:potenciométer",
+      "hu:title:termisztor",
+      "hu:title:kondenzátor (áramköri alkatrész)",
+      "hu:title:ultrakapacitás",
+      "hu:title:tekercs (áramköri alkatrész)",
+      "hu:title:transzformátor",
+      "hu:title:nyomtatott huzalozású lemez",
+      "hu:title:forrasztás"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Elektroncsövek, diódák, tranzisztorok és tirisztorok",
+     "level": 1,
+     "article_keys": [
+      "hu:title:elektroncső",
+      "hu:title:katódsugárcső",
+      "hu:title:dióda",
+      "hu:title:schottky-dióda",
+      "hu:title:z-dióda",
+      "hu:title:varikap dióda",
+      "hu:title:alagútdióda",
+      "hu:title:szupresszor dióda",
+      "hu:title:gunn-dióda",
+      "hu:title:tranzisztor",
+      "hu:title:igbt",
+      "hu:title:tirisztor",
+      "hu:title:triac",
+      "hu:title:tápegység",
+      "hu:title:akkumulátor (energiatároló)",
+      "hu:title:szárazelem"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Erősítés, átalakítás és mérés",
+     "level": 1,
+     "article_keys": [
+      "hu:title:erősítő áramkör",
+      "hu:title:műveleti erősítő",
+      "hu:title:oszcillátor",
+      "hu:title:diódás demodulátor",
+      "hu:title:fehér zaj (hang)",
+      "hu:title:analóg-digitális átalakító",
+      "hu:title:érzékelő",
+      "hu:title:oszcilloszkóp"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Logika és integrált áramkörök",
+     "level": 1,
+     "article_keys": [
+      "hu:title:logikai kapu",
+      "hu:title:dióda–tranzisztor logika",
+      "hu:title:cmos",
+      "hu:title:tranzisztor–tranzisztor logika",
+      "hu:title:integrált áramkör",
+      "hu:title:moore-törvény",
+      "hu:title:mems",
+      "hu:title:alkalmazásspecifikus integrált áramkör",
+      "hu:title:fotolitográfia"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Processzorok, memória és számítógépek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:central processing unit",
+      "hu:title:mikrovezérlő",
+      "hu:title:utasításkészlet",
+      "hu:title:aritmetikai-logikai egység",
+      "hu:title:digitális jelprocesszor",
+      "hu:title:graphics processing unit",
+      "hu:title:intel 4004",
+      "hu:title:intel 80386",
+      "hu:title:intel 80486",
+      "hu:title:p5 (mikroarchitektúra)",
+      "hu:title:pentium 4",
+      "hu:title:intel core 2",
+      "hu:title:athlon",
+      "hu:title:sparc",
+      "hu:title:power4",
+      "hu:title:memória (számítástechnika)",
+      "hu:title:ram",
+      "hu:title:flashmemória",
+      "hu:title:számítógép",
+      "hu:title:laptop"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Fény, távközlés és alkalmazások",
+     "level": 1,
+     "article_keys": [
+      "hu:title:világító dióda",
+      "hu:title:oled",
+      "hu:title:optocsatoló",
+      "hu:title:fotocella",
+      "hu:title:fotodióda",
+      "hu:title:napelem",
+      "hu:title:távközlés",
+      "hu:title:rádiózás",
+      "hu:title:antenna",
+      "hu:title:okostelefon",
+      "hu:title:elektronikus zene",
+      "hu:title:robotika",
+      "hu:title:elektronmikroszkóp"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Feltalálók, tudósok és cégek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:jedlik ányos",
+      "hu:title:lénárd fülöp",
+      "hu:title:mihály dénes",
+      "hu:title:bay zoltán",
+      "hu:title:neumann jános",
+      "hu:title:john bardeen",
+      "hu:title:walter brattain",
+      "hu:title:jack kilby",
+      "hu:title:william shockley (fizikus)",
+      "hu:title:gordon moore",
+      "hu:title:bell labs",
+      "hu:title:ibm",
+      "hu:title:intel",
+      "hu:title:advanced micro devices",
+      "hu:title:texas instruments",
+      "hu:title:motorola, inc.",
+      "hu:title:nvidia",
+      "hu:title:philips",
+      "hu:title:qualcomm",
+      "hu:title:samsung electronics",
+      "hu:title:sony corporation",
+      "hu:title:stmicroelectronics",
+      "hu:title:toshiba",
+      "hu:title:tungsram",
+      "hu:title:videoton holding zrt."
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:elektronika",
+    "hu:title:villamosmérnök",
+    "hu:title:mikroelektronika",
+    "hu:title:beágyazott rendszer",
+    "hu:title:analóg műszerek közös szerkezeti elemei",
+    "hu:title:digitális",
+    "hu:title:elektromosság",
+    "hu:title:elektromos áram",
+    "hu:title:elektromos feszültség",
+    "hu:title:elektromos mező",
+    "hu:title:elektromágnesség",
+    "hu:title:váltakozó áram",
+    "hu:title:egyenáram",
+    "hu:title:frekvencia",
+    "hu:title:elektromos ellenállás",
+    "hu:title:elektromos vezetés",
+    "hu:title:villamos szigetelő",
+    "hu:title:joule-hő",
+    "hu:title:elektromos kapacitás",
+    "hu:title:impedancia",
+    "hu:title:meddő ellenállás",
+    "hu:title:volt",
+    "hu:title:hertz",
+    "hu:title:rövidre zárás",
+    "hu:title:elektron",
+    "hu:title:elektronlyuk",
+    "hu:title:alagúthatás",
+    "hu:title:anód",
+    "hu:title:katód",
+    "hu:title:félvezető",
+    "hu:title:dópolás",
+    "hu:title:p-n átmenet",
+    "hu:title:kiürített tartomány",
+    "hu:title:szilícium",
+    "hu:title:germánium",
+    "hu:title:szilícium-dioxid",
+    "hu:title:szerves félvezető",
+    "hu:title:gallium-arzenid",
+    "hu:title:szilícium-karbid",
+    "hu:title:réz",
+    "hu:title:áramkör",
+    "hu:title:rezgőkör",
+    "hu:title:kapcsoló",
+    "hu:title:ellenállás (áramköri alkatrész)",
+    "hu:title:söntellenállás",
+    "hu:title:potenciométer",
+    "hu:title:termisztor",
+    "hu:title:kondenzátor (áramköri alkatrész)",
+    "hu:title:ultrakapacitás",
+    "hu:title:tekercs (áramköri alkatrész)",
+    "hu:title:transzformátor",
+    "hu:title:nyomtatott huzalozású lemez",
+    "hu:title:forrasztás",
+    "hu:title:elektroncső",
+    "hu:title:katódsugárcső",
+    "hu:title:dióda",
+    "hu:title:schottky-dióda",
+    "hu:title:z-dióda",
+    "hu:title:varikap dióda",
+    "hu:title:alagútdióda",
+    "hu:title:szupresszor dióda",
+    "hu:title:gunn-dióda",
+    "hu:title:tranzisztor",
+    "hu:title:igbt",
+    "hu:title:tirisztor",
+    "hu:title:triac",
+    "hu:title:tápegység",
+    "hu:title:akkumulátor (energiatároló)",
+    "hu:title:szárazelem",
+    "hu:title:erősítő áramkör",
+    "hu:title:műveleti erősítő",
+    "hu:title:oszcillátor",
+    "hu:title:diódás demodulátor",
+    "hu:title:fehér zaj (hang)",
+    "hu:title:analóg-digitális átalakító",
+    "hu:title:érzékelő",
+    "hu:title:oszcilloszkóp",
+    "hu:title:logikai kapu",
+    "hu:title:dióda–tranzisztor logika",
+    "hu:title:cmos",
+    "hu:title:tranzisztor–tranzisztor logika",
+    "hu:title:integrált áramkör",
+    "hu:title:moore-törvény",
+    "hu:title:mems",
+    "hu:title:alkalmazásspecifikus integrált áramkör",
+    "hu:title:fotolitográfia",
+    "hu:title:central processing unit",
+    "hu:title:mikrovezérlő",
+    "hu:title:utasításkészlet",
+    "hu:title:aritmetikai-logikai egység",
+    "hu:title:digitális jelprocesszor",
+    "hu:title:graphics processing unit",
+    "hu:title:intel 4004",
+    "hu:title:intel 80386",
+    "hu:title:intel 80486",
+    "hu:title:p5 (mikroarchitektúra)",
+    "hu:title:pentium 4",
+    "hu:title:intel core 2",
+    "hu:title:athlon",
+    "hu:title:sparc",
+    "hu:title:power4",
+    "hu:title:memória (számítástechnika)",
+    "hu:title:ram",
+    "hu:title:flashmemória",
+    "hu:title:számítógép",
+    "hu:title:laptop",
+    "hu:title:világító dióda",
+    "hu:title:oled",
+    "hu:title:optocsatoló",
+    "hu:title:fotocella",
+    "hu:title:fotodióda",
+    "hu:title:napelem",
+    "hu:title:távközlés",
+    "hu:title:rádiózás",
+    "hu:title:antenna",
+    "hu:title:okostelefon",
+    "hu:title:elektronikus zene",
+    "hu:title:robotika",
+    "hu:title:elektronmikroszkóp",
+    "hu:title:jedlik ányos",
+    "hu:title:lénárd fülöp",
+    "hu:title:mihály dénes",
+    "hu:title:bay zoltán",
+    "hu:title:neumann jános",
+    "hu:title:john bardeen",
+    "hu:title:walter brattain",
+    "hu:title:jack kilby",
+    "hu:title:william shockley (fizikus)",
+    "hu:title:gordon moore",
+    "hu:title:bell labs",
+    "hu:title:ibm",
+    "hu:title:intel",
+    "hu:title:advanced micro devices",
+    "hu:title:texas instruments",
+    "hu:title:motorola, inc.",
+    "hu:title:nvidia",
+    "hu:title:philips",
+    "hu:title:qualcomm",
+    "hu:title:samsung electronics",
+    "hu:title:sony corporation",
+    "hu:title:stmicroelectronics",
+    "hu:title:toshiba",
+    "hu:title:tungsram",
+    "hu:title:videoton holding zrt."
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}

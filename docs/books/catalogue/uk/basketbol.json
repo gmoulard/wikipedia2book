@@ -1,0 +1,945 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-uk-basketbol",
+   "name": "Баскетбол",
+   "book_title": "Баскетбол",
+   "book_subtitle": "Від Джеймса Нейсміта до НБА та великих турнірів",
+   "book_author": "Створено за допомогою Wikipedia2Book - MCP",
+   "description": "Баскетбол народився 1891 року в американському спортзалі й став світовим спортом. Правила, НБА, великі гравці, турніри та баскетбол в Україні.",
+   "introduction": "Як відібрано статті цієї книги\nКнига розповідає про баскетбол, від перших правил Джеймса Нейсміта до сьогоднішніх турнірів. Це добірка французької книги тієї ж бібліотеки, укладеної автоматично; українські статті знайдено за посиланнями Вікіданих, а потім додано розділ про баскетбол в Україні.\n\nУ книзі сім розділів. Перший пояснює гру, майданчик, позиції та кидки. Другий представляє НБА та її клуби, третій — великих гравців і тренерів. Четвертий присвячено чемпіонатам світу та Європи, Олімпійським іграм і клубним турнірам. П’ятий розповідає про збірні, клуби та гравців України. Шостий веде до Франції, звідки походить вихідна книга. Останній показує жіночий баскетбол, гру три на три та стритбол.\n\nЩо містить кожна стаття\nКожна стаття — це офіційний PDF Вікіпедії без змін, у тому вигляді, який вона має в день створення книги, тому два примірники з різними датами можуть відрізнятися. Зміст веде на першу сторінку кожної статті, сторінки пронумеровано.\n\nСвітлини та вірш\nНа обкладинці — Майкл Джордан, на останній сторінці — Джеймс Нейсміт із м’ячем. Вірша про баскетбол у Вікіджерелах ми не знайшли, тому книгу завершує сонет Миколи Зерова «Навсикая»: в «Одіссеї» ця царівна грає з подругами в м’яч саме перед зустріччю з Одіссеєм.\n\nЩо слід мати на увазі\nДобірка неповна, і статті не було прочитано від початку до кінця. Вікіпедію пишуть добровольці: перевіряйте важливі для вас відомості за вказаними джерелами. Склади, рекорди й титули змінюються щосезону.\n\nЯк змінити цю книгу\nВідкрийте її у Wikipedia2Book, щоб вилучити, додати або перемістити статті, потім створіть PDF і експортуйте файл JSON, щоб її зберегти. Тексти статей поширюються за ліцензією CC BY-SA 4.0; кожна світлина має власну ліцензію, зазначену на сторінці файлу.",
+   "conclusion": "Навсикая — Микола Зеров\n\nФеацький квіте, серце Навсикає,\nЯк промінь злотний на піску морськім!\nПеред тобою — вбогий пілігрим\nІ море пурпурове і безкрає.\n\nТвій царський жест скликає бистру зграю\nСлужниць, пойнятих острахом німим,\nІ вроди й гідности струмистий німб\nНад чолом ніжним і дитячим сяє.\n\nА Одиссей стоїть, і сам не свій,\nПід чарами стрільчастих брів і вій,\nЛаден забути безліч мук і горя.\n\nЯсні й зцілюща, мов жива роса,\nРожевим сплеском Еллінського моря\nЙому сміється радісна Краса.\n\nДжерело: Wikisource, https://uk.wikisource.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0/%D0%9D%D0%B0%D0%B2%D1%81%D0%B8%D0%BA%D0%B0%D1%8F",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Баскетбол",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Джеймс Нейсміт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81_%D0%9D%D0%B5%D0%B9%D1%81%D0%BC%D1%96%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Баскетбольний майданчик",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BC%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D1%87%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Баскетбольний м'яч",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BC%27%D1%8F%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Позиції в баскетболі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D1%97_%D0%B2_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Розігруючий захисник",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D1%96%D0%B3%D1%80%D1%83%D1%8E%D1%87%D0%B8%D0%B9_%D0%B7%D0%B0%D1%85%D0%B8%D1%81%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Атакувальний захисник",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D1%85%D0%B8%D1%81%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Легкий форвард",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B3%D0%BA%D0%B8%D0%B9_%D1%84%D0%BE%D1%80%D0%B2%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Важкий форвард",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%B6%D0%BA%D0%B8%D0%B9_%D1%84%D0%BE%D1%80%D0%B2%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Центровий",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Слем-данк",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B5%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Триочковий кидок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BE%D1%87%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BA%D0%B8%D0%B4%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Підбирання (баскетбол)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B4%D0%B1%D0%B8%D1%80%D0%B0%D0%BD%D0%BD%D1%8F_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%29",
+     "selected": true
+    },
+    {
+     "title": "Передача (баскетбол)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B0_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%29",
+     "selected": true
+    },
+    {
+     "title": "Блокшот",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BB%D0%BE%D0%BA%D1%88%D0%BE%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Перехоплення (баскетбол)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%29",
+     "selected": true
+    },
+    {
+     "title": "Тренер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D0%BD%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Національна баскетбольна асоціація",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0_%D0%B0%D1%81%D0%BE%D1%86%D1%96%D0%B0%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Відбір НБА",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%B4%D0%B1%D1%96%D1%80_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Фінал НБА",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BD%D0%B0%D0%BB_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Матч усіх зірок НБА",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D1%87_%D1%83%D1%81%D1%96%D1%85_%D0%B7%D1%96%D1%80%D0%BE%D0%BA_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Найцінніший гравець НБА",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B9%D1%86%D1%96%D0%BD%D0%BD%D1%96%D1%88%D0%B8%D0%B9_%D0%B3%D1%80%D0%B0%D0%B2%D0%B5%D1%86%D1%8C_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Бостон Селтікс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%81%D1%82%D0%BE%D0%BD_%D0%A1%D0%B5%D0%BB%D1%82%D1%96%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Лос-Анджелес Лейкерс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D1%81-%D0%90%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%B5%D1%81_%D0%9B%D0%B5%D0%B9%D0%BA%D0%B5%D1%80%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Чикаго Буллз",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B8%D0%BA%D0%B0%D0%B3%D0%BE_%D0%91%D1%83%D0%BB%D0%BB%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Голден Стейт Ворріорз",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%B4%D0%B5%D0%BD_%D0%A1%D1%82%D0%B5%D0%B9%D1%82_%D0%92%D0%BE%D1%80%D1%80%D1%96%D0%BE%D1%80%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Сан-Антоніо Сперс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D1%96%D0%BE_%D0%A1%D0%BF%D0%B5%D1%80%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Нью-Йорк Нікс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D1%8C%D1%8E-%D0%99%D0%BE%D1%80%D0%BA_%D0%9D%D1%96%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Маямі Гіт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%8F%D0%BC%D1%96_%D0%93%D1%96%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Білл Расселл",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D0%BB%D0%BB_%D0%A0%D0%B0%D1%81%D1%81%D0%B5%D0%BB%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Вілт Чемберлейн",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BB%D1%82_%D0%A7%D0%B5%D0%BC%D0%B1%D0%B5%D1%80%D0%BB%D0%B5%D0%B9%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Джеррі Вест",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D1%80%D1%80%D1%96_%D0%92%D0%B5%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Оскар Робертсон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%81%D0%BA%D0%B0%D1%80_%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Карім Абдул-Джаббар",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%96%D0%BC_%D0%90%D0%B1%D0%B4%D1%83%D0%BB-%D0%94%D0%B6%D0%B0%D0%B1%D0%B1%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Джуліус Ірвінг",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D1%83%D0%BB%D1%96%D1%83%D1%81_%D0%86%D1%80%D0%B2%D1%96%D0%BD%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Меджик Джонсон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B6%D0%B8%D0%BA_%D0%94%D0%B6%D0%BE%D0%BD%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Ларрі Берд",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D1%80%D1%80%D1%96_%D0%91%D0%B5%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Майкл Джордан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D0%BA%D0%BB_%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Хакім Оладжувон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BA%D1%96%D0%BC_%D0%9E%D0%BB%D0%B0%D0%B4%D0%B6%D1%83%D0%B2%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Шакіл О'Ніл",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BA%D1%96%D0%BB_%D0%9E%27%D0%9D%D1%96%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Тім Данкан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%96%D0%BC_%D0%94%D0%B0%D0%BD%D0%BA%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Кобі Браянт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B1%D1%96_%D0%91%D1%80%D0%B0%D1%8F%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Леброн Джеймс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B1%D1%80%D0%BE%D0%BD_%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Стефен Каррі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%84%D0%B5%D0%BD_%D0%9A%D0%B0%D1%80%D1%80%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Кевін Дюрант",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B5%D0%B2%D1%96%D0%BD_%D0%94%D1%8E%D1%80%D0%B0%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Дірк Новіцкі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D1%80%D0%BA_%D0%9D%D0%BE%D0%B2%D1%96%D1%86%D0%BA%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Янніс Адетокунбо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%AF%D0%BD%D0%BD%D1%96%D1%81_%D0%90%D0%B4%D0%B5%D1%82%D0%BE%D0%BA%D1%83%D0%BD%D0%B1%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Нікола Йокич",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D1%96%D0%BA%D0%BE%D0%BB%D0%B0_%D0%99%D0%BE%D0%BA%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Пет Райлі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82_%D0%A0%D0%B0%D0%B9%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Філ Джексон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BB_%D0%94%D0%B6%D0%B5%D0%BA%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Ред Ауербах",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B4_%D0%90%D1%83%D0%B5%D1%80%D0%B1%D0%B0%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Міжнародна федерація баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%B6%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0_%D1%84%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D1%96%D1%8F_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Чемпіонат світу з баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D1%96%D0%BE%D0%BD%D0%B0%D1%82_%D1%81%D0%B2%D1%96%D1%82%D1%83_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Чемпіонат світу з баскетболу серед жінок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D1%96%D0%BE%D0%BD%D0%B0%D1%82_%D1%81%D0%B2%D1%96%D1%82%D1%83_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83_%D1%81%D0%B5%D1%80%D0%B5%D0%B4_%D0%B6%D1%96%D0%BD%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол на Олімпійських іграх",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_%D0%BD%D0%B0_%D0%9E%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%96%D0%B3%D1%80%D0%B0%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Євробаскет",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%84%D0%B2%D1%80%D0%BE%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Євроліга",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%84%D0%B2%D1%80%D0%BE%D0%BB%D1%96%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Єврокубок з баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%84%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%D0%BE%D0%BA_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Збірна США з баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B1%D1%96%D1%80%D0%BD%D0%B0_%D0%A1%D0%A8%D0%90_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол на літніх Олімпійських іграх 1992",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_%D0%BD%D0%B0_%D0%BB%D1%96%D1%82%D0%BD%D1%96%D1%85_%D0%9E%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%96%D0%B3%D1%80%D0%B0%D1%85_1992",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол в Україні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_%D0%B2_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Федерація баскетболу України",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D1%96%D1%8F_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Збірна України з баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B1%D1%96%D1%80%D0%BD%D0%B0_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Жіноча збірна України з баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%96%D1%96%D0%BD%D0%BE%D1%87%D0%B0_%D0%B7%D0%B1%D1%96%D1%80%D0%BD%D0%B0_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Українська баскетбольна суперліга",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0_%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%BB%D1%96%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кубок України з баскетболу серед чоловіків",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%B1%D0%BE%D0%BA_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83_%D1%81%D0%B5%D1%80%D0%B5%D0%B4_%D1%87%D0%BE%D0%BB%D0%BE%D0%B2%D1%96%D0%BA%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Будівельник (баскетбольний клуб)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B4%D1%96%D0%B2%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Маріуполь (муніципальний баскетбольний клуб)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%96%D1%83%D0%BF%D0%BE%D0%BB%D1%8C_%28%D0%BC%D1%83%D0%BD%D1%96%D1%86%D0%B8%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Дніпро (баскетбольний клуб)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Одеса (баскетбольний клуб)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B4%D0%B5%D1%81%D0%B0_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Хімік (баскетбольний клуб)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A5%D1%96%D0%BC%D1%96%D0%BA_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Черкаські Мавпи",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BA%D0%B0%D1%81%D1%8C%D0%BA%D1%96_%D0%9C%D0%B0%D0%B2%D0%BF%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Прометей (баскетбольний клуб)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BC%D0%B5%D1%82%D0%B5%D0%B9_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Збірна СРСР з баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B1%D1%96%D1%80%D0%BD%D0%B0_%D0%A1%D0%A0%D0%A1%D0%A0_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Білостінний Олександр Михайлович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D0%BB%D0%BE%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B8%D0%B9_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Ткаченко Володимир Петрович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BA%D0%B0%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Волков Олександр Анатолійович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Потапенко Віталій Миколайович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B0%D0%BF%D0%B5%D0%BD%D0%BA%D0%BE_%D0%92%D1%96%D1%82%D0%B0%D0%BB%D1%96%D0%B9_%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Медведенко Станіслав Юрійович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%BA%D0%BE_%D0%A1%D1%82%D0%B0%D0%BD%D1%96%D1%81%D0%BB%D0%B0%D0%B2_%D0%AE%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Фесенко Кирило Анатолійович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B5%D1%81%D0%B5%D0%BD%D0%BA%D0%BE_%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BE_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Лень Олексій Юрійович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BD%D1%8C_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D0%B9_%D0%AE%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Михайлюк Святослав Юрійович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D1%8E%D0%BA_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D1%81%D0%BB%D0%B0%D0%B2_%D0%AE%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Чемпіонат Франції з баскетболу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D1%96%D0%BE%D0%BD%D0%B0%D1%82_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%96%D1%97_%D0%B7_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Тоні Паркер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BD%D1%96_%D0%9F%D0%B0%D1%80%D0%BA%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Боріс Діао",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%96%D1%81_%D0%94%D1%96%D0%B0%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ніколя Батум",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D1%96%D0%BA%D0%BE%D0%BB%D1%8F_%D0%91%D0%B0%D1%82%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Руді Гобер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D1%96_%D0%93%D0%BE%D0%B1%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Віктор Вембаньяма",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80_%D0%92%D0%B5%D0%BC%D0%B1%D0%B0%D0%BD%D1%8C%D1%8F%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "АСВЕЛ",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%A1%D0%92%D0%95%D0%9B",
+     "selected": true
+    },
+    {
+     "title": "Лімож (баскетбольний клуб)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%BC%D0%BE%D0%B6_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Жіноча національна баскетбольна асоціація",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%96%D1%96%D0%BD%D0%BE%D1%87%D0%B0_%D0%BD%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0_%D0%B0%D1%81%D0%BE%D1%86%D1%96%D0%B0%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол 3x3",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_3x3",
+     "selected": true
+    },
+    {
+     "title": "Стрітбол",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D1%96%D1%82%D0%B1%D0%BE%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Шеріл Свупс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D1%96%D0%BB_%D0%A1%D0%B2%D1%83%D0%BF%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Ліза Леслі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B7%D0%B0_%D0%9B%D0%B5%D1%81%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Даяна Торасі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B0%D1%8F%D0%BD%D0%B0_%D0%A2%D0%BE%D1%80%D0%B0%D1%81%D1%96",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Гра та її правила",
+     "level": 1,
+     "article_keys": [
+      "uk:title:баскетбол",
+      "uk:title:джеймс нейсміт",
+      "uk:title:баскетбольний майданчик",
+      "uk:title:баскетбольний м'яч",
+      "uk:title:позиції в баскетболі",
+      "uk:title:розігруючий захисник",
+      "uk:title:атакувальний захисник",
+      "uk:title:легкий форвард",
+      "uk:title:важкий форвард",
+      "uk:title:центровий",
+      "uk:title:слем-данк",
+      "uk:title:триочковий кидок",
+      "uk:title:підбирання (баскетбол)",
+      "uk:title:передача (баскетбол)",
+      "uk:title:блокшот",
+      "uk:title:перехоплення (баскетбол)",
+      "uk:title:тренер"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "НБА",
+     "level": 1,
+     "article_keys": [
+      "uk:title:національна баскетбольна асоціація",
+      "uk:title:відбір нба",
+      "uk:title:фінал нба",
+      "uk:title:матч усіх зірок нба",
+      "uk:title:найцінніший гравець нба",
+      "uk:title:бостон селтікс",
+      "uk:title:лос-анджелес лейкерс",
+      "uk:title:чикаго буллз",
+      "uk:title:голден стейт ворріорз",
+      "uk:title:сан-антоніо сперс",
+      "uk:title:нью-йорк нікс",
+      "uk:title:маямі гіт"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Легенди",
+     "level": 1,
+     "article_keys": [
+      "uk:title:білл расселл",
+      "uk:title:вілт чемберлейн",
+      "uk:title:джеррі вест",
+      "uk:title:оскар робертсон",
+      "uk:title:карім абдул-джаббар",
+      "uk:title:джуліус ірвінг",
+      "uk:title:меджик джонсон",
+      "uk:title:ларрі берд",
+      "uk:title:майкл джордан",
+      "uk:title:хакім оладжувон",
+      "uk:title:шакіл о'ніл",
+      "uk:title:тім данкан",
+      "uk:title:кобі браянт",
+      "uk:title:леброн джеймс",
+      "uk:title:стефен каррі",
+      "uk:title:кевін дюрант",
+      "uk:title:дірк новіцкі",
+      "uk:title:янніс адетокунбо",
+      "uk:title:нікола йокич",
+      "uk:title:пет райлі",
+      "uk:title:філ джексон",
+      "uk:title:ред ауербах"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Міжнародні турніри",
+     "level": 1,
+     "article_keys": [
+      "uk:title:міжнародна федерація баскетболу",
+      "uk:title:чемпіонат світу з баскетболу",
+      "uk:title:чемпіонат світу з баскетболу серед жінок",
+      "uk:title:баскетбол на олімпійських іграх",
+      "uk:title:євробаскет",
+      "uk:title:євроліга",
+      "uk:title:єврокубок з баскетболу",
+      "uk:title:збірна сша з баскетболу",
+      "uk:title:баскетбол на літніх олімпійських іграх 1992"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Баскетбол в Україні",
+     "level": 1,
+     "article_keys": [
+      "uk:title:баскетбол в україні",
+      "uk:title:федерація баскетболу україни",
+      "uk:title:збірна україни з баскетболу",
+      "uk:title:жіноча збірна україни з баскетболу",
+      "uk:title:українська баскетбольна суперліга",
+      "uk:title:кубок україни з баскетболу серед чоловіків",
+      "uk:title:будівельник (баскетбольний клуб)",
+      "uk:title:маріуполь (муніципальний баскетбольний клуб)",
+      "uk:title:дніпро (баскетбольний клуб)",
+      "uk:title:одеса (баскетбольний клуб)",
+      "uk:title:хімік (баскетбольний клуб)",
+      "uk:title:черкаські мавпи",
+      "uk:title:прометей (баскетбольний клуб)",
+      "uk:title:збірна срср з баскетболу",
+      "uk:title:білостінний олександр михайлович",
+      "uk:title:ткаченко володимир петрович",
+      "uk:title:волков олександр анатолійович",
+      "uk:title:потапенко віталій миколайович",
+      "uk:title:медведенко станіслав юрійович",
+      "uk:title:фесенко кирило анатолійович",
+      "uk:title:лень олексій юрійович",
+      "uk:title:михайлюк святослав юрійович"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Баскетбол у Франції",
+     "level": 1,
+     "article_keys": [
+      "uk:title:чемпіонат франції з баскетболу",
+      "uk:title:тоні паркер",
+      "uk:title:боріс діао",
+      "uk:title:ніколя батум",
+      "uk:title:руді гобер",
+      "uk:title:віктор вембаньяма",
+      "uk:title:асвел",
+      "uk:title:лімож (баскетбольний клуб)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Інші різновиди гри",
+     "level": 1,
+     "article_keys": [
+      "uk:title:жіноча національна баскетбольна асоціація",
+      "uk:title:баскетбол 3x3",
+      "uk:title:стрітбол",
+      "uk:title:шеріл свупс",
+      "uk:title:ліза леслі",
+      "uk:title:даяна торасі"
+     ]
+    }
+   ],
+   "article_order": [
+    "uk:title:баскетбол",
+    "uk:title:джеймс нейсміт",
+    "uk:title:баскетбольний майданчик",
+    "uk:title:баскетбольний м'яч",
+    "uk:title:позиції в баскетболі",
+    "uk:title:розігруючий захисник",
+    "uk:title:атакувальний захисник",
+    "uk:title:легкий форвард",
+    "uk:title:важкий форвард",
+    "uk:title:центровий",
+    "uk:title:слем-данк",
+    "uk:title:триочковий кидок",
+    "uk:title:підбирання (баскетбол)",
+    "uk:title:передача (баскетбол)",
+    "uk:title:блокшот",
+    "uk:title:перехоплення (баскетбол)",
+    "uk:title:тренер",
+    "uk:title:національна баскетбольна асоціація",
+    "uk:title:відбір нба",
+    "uk:title:фінал нба",
+    "uk:title:матч усіх зірок нба",
+    "uk:title:найцінніший гравець нба",
+    "uk:title:бостон селтікс",
+    "uk:title:лос-анджелес лейкерс",
+    "uk:title:чикаго буллз",
+    "uk:title:голден стейт ворріорз",
+    "uk:title:сан-антоніо сперс",
+    "uk:title:нью-йорк нікс",
+    "uk:title:маямі гіт",
+    "uk:title:білл расселл",
+    "uk:title:вілт чемберлейн",
+    "uk:title:джеррі вест",
+    "uk:title:оскар робертсон",
+    "uk:title:карім абдул-джаббар",
+    "uk:title:джуліус ірвінг",
+    "uk:title:меджик джонсон",
+    "uk:title:ларрі берд",
+    "uk:title:майкл джордан",
+    "uk:title:хакім оладжувон",
+    "uk:title:шакіл о'ніл",
+    "uk:title:тім данкан",
+    "uk:title:кобі браянт",
+    "uk:title:леброн джеймс",
+    "uk:title:стефен каррі",
+    "uk:title:кевін дюрант",
+    "uk:title:дірк новіцкі",
+    "uk:title:янніс адетокунбо",
+    "uk:title:нікола йокич",
+    "uk:title:пет райлі",
+    "uk:title:філ джексон",
+    "uk:title:ред ауербах",
+    "uk:title:міжнародна федерація баскетболу",
+    "uk:title:чемпіонат світу з баскетболу",
+    "uk:title:чемпіонат світу з баскетболу серед жінок",
+    "uk:title:баскетбол на олімпійських іграх",
+    "uk:title:євробаскет",
+    "uk:title:євроліга",
+    "uk:title:єврокубок з баскетболу",
+    "uk:title:збірна сша з баскетболу",
+    "uk:title:баскетбол на літніх олімпійських іграх 1992",
+    "uk:title:баскетбол в україні",
+    "uk:title:федерація баскетболу україни",
+    "uk:title:збірна україни з баскетболу",
+    "uk:title:жіноча збірна україни з баскетболу",
+    "uk:title:українська баскетбольна суперліга",
+    "uk:title:кубок україни з баскетболу серед чоловіків",
+    "uk:title:будівельник (баскетбольний клуб)",
+    "uk:title:маріуполь (муніципальний баскетбольний клуб)",
+    "uk:title:дніпро (баскетбольний клуб)",
+    "uk:title:одеса (баскетбольний клуб)",
+    "uk:title:хімік (баскетбольний клуб)",
+    "uk:title:черкаські мавпи",
+    "uk:title:прометей (баскетбольний клуб)",
+    "uk:title:збірна срср з баскетболу",
+    "uk:title:білостінний олександр михайлович",
+    "uk:title:ткаченко володимир петрович",
+    "uk:title:волков олександр анатолійович",
+    "uk:title:потапенко віталій миколайович",
+    "uk:title:медведенко станіслав юрійович",
+    "uk:title:фесенко кирило анатолійович",
+    "uk:title:лень олексій юрійович",
+    "uk:title:михайлюк святослав юрійович",
+    "uk:title:чемпіонат франції з баскетболу",
+    "uk:title:тоні паркер",
+    "uk:title:боріс діао",
+    "uk:title:ніколя батум",
+    "uk:title:руді гобер",
+    "uk:title:віктор вембаньяма",
+    "uk:title:асвел",
+    "uk:title:лімож (баскетбольний клуб)",
+    "uk:title:жіноча національна баскетбольна асоціація",
+    "uk:title:баскетбол 3x3",
+    "uk:title:стрітбол",
+    "uk:title:шеріл свупс",
+    "uk:title:ліза леслі",
+    "uk:title:даяна торасі"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}

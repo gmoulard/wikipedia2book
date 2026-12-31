@@ -1,0 +1,1114 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-velke-kockovite-selmy",
+   "name": "Velké kočkovité šelmy",
+   "book_title": "Velké kočkovité šelmy",
+   "book_subtitle": "Lvi, tygři, levharti, jaguáři a gepardi",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Jak žijí velké kočky od afrických savan po asijské hory, odkud pocházejí a jaké místo mají v mýtech, umění a knihách.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha představuje velké kočkovité šelmy na 114 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat.\n\nPostupuje od obecného ke zvláštnímu. První kapitola popisuje čeleď kočkovitých a její vyhynulé příbuzné, například šavlozubé šelmy. Následují lev, tygr, levharti s jaguárem a nakonec gepard, puma a rysové. Další kapitola se věnuje ochraně, pytláctví a drezuře. Poslední dvě ukazují, jak se velké kočky dostaly do znaků, bájí, soch, knih a filmů.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce je lev z národního parku Serengeti, na poslední straně tygr sumaterský ve washingtonské zoologické zahradě. Závěr tvoří báseň Lev od Catulla Mendèse v překladu Jaroslava Vrchlického: hladový lev v aréně ušetří mladou křesťanku.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Zařazeny jsou i menší kočky, jako rysové, a údaje o ohrožení druhů se mění.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "Lev — Catulle Mendès, přeložil Jaroslav Vrchlický\n\nŽe byla křesťankou, že nechtěla ta děva\nse bohům klaněti ať z hlíny nebo z dřeva,\nni pálit kadidlo, ni do orgií chodit,\nsám praetor poručil ji dravým šelmám hodit.\nŽe byla mladičká, že líčko se jí rdělo,\nkdyž oko soudcovo nečisté na ní tkvělo,\nve soudu výroku poslední věta zněla,\nže musí v arenu jít na smrt nahá celá.\n\nJen dlouhý, cudný vlas jí prsy kryl a boky\nkdyž vešla do cirku.\n\nRáznými čtyřmi skoky\nlev přiběh’ hladový a s plesem v před se řítil,\njak z mříže vyskočil, juž kořist svoji cítil,\nlid patřil v úžasu a žárlil, jak se chvělo\nu rudé tlamy lva to lilijové tělo,\na hnusnou rozkoší jat ukazoval sobě,\njak lev ji pohladí a roztrhá v též době;\na ona přes ňadra své vlasy táhla v studu.\n\nA zatím zvolna lev, vrah, který vraždí z pudu,\njuž polo otvíral svůj krvelačný jícen.\n\n„Lve!“ řekla křesťanka.\n\nHle, náhle ve prach zřícen\non lehá k nohoum jí, k ní lichotí se, točí —\na nahou že ji zřel, hned obě zavřel oči.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/Poesie_francouzsk%C3%A1_nov%C3%A9_doby/Lev",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kočkovití",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ko%C4%8Dkovit%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Velké kočky",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Velk%C3%A9_ko%C4%8Dky",
+     "selected": true
+    },
+    {
+     "title": "Panthera",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Panthera",
+     "selected": true
+    },
+    {
+     "title": "Malé kočky",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mal%C3%A9_ko%C4%8Dky",
+     "selected": true
+    },
+    {
+     "title": "Kočkotvární",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ko%C4%8Dkotv%C3%A1rn%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Vibrisy",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vibrisy",
+     "selected": true
+    },
+    {
+     "title": "Melanismus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Melanismus",
+     "selected": true
+    },
+    {
+     "title": "Černý panter",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8Cern%C3%BD_panter",
+     "selected": true
+    },
+    {
+     "title": "Leucismus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Leucismus",
+     "selected": true
+    },
+    {
+     "title": "Proailurus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Proailurus",
+     "selected": true
+    },
+    {
+     "title": "Machairodontinae",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Machairodontinae",
+     "selected": true
+    },
+    {
+     "title": "Smilodon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Smilodon",
+     "selected": true
+    },
+    {
+     "title": "Homotherium",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Homotherium",
+     "selected": true
+    },
+    {
+     "title": "Machairodus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Machairodus",
+     "selected": true
+    },
+    {
+     "title": "Megantereon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Megantereon",
+     "selected": true
+    },
+    {
+     "title": "Dinofelis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dinofelis",
+     "selected": true
+    },
+    {
+     "title": "Xenosmilus hodsonae",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Xenosmilus_hodsonae",
+     "selected": true
+    },
+    {
+     "title": "Lev jeskynní",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lev_jeskynn%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Lev americký",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lev_americk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Panthera gombaszoegensis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Panthera_gombaszoegensis",
+     "selected": true
+    },
+    {
+     "title": "Panthera palaeosinensis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Panthera_palaeosinensis",
+     "selected": true
+    },
+    {
+     "title": "Panthera blytheae",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Panthera_blytheae",
+     "selected": true
+    },
+    {
+     "title": "Miracinonyx",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Miracinonyx",
+     "selected": true
+    },
+    {
+     "title": "Liger",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Liger",
+     "selected": true
+    },
+    {
+     "title": "Tigon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tigon",
+     "selected": true
+    },
+    {
+     "title": "Leopon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Leopon",
+     "selected": true
+    },
+    {
+     "title": "Pumapard",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pumapard",
+     "selected": true
+    },
+    {
+     "title": "Lev",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lev",
+     "selected": true
+    },
+    {
+     "title": "Lev berberský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lev_berbersk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Lev perský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lev_persk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Lev kapský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lev_kapsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Lidožravá zvířata",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lido%C5%BErav%C3%A1_zv%C3%AD%C5%99ata",
+     "selected": true
+    },
+    {
+     "title": "Lvice Elsa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lvice_Elsa",
+     "selected": true
+    },
+    {
+     "title": "Joy Adamsonová",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Joy_Adamsonov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "George Adamson",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/George_Adamson",
+     "selected": true
+    },
+    {
+     "title": "Národní park Gír",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/N%C3%A1rodn%C3%AD_park_G%C3%ADr",
+     "selected": true
+    },
+    {
+     "title": "Serengeti",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Serengeti",
+     "selected": true
+    },
+    {
+     "title": "Krugerův národní park",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kruger%C5%AFv_n%C3%A1rodn%C3%AD_park",
+     "selected": true
+    },
+    {
+     "title": "Masai Mara",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Masai_Mara",
+     "selected": true
+    },
+    {
+     "title": "Tygr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr",
+     "selected": true
+    },
+    {
+     "title": "Tygr indický",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_indick%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr ussurijský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_ussurijsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr sumaterský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_sumatersk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr indočínský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_indo%C4%8D%C3%ADnsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr malajský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_malajsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr čínský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_%C4%8D%C3%ADnsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr jávský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_j%C3%A1vsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr balijský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_balijsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Tygr kaspický",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tygr_kaspick%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Maltézský tygr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Malt%C3%A9zsk%C3%BD_tygr",
+     "selected": true
+    },
+    {
+     "title": "Čampávatský lidožrout",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8Camp%C3%A1vatsk%C3%BD_lido%C5%BErout",
+     "selected": true
+    },
+    {
+     "title": "Jim Corbett",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jim_Corbett",
+     "selected": true
+    },
+    {
+     "title": "Sundarbans",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sundarbans",
+     "selected": true
+    },
+    {
+     "title": "Národní park Sundarbans",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/N%C3%A1rodn%C3%AD_park_Sundarbans",
+     "selected": true
+    },
+    {
+     "title": "Národní park Ranthambhór",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/N%C3%A1rodn%C3%AD_park_Ranthambh%C3%B3r",
+     "selected": true
+    },
+    {
+     "title": "Národní park Kanha",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/N%C3%A1rodn%C3%AD_park_Kanha",
+     "selected": true
+    },
+    {
+     "title": "Národní park Jima Corbetta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/N%C3%A1rodn%C3%AD_park_Jima_Corbetta",
+     "selected": true
+    },
+    {
+     "title": "Levhart skvrnitý",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_skvrnit%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart africký",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_africk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart mandžuský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_mand%C5%BEusk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart čínský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_%C4%8D%C3%ADnsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart jávský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_j%C3%A1vsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart perský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_persk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart arabský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_arabsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart indický",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_indick%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart cejlonský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_cejlonsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Levhart zanzibarský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_zanzibarsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Irbis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Irbis",
+     "selected": true
+    },
+    {
+     "title": "Snow Leopard Trust",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Snow_Leopard_Trust",
+     "selected": true
+    },
+    {
+     "title": "George Schaller",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/George_Schaller",
+     "selected": true
+    },
+    {
+     "title": "Levhart obláčkový",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_obl%C3%A1%C4%8Dkov%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Neofelis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neofelis",
+     "selected": true
+    },
+    {
+     "title": "Levhart Diardův",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Levhart_Diard%C5%AFv",
+     "selected": true
+    },
+    {
+     "title": "Tchajwanský pardál obláčkový",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tchajwansk%C3%BD_pard%C3%A1l_obl%C3%A1%C4%8Dkov%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Jaguár americký",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jagu%C3%A1r_americk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Pantanal",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pantanal",
+     "selected": true
+    },
+    {
+     "title": "Alan Rabinowitz",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Alan_Rabinowitz",
+     "selected": true
+    },
+    {
+     "title": "Gepard štíhlý",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gepard_%C5%A1t%C3%ADhl%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Gepard indický",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gepard_indick%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Puma americká",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Puma_americk%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Puma (rod)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Puma_%28rod%29",
+     "selected": true
+    },
+    {
+     "title": "Puma floridská",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Puma_floridsk%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Rys (rod)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rys_%28rod%29",
+     "selected": true
+    },
+    {
+     "title": "Rys ostrovid",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rys_ostrovid",
+     "selected": true
+    },
+    {
+     "title": "Rys iberský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rys_ibersk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Rys kanadský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rys_kanadsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Rys červený",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rys_%C4%8Derven%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Úmluva o mezinárodním obchodu s ohroženými druhy volně žijících živočichů a planě rostoucích rostlin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C3%9Amluva_o_mezin%C3%A1rodn%C3%ADm_obchodu_s_ohro%C5%BEen%C3%BDmi_druhy_voln%C4%9B_%C5%BEij%C3%ADc%C3%ADch_%C5%BEivo%C4%8Dich%C5%AF_a_plan%C4%9B_rostouc%C3%ADch_rostlin",
+     "selected": true
+    },
+    {
+     "title": "Pytláctví",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pytl%C3%A1ctv%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Lovecká trofej",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Loveck%C3%A1_trofej",
+     "selected": true
+    },
+    {
+     "title": "Drezura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Drezura",
+     "selected": true
+    },
+    {
+     "title": "Menažerie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mena%C5%BEerie",
+     "selected": true
+    },
+    {
+     "title": "Lev (heraldika)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lev_%28heraldika%29",
+     "selected": true
+    },
+    {
+     "title": "Belfortský lev",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Belfortsk%C3%BD_lev",
+     "selected": true
+    },
+    {
+     "title": "Nemejský lev",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nemejsk%C3%BD_lev",
+     "selected": true
+    },
+    {
+     "title": "Sachmet",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sachmet",
+     "selected": true
+    },
+    {
+     "title": "Sfinx",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sfinx",
+     "selected": true
+    },
+    {
+     "title": "Durga",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Durga",
+     "selected": true
+    },
+    {
+     "title": "Souhvězdí Lva",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Souhv%C4%9Bzd%C3%AD_Lva",
+     "selected": true
+    },
+    {
+     "title": "Lví tanec",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lv%C3%AD_tanec",
+     "selected": true
+    },
+    {
+     "title": "Čínský lev",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8C%C3%ADnsk%C3%BD_lev",
+     "selected": true
+    },
+    {
+     "title": "Lví muž",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lv%C3%AD_mu%C5%BE",
+     "selected": true
+    },
+    {
+     "title": "Lví brána (Mykény)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lv%C3%AD_br%C3%A1na_%28Myk%C3%A9ny%29",
+     "selected": true
+    },
+    {
+     "title": "Antoine-Louis Barye",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Antoine-Louis_Barye",
+     "selected": true
+    },
+    {
+     "title": "Spící cikánka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sp%C3%ADc%C3%AD_cik%C3%A1nka",
+     "selected": true
+    },
+    {
+     "title": "Chauvetova jeskyně",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chauvetova_jeskyn%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Knihy džunglí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Knihy_d%C5%BEungl%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Lví král (film, 1994)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lv%C3%AD_kr%C3%A1l_%28film%2C_1994%29",
+     "selected": true
+    },
+    {
+     "title": "Pí a jeho život",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/P%C3%AD_a_jeho_%C5%BEivot",
+     "selected": true
+    },
+    {
+     "title": "Pí a jeho život (film)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/P%C3%AD_a_jeho_%C5%BEivot_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "The Tyger",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/The_Tyger",
+     "selected": true
+    },
+    {
+     "title": "La Panthère des neiges",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/La_Panth%C3%A8re_des_neiges",
+     "selected": true
+    },
+    {
+     "title": "Lovci lvů",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lovci_lv%C5%AF",
+     "selected": true
+    },
+    {
+     "title": "Leopardí žena",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Leopard%C3%AD_%C5%BEena",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Čeleď a její předkové",
+     "level": 1,
+     "article_keys": [
+      "cs:title:kočkovití",
+      "cs:title:velké kočky",
+      "cs:title:panthera",
+      "cs:title:malé kočky",
+      "cs:title:kočkotvární",
+      "cs:title:vibrisy",
+      "cs:title:melanismus",
+      "cs:title:černý panter",
+      "cs:title:leucismus",
+      "cs:title:proailurus",
+      "cs:title:machairodontinae",
+      "cs:title:smilodon",
+      "cs:title:homotherium",
+      "cs:title:machairodus",
+      "cs:title:megantereon",
+      "cs:title:dinofelis",
+      "cs:title:xenosmilus hodsonae",
+      "cs:title:lev jeskynní",
+      "cs:title:lev americký",
+      "cs:title:panthera gombaszoegensis",
+      "cs:title:panthera palaeosinensis",
+      "cs:title:panthera blytheae",
+      "cs:title:miracinonyx",
+      "cs:title:liger",
+      "cs:title:tigon",
+      "cs:title:leopon",
+      "cs:title:pumapard"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Lev",
+     "level": 1,
+     "article_keys": [
+      "cs:title:lev",
+      "cs:title:lev berberský",
+      "cs:title:lev perský",
+      "cs:title:lev kapský",
+      "cs:title:lidožravá zvířata",
+      "cs:title:lvice elsa",
+      "cs:title:joy adamsonová",
+      "cs:title:george adamson",
+      "cs:title:národní park gír",
+      "cs:title:serengeti",
+      "cs:title:krugerův národní park",
+      "cs:title:masai mara"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Tygr",
+     "level": 1,
+     "article_keys": [
+      "cs:title:tygr",
+      "cs:title:tygr indický",
+      "cs:title:tygr ussurijský",
+      "cs:title:tygr sumaterský",
+      "cs:title:tygr indočínský",
+      "cs:title:tygr malajský",
+      "cs:title:tygr čínský",
+      "cs:title:tygr jávský",
+      "cs:title:tygr balijský",
+      "cs:title:tygr kaspický",
+      "cs:title:maltézský tygr",
+      "cs:title:čampávatský lidožrout",
+      "cs:title:jim corbett",
+      "cs:title:sundarbans",
+      "cs:title:národní park sundarbans",
+      "cs:title:národní park ranthambhór",
+      "cs:title:národní park kanha",
+      "cs:title:národní park jima corbetta"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Levharti a jaguár",
+     "level": 1,
+     "article_keys": [
+      "cs:title:levhart skvrnitý",
+      "cs:title:levhart africký",
+      "cs:title:levhart mandžuský",
+      "cs:title:levhart čínský",
+      "cs:title:levhart jávský",
+      "cs:title:levhart perský",
+      "cs:title:levhart arabský",
+      "cs:title:levhart indický",
+      "cs:title:levhart cejlonský",
+      "cs:title:levhart zanzibarský",
+      "cs:title:irbis",
+      "cs:title:snow leopard trust",
+      "cs:title:george schaller",
+      "cs:title:levhart obláčkový",
+      "cs:title:neofelis",
+      "cs:title:levhart diardův",
+      "cs:title:tchajwanský pardál obláčkový",
+      "cs:title:jaguár americký",
+      "cs:title:pantanal",
+      "cs:title:alan rabinowitz"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Gepard, puma a rysové",
+     "level": 1,
+     "article_keys": [
+      "cs:title:gepard štíhlý",
+      "cs:title:gepard indický",
+      "cs:title:puma americká",
+      "cs:title:puma (rod)",
+      "cs:title:puma floridská",
+      "cs:title:rys (rod)",
+      "cs:title:rys ostrovid",
+      "cs:title:rys iberský",
+      "cs:title:rys kanadský",
+      "cs:title:rys červený"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Ochrana, lov a krotitelé",
+     "level": 1,
+     "article_keys": [
+      "cs:title:úmluva o mezinárodním obchodu s ohroženými druhy volně žijících živočichů a planě rostoucích rostlin",
+      "cs:title:pytláctví",
+      "cs:title:lovecká trofej",
+      "cs:title:drezura",
+      "cs:title:menažerie"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Symboly, mýty a umělecká díla",
+     "level": 1,
+     "article_keys": [
+      "cs:title:lev (heraldika)",
+      "cs:title:belfortský lev",
+      "cs:title:nemejský lev",
+      "cs:title:sachmet",
+      "cs:title:sfinx",
+      "cs:title:durga",
+      "cs:title:souhvězdí lva",
+      "cs:title:lví tanec",
+      "cs:title:čínský lev",
+      "cs:title:lví muž",
+      "cs:title:lví brána (mykény)",
+      "cs:title:antoine-louis barye",
+      "cs:title:spící cikánka",
+      "cs:title:chauvetova jeskyně"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Knihy, příběhy a filmy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:knihy džunglí",
+      "cs:title:lví král (film, 1994)",
+      "cs:title:pí a jeho život",
+      "cs:title:pí a jeho život (film)",
+      "cs:title:the tyger",
+      "cs:title:la panthère des neiges",
+      "cs:title:lovci lvů",
+      "cs:title:leopardí žena"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:kočkovití",
+    "cs:title:velké kočky",
+    "cs:title:panthera",
+    "cs:title:malé kočky",
+    "cs:title:kočkotvární",
+    "cs:title:vibrisy",
+    "cs:title:melanismus",
+    "cs:title:černý panter",
+    "cs:title:leucismus",
+    "cs:title:proailurus",
+    "cs:title:machairodontinae",
+    "cs:title:smilodon",
+    "cs:title:homotherium",
+    "cs:title:machairodus",
+    "cs:title:megantereon",
+    "cs:title:dinofelis",
+    "cs:title:xenosmilus hodsonae",
+    "cs:title:lev jeskynní",
+    "cs:title:lev americký",
+    "cs:title:panthera gombaszoegensis",
+    "cs:title:panthera palaeosinensis",
+    "cs:title:panthera blytheae",
+    "cs:title:miracinonyx",
+    "cs:title:liger",
+    "cs:title:tigon",
+    "cs:title:leopon",
+    "cs:title:pumapard",
+    "cs:title:lev",
+    "cs:title:lev berberský",
+    "cs:title:lev perský",
+    "cs:title:lev kapský",
+    "cs:title:lidožravá zvířata",
+    "cs:title:lvice elsa",
+    "cs:title:joy adamsonová",
+    "cs:title:george adamson",
+    "cs:title:národní park gír",
+    "cs:title:serengeti",
+    "cs:title:krugerův národní park",
+    "cs:title:masai mara",
+    "cs:title:tygr",
+    "cs:title:tygr indický",
+    "cs:title:tygr ussurijský",
+    "cs:title:tygr sumaterský",
+    "cs:title:tygr indočínský",
+    "cs:title:tygr malajský",
+    "cs:title:tygr čínský",
+    "cs:title:tygr jávský",
+    "cs:title:tygr balijský",
+    "cs:title:tygr kaspický",
+    "cs:title:maltézský tygr",
+    "cs:title:čampávatský lidožrout",
+    "cs:title:jim corbett",
+    "cs:title:sundarbans",
+    "cs:title:národní park sundarbans",
+    "cs:title:národní park ranthambhór",
+    "cs:title:národní park kanha",
+    "cs:title:národní park jima corbetta",
+    "cs:title:levhart skvrnitý",
+    "cs:title:levhart africký",
+    "cs:title:levhart mandžuský",
+    "cs:title:levhart čínský",
+    "cs:title:levhart jávský",
+    "cs:title:levhart perský",
+    "cs:title:levhart arabský",
+    "cs:title:levhart indický",
+    "cs:title:levhart cejlonský",
+    "cs:title:levhart zanzibarský",
+    "cs:title:irbis",
+    "cs:title:snow leopard trust",
+    "cs:title:george schaller",
+    "cs:title:levhart obláčkový",
+    "cs:title:neofelis",
+    "cs:title:levhart diardův",
+    "cs:title:tchajwanský pardál obláčkový",
+    "cs:title:jaguár americký",
+    "cs:title:pantanal",
+    "cs:title:alan rabinowitz",
+    "cs:title:gepard štíhlý",
+    "cs:title:gepard indický",
+    "cs:title:puma americká",
+    "cs:title:puma (rod)",
+    "cs:title:puma floridská",
+    "cs:title:rys (rod)",
+    "cs:title:rys ostrovid",
+    "cs:title:rys iberský",
+    "cs:title:rys kanadský",
+    "cs:title:rys červený",
+    "cs:title:úmluva o mezinárodním obchodu s ohroženými druhy volně žijících živočichů a planě rostoucích rostlin",
+    "cs:title:pytláctví",
+    "cs:title:lovecká trofej",
+    "cs:title:drezura",
+    "cs:title:menažerie",
+    "cs:title:lev (heraldika)",
+    "cs:title:belfortský lev",
+    "cs:title:nemejský lev",
+    "cs:title:sachmet",
+    "cs:title:sfinx",
+    "cs:title:durga",
+    "cs:title:souhvězdí lva",
+    "cs:title:lví tanec",
+    "cs:title:čínský lev",
+    "cs:title:lví muž",
+    "cs:title:lví brána (mykény)",
+    "cs:title:antoine-louis barye",
+    "cs:title:spící cikánka",
+    "cs:title:chauvetova jeskyně",
+    "cs:title:knihy džunglí",
+    "cs:title:lví král (film, 1994)",
+    "cs:title:pí a jeho život",
+    "cs:title:pí a jeho život (film)",
+    "cs:title:the tyger",
+    "cs:title:la panthère des neiges",
+    "cs:title:lovci lvů",
+    "cs:title:leopardí žena"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "title": "011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sumatran_Tiger_at_Smithsonian%27s_National_Zoo.jpg",
+    "title": "Sumatran_Tiger_at_Smithsonian's_National_Zoo.jpg"
+   }
+  }
+ ]
+}

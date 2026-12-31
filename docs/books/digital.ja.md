@@ -33,5 +33,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2FX86%25E3%2582%25A2%25E3%2582%25BB%25E3%2583%25B3%25E3%2583%2596%25E3%2583%25A9"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/IBM_POWER1_processor.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ウィキブックス</span><h4>x86アセンブラ</h4><p class="sub">命令と構文</p><p class="note">x86の構造、主な命令、アセンブラごとの構文。</p><p class="note count">17 ページ</p><p class="note"><a href="https://ja.wikibooks.org/wiki/X86%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2FX86%25E3%2582%25A2%25E3%2582%25BB%25E3%2583%25B3%25E3%2583%2596%25E3%2583%25A9">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fdenshi-kogaku.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>電子工学</h4><p class="sub">コンピュータと電子工学：トランジスタ、ダイオード、集積回路……</p><p class="note">電子の流れを操り、信号を増幅し、計算し、通信する。トランジスタからチップまで、身のまわりの機器を支える技術を紹介します。</p><p class="note count">206 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fdenshi-kogaku.json">開く</a><a class="yaml" href="catalogue/ja/denshi-kogaku.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

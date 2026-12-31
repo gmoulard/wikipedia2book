@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E9%25A3%259F%25E8%25B0%25B1"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Collage_Chinese_Cuisine_by_User-EME.png?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>食谱</h4><p class="sub">主食、肉类、海鲜与小吃</p><p class="note">维基食谱：按食材和菜系查找中国菜的做法。</p><p class="note count">32 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E9%A3%9F%E8%B0%B1">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E9%25A3%259F%25E8%25B0%25B1">打开</a></p></div>
 </div>
 
+## 生成的图书
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fyidali-cai.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>意大利菜</h4><p class="sub">饮食：意大利面、披萨、奶酪、提拉米苏……</p><p class="note">从古罗马的餐桌到今天的披萨店：意大利面与酱汁、面包、奶酪、甜点、咖啡和葡萄酒。</p><p class="note count">103 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fyidali-cai.json">打开</a><a class="yaml" href="catalogue/zh/yidali-cai.yaml">YAML</a></p></div>
+</div>
+
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。

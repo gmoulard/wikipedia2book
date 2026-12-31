@@ -17,7 +17,7 @@ Thư viện có hai loại sách.
 Văn bản bài viết theo giấy phép CC BY-SA 4.0 (ghi nguồn và giữ nguyên giấy phép); giấy phép của mỗi ảnh ghi trên trang tập tin của ảnh. Hãy chọn một chủ đề.
 
 <div class="stats">
-<div markdown="span">**8 cuốn sách** được tạo</div>
+<div markdown="span">**0 cuốn sách** được tạo</div>
 <div markdown="span">**30 cuốn sách** của người đóng góp</div>
 </div>
 

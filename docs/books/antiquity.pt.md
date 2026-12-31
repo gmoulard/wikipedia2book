@@ -35,5 +35,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FCiviliza%25C3%25A7%25C3%25B5es_da_Antiguidade"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikilivros</span><h4>Civilizações da Antiguidade</h4><p class="sub">Antiguidade e mitos: Como se faz a História, Origens do ser humano, A evolução dos hominídeos, …</p><p class="note">Dos grandes caçadores ao Egito, à Fenícia, a Atenas, a Roma e às tribos germânicas.</p><p class="note count">49 páginas</p><p class="note"><a href="https://pt.wikibooks.org/wiki/Civiliza%C3%A7%C3%B5es_da_Antiguidade">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FCiviliza%25C3%25A7%25C3%25B5es_da_Antiguidade">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-mesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>A Mesopotâmia</h4><p class="sub">Suméria, Acádia, Babilónia e Assíria</p><p class="note">Entre o Tigre e o Eufrates nasceram cidades, a escrita, códigos de leis e impérios. Da Suméria à Babilónia, três mil anos de história gravados na argila.</p><p class="note count">179 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-mesopotamia.json">Abrir</a><a class="yaml" href="catalogue/pt/a-mesopotamia.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.

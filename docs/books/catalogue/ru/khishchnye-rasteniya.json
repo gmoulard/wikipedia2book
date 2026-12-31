@@ -1,0 +1,666 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-khishchnye-rasteniya",
+   "name": "Хищные растения",
+   "book_title": "Хищные растения",
+   "book_subtitle": "Ловушки, добыча и места обитания",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Растения, которые ловят добычу, по типам ловушек: захлопывающиеся и липкие листья, кувшины, пузырьки — и растения на грани хищничества.",
+   "introduction": "Как отобраны статьи этой книги\nКнига посвящена растениям, которые ловят и переваривают мелких животных, прежде всего насекомых. Это подборка французской книги той же библиотеки, составленной автоматически; русские статьи найдены по ссылкам Викиданных. Многие виды пока не описаны по-русски, поэтому книга короче французской.\n\nВ книге семь глав. Первая объясняет, что такое насекомоядные растения, где они живут и кто их изучал. Пять следующих идут по типам ловушек: липкие и захлопывающиеся листья росянковых, кувшины непентесов, трубки саррацениевых и цефалота, клейкие листья жирянок, пузырьки пузырчаток. Последняя собирает менее известные роды и растения, хищность которых спорна, например пастушью сумку и ворсянку.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — кувшин непентеса Раффлза на Борнео, на последней странице — лист росянки капской с липкими каплями. Книгу завершает стихотворение Константина Бальмонта «Болото», взятое из Викитеки: болото — дом многих хищных растений, и оно тоже заманивает.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Это не руководство по выращиванию. Многие из этих растений охраняются: не собирайте их в природе.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "Болото — Константин Бальмонт\n\nНа вёрсты и вёрсты протянулось болото,\nПоросшее зелёной обманною травой.\nКаждый миг в нём шепчет, словно плачет кто-то,\nКак будто безнадёжно тоскует над собой.\n\nНа вёрсты и вёрсты шелестящая осока,\nНезабудки, кувшинки, кувшинки, камыши.\nБолото раскинулось властно и широко,\nШепчутся стебли в изумрудной тиши.\n\nНа самом зелёном изумрудном месте\nКто-то когда-то погиб навсегда.\nШёл жених влюблённый к любящей невесте,\nБолото заманило, в болоте нет следа.\n\nИ многих манит к обманным изумрудам,\nКаждому хочется над бездонностью побыть.\nКаждый, утомившись, ярко грезит чудом,\nИ только тот живёт, кто может всё забыть.\n\nО, как грустно шепчут камыши без счёта,\nШелестящими шуршащими стеблями говорят.\nБолото, болото, ты мне нравишься, болото,\nЯ верю, что божественен предсмертный взгляд.\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D0%BE_(%D0%9D%D0%B0_%D0%B2%D1%91%D1%80%D1%81%D1%82%D1%8B_%D0%B8_%D0%B2%D1%91%D1%80%D1%81%D1%82%D1%8B_%D0%BF%D1%80%D0%BE%D1%82%D1%8F%D0%BD%D1%83%D0%BB%D0%BE%D1%81%D1%8C_%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D0%BE_%E2%80%94_%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Насекомоядные растения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D0%B5%D0%BA%D0%BE%D0%BC%D0%BE%D1%8F%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Дарвин, Чарлз",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D1%80%D0%B2%D0%B8%D0%BD%2C_%D0%A7%D0%B0%D1%80%D0%BB%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Гукер, Джозеф Долтон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%83%D0%BA%D0%B5%D1%80%2C_%D0%94%D0%B6%D0%BE%D0%B7%D0%B5%D1%84_%D0%94%D0%BE%D0%BB%D1%82%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Нектар (сахаристый сок)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%28%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D1%81%D0%BE%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Ферменты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%BC%D0%B5%D0%BD%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Торфяное болото",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D1%84%D1%8F%D0%BD%D0%BE%D0%B5_%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Сфагнум",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%84%D0%B0%D0%B3%D0%BD%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Настии",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Фитотельматы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D1%82%D0%BE%D1%82%D0%B5%D0%BB%D1%8C%D0%BC%D0%B0%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Конвенция о международной торговле видами дикой фауны и флоры, находящимися под угрозой исчезновения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%BD%D1%86%D0%B8%D1%8F_%D0%BE_%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%BB%D0%B5_%D0%B2%D0%B8%D0%B4%D0%B0%D0%BC%D0%B8_%D0%B4%D0%B8%D0%BA%D0%BE%D0%B9_%D1%84%D0%B0%D1%83%D0%BD%D1%8B_%D0%B8_%D1%84%D0%BB%D0%BE%D1%80%D1%8B%2C_%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B8%D0%BC%D0%B8%D1%81%D1%8F_%D0%BF%D0%BE%D0%B4_%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BE%D0%B9_%D0%B8%D1%81%D1%87%D0%B5%D0%B7%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Росянковые",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Венерина мухоловка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D0%BD%D0%B0_%D0%BC%D1%83%D1%85%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Альдрованда",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%8C%D0%B4%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Росянка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Росянка круглолистная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Росянка промежуточная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Росянка английская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0_%D0%B0%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Росянка линейная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Росянка капская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BA%D0%B0%D0%BF%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Drosera burmannii",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Drosera_burmannii",
+     "selected": true
+    },
+    {
+     "title": "Drosera indica",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Drosera_indica",
+     "selected": true
+    },
+    {
+     "title": "Drosera peltata",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Drosera_peltata",
+     "selected": true
+    },
+    {
+     "title": "Росянка вильчатая",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0_%D0%B2%D0%B8%D0%BB%D1%8C%D1%87%D0%B0%D1%82%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Drosera neocaledonica",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Drosera_neocaledonica",
+     "selected": true
+    },
+    {
+     "title": "Drosera magnifica",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Drosera_magnifica",
+     "selected": true
+    },
+    {
+     "title": "Росянка рораймская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%8F%D0%BD%D0%BA%D0%B0_%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BC%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Непентес",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BF%D0%B5%D0%BD%D1%82%D0%B5%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Непентес Аттенборо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BF%D0%B5%D0%BD%D1%82%D0%B5%D1%81_%D0%90%D1%82%D1%82%D0%B5%D0%BD%D0%B1%D0%BE%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Непентес Раджа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BF%D0%B5%D0%BD%D1%82%D0%B5%D1%81_%D0%A0%D0%B0%D0%B4%D0%B6%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Саррацениевые",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D1%80%D0%B0%D1%86%D0%B5%D0%BD%D0%B8%D0%B5%D0%B2%D1%8B%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Саррацения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D1%80%D0%B0%D1%86%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Саррацения пурпурная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D1%80%D0%B0%D1%86%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Саррацения жёлтая",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D1%80%D0%B0%D1%86%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B6%D1%91%D0%BB%D1%82%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia leucophylla",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Sarracenia_leucophylla",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia alata",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Sarracenia_alata",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia minor",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Sarracenia_minor",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia oreophila",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Sarracenia_oreophila",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia psittacina",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Sarracenia_psittacina",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia rubra",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Sarracenia_rubra",
+     "selected": true
+    },
+    {
+     "title": "Дарлингтония",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D1%80%D0%BB%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Гелиамфора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BB%D0%B8%D0%B0%D0%BC%D1%84%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гелиамфора поникающая",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BB%D0%B8%D0%B0%D0%BC%D1%84%D0%BE%D1%80%D0%B0_%D0%BF%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0%D1%8E%D1%89%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora chimantensis",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Heliamphora_chimantensis",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora folliculata",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Heliamphora_folliculata",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora heterodoxa",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Heliamphora_heterodoxa",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora minor",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Heliamphora_minor",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora tatei",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Heliamphora_tatei",
+     "selected": true
+    },
+    {
+     "title": "Цефалот",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D1%84%D0%B0%D0%BB%D0%BE%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Пузырчатковые",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Жирянка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D1%80%D1%8F%D0%BD%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Жирянка обыкновенная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D1%80%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Жирянка крупноцветковая",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D1%80%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BA%D1%80%D1%83%D0%BF%D0%BD%D0%BE%D1%86%D0%B2%D0%B5%D1%82%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Жирянка альпийская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D1%80%D1%8F%D0%BD%D0%BA%D0%B0_%D0%B0%D0%BB%D1%8C%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Жирянка моранская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D1%80%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BC%D0%BE%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Пузырчатка (растение)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%28%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D0%B5%29",
+     "selected": true
+    },
+    {
+     "title": "Пузырчатка рогатая",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%80%D0%BE%D0%B3%D0%B0%D1%82%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Пузырчатка обыкновенная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Пузырчатка южная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%8E%D0%B6%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Пузырчатка малая",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Библис (растение)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D1%81_%28%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D0%B5%29",
+     "selected": true
+    },
+    {
+     "title": "Библис гигантский",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D1%81_%D0%B3%D0%B8%D0%B3%D0%B0%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Росолист",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D0%BE%D0%BB%D0%B8%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Brocchinia",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Brocchinia",
+     "selected": true
+    },
+    {
+     "title": "Пастушья сумка обыкновенная",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D1%83%D1%88%D1%8C%D1%8F_%D1%81%D1%83%D0%BC%D0%BA%D0%B0_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Ворсянка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%80%D1%81%D1%8F%D0%BD%D0%BA%D0%B0",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Питаться добычей",
+     "level": 1,
+     "article_keys": [
+      "ru:title:насекомоядные растения",
+      "ru:title:дарвин, чарлз",
+      "ru:title:гукер, джозеф долтон",
+      "ru:title:нектар (сахаристый сок)",
+      "ru:title:ферменты",
+      "ru:title:торфяное болото",
+      "ru:title:сфагнум",
+      "ru:title:настии",
+      "ru:title:фитотельматы",
+      "ru:title:конвенция о международной торговле видами дикой фауны и флоры, находящимися под угрозой исчезновения"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Росянки, венерина мухоловка и альдрованда",
+     "level": 1,
+     "article_keys": [
+      "ru:title:росянковые",
+      "ru:title:венерина мухоловка",
+      "ru:title:альдрованда",
+      "ru:title:росянка",
+      "ru:title:росянка круглолистная",
+      "ru:title:росянка промежуточная",
+      "ru:title:росянка английская",
+      "ru:title:росянка линейная",
+      "ru:title:росянка капская",
+      "ru:title:drosera burmannii",
+      "ru:title:drosera indica",
+      "ru:title:drosera peltata",
+      "ru:title:росянка вильчатая",
+      "ru:title:drosera neocaledonica",
+      "ru:title:drosera magnifica",
+      "ru:title:росянка рораймская"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Непентесы, растения с кувшинами",
+     "level": 1,
+     "article_keys": [
+      "ru:title:непентес",
+      "ru:title:непентес аттенборо",
+      "ru:title:непентес раджа"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Саррацении, гелиамфоры и цефалот",
+     "level": 1,
+     "article_keys": [
+      "ru:title:саррацениевые",
+      "ru:title:саррацения",
+      "ru:title:саррацения пурпурная",
+      "ru:title:саррацения жёлтая",
+      "ru:title:sarracenia leucophylla",
+      "ru:title:sarracenia alata",
+      "ru:title:sarracenia minor",
+      "ru:title:sarracenia oreophila",
+      "ru:title:sarracenia psittacina",
+      "ru:title:sarracenia rubra",
+      "ru:title:дарлингтония",
+      "ru:title:гелиамфора",
+      "ru:title:гелиамфора поникающая",
+      "ru:title:heliamphora chimantensis",
+      "ru:title:heliamphora folliculata",
+      "ru:title:heliamphora heterodoxa",
+      "ru:title:heliamphora minor",
+      "ru:title:heliamphora tatei",
+      "ru:title:цефалот"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Жирянки и их семейство",
+     "level": 1,
+     "article_keys": [
+      "ru:title:пузырчатковые",
+      "ru:title:жирянка",
+      "ru:title:жирянка обыкновенная",
+      "ru:title:жирянка крупноцветковая",
+      "ru:title:жирянка альпийская",
+      "ru:title:жирянка моранская"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Пузырчатки, всасывающие ловушки",
+     "level": 1,
+     "article_keys": [
+      "ru:title:пузырчатка (растение)",
+      "ru:title:пузырчатка рогатая",
+      "ru:title:пузырчатка обыкновенная",
+      "ru:title:пузырчатка южная",
+      "ru:title:пузырчатка малая"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Другие хищники и пограничные случаи",
+     "level": 1,
+     "article_keys": [
+      "ru:title:библис (растение)",
+      "ru:title:библис гигантский",
+      "ru:title:росолист",
+      "ru:title:brocchinia",
+      "ru:title:пастушья сумка обыкновенная",
+      "ru:title:ворсянка"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:насекомоядные растения",
+    "ru:title:дарвин, чарлз",
+    "ru:title:гукер, джозеф долтон",
+    "ru:title:нектар (сахаристый сок)",
+    "ru:title:ферменты",
+    "ru:title:торфяное болото",
+    "ru:title:сфагнум",
+    "ru:title:настии",
+    "ru:title:фитотельматы",
+    "ru:title:конвенция о международной торговле видами дикой фауны и флоры, находящимися под угрозой исчезновения",
+    "ru:title:росянковые",
+    "ru:title:венерина мухоловка",
+    "ru:title:альдрованда",
+    "ru:title:росянка",
+    "ru:title:росянка круглолистная",
+    "ru:title:росянка промежуточная",
+    "ru:title:росянка английская",
+    "ru:title:росянка линейная",
+    "ru:title:росянка капская",
+    "ru:title:drosera burmannii",
+    "ru:title:drosera indica",
+    "ru:title:drosera peltata",
+    "ru:title:росянка вильчатая",
+    "ru:title:drosera neocaledonica",
+    "ru:title:drosera magnifica",
+    "ru:title:росянка рораймская",
+    "ru:title:непентес",
+    "ru:title:непентес аттенборо",
+    "ru:title:непентес раджа",
+    "ru:title:саррацениевые",
+    "ru:title:саррацения",
+    "ru:title:саррацения пурпурная",
+    "ru:title:саррацения жёлтая",
+    "ru:title:sarracenia leucophylla",
+    "ru:title:sarracenia alata",
+    "ru:title:sarracenia minor",
+    "ru:title:sarracenia oreophila",
+    "ru:title:sarracenia psittacina",
+    "ru:title:sarracenia rubra",
+    "ru:title:дарлингтония",
+    "ru:title:гелиамфора",
+    "ru:title:гелиамфора поникающая",
+    "ru:title:heliamphora chimantensis",
+    "ru:title:heliamphora folliculata",
+    "ru:title:heliamphora heterodoxa",
+    "ru:title:heliamphora minor",
+    "ru:title:heliamphora tatei",
+    "ru:title:цефалот",
+    "ru:title:пузырчатковые",
+    "ru:title:жирянка",
+    "ru:title:жирянка обыкновенная",
+    "ru:title:жирянка крупноцветковая",
+    "ru:title:жирянка альпийская",
+    "ru:title:жирянка моранская",
+    "ru:title:пузырчатка (растение)",
+    "ru:title:пузырчатка рогатая",
+    "ru:title:пузырчатка обыкновенная",
+    "ru:title:пузырчатка южная",
+    "ru:title:пузырчатка малая",
+    "ru:title:библис (растение)",
+    "ru:title:библис гигантский",
+    "ru:title:росолист",
+    "ru:title:brocchinia",
+    "ru:title:пастушья сумка обыкновенная",
+    "ru:title:ворсянка"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Nepenthes_rafflesiana_ant.jpg",
+    "title": "Nepenthes_rafflesiana_ant.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Drosera_capensis_Luc_Viatour.jpg",
+    "title": "Drosera_capensis_Luc_Viatour.jpg"
+   }
+  }
+ ]
+}

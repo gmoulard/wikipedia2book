@@ -1,0 +1,1940 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-elektronika",
+   "name": "Электроника",
+   "book_title": "Электроника",
+   "book_subtitle": "От электрона до микросхемы",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Электроника управляет током электронов, чтобы усиливать, считать и связывать. От лампы и транзистора до микросхемы — основа почти всех приборов вокруг нас.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает об электронике. За основу взята французская книга той же библиотеки, составленная автоматически; здесь статьи отобраны заново: убраны города, интернет-услуги и другие далёкие темы, добавлены русские учёные и несколько приборов.\n\nВ книге девять глав. Первая даёт понятия об электричестве и сигналах, вторая — об электронах и полупроводниках. Третья и четвёртая описывают цепи и компоненты, от резистора до лампы, транзистора и тиристора. Пятая посвящена усилению, преобразованию и измерению, шестая — логике и микросхемам, седьмая — процессорам и памяти. Восьмая показывает применения. Последняя знакомит с изобретателями и компаниями.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — транзисторы, на последней странице — диоды. Книгу завершает стихотворение Валерия Брюсова «Мир электрона» 1922 года, взятое из Викитеки.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Техника меняется быстро, и сведения о процессорах и компаниях могут устареть. Работа с сетевым напряжением опасна.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "Мир электрона — Валерий Брюсов\n\nБыть может, эти электроны —\nМиры, где пять материков,\nИскусства, знанья, войны, троны\nИ память сорока веков!\n\nЕще, быть может, каждый атом —\nВселенная, где сто планет;\nТам всё, что здесь, в объеме сжатом,\nНо также то, чего здесь нет.\n\nИх меры малы, но всё та же\nИх бесконечность, как и здесь;\nТам скорбь и страсть, как здесь, и даже\nТам та же мировая спесь.\n\nИх мудрецы, свой мир бескрайный\nПоставив центром бытия,\nСпешат проникнуть в искры тайны\nИ умствуют, как ныне я;\n\nА в миг, когда из разрушенья\nТворятся токи новых сил,\nКричат, в мечтах самовнушенья,\nЧто бог свой светоч загасил!\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%9C%D0%B8%D1%80_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B0_(%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Электроника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Электротехника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Аналоговая электроника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Микроэлектроника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Силовая электроника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Оптоэлектроника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D1%82%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Встраиваемая система",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Теория автоматического управления",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Аналоговый сигнал",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Цифровой сигнал",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Электричество",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Электрический ток",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Электрическое напряжение",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Электрическое поле",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%BF%D0%BE%D0%BB%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Двухполюсник",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D1%83%D1%85%D0%BF%D0%BE%D0%BB%D1%8E%D1%81%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Электромагнитное взаимодействие",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BD%D0%BE%D0%B5_%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Переменный ток",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%82%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Постоянный ток",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9_%D1%82%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Частота",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Электрическое сопротивление",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Электропроводность",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Проводник (физика)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA_%28%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Изоляция (электротехника)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%28%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Электрическая ёмкость",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Электрический импеданс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D0%B4%D0%B0%D0%BD%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Реактивное сопротивление",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Адмиттанс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%BC%D0%B8%D1%82%D1%82%D0%B0%D0%BD%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Индуктивность",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Вольт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8C%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Герц (единица измерения)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D1%86_%28%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D0%B0_%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Короткое замыкание",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%B5_%D0%B7%D0%B0%D0%BC%D1%8B%D0%BA%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Электрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Дырка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8B%D1%80%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Туннельный эффект",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Электрод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Анод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Катод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Полупроводник",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Собственный полупроводник",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Легирование полупроводников",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "P-n-переход",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/P-n-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Слой обеднения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D0%B9_%D0%BE%D0%B1%D0%B5%D0%B4%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Кремний",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Германий",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Диоксид кремния",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%BA%D1%81%D0%B8%D0%B4_%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Полупроводниковые материалы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Органические полупроводники",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Арсенид галлия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D0%B4_%D0%B3%D0%B0%D0%BB%D0%BB%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Нитрид галлия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%82%D1%80%D0%B8%D0%B4_%D0%B3%D0%B0%D0%BB%D0%BB%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Карбид кремния",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B1%D0%B8%D0%B4_%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Сульфид молибдена(IV)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BB%D1%8C%D1%84%D0%B8%D0%B4_%D0%BC%D0%BE%D0%BB%D0%B8%D0%B1%D0%B4%D0%B5%D0%BD%D0%B0%28IV%29",
+     "selected": true
+    },
+    {
+     "title": "Медь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Электрическая цепь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B5%D0%BF%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Электронная схема",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Асинхронная логика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BB%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "RC-цепь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/RC-%D1%86%D0%B5%D0%BF%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Колебательный контур",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D0%B1%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BD%D1%82%D1%83%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Электронные компоненты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Полупроводниковые приборы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%80%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Ключ (электротехника)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D1%8E%D1%87_%28%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Резистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Ряды номиналов радиодеталей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B4%D1%8B_%D0%BD%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Резисторные матрицы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B5_%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Подтягивающий резистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%82%D1%8F%D0%B3%D0%B8%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D1%80%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Шунт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Потенциометр (резистор)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%BE%D0%BC%D0%B5%D1%82%D1%80_%28%D1%80%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%29",
+     "selected": true
+    },
+    {
+     "title": "Реостат",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BE%D1%81%D1%82%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Терморезистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%80%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Термическое сопротивление",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Электрический конденсатор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B4%D0%B5%D0%BD%D1%81%D0%B0%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Эквивалентное последовательное сопротивление",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D0%B2%D0%B8%D0%B2%D0%B0%D0%BB%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Ионистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Катушка индуктивности",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D1%83%D1%88%D0%BA%D0%B0_%D0%B8%D0%BD%D0%B4%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Электрический соединитель",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Печатная плата",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%87%D0%B0%D1%82%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пайка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B9%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Поверхностный монтаж",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Электронная лампа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Электровакуумный диод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B2%D0%B0%D0%BA%D1%83%D1%83%D0%BC%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Триод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Ртутный выпрямитель",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%82%D1%83%D1%82%D0%BD%D1%8B%D0%B9_%D0%B2%D1%8B%D0%BF%D1%80%D1%8F%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Диод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Точечный диод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Диодный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Диод Шоттки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%B4_%D0%A8%D0%BE%D1%82%D1%82%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Стабилитрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%B1%D0%B8%D0%BB%D0%B8%D1%82%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Варикап",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B8%D0%BA%D0%B0%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Лавинный диод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B2%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Туннельный диод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Интегральная схема специального назначения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D0%B0_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Диод Ганна",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%B4_%D0%93%D0%B0%D0%BD%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Pin-диод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Pin-%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Транзистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Биполярный транзистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Полевой транзистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "МОП-транзистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%9E%D0%9F-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Составной транзистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%BE%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Однопереходный транзистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BD%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Биполярный транзистор с изолированным затвором",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80_%D1%81_%D0%B8%D0%B7%D0%BE%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC_%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Шокли, Уильям Брэдфорд",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BE%D0%BA%D0%BB%D0%B8%2C_%D0%A3%D0%B8%D0%BB%D1%8C%D1%8F%D0%BC_%D0%91%D1%80%D1%8D%D0%B4%D1%84%D0%BE%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Тиристор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Симистор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Вторичный источник электропитания",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D1%8B%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Электрический аккумулятор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Батарея (электротехника)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%82%D0%B0%D1%80%D0%B5%D1%8F_%28%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Электронный усилитель",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Классификация электронных усилителей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85_%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Операционный усилитель",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Измерительный усилитель",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BC%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Генератор сигналов",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Фильтр (электроника)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BB%D1%8C%D1%82%D1%80_%28%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Сигнал",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Обработка сигналов",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Белый шум",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%8B%D0%B9_%D1%88%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Аналого-цифровой преобразователь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE-%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Цифро-аналоговый преобразователь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%84%D1%80%D0%BE-%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Датчик",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D1%82%D1%87%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Амперметр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%BF%D0%B5%D1%80%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Вольтметр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8C%D1%82%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Омметр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BC%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мультиметр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Токоизмерительные клещи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BA%D0%BE%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%BA%D0%BB%D0%B5%D1%89%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Ваттметр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%82%D1%82%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Осциллограф",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D1%86%D0%B8%D0%BB%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D1%84",
+     "selected": true
+    },
+    {
+     "title": "Логический вентиль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B5%D0%BD%D1%82%D0%B8%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Диодно-транзисторная логика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%B4%D0%BD%D0%BE-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%BB%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "КМОП",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%9C%D0%9E%D0%9F",
+     "selected": true
+    },
+    {
+     "title": "Транзисторно-транзисторная логика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%BE-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%BB%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Триггер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%B3%D0%B3%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Интегральная схема",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Закон Мура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%9C%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Микроволновая монолитная интегральная схема",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D0%BE%D0%BD%D0%BE%D0%BB%D0%B8%D1%82%D0%BD%D0%B0%D1%8F_%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "ПЛИС",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%9B%D0%98%D0%A1",
+     "selected": true
+    },
+    {
+     "title": "Программируемая аналоговая интегральная схема",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D1%83%D0%B5%D0%BC%D0%B0%D1%8F_%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Микроэлектромеханические системы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Автоматизация проектирования электроники",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Технологический процесс в электронной промышленности",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D0%B2_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9_%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Полупроводниковая пластина",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Эпитаксия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%B8%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Фотолитография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D0%BB%D0%B8%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Селективное травление",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "DIP",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/DIP",
+     "selected": true
+    },
+    {
+     "title": "Печатная электроника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%87%D0%B0%D1%82%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Микропроцессор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Микроконтроллер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Архитектура набора команд",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%D0%B0_%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Арифметико-логическое устройство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B8%D1%84%D0%BC%D0%B5%D1%82%D0%B8%D0%BA%D0%BE-%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Многоядерный процессор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BD%D0%BE%D0%B3%D0%BE%D1%8F%D0%B4%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Цифровой сигнальный процессор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Графический процессор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel 80486",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Intel_80486",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Core 2",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "POWER4",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/POWER4",
+     "selected": true
+    },
+    {
+     "title": "Запоминающие устройства компьютера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D1%8E%D1%89%D0%B8%D0%B5_%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Запоминающее устройство с произвольным доступом",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D1%8E%D1%89%D0%B5%D0%B5_%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE_%D1%81_%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC_%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Флеш-память",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D0%B5%D1%88-%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Компьютер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Ноутбук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Светодиод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Светодиодная лампа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Органический светодиод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Лазерный диод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Оптрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D1%82%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Фотодиод",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Фотоэлемент",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Кинескоп",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Жидкокристаллический дисплей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B4%D0%BA%D0%BE%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B8%D1%81%D0%BF%D0%BB%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Электросвязь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D0%B2%D1%8F%D0%B7%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Радио",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Антенна",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B5%D0%BD%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Смартфон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Электронная музыка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Робототехника",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Радиоэлектронная борьба",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B1%D0%BE%D1%80%D1%8C%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Электронный микроскоп",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%81%D0%BA%D0%BE%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Попов, Александр Степанович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Флеминг, Джон Амброз",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D0%B5%D0%BC%D0%B8%D0%BD%D0%B3%2C_%D0%94%D0%B6%D0%BE%D0%BD_%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Форест, Ли де",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%B5%D1%81%D1%82%2C_%D0%9B%D0%B8_%D0%B4%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Лосев, Олег Владимирович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D1%81%D0%B5%D0%B2%2C_%D0%9E%D0%BB%D0%B5%D0%B3_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Лилиенфельд, Юлий Эдгар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BB%D0%B8%D0%B5%D0%BD%D1%84%D0%B5%D0%BB%D1%8C%D0%B4%2C_%D0%AE%D0%BB%D0%B8%D0%B9_%D0%AD%D0%B4%D0%B3%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Бардин, Джон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%B4%D0%B8%D0%BD%2C_%D0%94%D0%B6%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Браттейн, Уолтер Хаузер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%82%D0%B5%D0%B9%D0%BD%2C_%D0%A3%D0%BE%D0%BB%D1%82%D0%B5%D1%80_%D0%A5%D0%B0%D1%83%D0%B7%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Килби, Джек",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BB%D0%B1%D0%B8%2C_%D0%94%D0%B6%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Нойс, Роберт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B9%D1%81%2C_%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Мур, Гордон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%80%2C_%D0%93%D0%BE%D1%80%D0%B4%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Алфёров, Жорес Иванович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%84%D1%91%D1%80%D0%BE%D0%B2%2C_%D0%96%D0%BE%D1%80%D0%B5%D1%81_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Лаборатории Белла",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%91%D0%B5%D0%BB%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Fairchild Semiconductor",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Fairchild_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "AMD",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/AMD",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Motorola",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Motorola",
+     "selected": true
+    },
+    {
+     "title": "Nvidia",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Nvidia",
+     "selected": true
+    },
+    {
+     "title": "Philips",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Philips",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Samsung Electronics",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Samsung_Electronics",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Электроника и основы электричества",
+     "level": 1,
+     "article_keys": [
+      "ru:title:электроника",
+      "ru:title:электротехника",
+      "ru:title:аналоговая электроника",
+      "ru:title:микроэлектроника",
+      "ru:title:силовая электроника",
+      "ru:title:оптоэлектроника",
+      "ru:title:встраиваемая система",
+      "ru:title:теория автоматического управления",
+      "ru:title:аналоговый сигнал",
+      "ru:title:цифровой сигнал",
+      "ru:title:электричество",
+      "ru:title:электрический ток",
+      "ru:title:электрическое напряжение",
+      "ru:title:электрическое поле",
+      "ru:title:двухполюсник",
+      "ru:title:электромагнитное взаимодействие",
+      "ru:title:переменный ток",
+      "ru:title:постоянный ток",
+      "ru:title:частота",
+      "ru:title:электрическое сопротивление",
+      "ru:title:электропроводность",
+      "ru:title:проводник (физика)",
+      "ru:title:изоляция (электротехника)",
+      "ru:title:электрическая ёмкость",
+      "ru:title:электрический импеданс",
+      "ru:title:реактивное сопротивление",
+      "ru:title:адмиттанс",
+      "ru:title:индуктивность",
+      "ru:title:вольт",
+      "ru:title:герц (единица измерения)",
+      "ru:title:короткое замыкание"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Электроны и полупроводники",
+     "level": 1,
+     "article_keys": [
+      "ru:title:электрон",
+      "ru:title:дырка",
+      "ru:title:туннельный эффект",
+      "ru:title:электрод",
+      "ru:title:анод",
+      "ru:title:катод",
+      "ru:title:полупроводник",
+      "ru:title:собственный полупроводник",
+      "ru:title:легирование полупроводников",
+      "ru:title:p-n-переход",
+      "ru:title:слой обеднения",
+      "ru:title:кремний",
+      "ru:title:германий",
+      "ru:title:диоксид кремния",
+      "ru:title:полупроводниковые материалы",
+      "ru:title:органические полупроводники",
+      "ru:title:арсенид галлия",
+      "ru:title:нитрид галлия",
+      "ru:title:карбид кремния",
+      "ru:title:сульфид молибдена(iv)",
+      "ru:title:медь"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Цепи, компоненты и платы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:электрическая цепь",
+      "ru:title:электронная схема",
+      "ru:title:асинхронная логика",
+      "ru:title:rc-цепь",
+      "ru:title:колебательный контур",
+      "ru:title:электронные компоненты",
+      "ru:title:полупроводниковые приборы",
+      "ru:title:ключ (электротехника)",
+      "ru:title:резистор",
+      "ru:title:ряды номиналов радиодеталей",
+      "ru:title:резисторные матрицы",
+      "ru:title:подтягивающий резистор",
+      "ru:title:шунт",
+      "ru:title:потенциометр (резистор)",
+      "ru:title:реостат",
+      "ru:title:терморезистор",
+      "ru:title:термическое сопротивление",
+      "ru:title:электрический конденсатор",
+      "ru:title:эквивалентное последовательное сопротивление",
+      "ru:title:ионистор",
+      "ru:title:катушка индуктивности",
+      "ru:title:электрический соединитель",
+      "ru:title:печатная плата",
+      "ru:title:пайка",
+      "ru:title:поверхностный монтаж"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Лампы, диоды, транзисторы и тиристоры",
+     "level": 1,
+     "article_keys": [
+      "ru:title:электронная лампа",
+      "ru:title:электровакуумный диод",
+      "ru:title:триод",
+      "ru:title:ртутный выпрямитель",
+      "ru:title:диод",
+      "ru:title:точечный диод",
+      "ru:title:диодный мост",
+      "ru:title:диод шоттки",
+      "ru:title:стабилитрон",
+      "ru:title:варикап",
+      "ru:title:лавинный диод",
+      "ru:title:туннельный диод",
+      "ru:title:интегральная схема специального назначения",
+      "ru:title:диод ганна",
+      "ru:title:pin-диод",
+      "ru:title:транзистор",
+      "ru:title:биполярный транзистор",
+      "ru:title:полевой транзистор",
+      "ru:title:моп-транзистор",
+      "ru:title:составной транзистор",
+      "ru:title:однопереходный транзистор",
+      "ru:title:биполярный транзистор с изолированным затвором",
+      "ru:title:шокли, уильям брэдфорд",
+      "ru:title:тиристор",
+      "ru:title:симистор",
+      "ru:title:вторичный источник электропитания",
+      "ru:title:электрический аккумулятор",
+      "ru:title:батарея (электротехника)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Усилители, преобразователи и измерения",
+     "level": 1,
+     "article_keys": [
+      "ru:title:электронный усилитель",
+      "ru:title:классификация электронных усилителей",
+      "ru:title:операционный усилитель",
+      "ru:title:измерительный усилитель",
+      "ru:title:генератор сигналов",
+      "ru:title:фильтр (электроника)",
+      "ru:title:сигнал",
+      "ru:title:обработка сигналов",
+      "ru:title:белый шум",
+      "ru:title:аналого-цифровой преобразователь",
+      "ru:title:цифро-аналоговый преобразователь",
+      "ru:title:датчик",
+      "ru:title:амперметр",
+      "ru:title:вольтметр",
+      "ru:title:омметр",
+      "ru:title:мультиметр",
+      "ru:title:токоизмерительные клещи",
+      "ru:title:ваттметр",
+      "ru:title:осциллограф"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Логика и интегральные схемы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:логический вентиль",
+      "ru:title:диодно-транзисторная логика",
+      "ru:title:кмоп",
+      "ru:title:транзисторно-транзисторная логика",
+      "ru:title:триггер",
+      "ru:title:интегральная схема",
+      "ru:title:закон мура",
+      "ru:title:микроволновая монолитная интегральная схема",
+      "ru:title:плис",
+      "ru:title:программируемая аналоговая интегральная схема",
+      "ru:title:микроэлектромеханические системы",
+      "ru:title:автоматизация проектирования электроники",
+      "ru:title:технологический процесс в электронной промышленности",
+      "ru:title:полупроводниковая пластина",
+      "ru:title:эпитаксия",
+      "ru:title:фотолитография",
+      "ru:title:селективное травление",
+      "ru:title:dip",
+      "ru:title:печатная электроника"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Процессоры, память и компьютеры",
+     "level": 1,
+     "article_keys": [
+      "ru:title:микропроцессор",
+      "ru:title:микроконтроллер",
+      "ru:title:архитектура набора команд",
+      "ru:title:арифметико-логическое устройство",
+      "ru:title:многоядерный процессор",
+      "ru:title:цифровой сигнальный процессор",
+      "ru:title:графический процессор",
+      "ru:title:intel 4004",
+      "ru:title:intel 80386",
+      "ru:title:intel 80486",
+      "ru:title:pentium 4",
+      "ru:title:core 2",
+      "ru:title:athlon",
+      "ru:title:sparc",
+      "ru:title:power4",
+      "ru:title:запоминающие устройства компьютера",
+      "ru:title:запоминающее устройство с произвольным доступом",
+      "ru:title:флеш-память",
+      "ru:title:компьютер",
+      "ru:title:ноутбук"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Свет, связь и применения",
+     "level": 1,
+     "article_keys": [
+      "ru:title:светодиод",
+      "ru:title:светодиодная лампа",
+      "ru:title:органический светодиод",
+      "ru:title:лазерный диод",
+      "ru:title:оптрон",
+      "ru:title:фотодиод",
+      "ru:title:фотоэлемент",
+      "ru:title:кинескоп",
+      "ru:title:жидкокристаллический дисплей",
+      "ru:title:электросвязь",
+      "ru:title:радио",
+      "ru:title:антенна",
+      "ru:title:смартфон",
+      "ru:title:электронная музыка",
+      "ru:title:робототехника",
+      "ru:title:радиоэлектронная борьба",
+      "ru:title:электронный микроскоп"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Изобретатели и компании",
+     "level": 1,
+     "article_keys": [
+      "ru:title:попов, александр степанович",
+      "ru:title:флеминг, джон амброз",
+      "ru:title:форест, ли де",
+      "ru:title:лосев, олег владимирович",
+      "ru:title:лилиенфельд, юлий эдгар",
+      "ru:title:бардин, джон",
+      "ru:title:браттейн, уолтер хаузер",
+      "ru:title:килби, джек",
+      "ru:title:нойс, роберт",
+      "ru:title:мур, гордон",
+      "ru:title:алфёров, жорес иванович",
+      "ru:title:лаборатории белла",
+      "ru:title:fairchild semiconductor",
+      "ru:title:ibm",
+      "ru:title:intel",
+      "ru:title:amd",
+      "ru:title:texas instruments",
+      "ru:title:motorola",
+      "ru:title:nvidia",
+      "ru:title:philips",
+      "ru:title:qualcomm",
+      "ru:title:samsung electronics",
+      "ru:title:sony",
+      "ru:title:stmicroelectronics",
+      "ru:title:toshiba"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:электроника",
+    "ru:title:электротехника",
+    "ru:title:аналоговая электроника",
+    "ru:title:микроэлектроника",
+    "ru:title:силовая электроника",
+    "ru:title:оптоэлектроника",
+    "ru:title:встраиваемая система",
+    "ru:title:теория автоматического управления",
+    "ru:title:аналоговый сигнал",
+    "ru:title:цифровой сигнал",
+    "ru:title:электричество",
+    "ru:title:электрический ток",
+    "ru:title:электрическое напряжение",
+    "ru:title:электрическое поле",
+    "ru:title:двухполюсник",
+    "ru:title:электромагнитное взаимодействие",
+    "ru:title:переменный ток",
+    "ru:title:постоянный ток",
+    "ru:title:частота",
+    "ru:title:электрическое сопротивление",
+    "ru:title:электропроводность",
+    "ru:title:проводник (физика)",
+    "ru:title:изоляция (электротехника)",
+    "ru:title:электрическая ёмкость",
+    "ru:title:электрический импеданс",
+    "ru:title:реактивное сопротивление",
+    "ru:title:адмиттанс",
+    "ru:title:индуктивность",
+    "ru:title:вольт",
+    "ru:title:герц (единица измерения)",
+    "ru:title:короткое замыкание",
+    "ru:title:электрон",
+    "ru:title:дырка",
+    "ru:title:туннельный эффект",
+    "ru:title:электрод",
+    "ru:title:анод",
+    "ru:title:катод",
+    "ru:title:полупроводник",
+    "ru:title:собственный полупроводник",
+    "ru:title:легирование полупроводников",
+    "ru:title:p-n-переход",
+    "ru:title:слой обеднения",
+    "ru:title:кремний",
+    "ru:title:германий",
+    "ru:title:диоксид кремния",
+    "ru:title:полупроводниковые материалы",
+    "ru:title:органические полупроводники",
+    "ru:title:арсенид галлия",
+    "ru:title:нитрид галлия",
+    "ru:title:карбид кремния",
+    "ru:title:сульфид молибдена(iv)",
+    "ru:title:медь",
+    "ru:title:электрическая цепь",
+    "ru:title:электронная схема",
+    "ru:title:асинхронная логика",
+    "ru:title:rc-цепь",
+    "ru:title:колебательный контур",
+    "ru:title:электронные компоненты",
+    "ru:title:полупроводниковые приборы",
+    "ru:title:ключ (электротехника)",
+    "ru:title:резистор",
+    "ru:title:ряды номиналов радиодеталей",
+    "ru:title:резисторные матрицы",
+    "ru:title:подтягивающий резистор",
+    "ru:title:шунт",
+    "ru:title:потенциометр (резистор)",
+    "ru:title:реостат",
+    "ru:title:терморезистор",
+    "ru:title:термическое сопротивление",
+    "ru:title:электрический конденсатор",
+    "ru:title:эквивалентное последовательное сопротивление",
+    "ru:title:ионистор",
+    "ru:title:катушка индуктивности",
+    "ru:title:электрический соединитель",
+    "ru:title:печатная плата",
+    "ru:title:пайка",
+    "ru:title:поверхностный монтаж",
+    "ru:title:электронная лампа",
+    "ru:title:электровакуумный диод",
+    "ru:title:триод",
+    "ru:title:ртутный выпрямитель",
+    "ru:title:диод",
+    "ru:title:точечный диод",
+    "ru:title:диодный мост",
+    "ru:title:диод шоттки",
+    "ru:title:стабилитрон",
+    "ru:title:варикап",
+    "ru:title:лавинный диод",
+    "ru:title:туннельный диод",
+    "ru:title:интегральная схема специального назначения",
+    "ru:title:диод ганна",
+    "ru:title:pin-диод",
+    "ru:title:транзистор",
+    "ru:title:биполярный транзистор",
+    "ru:title:полевой транзистор",
+    "ru:title:моп-транзистор",
+    "ru:title:составной транзистор",
+    "ru:title:однопереходный транзистор",
+    "ru:title:биполярный транзистор с изолированным затвором",
+    "ru:title:шокли, уильям брэдфорд",
+    "ru:title:тиристор",
+    "ru:title:симистор",
+    "ru:title:вторичный источник электропитания",
+    "ru:title:электрический аккумулятор",
+    "ru:title:батарея (электротехника)",
+    "ru:title:электронный усилитель",
+    "ru:title:классификация электронных усилителей",
+    "ru:title:операционный усилитель",
+    "ru:title:измерительный усилитель",
+    "ru:title:генератор сигналов",
+    "ru:title:фильтр (электроника)",
+    "ru:title:сигнал",
+    "ru:title:обработка сигналов",
+    "ru:title:белый шум",
+    "ru:title:аналого-цифровой преобразователь",
+    "ru:title:цифро-аналоговый преобразователь",
+    "ru:title:датчик",
+    "ru:title:амперметр",
+    "ru:title:вольтметр",
+    "ru:title:омметр",
+    "ru:title:мультиметр",
+    "ru:title:токоизмерительные клещи",
+    "ru:title:ваттметр",
+    "ru:title:осциллограф",
+    "ru:title:логический вентиль",
+    "ru:title:диодно-транзисторная логика",
+    "ru:title:кмоп",
+    "ru:title:транзисторно-транзисторная логика",
+    "ru:title:триггер",
+    "ru:title:интегральная схема",
+    "ru:title:закон мура",
+    "ru:title:микроволновая монолитная интегральная схема",
+    "ru:title:плис",
+    "ru:title:программируемая аналоговая интегральная схема",
+    "ru:title:микроэлектромеханические системы",
+    "ru:title:автоматизация проектирования электроники",
+    "ru:title:технологический процесс в электронной промышленности",
+    "ru:title:полупроводниковая пластина",
+    "ru:title:эпитаксия",
+    "ru:title:фотолитография",
+    "ru:title:селективное травление",
+    "ru:title:dip",
+    "ru:title:печатная электроника",
+    "ru:title:микропроцессор",
+    "ru:title:микроконтроллер",
+    "ru:title:архитектура набора команд",
+    "ru:title:арифметико-логическое устройство",
+    "ru:title:многоядерный процессор",
+    "ru:title:цифровой сигнальный процессор",
+    "ru:title:графический процессор",
+    "ru:title:intel 4004",
+    "ru:title:intel 80386",
+    "ru:title:intel 80486",
+    "ru:title:pentium 4",
+    "ru:title:core 2",
+    "ru:title:athlon",
+    "ru:title:sparc",
+    "ru:title:power4",
+    "ru:title:запоминающие устройства компьютера",
+    "ru:title:запоминающее устройство с произвольным доступом",
+    "ru:title:флеш-память",
+    "ru:title:компьютер",
+    "ru:title:ноутбук",
+    "ru:title:светодиод",
+    "ru:title:светодиодная лампа",
+    "ru:title:органический светодиод",
+    "ru:title:лазерный диод",
+    "ru:title:оптрон",
+    "ru:title:фотодиод",
+    "ru:title:фотоэлемент",
+    "ru:title:кинескоп",
+    "ru:title:жидкокристаллический дисплей",
+    "ru:title:электросвязь",
+    "ru:title:радио",
+    "ru:title:антенна",
+    "ru:title:смартфон",
+    "ru:title:электронная музыка",
+    "ru:title:робототехника",
+    "ru:title:радиоэлектронная борьба",
+    "ru:title:электронный микроскоп",
+    "ru:title:попов, александр степанович",
+    "ru:title:флеминг, джон амброз",
+    "ru:title:форест, ли де",
+    "ru:title:лосев, олег владимирович",
+    "ru:title:лилиенфельд, юлий эдгар",
+    "ru:title:бардин, джон",
+    "ru:title:браттейн, уолтер хаузер",
+    "ru:title:килби, джек",
+    "ru:title:нойс, роберт",
+    "ru:title:мур, гордон",
+    "ru:title:алфёров, жорес иванович",
+    "ru:title:лаборатории белла",
+    "ru:title:fairchild semiconductor",
+    "ru:title:ibm",
+    "ru:title:intel",
+    "ru:title:amd",
+    "ru:title:texas instruments",
+    "ru:title:motorola",
+    "ru:title:nvidia",
+    "ru:title:philips",
+    "ru:title:qualcomm",
+    "ru:title:samsung electronics",
+    "ru:title:sony",
+    "ru:title:stmicroelectronics",
+    "ru:title:toshiba"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1627 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ko-itallia-yori",
+   "name": "이탈리아 요리",
+   "book_title": "이탈리아 요리",
+   "book_subtitle": "음식과 음료: 파스타, 피자, 치즈, 티라미수…",
+   "book_author": "Wikipedia2Book - MCP로 생성",
+   "description": "고대 로마의 식탁에서 오늘날의 피자집까지. 파스타와 소스, 빵, 치즈, 지방의 맛, 디저트, 커피와 포도주를 모았습니다.",
+   "introduction": "이 책의 문서를 고른 방법\n프랑스어 위키백과로 만든 책을 바탕으로 했습니다. 프랑스어 문서마다 위키데이터에서 같은 주제의 한국어 문서를 찾고, 한국어판이 없거나 너무 짧거나 겹치는 것은 뺐습니다. 이렇게 남은 문서는 171개입니다.\n\n첫 장은 역사로, 고대 로마 요리와 요리책을 남긴 사람들, 슬로 푸드를 소개합니다. 그 뒤로는 음식의 종류를 따라갑니다. 여러 모양의 파스타, 속을 채운 파스타와 소스, 피자와 빵, 리소토와 수프와 고기 요리, 치즈와 햄이 차례로 나옵니다. 일곱째 장은 나폴리와 시칠리아 등 지방의 요리이고, 마지막 장에는 디저트와 커피와 술을 모았습니다. 순서대로 읽어도 좋고, 요리하기 전에 파스타나 소스의 이름을 찾거나 식당에서 본 음식을 알아보는 데 써도 좋습니다.\n\n각 문서의 내용\n각 문서는 책을 만든 날의 위키백과 공식 PDF를 그대로 담은 것입니다. 따라서 서로 다른 날짜에 만든 두 권은 내용이 다를 수 있습니다. 차례는 각 문서의 첫 쪽으로 연결되며, 쪽마다 번호가 매겨져 있습니다.\n\n사진과 시\n앞표지는 나폴리의 마르게리타 피자이고, 뒤표지는 집에서 만든 생파스타입니다. 맺음말로는 이육사의 시 「청포도」를 골랐습니다. 은쟁반과 하얀 모시 수건을 차려 놓고 손님을 기다리는 식탁의 시입니다.\n\n알아 둘 한계\n이 선집은 완전하지 않으며, 문서를 처음부터 끝까지 검토하지 않았습니다. 위키백과는 자원봉사자가 작성합니다. 중요한 정보는 문서에 제시된 출처에서 확인하십시오. 요리법을 모은 책이 아니어서 정확한 분량이나 순서는 거의 나오지 않습니다. 음식 이름의 한글 표기는 하나가 아니며, 각 문서의 제목을 그대로 따랐습니다. 마지막 장에는 술에 관한 문서도 있습니다.\n\n이 책 고치기\nWikipedia2Book에서 책을 열어 문서를 빼거나 더하거나 옮긴 뒤 PDF를 만들고, 보관하려면 JSON 파일을 내보내십시오. 문서의 글은 CC BY-SA 4.0 라이선스를 따르며, 사진마다 파일 문서에 표시된 별도의 라이선스가 있습니다.",
+   "conclusion": "청포도 — 이육사\n\n내 고장 칠월은\n청포도가 익어가는 시절\n\n이 마을 전설이 주절이주절이 열리고\n먼데 하늘이 꿈꾸며 알알이 들어와 박혀\n\n하늘 밑 푸른 바다가 가슴을 열고\n흰 돛단배가 곱게 밀려서 오면\n\n내가 바라는 손님은 고달픈 몸으로\n청포(靑袍)를 입고 찾아온다고 했으니\n\n내 그를 맞아 이 포도를 따먹으면\n두 손은 함뿍 적셔도 좋으련\n\n아이야 우리 식탁엔 은쟁반에\n하이얀 모시 수건을 마련해두렴\n\n출처: Wikisource, https://ko.wikisource.org/wiki/%EC%B2%AD%ED%8F%AC%EB%8F%84",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "이탈리아 요리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%84_%EC%9A%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "고대 로마 요리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%8C%80_%EB%A1%9C%EB%A7%88_%EC%9A%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "아피키우스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%94%BC%ED%82%A4%EC%9A%B0%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "바르톨로메오 스카피",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B4%ED%86%A8%EB%A1%9C%EB%A9%94%EC%98%A4_%EC%8A%A4%EC%B9%B4%ED%94%BC",
+     "selected": true
+    },
+    {
+     "title": "바르톨로메오 플라티나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B4%ED%86%A8%EB%A1%9C%EB%A9%94%EC%98%A4_%ED%94%8C%EB%9D%BC%ED%8B%B0%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "펠레그리노 아르투시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%A0%EB%A0%88%EA%B7%B8%EB%A6%AC%EB%85%B8_%EC%95%84%EB%A5%B4%ED%88%AC%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "지중해 식단",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%A4%91%ED%95%B4_%EC%8B%9D%EB%8B%A8",
+     "selected": true
+    },
+    {
+     "title": "슬로 푸드",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%AC%EB%A1%9C_%ED%91%B8%EB%93%9C",
+     "selected": true
+    },
+    {
+     "title": "마르쿠스 가비우스 아피키우스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A5%B4%EC%BF%A0%EC%8A%A4_%EA%B0%80%EB%B9%84%EC%9A%B0%EC%8A%A4_%EC%95%84%ED%94%BC%ED%82%A4%EC%9A%B0%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "파스타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%8A%A4%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "알 덴테",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C_%EB%8D%B4%ED%85%8C",
+     "selected": true
+    },
+    {
+     "title": "바릴라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A6%B4%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "데 체코",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8D%B0_%EC%B2%B4%EC%BD%94",
+     "selected": true
+    },
+    {
+     "title": "스파게티",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8C%8C%EA%B2%8C%ED%8B%B0",
+     "selected": true
+    },
+    {
+     "title": "링귀니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%81%EA%B7%80%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "부카티니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%B9%B4%ED%8B%B0%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "탈리아텔레",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%88%EB%A6%AC%EC%95%84%ED%85%94%EB%A0%88",
+     "selected": true
+    },
+    {
+     "title": "페투치네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%98%ED%88%AC%EC%B9%98%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "파파르델레",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%ED%8C%8C%EB%A5%B4%EB%8D%B8%EB%A0%88",
+     "selected": true
+    },
+    {
+     "title": "피치 (파스타)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%B9%98_%28%ED%8C%8C%EC%8A%A4%ED%83%80%29",
+     "selected": true
+    },
+    {
+     "title": "펜네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%9C%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "리가토니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B0%80%ED%86%A0%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "마카로니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%B9%B4%EB%A1%9C%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "푸실리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%91%B8%EC%8B%A4%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "파르팔레",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A5%B4%ED%8C%94%EB%A0%88",
+     "selected": true
+    },
+    {
+     "title": "오레키에테",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%A0%88%ED%82%A4%EC%97%90%ED%85%8C",
+     "selected": true
+    },
+    {
+     "title": "카바타피",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%B0%94%ED%83%80%ED%94%BC",
+     "selected": true
+    },
+    {
+     "title": "말탈리아티",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%90%ED%83%88%EB%A6%AC%EC%95%84%ED%8B%B0",
+     "selected": true
+    },
+    {
+     "title": "프레굴라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A0%88%EA%B5%B4%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "오르조",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%A5%B4%EC%A1%B0",
+     "selected": true
+    },
+    {
+     "title": "라디아토리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%94%94%EC%95%84%ED%86%A0%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "피초케리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%B4%88%EC%BC%80%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "파사텔리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%82%AC%ED%85%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "라비올리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%B9%84%EC%98%AC%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "토르텔리니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A5%B4%ED%85%94%EB%A6%AC%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "토르텔로니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A5%B4%ED%85%94%EB%A1%9C%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "아뇰로티",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%87%B0%EB%A1%9C%ED%8B%B0",
+     "selected": true
+    },
+    {
+     "title": "카손첼리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%86%90%EC%B2%BC%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "칸넬로니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B8%EB%84%AC%EB%A1%9C%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "라사녜 알 포르노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%82%AC%EB%85%9C_%EC%95%8C_%ED%8F%AC%EB%A5%B4%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "팀발로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%80%EB%B0%9C%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "뇨키",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%A8%ED%82%A4",
+     "selected": true
+    },
+    {
+     "title": "카르보나라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%A5%B4%EB%B3%B4%EB%82%98%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "카초 에 페페",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%B4%88_%EC%97%90_%ED%8E%98%ED%8E%98",
+     "selected": true
+    },
+    {
+     "title": "아마트리차나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%8A%B8%EB%A6%AC%EC%B0%A8%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "스파게티 알라 푸타네스카",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8C%8C%EA%B2%8C%ED%8B%B0_%EC%95%8C%EB%9D%BC_%ED%91%B8%ED%83%80%EB%84%A4%EC%8A%A4%EC%B9%B4",
+     "selected": true
+    },
+    {
+     "title": "스파게티 알레 봉골레",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8C%8C%EA%B2%8C%ED%8B%B0_%EC%95%8C%EB%A0%88_%EB%B4%89%EA%B3%A8%EB%A0%88",
+     "selected": true
+    },
+    {
+     "title": "아라비아타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%84%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "라구 볼로녜세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EA%B5%AC_%EB%B3%BC%EB%A1%9C%EB%85%9C%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "라구 (소스)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EA%B5%AC_%28%EC%86%8C%EC%8A%A4%29",
+     "selected": true
+    },
+    {
+     "title": "파스타 에 파졸리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%8A%A4%ED%83%80_%EC%97%90_%ED%8C%8C%EC%A1%B8%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "토마토 소스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A7%88%ED%86%A0_%EC%86%8C%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "나폴레타나 소스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%ED%8F%B4%EB%A0%88%ED%83%80%EB%82%98_%EC%86%8C%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "마리나라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A6%AC%EB%82%98%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "페스토",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%98%EC%8A%A4%ED%86%A0",
+     "selected": true
+    },
+    {
+     "title": "바냐 카우다",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%83%90_%EC%B9%B4%EC%9A%B0%EB%8B%A4",
+     "selected": true
+    },
+    {
+     "title": "라구 나폴레타노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EA%B5%AC_%EB%82%98%ED%8F%B4%EB%A0%88%ED%83%80%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "피자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "나폴리 피자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%ED%8F%B4%EB%A6%AC_%ED%94%BC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "마르게리타 피자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A5%B4%EA%B2%8C%EB%A6%AC%ED%83%80_%ED%94%BC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "피자 마리나라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%9E%90_%EB%A7%88%EB%A6%AC%EB%82%98%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "피자 쿼트로 스타조니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%9E%90_%EC%BF%BC%ED%8A%B8%EB%A1%9C_%EC%8A%A4%ED%83%80%EC%A1%B0%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "피자 쿼트로 포르마지",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%9E%90_%EC%BF%BC%ED%8A%B8%EB%A1%9C_%ED%8F%AC%EB%A5%B4%EB%A7%88%EC%A7%80",
+     "selected": true
+    },
+    {
+     "title": "칼초네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%BC%EC%B4%88%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "피제타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%A0%9C%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "사르데나이라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%A5%B4%EB%8D%B0%EB%82%98%EC%9D%B4%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "라파엘레 에스포지토",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%8C%8C%EC%97%98%EB%A0%88_%EC%97%90%EC%8A%A4%ED%8F%AC%EC%A7%80%ED%86%A0",
+     "selected": true
+    },
+    {
+     "title": "뉴욕 피자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%89%B4%EC%9A%95_%ED%94%BC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "시카고 피자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EC%B9%B4%EA%B3%A0_%ED%94%BC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "포카차",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%B9%B4%EC%B0%A8",
+     "selected": true
+    },
+    {
+     "title": "파리나타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%EB%82%98%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "피아디나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EC%95%84%EB%94%94%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "치아바타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%98%EC%95%84%EB%B0%94%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "브루스케타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A3%A8%EC%8A%A4%EC%BC%80%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "크로스티노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A1%9C%EC%8A%A4%ED%8B%B0%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "파니니 (샌드위치)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%8B%88%EB%8B%88_%28%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%29",
+     "selected": true
+    },
+    {
+     "title": "트라메지노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%9D%BC%EB%A9%94%EC%A7%80%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "파네 카라사우",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%84%A4_%EC%B9%B4%EB%9D%BC%EC%82%AC%EC%9A%B0",
+     "selected": true
+    },
+    {
+     "title": "타랄로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EB%9E%84%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "파네 디 알타무라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%84%A4_%EB%94%94_%EC%95%8C%ED%83%80%EB%AC%B4%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "미케타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EC%BC%80%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "리소토",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%86%8C%ED%86%A0",
+     "selected": true
+    },
+    {
+     "title": "아란치니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%9E%80%EC%B9%98%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "폴렌타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%B4%EB%A0%8C%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "파로 (곡류)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A1%9C_%28%EA%B3%A1%EB%A5%98%29",
+     "selected": true
+    },
+    {
+     "title": "리볼리타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%B3%BC%EB%A6%AC%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "파파 알 포모도로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%ED%8C%8C_%EC%95%8C_%ED%8F%AC%EB%AA%A8%EB%8F%84%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "판차넬라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%EC%B0%A8%EB%84%AC%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "카추코",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%B6%94%EC%BD%94",
+     "selected": true
+    },
+    {
+     "title": "카포나타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%ED%8F%AC%EB%82%98%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "카프레세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%ED%94%84%EB%A0%88%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "카르파초",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%A5%B4%ED%8C%8C%EC%B4%88",
+     "selected": true
+    },
+    {
+     "title": "비텔 톤네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%ED%85%94_%ED%86%A4%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "살팀보카",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%B4%ED%8C%80%EB%B3%B4%EC%B9%B4",
+     "selected": true
+    },
+    {
+     "title": "오소부코",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%86%8C%EB%B6%80%EC%BD%94",
+     "selected": true
+    },
+    {
+     "title": "코톨레타 알라 밀라네세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%ED%86%A8%EB%A0%88%ED%83%80_%EC%95%8C%EB%9D%BC_%EB%B0%80%EB%9D%BC%EB%84%A4%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "비스테카 알라 피오렌티나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EC%8A%A4%ED%85%8C%EC%B9%B4_%EC%95%8C%EB%9D%BC_%ED%94%BC%EC%98%A4%EB%A0%8C%ED%8B%B0%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "볼리토 미스토",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B3%BC%EB%A6%AC%ED%86%A0_%EB%AF%B8%EC%8A%A4%ED%86%A0",
+     "selected": true
+    },
+    {
+     "title": "스칼로피네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%B9%BC%EB%A1%9C%ED%94%BC%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "카차토레",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%B0%A8%ED%86%A0%EB%A0%88",
+     "selected": true
+    },
+    {
+     "title": "포르케타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%AC%EB%A5%B4%EC%BC%80%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "폴페타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%B4%ED%8E%98%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "카폰 마그로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%ED%8F%B0_%EB%A7%88%EA%B7%B8%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "라디키오",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%94%94%ED%82%A4%EC%98%A4",
+     "selected": true
+    },
+    {
+     "title": "보타르가",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%ED%83%80%EB%A5%B4%EA%B0%80",
+     "selected": true
+    },
+    {
+     "title": "카쇨라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%87%A8%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "파니 카 메우사",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%8B%88_%EC%B9%B4_%EB%A9%94%EC%9A%B0%EC%82%AC",
+     "selected": true
+    },
+    {
+     "title": "바질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "파르미자노 레자노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A5%B4%EB%AF%B8%EC%9E%90%EB%85%B8_%EB%A0%88%EC%9E%90%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "그라나 파다노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%9D%BC%EB%82%98_%ED%8C%8C%EB%8B%A4%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "모차렐라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AA%A8%EC%B0%A8%EB%A0%90%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "버펄로 모차렐라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%84%ED%8E%84%EB%A1%9C_%EB%AA%A8%EC%B0%A8%EB%A0%90%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "부라타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EB%9D%BC%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "리코타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%BD%94%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "마스카르포네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%8A%A4%EC%B9%B4%EB%A5%B4%ED%8F%AC%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "페코리노 로마노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%98%EC%BD%94%EB%A6%AC%EB%85%B8_%EB%A1%9C%EB%A7%88%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "아시아고 (치즈)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8B%9C%EC%95%84%EA%B3%A0_%28%EC%B9%98%EC%A6%88%29",
+     "selected": true
+    },
+    {
+     "title": "폰티나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%B0%ED%8B%B0%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "카초카발로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%B4%88%EC%B9%B4%EB%B0%9C%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "몬타시오",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AA%AC%ED%83%80%EC%8B%9C%EC%98%A4",
+     "selected": true
+    },
+    {
+     "title": "비토 (치즈)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%ED%86%A0_%28%EC%B9%98%EC%A6%88%29",
+     "selected": true
+    },
+    {
+     "title": "카스텔마뇨",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%8A%A4%ED%85%94%EB%A7%88%EB%87%A8",
+     "selected": true
+    },
+    {
+     "title": "카수 마르추",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%88%98_%EB%A7%88%EB%A5%B4%EC%B6%94",
+     "selected": true
+    },
+    {
+     "title": "프로슈토",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%EC%8A%88%ED%86%A0",
+     "selected": true
+    },
+    {
+     "title": "파르마 햄",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A5%B4%EB%A7%88_%ED%96%84",
+     "selected": true
+    },
+    {
+     "title": "브레사올라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%88%EC%82%AC%EC%98%AC%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "판체타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%EC%B2%B4%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "구안찰레",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%95%88%EC%B0%B0%EB%A0%88",
+     "selected": true
+    },
+    {
+     "title": "모르타델라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AA%A8%EB%A5%B4%ED%83%80%EB%8D%B8%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "살라미",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%B4%EB%9D%BC%EB%AF%B8",
+     "selected": true
+    },
+    {
+     "title": "피노키오나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EB%85%B8%ED%82%A4%EC%98%A4%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "발사믹 식초",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%9C%EC%82%AC%EB%AF%B9_%EC%8B%9D%EC%B4%88",
+     "selected": true
+    },
+    {
+     "title": "올리브유",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%9C%A0",
+     "selected": true
+    },
+    {
+     "title": "고르곤졸라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A5%B4%EA%B3%A4%EC%A1%B8%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "나폴리 요리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%ED%8F%B4%EB%A6%AC_%EC%9A%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "롬바르디아 요리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A1%AC%EB%B0%94%EB%A5%B4%EB%94%94%EC%95%84_%EC%9A%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "사르데냐 요리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%A5%B4%EB%8D%B0%EB%83%90_%EC%9A%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "시칠리아 요리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EC%B9%A0%EB%A6%AC%EC%95%84_%EC%9A%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "그라냐노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%9D%BC%EB%83%90%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "젤라토",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%A4%EB%9D%BC%ED%86%A0",
+     "selected": true
+    },
+    {
+     "title": "티라미수",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98",
+     "selected": true
+    },
+    {
+     "title": "판나 코타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%EB%82%98_%EC%BD%94%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "칸놀로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B8%EB%86%80%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "카사타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%82%AC%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "파네토네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%84%A4%ED%86%A0%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "판도로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%EB%8F%84%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "판포르테",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%ED%8F%AC%EB%A5%B4%ED%85%8C",
+     "selected": true
+    },
+    {
+     "title": "비스코티",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EC%8A%A4%EC%BD%94%ED%8B%B0",
+     "selected": true
+    },
+    {
+     "title": "스폴리아텔라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8F%B4%EB%A6%AC%EC%95%84%ED%85%94%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "파스티에라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%8A%A4%ED%8B%B0%EC%97%90%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "봄볼로네",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B4%84%EB%B3%BC%EB%A1%9C%EB%84%A4",
+     "selected": true
+    },
+    {
+     "title": "잔두야",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%94%EB%91%90%EC%95%BC",
+     "selected": true
+    },
+    {
+     "title": "페레로 (기업)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%98%EB%A0%88%EB%A1%9C_%28%EA%B8%B0%EC%97%85%29",
+     "selected": true
+    },
+    {
+     "title": "토르타 카프레세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A5%B4%ED%83%80_%EC%B9%B4%ED%94%84%EB%A0%88%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "체폴라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B2%B4%ED%8F%B4%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "모카 포트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AA%A8%EC%B9%B4_%ED%8F%AC%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "리몬첼로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%AA%AC%EC%B2%BC%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "그라파",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%9D%BC%ED%8C%8C",
+     "selected": true
+    },
+    {
+     "title": "아마레토 (술)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%EB%A0%88%ED%86%A0_%28%EC%88%A0%29",
+     "selected": true
+    },
+    {
+     "title": "스프리츠",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%94%84%EB%A6%AC%EC%B8%A0",
+     "selected": true
+    },
+    {
+     "title": "베르무트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%A5%B4%EB%AC%B4%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "삼부카",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%BC%EB%B6%80%EC%B9%B4",
+     "selected": true
+    },
+    {
+     "title": "프로세코",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%EC%84%B8%EC%BD%94",
+     "selected": true
+    },
+    {
+     "title": "람브루스코",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9E%8C%EB%B8%8C%EB%A3%A8%EC%8A%A4%EC%BD%94",
+     "selected": true
+    },
+    {
+     "title": "이탈리아 포도주",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%84_%ED%8F%AC%EB%8F%84%EC%A3%BC",
+     "selected": true
+    },
+    {
+     "title": "콜롬바 디 파스쿠아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BD%9C%EB%A1%AC%EB%B0%94_%EB%94%94_%ED%8C%8C%EC%8A%A4%EC%BF%A0%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "마리토초",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A6%AC%ED%86%A0%EC%B4%88",
+     "selected": true
+    },
+    {
+     "title": "에스프레소",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%8A%A4%ED%94%84%EB%A0%88%EC%86%8C",
+     "selected": true
+    },
+    {
+     "title": "카푸치노",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%ED%91%B8%EC%B9%98%EB%85%B8",
+     "selected": true
+    },
+    {
+     "title": "바롤로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A1%A4%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "키안티",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%82%A4%EC%95%88%ED%8B%B0",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "역사, 책, 요리사",
+     "level": 1,
+     "article_keys": [
+      "ko:title:이탈리아 요리",
+      "ko:title:고대 로마 요리",
+      "ko:title:아피키우스",
+      "ko:title:바르톨로메오 스카피",
+      "ko:title:바르톨로메오 플라티나",
+      "ko:title:펠레그리노 아르투시",
+      "ko:title:지중해 식단",
+      "ko:title:슬로 푸드",
+      "ko:title:마르쿠스 가비우스 아피키우스"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "파스타의 모양",
+     "level": 1,
+     "article_keys": [
+      "ko:title:파스타",
+      "ko:title:알 덴테",
+      "ko:title:바릴라",
+      "ko:title:데 체코",
+      "ko:title:스파게티",
+      "ko:title:링귀니",
+      "ko:title:부카티니",
+      "ko:title:탈리아텔레",
+      "ko:title:페투치네",
+      "ko:title:파파르델레",
+      "ko:title:피치 (파스타)",
+      "ko:title:펜네",
+      "ko:title:리가토니",
+      "ko:title:마카로니",
+      "ko:title:푸실리",
+      "ko:title:파르팔레",
+      "ko:title:오레키에테",
+      "ko:title:카바타피",
+      "ko:title:말탈리아티",
+      "ko:title:프레굴라",
+      "ko:title:오르조",
+      "ko:title:라디아토리",
+      "ko:title:피초케리",
+      "ko:title:파사텔리"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "속을 채운 파스타, 소스, 요리",
+     "level": 1,
+     "article_keys": [
+      "ko:title:라비올리",
+      "ko:title:토르텔리니",
+      "ko:title:토르텔로니",
+      "ko:title:아뇰로티",
+      "ko:title:카손첼리",
+      "ko:title:칸넬로니",
+      "ko:title:라사녜 알 포르노",
+      "ko:title:팀발로",
+      "ko:title:뇨키",
+      "ko:title:카르보나라",
+      "ko:title:카초 에 페페",
+      "ko:title:아마트리차나",
+      "ko:title:스파게티 알라 푸타네스카",
+      "ko:title:스파게티 알레 봉골레",
+      "ko:title:아라비아타",
+      "ko:title:라구 볼로녜세",
+      "ko:title:라구 (소스)",
+      "ko:title:파스타 에 파졸리",
+      "ko:title:토마토 소스",
+      "ko:title:나폴레타나 소스",
+      "ko:title:마리나라",
+      "ko:title:페스토",
+      "ko:title:바냐 카우다",
+      "ko:title:라구 나폴레타노"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "피자, 포카차, 빵",
+     "level": 1,
+     "article_keys": [
+      "ko:title:피자",
+      "ko:title:나폴리 피자",
+      "ko:title:마르게리타 피자",
+      "ko:title:피자 마리나라",
+      "ko:title:피자 쿼트로 스타조니",
+      "ko:title:피자 쿼트로 포르마지",
+      "ko:title:칼초네",
+      "ko:title:피제타",
+      "ko:title:사르데나이라",
+      "ko:title:라파엘레 에스포지토",
+      "ko:title:뉴욕 피자",
+      "ko:title:시카고 피자",
+      "ko:title:포카차",
+      "ko:title:파리나타",
+      "ko:title:피아디나",
+      "ko:title:치아바타",
+      "ko:title:브루스케타",
+      "ko:title:크로스티노",
+      "ko:title:파니니 (샌드위치)",
+      "ko:title:트라메지노",
+      "ko:title:파네 카라사우",
+      "ko:title:타랄로",
+      "ko:title:파네 디 알타무라",
+      "ko:title:미케타"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "쌀, 수프, 고기, 채소",
+     "level": 1,
+     "article_keys": [
+      "ko:title:리소토",
+      "ko:title:아란치니",
+      "ko:title:폴렌타",
+      "ko:title:파로 (곡류)",
+      "ko:title:리볼리타",
+      "ko:title:파파 알 포모도로",
+      "ko:title:판차넬라",
+      "ko:title:카추코",
+      "ko:title:카포나타",
+      "ko:title:카프레세",
+      "ko:title:카르파초",
+      "ko:title:비텔 톤네",
+      "ko:title:살팀보카",
+      "ko:title:오소부코",
+      "ko:title:코톨레타 알라 밀라네세",
+      "ko:title:비스테카 알라 피오렌티나",
+      "ko:title:볼리토 미스토",
+      "ko:title:스칼로피네",
+      "ko:title:카차토레",
+      "ko:title:포르케타",
+      "ko:title:폴페타",
+      "ko:title:카폰 마그로",
+      "ko:title:라디키오",
+      "ko:title:보타르가",
+      "ko:title:카쇨라",
+      "ko:title:파니 카 메우사",
+      "ko:title:바질"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "치즈, 햄, 양념",
+     "level": 1,
+     "article_keys": [
+      "ko:title:파르미자노 레자노",
+      "ko:title:그라나 파다노",
+      "ko:title:모차렐라",
+      "ko:title:버펄로 모차렐라",
+      "ko:title:부라타",
+      "ko:title:리코타",
+      "ko:title:마스카르포네",
+      "ko:title:페코리노 로마노",
+      "ko:title:아시아고 (치즈)",
+      "ko:title:폰티나",
+      "ko:title:카초카발로",
+      "ko:title:몬타시오",
+      "ko:title:비토 (치즈)",
+      "ko:title:카스텔마뇨",
+      "ko:title:카수 마르추",
+      "ko:title:프로슈토",
+      "ko:title:파르마 햄",
+      "ko:title:브레사올라",
+      "ko:title:판체타",
+      "ko:title:구안찰레",
+      "ko:title:모르타델라",
+      "ko:title:살라미",
+      "ko:title:피노키오나",
+      "ko:title:발사믹 식초",
+      "ko:title:올리브유",
+      "ko:title:고르곤졸라"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "지방의 요리",
+     "level": 1,
+     "article_keys": [
+      "ko:title:나폴리 요리",
+      "ko:title:롬바르디아 요리",
+      "ko:title:사르데냐 요리",
+      "ko:title:시칠리아 요리",
+      "ko:title:그라냐노"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "디저트, 커피, 술",
+     "level": 1,
+     "article_keys": [
+      "ko:title:젤라토",
+      "ko:title:티라미수",
+      "ko:title:판나 코타",
+      "ko:title:칸놀로",
+      "ko:title:카사타",
+      "ko:title:파네토네",
+      "ko:title:판도로",
+      "ko:title:판포르테",
+      "ko:title:비스코티",
+      "ko:title:스폴리아텔라",
+      "ko:title:파스티에라",
+      "ko:title:봄볼로네",
+      "ko:title:잔두야",
+      "ko:title:페레로 (기업)",
+      "ko:title:토르타 카프레세",
+      "ko:title:체폴라",
+      "ko:title:모카 포트",
+      "ko:title:리몬첼로",
+      "ko:title:그라파",
+      "ko:title:아마레토 (술)",
+      "ko:title:스프리츠",
+      "ko:title:베르무트",
+      "ko:title:삼부카",
+      "ko:title:프로세코",
+      "ko:title:람브루스코",
+      "ko:title:이탈리아 포도주",
+      "ko:title:콜롬바 디 파스쿠아",
+      "ko:title:마리토초",
+      "ko:title:에스프레소",
+      "ko:title:카푸치노",
+      "ko:title:바롤로",
+      "ko:title:키안티"
+     ]
+    }
+   ],
+   "article_order": [
+    "ko:title:이탈리아 요리",
+    "ko:title:고대 로마 요리",
+    "ko:title:아피키우스",
+    "ko:title:바르톨로메오 스카피",
+    "ko:title:바르톨로메오 플라티나",
+    "ko:title:펠레그리노 아르투시",
+    "ko:title:지중해 식단",
+    "ko:title:슬로 푸드",
+    "ko:title:마르쿠스 가비우스 아피키우스",
+    "ko:title:파스타",
+    "ko:title:알 덴테",
+    "ko:title:바릴라",
+    "ko:title:데 체코",
+    "ko:title:스파게티",
+    "ko:title:링귀니",
+    "ko:title:부카티니",
+    "ko:title:탈리아텔레",
+    "ko:title:페투치네",
+    "ko:title:파파르델레",
+    "ko:title:피치 (파스타)",
+    "ko:title:펜네",
+    "ko:title:리가토니",
+    "ko:title:마카로니",
+    "ko:title:푸실리",
+    "ko:title:파르팔레",
+    "ko:title:오레키에테",
+    "ko:title:카바타피",
+    "ko:title:말탈리아티",
+    "ko:title:프레굴라",
+    "ko:title:오르조",
+    "ko:title:라디아토리",
+    "ko:title:피초케리",
+    "ko:title:파사텔리",
+    "ko:title:라비올리",
+    "ko:title:토르텔리니",
+    "ko:title:토르텔로니",
+    "ko:title:아뇰로티",
+    "ko:title:카손첼리",
+    "ko:title:칸넬로니",
+    "ko:title:라사녜 알 포르노",
+    "ko:title:팀발로",
+    "ko:title:뇨키",
+    "ko:title:카르보나라",
+    "ko:title:카초 에 페페",
+    "ko:title:아마트리차나",
+    "ko:title:스파게티 알라 푸타네스카",
+    "ko:title:스파게티 알레 봉골레",
+    "ko:title:아라비아타",
+    "ko:title:라구 볼로녜세",
+    "ko:title:라구 (소스)",
+    "ko:title:파스타 에 파졸리",
+    "ko:title:토마토 소스",
+    "ko:title:나폴레타나 소스",
+    "ko:title:마리나라",
+    "ko:title:페스토",
+    "ko:title:바냐 카우다",
+    "ko:title:라구 나폴레타노",
+    "ko:title:피자",
+    "ko:title:나폴리 피자",
+    "ko:title:마르게리타 피자",
+    "ko:title:피자 마리나라",
+    "ko:title:피자 쿼트로 스타조니",
+    "ko:title:피자 쿼트로 포르마지",
+    "ko:title:칼초네",
+    "ko:title:피제타",
+    "ko:title:사르데나이라",
+    "ko:title:라파엘레 에스포지토",
+    "ko:title:뉴욕 피자",
+    "ko:title:시카고 피자",
+    "ko:title:포카차",
+    "ko:title:파리나타",
+    "ko:title:피아디나",
+    "ko:title:치아바타",
+    "ko:title:브루스케타",
+    "ko:title:크로스티노",
+    "ko:title:파니니 (샌드위치)",
+    "ko:title:트라메지노",
+    "ko:title:파네 카라사우",
+    "ko:title:타랄로",
+    "ko:title:파네 디 알타무라",
+    "ko:title:미케타",
+    "ko:title:리소토",
+    "ko:title:아란치니",
+    "ko:title:폴렌타",
+    "ko:title:파로 (곡류)",
+    "ko:title:리볼리타",
+    "ko:title:파파 알 포모도로",
+    "ko:title:판차넬라",
+    "ko:title:카추코",
+    "ko:title:카포나타",
+    "ko:title:카프레세",
+    "ko:title:카르파초",
+    "ko:title:비텔 톤네",
+    "ko:title:살팀보카",
+    "ko:title:오소부코",
+    "ko:title:코톨레타 알라 밀라네세",
+    "ko:title:비스테카 알라 피오렌티나",
+    "ko:title:볼리토 미스토",
+    "ko:title:스칼로피네",
+    "ko:title:카차토레",
+    "ko:title:포르케타",
+    "ko:title:폴페타",
+    "ko:title:카폰 마그로",
+    "ko:title:라디키오",
+    "ko:title:보타르가",
+    "ko:title:카쇨라",
+    "ko:title:파니 카 메우사",
+    "ko:title:바질",
+    "ko:title:파르미자노 레자노",
+    "ko:title:그라나 파다노",
+    "ko:title:모차렐라",
+    "ko:title:버펄로 모차렐라",
+    "ko:title:부라타",
+    "ko:title:리코타",
+    "ko:title:마스카르포네",
+    "ko:title:페코리노 로마노",
+    "ko:title:아시아고 (치즈)",
+    "ko:title:폰티나",
+    "ko:title:카초카발로",
+    "ko:title:몬타시오",
+    "ko:title:비토 (치즈)",
+    "ko:title:카스텔마뇨",
+    "ko:title:카수 마르추",
+    "ko:title:프로슈토",
+    "ko:title:파르마 햄",
+    "ko:title:브레사올라",
+    "ko:title:판체타",
+    "ko:title:구안찰레",
+    "ko:title:모르타델라",
+    "ko:title:살라미",
+    "ko:title:피노키오나",
+    "ko:title:발사믹 식초",
+    "ko:title:올리브유",
+    "ko:title:고르곤졸라",
+    "ko:title:나폴리 요리",
+    "ko:title:롬바르디아 요리",
+    "ko:title:사르데냐 요리",
+    "ko:title:시칠리아 요리",
+    "ko:title:그라냐노",
+    "ko:title:젤라토",
+    "ko:title:티라미수",
+    "ko:title:판나 코타",
+    "ko:title:칸놀로",
+    "ko:title:카사타",
+    "ko:title:파네토네",
+    "ko:title:판도로",
+    "ko:title:판포르테",
+    "ko:title:비스코티",
+    "ko:title:스폴리아텔라",
+    "ko:title:파스티에라",
+    "ko:title:봄볼로네",
+    "ko:title:잔두야",
+    "ko:title:페레로 (기업)",
+    "ko:title:토르타 카프레세",
+    "ko:title:체폴라",
+    "ko:title:모카 포트",
+    "ko:title:리몬첼로",
+    "ko:title:그라파",
+    "ko:title:아마레토 (술)",
+    "ko:title:스프리츠",
+    "ko:title:베르무트",
+    "ko:title:삼부카",
+    "ko:title:프로세코",
+    "ko:title:람브루스코",
+    "ko:title:이탈리아 포도주",
+    "ko:title:콜롬바 디 파스쿠아",
+    "ko:title:마리토초",
+    "ko:title:에스프레소",
+    "ko:title:카푸치노",
+    "ko:title:바롤로",
+    "ko:title:키안티"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}

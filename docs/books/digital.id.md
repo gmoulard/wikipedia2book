@@ -32,5 +32,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FSejarah_Internet_Indonesia"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibuku</span><h4>Sejarah Internet Indonesia</h4><p class="sub">Internet di Indonesia</p><p class="note">Sejarah perkembangan internet di Indonesia.</p><p class="note count">35 halaman</p><p class="note"><a href="https://id.wikibooks.org/wiki/Sejarah_Internet_Indonesia">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FSejarah_Internet_Indonesia">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Felektronika.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Elektronika</h4><p class="sub">Dari elektron sampai mikroprosesor</p><p class="note">Arus, semikonduktor, transistor, cip, dan komputer: cara kerja elektronika, komponennya, serta tokoh dan perusahaan di baliknya.</p><p class="note count">168 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Felektronika.json">Buka</a><a class="yaml" href="catalogue/id/elektronika.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.

@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← 모든 주제</a></p>
 
-책이 곧 추가됩니다.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdaehyeong-goyangitgwa-dongmul.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>대형 고양잇과 동물</h4><p class="sub">동물: 사자, 호랑이, 표범, 재규어, 치타…</p><p class="note">사자, 호랑이, 표범, 재규어, 치타, 퓨마. 그 아종과 멸종한 검치 동물, 보호 활동, 미술과 이야기 속 모습을 함께 모았습니다.</p><p class="note count">96 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdaehyeong-goyangitgwa-dongmul.json">열기</a><a class="yaml" href="catalogue/ko/daehyeong-goyangitgwa-dongmul.yaml">YAML</a></p></div>
+</div>
 
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.

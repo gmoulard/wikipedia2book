@@ -109,7 +109,7 @@ TEXTS = {
         "generated": "مولَّد (MCP)", "wikibooks": "ويكي الكتب", "wikipedia": "ويكيبيديا",
         "articles": ("مقالة", "مقالات", "مقالةً"), "pages": ("صفحة", "صفحات", "صفحةً"), "source": "الصفحة الأصلية والمؤلفون",
         "open": "فتح", "soon": "الكتب قادمة قريباً.", "photos": "الصور", "books": ("كتاب", "كتب", "كتابًا"),
-        "stats_generated": "مولَّداً", "stats_contributors": "من المساهمين", "total": "",
+        "stats_generated": "من توليد MCP", "stats_contributors": "من المساهمين", "total": "",
     },
     "it": {
         "portal": "books.it.md", "suffix": ".it", "title": "I libri dei contributori", "generated_title": "Libri generati",

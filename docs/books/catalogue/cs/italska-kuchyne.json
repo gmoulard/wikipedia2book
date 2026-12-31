@@ -1,0 +1,1078 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-italska-kuchyne",
+   "name": "Italská kuchyně",
+   "book_title": "Italská kuchyně",
+   "book_subtitle": "Těstoviny, pizza, sýry a dezerty",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Od těstovin a pizzy po sýry, šunky, zákusky, kávu a vína: slavná jídla Itálie, jejich suroviny a krajové kuchyně.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha představuje italskou kuchyni na 110 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat.\n\nZačíná dějinami, starými kuchařskými knihami a hnutím Slow Food. Dvě kapitoly patří těstovinám, jejich tvarům, náplním a omáčkám, další pizze, plackám a chlebu. Následují rizoto, polenta, polévky, masa a zelenina, potom sýry, uzeniny, olej a ocet. Krátká kapitola připomíná krajové kuchyně a poslední nabízí dezerty, kávu, vína a likéry.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce je pizza Margherita vyfocená v Neapoli, na poslední straně čerstvé domácí těstoviny. Báseň o italském jídle jsme na Wikizdrojích nenašli; knihu uzavírá S Bohem Italii od Waltera Savage Landora v překladu Jaroslava Vrchlického.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Články nejsou recepty krok za krokem a podoba jídel se kraj od kraje liší.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "S Bohem Italii — Walter Savage Landor, přeložil Jaroslav Vrchlický\n\nTě opustit mám, krásná Italie!\nz tvých teras vysokých se nemám víc\nv hloub nebes pohroužiti závratnou\nzřít zlatý měsíc mezi mnou a tesy,\nni tmavé cypřišů tvých vrcholky\nse rýsující stříbrem mlečné dráhy.\nS Fiesole Valdame pro mne teď\nmá býti snem, a drahý Affrico\nmá šumět mi jen jak v zpěv básníka!\nJá domníval se (kdo se nedomnívá?)\nže stářím zmdlen, leč prostý bolesti\nv tvém vzduchu, plném jemných vánků tvých,\ndny svého žití skončím poklidně\na kosti složím v stíny mimosy.\nAch Naděj! Naděj! Málo bude těch\nkdo míň než já tě milovali, málo\ntěch, jichž skráň víc jsi jala závratí!\nTys slíbila to a vše bylo dobře.\nNeb rádi často o tom přemýšlíme,\nkde budem spát, kde stane každý tep,\nkdy srdce opuštěné bez touhy,\njak nebraly by smrt, ni víko rakve\nvyhlídku v budoucnost, jak slunce zář\nby mohla rozklad činit drahým nám.\nSvůj všemocný vděk na ně klade tak\nPřírody úsměv, veda nás v náš hrob.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/Modern%C3%AD_b%C3%A1sn%C3%ADci_angli%C4%8Dt%C3%AD/S_Bohem_Italii",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Italská kuchyně",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Italsk%C3%A1_kuchyn%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Apicius (kniha)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Apicius_%28kniha%29",
+     "selected": true
+    },
+    {
+     "title": "Bartolomeo Scappi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bartolomeo_Scappi",
+     "selected": true
+    },
+    {
+     "title": "Středomořská strava",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/St%C5%99edomo%C5%99sk%C3%A1_strava",
+     "selected": true
+    },
+    {
+     "title": "Slow Food",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Slow_Food",
+     "selected": true
+    },
+    {
+     "title": "Massimo Bottura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Massimo_Bottura",
+     "selected": true
+    },
+    {
+     "title": "Těstoviny",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/T%C4%9Bstoviny",
+     "selected": true
+    },
+    {
+     "title": "Al dente",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Al_dente",
+     "selected": true
+    },
+    {
+     "title": "Barilla",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Barilla",
+     "selected": true
+    },
+    {
+     "title": "Špagety",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0pagety",
+     "selected": true
+    },
+    {
+     "title": "Tagliatelle",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tagliatelle",
+     "selected": true
+    },
+    {
+     "title": "Fettuccine",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fettuccine",
+     "selected": true
+    },
+    {
+     "title": "Pappardelle",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pappardelle",
+     "selected": true
+    },
+    {
+     "title": "Penne",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Penne",
+     "selected": true
+    },
+    {
+     "title": "Makaróny",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Makar%C3%B3ny",
+     "selected": true
+    },
+    {
+     "title": "Fusilli",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fusilli",
+     "selected": true
+    },
+    {
+     "title": "Orecchiette",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Orecchiette",
+     "selected": true
+    },
+    {
+     "title": "Pizzoccheri",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizzoccheri",
+     "selected": true
+    },
+    {
+     "title": "Ravioly",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ravioly",
+     "selected": true
+    },
+    {
+     "title": "Tortellini",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tortellini",
+     "selected": true
+    },
+    {
+     "title": "Tortelloni",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tortelloni",
+     "selected": true
+    },
+    {
+     "title": "Lasagne",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lasagne",
+     "selected": true
+    },
+    {
+     "title": "Noky",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Noky",
+     "selected": true
+    },
+    {
+     "title": "Carbonara",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Carbonara",
+     "selected": true
+    },
+    {
+     "title": "Cacio e pepe",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Cacio_e_pepe",
+     "selected": true
+    },
+    {
+     "title": "Sugo all'amatriciana",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sugo_all%27amatriciana",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti alla puttanesca",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Spaghetti_alla_puttanesca",
+     "selected": true
+    },
+    {
+     "title": "Boloňská omáčka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bolo%C5%88sk%C3%A1_om%C3%A1%C4%8Dka",
+     "selected": true
+    },
+    {
+     "title": "Rajská omáčka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rajsk%C3%A1_om%C3%A1%C4%8Dka",
+     "selected": true
+    },
+    {
+     "title": "Pesto",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pesto",
+     "selected": true
+    },
+    {
+     "title": "Bagna càuda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bagna_c%C3%A0uda",
+     "selected": true
+    },
+    {
+     "title": "Rigatoni con la pajata",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rigatoni_con_la_pajata",
+     "selected": true
+    },
+    {
+     "title": "Pizza",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizza",
+     "selected": true
+    },
+    {
+     "title": "Neapolská pizza",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neapolsk%C3%A1_pizza",
+     "selected": true
+    },
+    {
+     "title": "Pizza Margherita",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizza_Margherita",
+     "selected": true
+    },
+    {
+     "title": "Pizza marinara",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizza_marinara",
+     "selected": true
+    },
+    {
+     "title": "Pizza quattro stagioni",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizza_quattro_stagioni",
+     "selected": true
+    },
+    {
+     "title": "Pizza quattro formaggi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizza_quattro_formaggi",
+     "selected": true
+    },
+    {
+     "title": "Calzone",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Calzone",
+     "selected": true
+    },
+    {
+     "title": "Pizzerie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizzerie",
+     "selected": true
+    },
+    {
+     "title": "Focaccia",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Focaccia",
+     "selected": true
+    },
+    {
+     "title": "Farinata",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Farinata",
+     "selected": true
+    },
+    {
+     "title": "Piadina",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Piadina",
+     "selected": true
+    },
+    {
+     "title": "Ciabatta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ciabatta",
+     "selected": true
+    },
+    {
+     "title": "Bruschetta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bruschetta",
+     "selected": true
+    },
+    {
+     "title": "Panini (sendvič)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Panini_%28sendvi%C4%8D%29",
+     "selected": true
+    },
+    {
+     "title": "Pizza bianca",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pizza_bianca",
+     "selected": true
+    },
+    {
+     "title": "Rizoto",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rizoto",
+     "selected": true
+    },
+    {
+     "title": "Arancini",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Arancini",
+     "selected": true
+    },
+    {
+     "title": "Polenta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Polenta",
+     "selected": true
+    },
+    {
+     "title": "Minestrone",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Minestrone",
+     "selected": true
+    },
+    {
+     "title": "Ribollita",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ribollita",
+     "selected": true
+    },
+    {
+     "title": "Caponata",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Caponata",
+     "selected": true
+    },
+    {
+     "title": "Carpaccio",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Carpaccio",
+     "selected": true
+    },
+    {
+     "title": "Vitello tonnato",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vitello_tonnato",
+     "selected": true
+    },
+    {
+     "title": "Saltimbocca",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Saltimbocca",
+     "selected": true
+    },
+    {
+     "title": "Ossobuco",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ossobuco",
+     "selected": true
+    },
+    {
+     "title": "Lampredotto",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lampredotto",
+     "selected": true
+    },
+    {
+     "title": "Cappon magro",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Cappon_magro",
+     "selected": true
+    },
+    {
+     "title": "Bottarga",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bottarga",
+     "selected": true
+    },
+    {
+     "title": "Bazalka pravá",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bazalka_prav%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Parmezán",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Parmez%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozzarella",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella di Bufala Campana",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozzarella_di_Bufala_Campana",
+     "selected": true
+    },
+    {
+     "title": "Burrata",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Burrata",
+     "selected": true
+    },
+    {
+     "title": "Ricotta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ricotta",
+     "selected": true
+    },
+    {
+     "title": "Mascarpone",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mascarpone",
+     "selected": true
+    },
+    {
+     "title": "Scamorza",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Scamorza",
+     "selected": true
+    },
+    {
+     "title": "Casu marzu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Casu_marzu",
+     "selected": true
+    },
+    {
+     "title": "Stracciatella di bufala",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Stracciatella_di_bufala",
+     "selected": true
+    },
+    {
+     "title": "Pršut",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pr%C5%A1ut",
+     "selected": true
+    },
+    {
+     "title": "Parmská šunka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Parmsk%C3%A1_%C5%A1unka",
+     "selected": true
+    },
+    {
+     "title": "Pancetta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pancetta",
+     "selected": true
+    },
+    {
+     "title": "Guanciale",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Guanciale",
+     "selected": true
+    },
+    {
+     "title": "Salám",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sal%C3%A1m",
+     "selected": true
+    },
+    {
+     "title": "'Nduja",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%27Nduja",
+     "selected": true
+    },
+    {
+     "title": "Balzamikový ocet",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Balzamikov%C3%BD_ocet",
+     "selected": true
+    },
+    {
+     "title": "Olivový olej",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Olivov%C3%BD_olej",
+     "selected": true
+    },
+    {
+     "title": "Gorgonzola",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gorgonzola",
+     "selected": true
+    },
+    {
+     "title": "Neapolská kuchyně",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neapolsk%C3%A1_kuchyn%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Sardinská kuchyně",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sardinsk%C3%A1_kuchyn%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Sicilská kuchyně",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sicilsk%C3%A1_kuchyn%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Toskánská kuchyně",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tosk%C3%A1nsk%C3%A1_kuchyn%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Gelato",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gelato",
+     "selected": true
+    },
+    {
+     "title": "Tiramisu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tiramisu",
+     "selected": true
+    },
+    {
+     "title": "Panna cotta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Panna_cotta",
+     "selected": true
+    },
+    {
+     "title": "Cannolo",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Cannolo",
+     "selected": true
+    },
+    {
+     "title": "Panettone",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Panettone",
+     "selected": true
+    },
+    {
+     "title": "Pandoro",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pandoro",
+     "selected": true
+    },
+    {
+     "title": "Zabaione",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zabaione",
+     "selected": true
+    },
+    {
+     "title": "Sfogliatella",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sfogliatella",
+     "selected": true
+    },
+    {
+     "title": "Gianduja",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gianduja",
+     "selected": true
+    },
+    {
+     "title": "Nutella",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nutella",
+     "selected": true
+    },
+    {
+     "title": "Ferrero",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ferrero",
+     "selected": true
+    },
+    {
+     "title": "Moka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Moka",
+     "selected": true
+    },
+    {
+     "title": "Limoncello",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Limoncello",
+     "selected": true
+    },
+    {
+     "title": "Grappa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Grappa",
+     "selected": true
+    },
+    {
+     "title": "Amaretto",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Amaretto",
+     "selected": true
+    },
+    {
+     "title": "Aperol",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Aperol",
+     "selected": true
+    },
+    {
+     "title": "Bellini (koktejl)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bellini_%28koktejl%29",
+     "selected": true
+    },
+    {
+     "title": "Vermut",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vermut",
+     "selected": true
+    },
+    {
+     "title": "Sambuca",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sambuca",
+     "selected": true
+    },
+    {
+     "title": "Prosecco",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Prosecco",
+     "selected": true
+    },
+    {
+     "title": "Lambrusco",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lambrusco",
+     "selected": true
+    },
+    {
+     "title": "Italská vína",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Italsk%C3%A1_v%C3%ADna",
+     "selected": true
+    },
+    {
+     "title": "Colomba pasquale",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Colomba_pasquale",
+     "selected": true
+    },
+    {
+     "title": "Zuccotto",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zuccotto",
+     "selected": true
+    },
+    {
+     "title": "Espresso",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Espresso",
+     "selected": true
+    },
+    {
+     "title": "Cappuccino",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Cappuccino",
+     "selected": true
+    },
+    {
+     "title": "Chianti",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chianti",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Dějiny, knihy a kuchaři",
+     "level": 1,
+     "article_keys": [
+      "cs:title:italská kuchyně",
+      "cs:title:apicius (kniha)",
+      "cs:title:bartolomeo scappi",
+      "cs:title:středomořská strava",
+      "cs:title:slow food",
+      "cs:title:massimo bottura"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Těstoviny podle tvaru",
+     "level": 1,
+     "article_keys": [
+      "cs:title:těstoviny",
+      "cs:title:al dente",
+      "cs:title:barilla",
+      "cs:title:špagety",
+      "cs:title:tagliatelle",
+      "cs:title:fettuccine",
+      "cs:title:pappardelle",
+      "cs:title:penne",
+      "cs:title:makaróny",
+      "cs:title:fusilli",
+      "cs:title:orecchiette",
+      "cs:title:pizzoccheri"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Plněné těstoviny, omáčky a recepty",
+     "level": 1,
+     "article_keys": [
+      "cs:title:ravioly",
+      "cs:title:tortellini",
+      "cs:title:tortelloni",
+      "cs:title:lasagne",
+      "cs:title:noky",
+      "cs:title:carbonara",
+      "cs:title:cacio e pepe",
+      "cs:title:sugo all'amatriciana",
+      "cs:title:spaghetti alla puttanesca",
+      "cs:title:boloňská omáčka",
+      "cs:title:rajská omáčka",
+      "cs:title:pesto",
+      "cs:title:bagna càuda",
+      "cs:title:rigatoni con la pajata"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Pizza, focaccia a chléb",
+     "level": 1,
+     "article_keys": [
+      "cs:title:pizza",
+      "cs:title:neapolská pizza",
+      "cs:title:pizza margherita",
+      "cs:title:pizza marinara",
+      "cs:title:pizza quattro stagioni",
+      "cs:title:pizza quattro formaggi",
+      "cs:title:calzone",
+      "cs:title:pizzerie",
+      "cs:title:focaccia",
+      "cs:title:farinata",
+      "cs:title:piadina",
+      "cs:title:ciabatta",
+      "cs:title:bruschetta",
+      "cs:title:panini (sendvič)",
+      "cs:title:pizza bianca"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Rýže, polenta, polévky, maso a zelenina",
+     "level": 1,
+     "article_keys": [
+      "cs:title:rizoto",
+      "cs:title:arancini",
+      "cs:title:polenta",
+      "cs:title:minestrone",
+      "cs:title:ribollita",
+      "cs:title:caponata",
+      "cs:title:carpaccio",
+      "cs:title:vitello tonnato",
+      "cs:title:saltimbocca",
+      "cs:title:ossobuco",
+      "cs:title:lampredotto",
+      "cs:title:cappon magro",
+      "cs:title:bottarga",
+      "cs:title:bazalka pravá"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Sýry, uzeniny a dochucovadla",
+     "level": 1,
+     "article_keys": [
+      "cs:title:parmezán",
+      "cs:title:mozzarella",
+      "cs:title:mozzarella di bufala campana",
+      "cs:title:burrata",
+      "cs:title:ricotta",
+      "cs:title:mascarpone",
+      "cs:title:scamorza",
+      "cs:title:casu marzu",
+      "cs:title:stracciatella di bufala",
+      "cs:title:pršut",
+      "cs:title:parmská šunka",
+      "cs:title:pancetta",
+      "cs:title:guanciale",
+      "cs:title:salám",
+      "cs:title:'nduja",
+      "cs:title:balzamikový ocet",
+      "cs:title:olivový olej",
+      "cs:title:gorgonzola"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Krajové kuchyně",
+     "level": 1,
+     "article_keys": [
+      "cs:title:neapolská kuchyně",
+      "cs:title:sardinská kuchyně",
+      "cs:title:sicilská kuchyně",
+      "cs:title:toskánská kuchyně"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Dezerty, káva, vína a likéry",
+     "level": 1,
+     "article_keys": [
+      "cs:title:gelato",
+      "cs:title:tiramisu",
+      "cs:title:panna cotta",
+      "cs:title:cannolo",
+      "cs:title:panettone",
+      "cs:title:pandoro",
+      "cs:title:zabaione",
+      "cs:title:sfogliatella",
+      "cs:title:gianduja",
+      "cs:title:nutella",
+      "cs:title:ferrero",
+      "cs:title:moka",
+      "cs:title:limoncello",
+      "cs:title:grappa",
+      "cs:title:amaretto",
+      "cs:title:aperol",
+      "cs:title:bellini (koktejl)",
+      "cs:title:vermut",
+      "cs:title:sambuca",
+      "cs:title:prosecco",
+      "cs:title:lambrusco",
+      "cs:title:italská vína",
+      "cs:title:colomba pasquale",
+      "cs:title:zuccotto",
+      "cs:title:espresso",
+      "cs:title:cappuccino",
+      "cs:title:chianti"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:italská kuchyně",
+    "cs:title:apicius (kniha)",
+    "cs:title:bartolomeo scappi",
+    "cs:title:středomořská strava",
+    "cs:title:slow food",
+    "cs:title:massimo bottura",
+    "cs:title:těstoviny",
+    "cs:title:al dente",
+    "cs:title:barilla",
+    "cs:title:špagety",
+    "cs:title:tagliatelle",
+    "cs:title:fettuccine",
+    "cs:title:pappardelle",
+    "cs:title:penne",
+    "cs:title:makaróny",
+    "cs:title:fusilli",
+    "cs:title:orecchiette",
+    "cs:title:pizzoccheri",
+    "cs:title:ravioly",
+    "cs:title:tortellini",
+    "cs:title:tortelloni",
+    "cs:title:lasagne",
+    "cs:title:noky",
+    "cs:title:carbonara",
+    "cs:title:cacio e pepe",
+    "cs:title:sugo all'amatriciana",
+    "cs:title:spaghetti alla puttanesca",
+    "cs:title:boloňská omáčka",
+    "cs:title:rajská omáčka",
+    "cs:title:pesto",
+    "cs:title:bagna càuda",
+    "cs:title:rigatoni con la pajata",
+    "cs:title:pizza",
+    "cs:title:neapolská pizza",
+    "cs:title:pizza margherita",
+    "cs:title:pizza marinara",
+    "cs:title:pizza quattro stagioni",
+    "cs:title:pizza quattro formaggi",
+    "cs:title:calzone",
+    "cs:title:pizzerie",
+    "cs:title:focaccia",
+    "cs:title:farinata",
+    "cs:title:piadina",
+    "cs:title:ciabatta",
+    "cs:title:bruschetta",
+    "cs:title:panini (sendvič)",
+    "cs:title:pizza bianca",
+    "cs:title:rizoto",
+    "cs:title:arancini",
+    "cs:title:polenta",
+    "cs:title:minestrone",
+    "cs:title:ribollita",
+    "cs:title:caponata",
+    "cs:title:carpaccio",
+    "cs:title:vitello tonnato",
+    "cs:title:saltimbocca",
+    "cs:title:ossobuco",
+    "cs:title:lampredotto",
+    "cs:title:cappon magro",
+    "cs:title:bottarga",
+    "cs:title:bazalka pravá",
+    "cs:title:parmezán",
+    "cs:title:mozzarella",
+    "cs:title:mozzarella di bufala campana",
+    "cs:title:burrata",
+    "cs:title:ricotta",
+    "cs:title:mascarpone",
+    "cs:title:scamorza",
+    "cs:title:casu marzu",
+    "cs:title:stracciatella di bufala",
+    "cs:title:pršut",
+    "cs:title:parmská šunka",
+    "cs:title:pancetta",
+    "cs:title:guanciale",
+    "cs:title:salám",
+    "cs:title:'nduja",
+    "cs:title:balzamikový ocet",
+    "cs:title:olivový olej",
+    "cs:title:gorgonzola",
+    "cs:title:neapolská kuchyně",
+    "cs:title:sardinská kuchyně",
+    "cs:title:sicilská kuchyně",
+    "cs:title:toskánská kuchyně",
+    "cs:title:gelato",
+    "cs:title:tiramisu",
+    "cs:title:panna cotta",
+    "cs:title:cannolo",
+    "cs:title:panettone",
+    "cs:title:pandoro",
+    "cs:title:zabaione",
+    "cs:title:sfogliatella",
+    "cs:title:gianduja",
+    "cs:title:nutella",
+    "cs:title:ferrero",
+    "cs:title:moka",
+    "cs:title:limoncello",
+    "cs:title:grappa",
+    "cs:title:amaretto",
+    "cs:title:aperol",
+    "cs:title:bellini (koktejl)",
+    "cs:title:vermut",
+    "cs:title:sambuca",
+    "cs:title:prosecco",
+    "cs:title:lambrusco",
+    "cs:title:italská vína",
+    "cs:title:colomba pasquale",
+    "cs:title:zuccotto",
+    "cs:title:espresso",
+    "cs:title:cappuccino",
+    "cs:title:chianti"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}

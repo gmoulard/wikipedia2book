@@ -21,5 +21,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FKookboek"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Kookboek</h4><p class="sub">Recepten</p><p class="note">Buffet, gebak, vis, vlees en nog veel meer.</p><p class="note count">113 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Kookboek">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FKookboek">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-italiaanse-keuken.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>De Italiaanse keuken</h4><p class="sub">Pasta, pizza, kaas en wijn</p><p class="note">Van de recepten van Apicius tot de tafels van nu: pasta en sauzen, pizza en brood, risotto en polenta, kazen en vleeswaren, desserts, koffie en wijnen uit Italië.</p><p class="note count">115 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-italiaanse-keuken.json">Openen</a><a class="yaml" href="catalogue/nl/de-italiaanse-keuken.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.

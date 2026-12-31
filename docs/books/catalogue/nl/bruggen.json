@@ -1,0 +1,1220 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-nl-bruggen",
+   "name": "Bruggen",
+   "book_title": "Bruggen",
+   "book_subtitle": "Bogen, kabels en grote overspanningen",
+   "book_author": "Gemaakt door Wikipedia2Book - MCP",
+   "description": "Hoe een brug in elkaar zit, wie ze ontwierp en welke de beroemdste zijn, van Romeinse bogen tot hangbruggen over zee, met een hoofdstuk over Nederland en België.",
+   "introduction": "Hoe de artikelen van dit boek zijn gekozen\nDit boek gaat over bruggen. Het vertrekpunt is een automatisch samengesteld Frans boek uit dezelfde bibliotheek; de artikelen zijn voor deze uitgave opnieuw een voor een gekozen en herschikt, en wat alleen zijdelings met het onderwerp te maken had, is weggelaten. Bruggen en architecten uit Nederland en België zijn toegevoegd.\n\nHet boek telt negen hoofdstukken. De eerste twee onderscheiden de soorten bruggen, vast, beweegbaar of drijvend. Het derde beschrijft onderdelen, materialen en krachten, van landhoofd tot resonantie. Het vierde stelt ingenieurs en architecten voor. Het vijfde bezoekt oude bruggen, het zesde blijft in Nederland en België, van de Sint Servaasbrug tot de Erasmusbrug. De laatste drie volgen de grote overspanningen van Europa, Noord-Amerika, Azië en Oceanië.\n\nWat elk artikel bevat\nElk artikel is de officiële pdf van Wikipedia, ongewijzigd zoals die is op de dag waarop u het boek maakt. Twee exemplaren van verschillende datums kunnen dus verschillen. De inhoudsopgave verwijst naar de eerste pagina van elk artikel en de pagina's zijn genummerd.\n\nDe foto's en het gedicht\nOp het omslag staat een metrobrug in Nederland, op de laatste pagina de Pont du Gard in Frankrijk. Het slot is «Avondwandeling» van P.C. Boutens, van Wikisource: de wandeling eindigt bij de allerlaatste brug.\n\nBeperkingen van de selectie\nDe selectie is niet volledig en de artikelen zijn niet van begin tot eind gelezen. Wikipedia wordt door vrijwilligers geschreven: controleer belangrijke informatie aan de hand van de vermelde bronnen. Elk land heeft veel meer bruggen; dit is een keuze uit de bekendste.\n\nDit boek aanpassen\nOpen het in Wikipedia2Book om artikelen te verwijderen, toe te voegen of te verplaatsen, maak daarna uw pdf en exporteer het JSON-bestand om het te bewaren. De teksten vallen onder de licentie CC BY-SA 4.0; elke foto heeft een eigen licentie, vermeld op de bestandspagina.",
+   "conclusion": "Avondwandeling, van P.C. Boutens\n\nWij hebben ons vandaag verlaat!\nPas bij de laatste brug\nWaar 't voetpad tusschen 't gras vergaat,\nDaar keerden wij terug.\n\nAchter ons dekt de witte damp\nDe schemerende landen.\nZóo zijn wij thuis. Wij zien de lamp\nIn loveren warande...\n\nWat gingen wij vanavond ver,\nHet werd alleen tè laat:\nNog verder dan de gouden ster\nAan blauwe hemelstraat!\n\nZoo saam doen twee een korte poos\nOver een wijd gebied! ...\nNog liggen wegen eindeloos\nVoor morgen in 't verschiet! ...\n\nO konden we eens zoo samen staan\nAan de allerlaatste brug,\nEn saam en blij er overgaan —\nWij kwamen nooit terug!\n\nBron: Wikisource, https://nl.wikisource.org/wiki/Vergeten_liedjes/Avondwandeling",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Brug (bouwwerk)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Brug_%28bouwwerk%29",
+     "selected": true
+    },
+    {
+     "title": "Kunstwerk (bouwkundig)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kunstwerk_%28bouwkundig%29",
+     "selected": true
+    },
+    {
+     "title": "Civiele techniek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Civiele_techniek",
+     "selected": true
+    },
+    {
+     "title": "Viaduct",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Viaduct",
+     "selected": true
+    },
+    {
+     "title": "Aquaduct (watergang)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Aquaduct_%28watergang%29",
+     "selected": true
+    },
+    {
+     "title": "Voetgangersbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Voetgangersbrug",
+     "selected": true
+    },
+    {
+     "title": "Spoorbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spoorbrug",
+     "selected": true
+    },
+    {
+     "title": "Boogbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Boogbrug",
+     "selected": true
+    },
+    {
+     "title": "Cantileverbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cantileverbrug",
+     "selected": true
+    },
+    {
+     "title": "Vakwerkbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vakwerkbrug",
+     "selected": true
+    },
+    {
+     "title": "Vierendeelbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vierendeelbrug",
+     "selected": true
+    },
+    {
+     "title": "Verstijfde staafboogbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Verstijfde_staafboogbrug",
+     "selected": true
+    },
+    {
+     "title": "Hangbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hangbrug",
+     "selected": true
+    },
+    {
+     "title": "Tuibrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tuibrug",
+     "selected": true
+    },
+    {
+     "title": "Overdekte brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Overdekte_brug",
+     "selected": true
+    },
+    {
+     "title": "Ophaalbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ophaalbrug",
+     "selected": true
+    },
+    {
+     "title": "Basculebrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Basculebrug",
+     "selected": true
+    },
+    {
+     "title": "Hefbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hefbrug",
+     "selected": true
+    },
+    {
+     "title": "Draaibrug (brugtype)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Draaibrug_%28brugtype%29",
+     "selected": true
+    },
+    {
+     "title": "Zweefbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zweefbrug",
+     "selected": true
+    },
+    {
+     "title": "Vlotbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vlotbrug",
+     "selected": true
+    },
+    {
+     "title": "Pontonbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pontonbrug",
+     "selected": true
+    },
+    {
+     "title": "Baileybrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Baileybrug",
+     "selected": true
+    },
+    {
+     "title": "Pegasusbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pegasusbrug",
+     "selected": true
+    },
+    {
+     "title": "Landhoofd",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Landhoofd",
+     "selected": true
+    },
+    {
+     "title": "Brugpijler",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Brugpijler",
+     "selected": true
+    },
+    {
+     "title": "Pyloon (brug)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pyloon_%28brug%29",
+     "selected": true
+    },
+    {
+     "title": "Balk (bouwkunde)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Balk_%28bouwkunde%29",
+     "selected": true
+    },
+    {
+     "title": "Boog (bouwkunde)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Boog_%28bouwkunde%29",
+     "selected": true
+    },
+    {
+     "title": "Gewelf",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gewelf",
+     "selected": true
+    },
+    {
+     "title": "Tuidraad",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tuidraad",
+     "selected": true
+    },
+    {
+     "title": "Staalkabel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Staalkabel",
+     "selected": true
+    },
+    {
+     "title": "Beton",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Beton",
+     "selected": true
+    },
+    {
+     "title": "Gewapend beton",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gewapend_beton",
+     "selected": true
+    },
+    {
+     "title": "Voorgespannen beton",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Voorgespannen_beton",
+     "selected": true
+    },
+    {
+     "title": "Cement (bouwmateriaal)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cement_%28bouwmateriaal%29",
+     "selected": true
+    },
+    {
+     "title": "Bouwsteiger",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bouwsteiger",
+     "selected": true
+    },
+    {
+     "title": "Corrosie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Corrosie",
+     "selected": true
+    },
+    {
+     "title": "Vermoeiing",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vermoeiing",
+     "selected": true
+    },
+    {
+     "title": "Resonantie (natuurkunde)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Resonantie_%28natuurkunde%29",
+     "selected": true
+    },
+    {
+     "title": "Windtunnel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Windtunnel",
+     "selected": true
+    },
+    {
+     "title": "Thomas Telford",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Thomas_Telford",
+     "selected": true
+    },
+    {
+     "title": "Isambard Kingdom Brunel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+     "selected": true
+    },
+    {
+     "title": "Robert Stephenson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Robert_Stephenson",
+     "selected": true
+    },
+    {
+     "title": "John Roebling",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/John_Roebling",
+     "selected": true
+    },
+    {
+     "title": "Gustave Eiffel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gustave_Eiffel",
+     "selected": true
+    },
+    {
+     "title": "Othmar Ammann",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Othmar_Ammann",
+     "selected": true
+    },
+    {
+     "title": "Santiago Calatrava",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Santiago_Calatrava",
+     "selected": true
+    },
+    {
+     "title": "Wim Quist",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wim_Quist",
+     "selected": true
+    },
+    {
+     "title": "Ben van Berkel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ben_van_Berkel",
+     "selected": true
+    },
+    {
+     "title": "Pont du Gard",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pont_du_Gard",
+     "selected": true
+    },
+    {
+     "title": "Aquaduct van Segovia",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Aquaduct_van_Segovia",
+     "selected": true
+    },
+    {
+     "title": "Brug van Alcántara",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Brug_van_Alc%C3%A1ntara",
+     "selected": true
+    },
+    {
+     "title": "Pont Saint-Bénézet",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pont_Saint-B%C3%A9n%C3%A9zet",
+     "selected": true
+    },
+    {
+     "title": "Pont du Saint-Esprit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pont_du_Saint-Esprit",
+     "selected": true
+    },
+    {
+     "title": "Pont Valentré",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pont_Valentr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Karelsbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Karelsbrug",
+     "selected": true
+    },
+    {
+     "title": "Ponte Vecchio",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ponte_Vecchio",
+     "selected": true
+    },
+    {
+     "title": "Rialtobrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rialtobrug",
+     "selected": true
+    },
+    {
+     "title": "Pont Neuf",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pont_Neuf",
+     "selected": true
+    },
+    {
+     "title": "Stari Most",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stari_Most",
+     "selected": true
+    },
+    {
+     "title": "Sint Servaasbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sint_Servaasbrug",
+     "selected": true
+    },
+    {
+     "title": "Magere Brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Magere_Brug",
+     "selected": true
+    },
+    {
+     "title": "Pont des Trous",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pont_des_Trous",
+     "selected": true
+    },
+    {
+     "title": "Broeltorens",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Broeltorens",
+     "selected": true
+    },
+    {
+     "title": "De Hef",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/De_Hef",
+     "selected": true
+    },
+    {
+     "title": "Moerdijkbruggen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Moerdijkbruggen",
+     "selected": true
+    },
+    {
+     "title": "Moerputtenbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Moerputtenbrug",
+     "selected": true
+    },
+    {
+     "title": "Demka-spoorbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Demka-spoorbrug",
+     "selected": true
+    },
+    {
+     "title": "Waalbrug Nijmegen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Waalbrug_Nijmegen",
+     "selected": true
+    },
+    {
+     "title": "John Frostbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/John_Frostbrug",
+     "selected": true
+    },
+    {
+     "title": "Temsebrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Temsebrug",
+     "selected": true
+    },
+    {
+     "title": "Zeelandbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zeelandbrug",
+     "selected": true
+    },
+    {
+     "title": "Van Brienenoordbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Van_Brienenoordbrug",
+     "selected": true
+    },
+    {
+     "title": "Jan Blankenbrug (Vianen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Jan_Blankenbrug_%28Vianen%29",
+     "selected": true
+    },
+    {
+     "title": "Martinus Nijhoffbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Martinus_Nijhoffbrug",
+     "selected": true
+    },
+    {
+     "title": "Erasmusbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Erasmusbrug",
+     "selected": true
+    },
+    {
+     "title": "Prins Clausbrug (Utrecht)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Prins_Clausbrug_%28Utrecht%29",
+     "selected": true
+    },
+    {
+     "title": "Hoge Brug (Maastricht)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hoge_Brug_%28Maastricht%29",
+     "selected": true
+    },
+    {
+     "title": "De Brug (Vroenhoven)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/De_Brug_%28Vroenhoven%29",
+     "selected": true
+    },
+    {
+     "title": "Menai Suspension Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Menai_Suspension_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Conwy Suspension Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Conwy_Suspension_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Forth Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Forth_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Tower Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tower_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Severn Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Severn_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Humber Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Humber_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Millennium Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Millennium_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Viaduc de Garabit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Viaduc_de_Garabit",
+     "selected": true
+    },
+    {
+     "title": "Viaduct van Millau",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Viaduct_van_Millau",
+     "selected": true
+    },
+    {
+     "title": "Pont de Normandie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pont_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Kochertalbrücke",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kochertalbr%C3%BCcke",
+     "selected": true
+    },
+    {
+     "title": "Drielandenbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Drielandenbrug",
+     "selected": true
+    },
+    {
+     "title": "Ponte 25 de Abril",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ponte_25_de_Abril",
+     "selected": true
+    },
+    {
+     "title": "Vasco da Gamabrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vasco_da_Gamabrug",
+     "selected": true
+    },
+    {
+     "title": "Grote Beltbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Grote_Beltbrug",
+     "selected": true
+    },
+    {
+     "title": "Rio-Antirriobrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rio-Antirriobrug",
+     "selected": true
+    },
+    {
+     "title": "Brooklyn Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Brooklyn_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Québecbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Qu%C3%A9becbrug",
+     "selected": true
+    },
+    {
+     "title": "George Washington Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/George_Washington_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Golden_Gate_Bridge",
+     "selected": true
+    },
+    {
+     "title": "San Francisco-Oakland Bay Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/San_Francisco-Oakland_Bay_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Tacoma Narrows Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tacoma_Narrows_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Commodore Barry Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Commodore_Barry_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Verrazzano-Narrows Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+     "selected": true
+    },
+    {
+     "title": "New River Gorge Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/New_River_Gorge_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Baluartebrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Baluartebrug",
+     "selected": true
+    },
+    {
+     "title": "Sydney Harbour Bridge",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sydney_Harbour_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Haorabrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Haorabrug",
+     "selected": true
+    },
+    {
+     "title": "Akashi-Kaikyo-brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Akashi-Kaikyo-brug",
+     "selected": true
+    },
+    {
+     "title": "Tatarabrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tatarabrug",
+     "selected": true
+    },
+    {
+     "title": "Yi Sun-sin-brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Yi_Sun-sin-brug",
+     "selected": true
+    },
+    {
+     "title": "Tsing Ma-brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tsing_Ma-brug",
+     "selected": true
+    },
+    {
+     "title": "Stonecuttersbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stonecuttersbrug",
+     "selected": true
+    },
+    {
+     "title": "Jiangyinbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Jiangyinbrug",
+     "selected": true
+    },
+    {
+     "title": "Lupubrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lupubrug",
+     "selected": true
+    },
+    {
+     "title": "Sutongbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sutongbrug",
+     "selected": true
+    },
+    {
+     "title": "Xihoumenbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Xihoumenbrug",
+     "selected": true
+    },
+    {
+     "title": "Sidubrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sidubrug",
+     "selected": true
+    },
+    {
+     "title": "Chaotianmenbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Chaotianmenbrug",
+     "selected": true
+    },
+    {
+     "title": "Shanghai Changjiang Daqiao",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Shanghai_Changjiang_Daqiao",
+     "selected": true
+    },
+    {
+     "title": "Hangzhoubaai-brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hangzhoubaai-brug",
+     "selected": true
+    },
+    {
+     "title": "Danyang–Kunshan-brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Danyang%E2%80%93Kunshan-brug",
+     "selected": true
+    },
+    {
+     "title": "Brug naar het Roesski-eiland",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Brug_naar_het_Roesski-eiland",
+     "selected": true
+    },
+    {
+     "title": "Yavuz Sultan Selimbrug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Yavuz_Sultan_Selimbrug",
+     "selected": true
+    },
+    {
+     "title": "Çanakkale 1915-brug",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/%C3%87anakkale_1915-brug",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Soorten bruggen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:brug (bouwwerk)",
+      "nl:title:kunstwerk (bouwkundig)",
+      "nl:title:civiele techniek",
+      "nl:title:viaduct",
+      "nl:title:aquaduct (watergang)",
+      "nl:title:voetgangersbrug",
+      "nl:title:spoorbrug",
+      "nl:title:boogbrug",
+      "nl:title:cantileverbrug",
+      "nl:title:vakwerkbrug",
+      "nl:title:vierendeelbrug",
+      "nl:title:verstijfde staafboogbrug",
+      "nl:title:hangbrug",
+      "nl:title:tuibrug",
+      "nl:title:overdekte brug"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Beweegbare, drijvende en tijdelijke bruggen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:ophaalbrug",
+      "nl:title:basculebrug",
+      "nl:title:hefbrug",
+      "nl:title:draaibrug (brugtype)",
+      "nl:title:zweefbrug",
+      "nl:title:vlotbrug",
+      "nl:title:pontonbrug",
+      "nl:title:baileybrug",
+      "nl:title:pegasusbrug"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Onderdelen, materialen en krachten",
+     "level": 1,
+     "article_keys": [
+      "nl:title:landhoofd",
+      "nl:title:brugpijler",
+      "nl:title:pyloon (brug)",
+      "nl:title:balk (bouwkunde)",
+      "nl:title:boog (bouwkunde)",
+      "nl:title:gewelf",
+      "nl:title:tuidraad",
+      "nl:title:staalkabel",
+      "nl:title:beton",
+      "nl:title:gewapend beton",
+      "nl:title:voorgespannen beton",
+      "nl:title:cement (bouwmateriaal)",
+      "nl:title:bouwsteiger",
+      "nl:title:corrosie",
+      "nl:title:vermoeiing",
+      "nl:title:resonantie (natuurkunde)",
+      "nl:title:windtunnel"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Ingenieurs en architecten",
+     "level": 1,
+     "article_keys": [
+      "nl:title:thomas telford",
+      "nl:title:isambard kingdom brunel",
+      "nl:title:robert stephenson",
+      "nl:title:john roebling",
+      "nl:title:gustave eiffel",
+      "nl:title:othmar ammann",
+      "nl:title:santiago calatrava",
+      "nl:title:wim quist",
+      "nl:title:ben van berkel"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Oude bruggen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:pont du gard",
+      "nl:title:aquaduct van segovia",
+      "nl:title:brug van alcántara",
+      "nl:title:pont saint-bénézet",
+      "nl:title:pont du saint-esprit",
+      "nl:title:pont valentré",
+      "nl:title:karelsbrug",
+      "nl:title:ponte vecchio",
+      "nl:title:rialtobrug",
+      "nl:title:pont neuf",
+      "nl:title:stari most"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Bruggen in Nederland en België",
+     "level": 1,
+     "article_keys": [
+      "nl:title:sint servaasbrug",
+      "nl:title:magere brug",
+      "nl:title:pont des trous",
+      "nl:title:broeltorens",
+      "nl:title:de hef",
+      "nl:title:moerdijkbruggen",
+      "nl:title:moerputtenbrug",
+      "nl:title:demka-spoorbrug",
+      "nl:title:waalbrug nijmegen",
+      "nl:title:john frostbrug",
+      "nl:title:temsebrug",
+      "nl:title:zeelandbrug",
+      "nl:title:van brienenoordbrug",
+      "nl:title:jan blankenbrug (vianen)",
+      "nl:title:martinus nijhoffbrug",
+      "nl:title:erasmusbrug",
+      "nl:title:prins clausbrug (utrecht)",
+      "nl:title:hoge brug (maastricht)",
+      "nl:title:de brug (vroenhoven)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Grote bruggen van Europa",
+     "level": 1,
+     "article_keys": [
+      "nl:title:menai suspension bridge",
+      "nl:title:conwy suspension bridge",
+      "nl:title:forth bridge",
+      "nl:title:tower bridge",
+      "nl:title:severn bridge",
+      "nl:title:humber bridge",
+      "nl:title:millennium bridge",
+      "nl:title:viaduc de garabit",
+      "nl:title:viaduct van millau",
+      "nl:title:pont de normandie",
+      "nl:title:kochertalbrücke",
+      "nl:title:drielandenbrug",
+      "nl:title:ponte 25 de abril",
+      "nl:title:vasco da gamabrug",
+      "nl:title:grote beltbrug",
+      "nl:title:rio-antirriobrug"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Grote bruggen van Noord-Amerika",
+     "level": 1,
+     "article_keys": [
+      "nl:title:brooklyn bridge",
+      "nl:title:québecbrug",
+      "nl:title:george washington bridge",
+      "nl:title:golden gate bridge",
+      "nl:title:san francisco-oakland bay bridge",
+      "nl:title:tacoma narrows bridge",
+      "nl:title:commodore barry bridge",
+      "nl:title:verrazzano-narrows bridge",
+      "nl:title:new river gorge bridge",
+      "nl:title:baluartebrug"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Grote bruggen van Azië en Oceanië",
+     "level": 1,
+     "article_keys": [
+      "nl:title:sydney harbour bridge",
+      "nl:title:haorabrug",
+      "nl:title:akashi-kaikyo-brug",
+      "nl:title:tatarabrug",
+      "nl:title:yi sun-sin-brug",
+      "nl:title:tsing ma-brug",
+      "nl:title:stonecuttersbrug",
+      "nl:title:jiangyinbrug",
+      "nl:title:lupubrug",
+      "nl:title:sutongbrug",
+      "nl:title:xihoumenbrug",
+      "nl:title:sidubrug",
+      "nl:title:chaotianmenbrug",
+      "nl:title:shanghai changjiang daqiao",
+      "nl:title:hangzhoubaai-brug",
+      "nl:title:danyang–kunshan-brug",
+      "nl:title:brug naar het roesski-eiland",
+      "nl:title:yavuz sultan selimbrug",
+      "nl:title:çanakkale 1915-brug"
+     ]
+    }
+   ],
+   "article_order": [
+    "nl:title:brug (bouwwerk)",
+    "nl:title:kunstwerk (bouwkundig)",
+    "nl:title:civiele techniek",
+    "nl:title:viaduct",
+    "nl:title:aquaduct (watergang)",
+    "nl:title:voetgangersbrug",
+    "nl:title:spoorbrug",
+    "nl:title:boogbrug",
+    "nl:title:cantileverbrug",
+    "nl:title:vakwerkbrug",
+    "nl:title:vierendeelbrug",
+    "nl:title:verstijfde staafboogbrug",
+    "nl:title:hangbrug",
+    "nl:title:tuibrug",
+    "nl:title:overdekte brug",
+    "nl:title:ophaalbrug",
+    "nl:title:basculebrug",
+    "nl:title:hefbrug",
+    "nl:title:draaibrug (brugtype)",
+    "nl:title:zweefbrug",
+    "nl:title:vlotbrug",
+    "nl:title:pontonbrug",
+    "nl:title:baileybrug",
+    "nl:title:pegasusbrug",
+    "nl:title:landhoofd",
+    "nl:title:brugpijler",
+    "nl:title:pyloon (brug)",
+    "nl:title:balk (bouwkunde)",
+    "nl:title:boog (bouwkunde)",
+    "nl:title:gewelf",
+    "nl:title:tuidraad",
+    "nl:title:staalkabel",
+    "nl:title:beton",
+    "nl:title:gewapend beton",
+    "nl:title:voorgespannen beton",
+    "nl:title:cement (bouwmateriaal)",
+    "nl:title:bouwsteiger",
+    "nl:title:corrosie",
+    "nl:title:vermoeiing",
+    "nl:title:resonantie (natuurkunde)",
+    "nl:title:windtunnel",
+    "nl:title:thomas telford",
+    "nl:title:isambard kingdom brunel",
+    "nl:title:robert stephenson",
+    "nl:title:john roebling",
+    "nl:title:gustave eiffel",
+    "nl:title:othmar ammann",
+    "nl:title:santiago calatrava",
+    "nl:title:wim quist",
+    "nl:title:ben van berkel",
+    "nl:title:pont du gard",
+    "nl:title:aquaduct van segovia",
+    "nl:title:brug van alcántara",
+    "nl:title:pont saint-bénézet",
+    "nl:title:pont du saint-esprit",
+    "nl:title:pont valentré",
+    "nl:title:karelsbrug",
+    "nl:title:ponte vecchio",
+    "nl:title:rialtobrug",
+    "nl:title:pont neuf",
+    "nl:title:stari most",
+    "nl:title:sint servaasbrug",
+    "nl:title:magere brug",
+    "nl:title:pont des trous",
+    "nl:title:broeltorens",
+    "nl:title:de hef",
+    "nl:title:moerdijkbruggen",
+    "nl:title:moerputtenbrug",
+    "nl:title:demka-spoorbrug",
+    "nl:title:waalbrug nijmegen",
+    "nl:title:john frostbrug",
+    "nl:title:temsebrug",
+    "nl:title:zeelandbrug",
+    "nl:title:van brienenoordbrug",
+    "nl:title:jan blankenbrug (vianen)",
+    "nl:title:martinus nijhoffbrug",
+    "nl:title:erasmusbrug",
+    "nl:title:prins clausbrug (utrecht)",
+    "nl:title:hoge brug (maastricht)",
+    "nl:title:de brug (vroenhoven)",
+    "nl:title:menai suspension bridge",
+    "nl:title:conwy suspension bridge",
+    "nl:title:forth bridge",
+    "nl:title:tower bridge",
+    "nl:title:severn bridge",
+    "nl:title:humber bridge",
+    "nl:title:millennium bridge",
+    "nl:title:viaduc de garabit",
+    "nl:title:viaduct van millau",
+    "nl:title:pont de normandie",
+    "nl:title:kochertalbrücke",
+    "nl:title:drielandenbrug",
+    "nl:title:ponte 25 de abril",
+    "nl:title:vasco da gamabrug",
+    "nl:title:grote beltbrug",
+    "nl:title:rio-antirriobrug",
+    "nl:title:brooklyn bridge",
+    "nl:title:québecbrug",
+    "nl:title:george washington bridge",
+    "nl:title:golden gate bridge",
+    "nl:title:san francisco-oakland bay bridge",
+    "nl:title:tacoma narrows bridge",
+    "nl:title:commodore barry bridge",
+    "nl:title:verrazzano-narrows bridge",
+    "nl:title:new river gorge bridge",
+    "nl:title:baluartebrug",
+    "nl:title:sydney harbour bridge",
+    "nl:title:haorabrug",
+    "nl:title:akashi-kaikyo-brug",
+    "nl:title:tatarabrug",
+    "nl:title:yi sun-sin-brug",
+    "nl:title:tsing ma-brug",
+    "nl:title:stonecuttersbrug",
+    "nl:title:jiangyinbrug",
+    "nl:title:lupubrug",
+    "nl:title:sutongbrug",
+    "nl:title:xihoumenbrug",
+    "nl:title:sidubrug",
+    "nl:title:chaotianmenbrug",
+    "nl:title:shanghai changjiang daqiao",
+    "nl:title:hangzhoubaai-brug",
+    "nl:title:danyang–kunshan-brug",
+    "nl:title:brug naar het roesski-eiland",
+    "nl:title:yavuz sultan selimbrug",
+    "nl:title:çanakkale 1915-brug"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

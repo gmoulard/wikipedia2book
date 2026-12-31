@@ -24,5 +24,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FBichos_da_mata"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Bicho-pregui%C3%A7a_3.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikilivros</span><h4>Bichos da mata</h4><p class="sub">Animais: Ararajuba, Gavião-real, Tucano, …</p><p class="note">Animais das matas brasileiras: tucano, bicho-preguiça, gato-maracajá, macacos e peixe-boi.</p><p class="note count">26 páginas</p><p class="note"><a href="https://pt.wikibooks.org/wiki/Bichos_da_mata">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FBichos_da_mata">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fos-grandes-felinos.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>Os grandes felinos</h4><p class="sub">Leões, tigres, leopardos e outras feras</p><p class="note">O leão, o tigre, o leopardo, a onça-pintada, a chita e o puma: as espécies, os antepassados com dentes de sabre, a proteção e o lugar que ocupam na arte e nas histórias.</p><p class="note count">133 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fos-grandes-felinos.json">Abrir</a><a class="yaml" href="catalogue/pt/os-grandes-felinos.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.

@@ -33,5 +33,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FLeer_jezelf_ecologisch_tuinieren"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Leer jezelf ecologisch tuinieren</h4><p class="sub">Tuinieren met de natuur</p><p class="note">Tuinkalender, stekken, families en ziekten.</p><p class="note count">19 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Leer_jezelf_ecologisch_tuinieren">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FLeer_jezelf_ecologisch_tuinieren">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fvleesetende-planten.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>Vleesetende planten</h4><p class="sub">Vallen, prooien en arme bodems</p><p class="note">Planten die prooien vangen, gerangschikt naar type val: dichtklappende bladeren, kleverige haren, bekers en zuigblaasjes, en planten die bijna vleesetend zijn.</p><p class="note count">64 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fvleesetende-planten.json">Openen</a><a class="yaml" href="catalogue/nl/vleesetende-planten.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.

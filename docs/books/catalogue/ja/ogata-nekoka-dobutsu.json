@@ -1,0 +1,1042 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-ogata-nekoka-dobutsu",
+   "name": "大型のネコ科動物",
+   "book_title": "大型のネコ科動物",
+   "book_subtitle": "動物：ライオン、トラ、ヒョウ、ジャガー、チーター……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "ライオン、トラ、ヒョウ、ジャガー、チーター、ピューマ。その亜種、絶滅した剣歯の仲間、保護の取り組み、美術や物語に登場する姿を集めました。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。残った記事は106本です。\n\n第1章では、ネコ科の分類と体の特徴、スミロドンやホラアナライオンなど絶滅した仲間を紹介します。第2章から第5章では、ライオン、トラ、ヒョウとジャガー、チーターとピューマとオオヤマネコを順に取り上げ、セレンゲティなどの生息地にも触れます。第6章は密猟やトロフィーハンティング、取引を規制する条約の話です。最後の2章では、ネメアーの獅子、獅子舞、シーサー、「ジャングル大帝」など、文化の中の姿をたどります。好きな動物の章から読み始めてください。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙はセレンゲティ国立公園の野生の雄ライオン、最後のページは動物園のスマトラトラです。結びには、萩原朔太郎の詩「青猫」を選びました。大都会の夜に眠る、一匹の青い猫の影をうたっています。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 オオヤマネコのように、それほど大きくない近縁の動物も含まれています。亜種の分け方には議論があり、古い分類のままの記事もあります。生息数は年によって変わるため、記事に書かれた年を確かめてください。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "青猫 — 萩原朔太郎\n\nこの美しい都會を愛するのはよいことだ\nこの美しい都會の建築を愛するのはよいことだ\nすべてのやさしい女性をもとめるために\nすべての高貴な生活をもとめるために\nこの都にきて賑やかな街路を通るのはよいことだ\n街路にそうて立つ櫻の竝木\nそこにも無數の雀がさへづつてゐるではないか。\n\nああ　このおほきな都會の夜にねむれるものは\nただ一疋の青い猫のかげだ\nかなしい人類の歴史を語る猫のかげだ\nわれの求めてやまざる幸福の青い影だ。\nいかならん影をもとめて\nみぞれふる日にもわれは東京を戀しと思ひしに\nそこの裏町の壁にさむくもたれてゐる\nこのひとのごとき乞食はなにの夢を夢みて居るのか。\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E9%9D%92%E7%8C%AB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "ネコ科",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%B3%E7%A7%91",
+     "selected": true
+    },
+    {
+     "title": "ヒョウ亜科",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A7%E3%82%A6%E4%BA%9C%E7%A7%91",
+     "selected": true
+    },
+    {
+     "title": "ヒョウ属",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A7%E3%82%A6%E5%B1%9E",
+     "selected": true
+    },
+    {
+     "title": "ネコ亜科",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%B3%E4%BA%9C%E7%A7%91",
+     "selected": true
+    },
+    {
+     "title": "ネコ型亜目",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%B3%E5%9E%8B%E4%BA%9C%E7%9B%AE",
+     "selected": true
+    },
+    {
+     "title": "洞毛",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E6%AF%9B",
+     "selected": true
+    },
+    {
+     "title": "喉鳴らし",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%96%89%E9%B3%B4%E3%82%89%E3%81%97",
+     "selected": true
+    },
+    {
+     "title": "メラニズム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%A9%E3%83%8B%E3%82%BA%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "白変種",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%A4%89%E7%A8%AE",
+     "selected": true
+    },
+    {
+     "title": "プロアイルルス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%AB%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "マカイロドゥス亜科",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AB%E3%82%A4%E3%83%AD%E3%83%89%E3%82%A5%E3%82%B9%E4%BA%9C%E7%A7%91",
+     "selected": true
+    },
+    {
+     "title": "スミロドン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9F%E3%83%AD%E3%83%89%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ホモテリウム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A2%E3%83%86%E3%83%AA%E3%82%A6%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "マカイロドゥス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AB%E3%82%A4%E3%83%AD%E3%83%89%E3%82%A5%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "メガンテレオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AC%E3%83%B3%E3%83%86%E3%83%AC%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ディノフェリス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A3%E3%83%8E%E3%83%95%E3%82%A7%E3%83%AA%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ホラアナライオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A9%E3%82%A2%E3%83%8A%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "アメリカライオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ヨーロッパジャガー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E3%82%B8%E3%83%A3%E3%82%AC%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "アメリカチーター",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ジャイアントチーター",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ライガー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%82%AC%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "タイゴン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%82%B4%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "レオポン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AA%E3%83%9D%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ライオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ホワイトライオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "バーバリライオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%83%90%E3%83%AA%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "インドライオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%89%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ケープライオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "セシル (ライオン)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%B7%E3%83%AB_%28%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%29",
+     "selected": true
+    },
+    {
+     "title": "エルザ (ライオン)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%82%B6_%28%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%29",
+     "selected": true
+    },
+    {
+     "title": "ジョイ・アダムソン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%82%A4%E3%83%BB%E3%82%A2%E3%83%80%E3%83%A0%E3%82%BD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ジョージ・アダムソン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%A2%E3%83%80%E3%83%A0%E3%82%BD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "セレンゲティ国立公園",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AC%E3%83%B3%E3%82%B2%E3%83%86%E3%82%A3%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92",
+     "selected": true
+    },
+    {
+     "title": "クルーガー国立公園",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%AC%E3%83%BC%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92",
+     "selected": true
+    },
+    {
+     "title": "マサイマラ国立保護区",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B5%E3%82%A4%E3%83%9E%E3%83%A9%E5%9B%BD%E7%AB%8B%E4%BF%9D%E8%AD%B7%E5%8C%BA",
+     "selected": true
+    },
+    {
+     "title": "カムニャック (ライオン)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A0%E3%83%8B%E3%83%A3%E3%83%83%E3%82%AF_%28%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%29",
+     "selected": true
+    },
+    {
+     "title": "トラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "ベンガルトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "アムールトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A0%E3%83%BC%E3%83%AB%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "スマトラトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9E%E3%83%88%E3%83%A9%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "インドシナトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%89%E3%82%B7%E3%83%8A%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "ジャワトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%AF%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "バリトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AA%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "カスピトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B9%E3%83%94%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "チャンパーワットの人食いトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC%E3%83%AF%E3%83%83%E3%83%88%E3%81%AE%E4%BA%BA%E9%A3%9F%E3%81%84%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "プロジェクト・タイガー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%BB%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "シュンドルボン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%B3%E3%83%89%E3%83%AB%E3%83%9C%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "スンダルバンス国立公園",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%B3%E3%83%80%E3%83%AB%E3%83%90%E3%83%B3%E3%82%B9%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92",
+     "selected": true
+    },
+    {
+     "title": "バンダウガル国立公園",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%B3%E3%83%80%E3%82%A6%E3%82%AC%E3%83%AB%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92",
+     "selected": true
+    },
+    {
+     "title": "ジム・コーベット国立公園",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A0%E3%83%BB%E3%82%B3%E3%83%BC%E3%83%99%E3%83%83%E3%83%88%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92",
+     "selected": true
+    },
+    {
+     "title": "タイガー・テンプル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%86%E3%83%B3%E3%83%97%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "虎骨酒",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%99%8E%E9%AA%A8%E9%85%92",
+     "selected": true
+    },
+    {
+     "title": "ヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "アムールヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A0%E3%83%BC%E3%83%AB%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "キタシナヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%BF%E3%82%B7%E3%83%8A%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "ペルシャヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "アラビアヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%83%93%E3%82%A2%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "インドヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%89%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "スリランカヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%AA%E3%83%A9%E3%83%B3%E3%82%AB%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "ユキヒョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%82%AD%E3%83%92%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "ジョージ・シャラー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%A9%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ウンピョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%94%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "ウンピョウ属",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%94%E3%83%A7%E3%82%A6%E5%B1%9E",
+     "selected": true
+    },
+    {
+     "title": "スンダウンピョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%B3%E3%83%80%E3%82%A6%E3%83%B3%E3%83%94%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "タイワンウンピョウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%AF%E3%83%B3%E3%82%A6%E3%83%B3%E3%83%94%E3%83%A7%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "ジャガー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%AC%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "パンタナル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%BF%E3%83%8A%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "チーター",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ピューマ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%A5%E3%83%BC%E3%83%9E",
+     "selected": true
+    },
+    {
+     "title": "ピューマ属",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%A5%E3%83%BC%E3%83%9E%E5%B1%9E",
+     "selected": true
+    },
+    {
+     "title": "フロリダパンサー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AD%E3%83%AA%E3%83%80%E3%83%91%E3%83%B3%E3%82%B5%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "オオヤマネコ属",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8D%E3%82%B3%E5%B1%9E",
+     "selected": true
+    },
+    {
+     "title": "オオヤマネコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8D%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "スペインオオヤマネコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E3%82%AA%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8D%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "カナダオオヤマネコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%80%E3%82%AA%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8D%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "ボブキャット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%96%E3%82%AD%E3%83%A3%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "絶滅のおそれのある野生動植物の種の国際取引に関する条約",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%B6%E6%BB%85%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AE%E3%81%82%E3%82%8B%E9%87%8E%E7%94%9F%E5%8B%95%E6%A4%8D%E7%89%A9%E3%81%AE%E7%A8%AE%E3%81%AE%E5%9B%BD%E9%9A%9B%E5%8F%96%E5%BC%95%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%9D%A1%E7%B4%84",
+     "selected": true
+    },
+    {
+     "title": "密猟",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AF%86%E7%8C%9F",
+     "selected": true
+    },
+    {
+     "title": "トロフィーハンティング",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8F%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "ジークフリート&ロイ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%95%E3%83%AA%E3%83%BC%E3%83%88%26%E3%83%AD%E3%82%A4",
+     "selected": true
+    },
+    {
+     "title": "ライオン (紋章学)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3_%28%E7%B4%8B%E7%AB%A0%E5%AD%A6%29",
+     "selected": true
+    },
+    {
+     "title": "ネメアーの獅子",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%A1%E3%82%A2%E3%83%BC%E3%81%AE%E7%8D%85%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "セクメト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%AF%E3%83%A1%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ナラシンハ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A9%E3%82%B7%E3%83%B3%E3%83%8F",
+     "selected": true
+    },
+    {
+     "title": "ドゥルガー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%A5%E3%83%AB%E3%82%AC%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "しし座",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%97%E5%BA%A7",
+     "selected": true
+    },
+    {
+     "title": "獅子舞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8D%85%E5%AD%90%E8%88%9E",
+     "selected": true
+    },
+    {
+     "title": "石獅子",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%8D%85%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "シーサー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%82%B5%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ライオンマン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%9E%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "白虎",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%99%8E",
+     "selected": true
+    },
+    {
+     "title": "人虎",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E8%99%8E",
+     "selected": true
+    },
+    {
+     "title": "アントワーヌ＝ルイ・バリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%88%E3%83%AF%E3%83%BC%E3%83%8C%EF%BC%9D%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%90%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "母虎と戯れる子虎",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E8%99%8E%E3%81%A8%E6%88%AF%E3%82%8C%E3%82%8B%E5%AD%90%E8%99%8E",
+     "selected": true
+    },
+    {
+     "title": "眠るジプシー女",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9C%A0%E3%82%8B%E3%82%B8%E3%83%97%E3%82%B7%E3%83%BC%E5%A5%B3",
+     "selected": true
+    },
+    {
+     "title": "ショーヴェ洞窟",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%B4%E3%82%A7%E6%B4%9E%E7%AA%9F",
+     "selected": true
+    },
+    {
+     "title": "ジャングル・ブック (小説)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BB%E3%83%96%E3%83%83%E3%82%AF_%28%E5%B0%8F%E8%AA%AC%29",
+     "selected": true
+    },
+    {
+     "title": "ライオン・キング",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%B3%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "パイの物語",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%A4%E3%81%AE%E7%89%A9%E8%AA%9E",
+     "selected": true
+    },
+    {
+     "title": "ライフ・オブ・パイ/トラと漂流した227日",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%95%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%83%91%E3%82%A4/%E3%83%88%E3%83%A9%E3%81%A8%E6%BC%82%E6%B5%81%E3%81%97%E3%81%9F227%E6%97%A5",
+     "selected": true
+    },
+    {
+     "title": "ゴースト&ダークネス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%26%E3%83%80%E3%83%BC%E3%82%AF%E3%83%8D%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ロアーズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%A2%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "ミアとホワイトライオン 奇跡の1300日",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%A2%E3%81%A8%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3_%E5%A5%87%E8%B7%A1%E3%81%AE1300%E6%97%A5",
+     "selected": true
+    },
+    {
+     "title": "ジャングル大帝",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B0%E3%83%AB%E5%A4%A7%E5%B8%9D",
+     "selected": true
+    },
+    {
+     "title": "赤ちゃん教育",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E3%81%A1%E3%82%83%E3%82%93%E6%95%99%E8%82%B2",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "ネコ科の仲間と祖先",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ネコ科",
+      "ja:title:ヒョウ亜科",
+      "ja:title:ヒョウ属",
+      "ja:title:ネコ亜科",
+      "ja:title:ネコ型亜目",
+      "ja:title:洞毛",
+      "ja:title:喉鳴らし",
+      "ja:title:メラニズム",
+      "ja:title:白変種",
+      "ja:title:プロアイルルス",
+      "ja:title:マカイロドゥス亜科",
+      "ja:title:スミロドン",
+      "ja:title:ホモテリウム",
+      "ja:title:マカイロドゥス",
+      "ja:title:メガンテレオン",
+      "ja:title:ディノフェリス",
+      "ja:title:ホラアナライオン",
+      "ja:title:アメリカライオン",
+      "ja:title:ヨーロッパジャガー",
+      "ja:title:アメリカチーター",
+      "ja:title:ジャイアントチーター",
+      "ja:title:ライガー",
+      "ja:title:タイゴン",
+      "ja:title:レオポン"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "ライオン",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ライオン",
+      "ja:title:ホワイトライオン",
+      "ja:title:バーバリライオン",
+      "ja:title:インドライオン",
+      "ja:title:ケープライオン",
+      "ja:title:セシル (ライオン)",
+      "ja:title:エルザ (ライオン)",
+      "ja:title:ジョイ・アダムソン",
+      "ja:title:ジョージ・アダムソン",
+      "ja:title:セレンゲティ国立公園",
+      "ja:title:クルーガー国立公園",
+      "ja:title:マサイマラ国立保護区",
+      "ja:title:カムニャック (ライオン)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "トラ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:トラ",
+      "ja:title:ベンガルトラ",
+      "ja:title:アムールトラ",
+      "ja:title:スマトラトラ",
+      "ja:title:インドシナトラ",
+      "ja:title:ジャワトラ",
+      "ja:title:バリトラ",
+      "ja:title:カスピトラ",
+      "ja:title:チャンパーワットの人食いトラ",
+      "ja:title:プロジェクト・タイガー",
+      "ja:title:シュンドルボン",
+      "ja:title:スンダルバンス国立公園",
+      "ja:title:バンダウガル国立公園",
+      "ja:title:ジム・コーベット国立公園",
+      "ja:title:タイガー・テンプル",
+      "ja:title:虎骨酒"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "ヒョウとジャガー",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ヒョウ",
+      "ja:title:アムールヒョウ",
+      "ja:title:キタシナヒョウ",
+      "ja:title:ペルシャヒョウ",
+      "ja:title:アラビアヒョウ",
+      "ja:title:インドヒョウ",
+      "ja:title:スリランカヒョウ",
+      "ja:title:ユキヒョウ",
+      "ja:title:ジョージ・シャラー",
+      "ja:title:ウンピョウ",
+      "ja:title:ウンピョウ属",
+      "ja:title:スンダウンピョウ",
+      "ja:title:タイワンウンピョウ",
+      "ja:title:ジャガー",
+      "ja:title:パンタナル"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "チーター、ピューマ、オオヤマネコ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:チーター",
+      "ja:title:ピューマ",
+      "ja:title:ピューマ属",
+      "ja:title:フロリダパンサー",
+      "ja:title:オオヤマネコ属",
+      "ja:title:オオヤマネコ",
+      "ja:title:スペインオオヤマネコ",
+      "ja:title:カナダオオヤマネコ",
+      "ja:title:ボブキャット"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "保護と人間",
+     "level": 1,
+     "article_keys": [
+      "ja:title:絶滅のおそれのある野生動植物の種の国際取引に関する条約",
+      "ja:title:密猟",
+      "ja:title:トロフィーハンティング",
+      "ja:title:ジークフリート&ロイ"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "象徴、神話、美術",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ライオン (紋章学)",
+      "ja:title:ネメアーの獅子",
+      "ja:title:セクメト",
+      "ja:title:ナラシンハ",
+      "ja:title:ドゥルガー",
+      "ja:title:しし座",
+      "ja:title:獅子舞",
+      "ja:title:石獅子",
+      "ja:title:シーサー",
+      "ja:title:ライオンマン",
+      "ja:title:白虎",
+      "ja:title:人虎",
+      "ja:title:アントワーヌ＝ルイ・バリー",
+      "ja:title:母虎と戯れる子虎",
+      "ja:title:眠るジプシー女",
+      "ja:title:ショーヴェ洞窟"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "本と映画",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ジャングル・ブック (小説)",
+      "ja:title:ライオン・キング",
+      "ja:title:パイの物語",
+      "ja:title:ライフ・オブ・パイ/トラと漂流した227日",
+      "ja:title:ゴースト&ダークネス",
+      "ja:title:ロアーズ",
+      "ja:title:ミアとホワイトライオン 奇跡の1300日",
+      "ja:title:ジャングル大帝",
+      "ja:title:赤ちゃん教育"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:ネコ科",
+    "ja:title:ヒョウ亜科",
+    "ja:title:ヒョウ属",
+    "ja:title:ネコ亜科",
+    "ja:title:ネコ型亜目",
+    "ja:title:洞毛",
+    "ja:title:喉鳴らし",
+    "ja:title:メラニズム",
+    "ja:title:白変種",
+    "ja:title:プロアイルルス",
+    "ja:title:マカイロドゥス亜科",
+    "ja:title:スミロドン",
+    "ja:title:ホモテリウム",
+    "ja:title:マカイロドゥス",
+    "ja:title:メガンテレオン",
+    "ja:title:ディノフェリス",
+    "ja:title:ホラアナライオン",
+    "ja:title:アメリカライオン",
+    "ja:title:ヨーロッパジャガー",
+    "ja:title:アメリカチーター",
+    "ja:title:ジャイアントチーター",
+    "ja:title:ライガー",
+    "ja:title:タイゴン",
+    "ja:title:レオポン",
+    "ja:title:ライオン",
+    "ja:title:ホワイトライオン",
+    "ja:title:バーバリライオン",
+    "ja:title:インドライオン",
+    "ja:title:ケープライオン",
+    "ja:title:セシル (ライオン)",
+    "ja:title:エルザ (ライオン)",
+    "ja:title:ジョイ・アダムソン",
+    "ja:title:ジョージ・アダムソン",
+    "ja:title:セレンゲティ国立公園",
+    "ja:title:クルーガー国立公園",
+    "ja:title:マサイマラ国立保護区",
+    "ja:title:カムニャック (ライオン)",
+    "ja:title:トラ",
+    "ja:title:ベンガルトラ",
+    "ja:title:アムールトラ",
+    "ja:title:スマトラトラ",
+    "ja:title:インドシナトラ",
+    "ja:title:ジャワトラ",
+    "ja:title:バリトラ",
+    "ja:title:カスピトラ",
+    "ja:title:チャンパーワットの人食いトラ",
+    "ja:title:プロジェクト・タイガー",
+    "ja:title:シュンドルボン",
+    "ja:title:スンダルバンス国立公園",
+    "ja:title:バンダウガル国立公園",
+    "ja:title:ジム・コーベット国立公園",
+    "ja:title:タイガー・テンプル",
+    "ja:title:虎骨酒",
+    "ja:title:ヒョウ",
+    "ja:title:アムールヒョウ",
+    "ja:title:キタシナヒョウ",
+    "ja:title:ペルシャヒョウ",
+    "ja:title:アラビアヒョウ",
+    "ja:title:インドヒョウ",
+    "ja:title:スリランカヒョウ",
+    "ja:title:ユキヒョウ",
+    "ja:title:ジョージ・シャラー",
+    "ja:title:ウンピョウ",
+    "ja:title:ウンピョウ属",
+    "ja:title:スンダウンピョウ",
+    "ja:title:タイワンウンピョウ",
+    "ja:title:ジャガー",
+    "ja:title:パンタナル",
+    "ja:title:チーター",
+    "ja:title:ピューマ",
+    "ja:title:ピューマ属",
+    "ja:title:フロリダパンサー",
+    "ja:title:オオヤマネコ属",
+    "ja:title:オオヤマネコ",
+    "ja:title:スペインオオヤマネコ",
+    "ja:title:カナダオオヤマネコ",
+    "ja:title:ボブキャット",
+    "ja:title:絶滅のおそれのある野生動植物の種の国際取引に関する条約",
+    "ja:title:密猟",
+    "ja:title:トロフィーハンティング",
+    "ja:title:ジークフリート&ロイ",
+    "ja:title:ライオン (紋章学)",
+    "ja:title:ネメアーの獅子",
+    "ja:title:セクメト",
+    "ja:title:ナラシンハ",
+    "ja:title:ドゥルガー",
+    "ja:title:しし座",
+    "ja:title:獅子舞",
+    "ja:title:石獅子",
+    "ja:title:シーサー",
+    "ja:title:ライオンマン",
+    "ja:title:白虎",
+    "ja:title:人虎",
+    "ja:title:アントワーヌ＝ルイ・バリー",
+    "ja:title:母虎と戯れる子虎",
+    "ja:title:眠るジプシー女",
+    "ja:title:ショーヴェ洞窟",
+    "ja:title:ジャングル・ブック (小説)",
+    "ja:title:ライオン・キング",
+    "ja:title:パイの物語",
+    "ja:title:ライフ・オブ・パイ/トラと漂流した227日",
+    "ja:title:ゴースト&ダークネス",
+    "ja:title:ロアーズ",
+    "ja:title:ミアとホワイトライオン 奇跡の1300日",
+    "ja:title:ジャングル大帝",
+    "ja:title:赤ちゃん教育"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "title": "011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sumatran_Tiger_at_Smithsonian%27s_National_Zoo.jpg",
+    "title": "Sumatran_Tiger_at_Smithsonian's_National_Zoo.jpg"
+   }
+  }
+ ]
+}

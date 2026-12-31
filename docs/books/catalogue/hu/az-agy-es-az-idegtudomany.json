@@ -1,0 +1,1728 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-az-agy-es-az-idegtudomany",
+   "name": "Az agy és az idegtudomány",
+   "book_title": "Az agy és az idegtudomány",
+   "book_subtitle": "Idegsejtek, emlékezet és felfedezések",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "Az agy felépítése, idegsejtek és szinapszisok, emlékezet és tudat, betegségek, tudósok és híres betegek: hogyan működik az agy, és hogyan ismertük meg.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv az agyról és az agyat vizsgáló tudományokról szól. A könyv ugyanennek a könyvtárnak az automatikusan összeállított francia kötetén alapul; a magyar szócikkeket a Wikidata hivatkozásai alapján kerestük meg, a tudósokról szóló fejezetet pedig magyar kutatókkal egészítettük ki, köztük Lenhossék Mihállyal, Szentágothai Jánossal, Freund Tamással és Buzsáki Györggyel.\n\nA könyv hét fejezetből áll. Az első az agy részeit, a második az idegsejteket, a szinapszisokat, az ingerületátvivő anyagokat és az agy változóképességét írja le. A harmadik az emlékezetről, a figyelemről, az érzékelésről és az alvásról szól. A negyedik a vizsgálati módszereket mutatja be az elektroenkefalográfiától az optogenetikáig. Az ötödik a betegségeket és zavarokat, a hatodik a tudósokat és azokat a betegeket ismerteti, akiktől sokat tanultak. Az utolsó tévhiteket, könyveket és filmeket vesz sorra.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón a kisagy idegsejtjei, a Purkinje-sejtek láthatók mikroszkóp alatt, az utolsó oldalon Santiago Ramón y Cajal. A könyvet József Attila „Altató” című verse zárja a Wikiforrásból; az alvásról külön szócikk is szól.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. A könyv nem helyettesíti az orvost: panasz esetén forduljon szakemberhez.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "Altató — József Attila\n\nLehunyja kék szemét az ég,\nlehunyja sok szemét a ház,\ndunna alatt alszik a rét -\naludj el szépen, kis Balázs.\n\nLábára lehajtja fejét,\nalszik a bogár, a darázs,\nvelealszik a zümmögés -\naludj el szépen, kis Balázs.\n\nA villamos is aluszik,\n- s mig szendereg a robogás -\nálmában csönget egy picit -\naludj el szépen, kis Balázs.\n\nAlszik a széken a kabát,\nszunnyadozik a szakadás,\nmáma már nem hasad tovább -\naludj el szépen, kis Balázs.\n\nSzundít a lapda, meg a sip,\naz erdő, a kirándulás,\na jó cukor is aluszik -\naludj el szépen, kis Balázs.\n\nA távolságot, mint üveg\ngolyót, megkapod, óriás\nleszel, csak hunyd le kis szemed, -\naludj el szépen, kis Balázs.\n\nTüzoltó leszel s katona!\nVadakat terelő juhász!\nLátod, elalszik anyuka. -\nAludj el szépen, kis Balázs.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/Altat%C3%B3",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Agy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agy",
+     "selected": true
+    },
+    {
+     "title": "Emberi agy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Emberi_agy",
+     "selected": true
+    },
+    {
+     "title": "Idegrendszer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Idegrendszer",
+     "selected": true
+    },
+    {
+     "title": "Központi idegrendszer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%B6zponti_idegrendszer",
+     "selected": true
+    },
+    {
+     "title": "Agykéreg",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyk%C3%A9reg",
+     "selected": true
+    },
+    {
+     "title": "Neocortex",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neocortex",
+     "selected": true
+    },
+    {
+     "title": "Elsődleges látókéreg",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Els%C5%91dleges_l%C3%A1t%C3%B3k%C3%A9reg",
+     "selected": true
+    },
+    {
+     "title": "Insula (anatómia)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Insula_%28anat%C3%B3mia%29",
+     "selected": true
+    },
+    {
+     "title": "Hippokampusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hippokampusz",
+     "selected": true
+    },
+    {
+     "title": "Amigdala",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amigdala",
+     "selected": true
+    },
+    {
+     "title": "Kérgestest",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%A9rgestest",
+     "selected": true
+    },
+    {
+     "title": "Talamusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Talamusz",
+     "selected": true
+    },
+    {
+     "title": "Hipotalamusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hipotalamusz",
+     "selected": true
+    },
+    {
+     "title": "Feketeállomány",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fekete%C3%A1llom%C3%A1ny",
+     "selected": true
+    },
+    {
+     "title": "Kisagy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kisagy",
+     "selected": true
+    },
+    {
+     "title": "Agytörzs",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyt%C3%B6rzs",
+     "selected": true
+    },
+    {
+     "title": "Nyúltvelő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ny%C3%BAltvel%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Középagy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%B6z%C3%A9pagy",
+     "selected": true
+    },
+    {
+     "title": "Gerincvelő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gerincvel%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Agyalapi mirigy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyalapi_mirigy",
+     "selected": true
+    },
+    {
+     "title": "Tobozmirigy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tobozmirigy",
+     "selected": true
+    },
+    {
+     "title": "Agyhártyák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyh%C3%A1rty%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Agy-gerincvelői folyadék",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agy-gerincvel%C5%91i_folyad%C3%A9k",
+     "selected": true
+    },
+    {
+     "title": "Agykamrák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agykamr%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Agyidegek",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyidegek",
+     "selected": true
+    },
+    {
+     "title": "Broca-terület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Broca-ter%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "Wernicke-terület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Wernicke-ter%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "Agyféltekék",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyf%C3%A9ltek%C3%A9k",
+     "selected": true
+    },
+    {
+     "title": "Idegsejt",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Idegsejt",
+     "selected": true
+    },
+    {
+     "title": "Szinapszis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szinapszis",
+     "selected": true
+    },
+    {
+     "title": "Asztrocita",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Asztrocita",
+     "selected": true
+    },
+    {
+     "title": "Schwann-sejt",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Schwann-sejt",
+     "selected": true
+    },
+    {
+     "title": "Tükörneuron",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C3%BCk%C3%B6rneuron",
+     "selected": true
+    },
+    {
+     "title": "Motoneuron",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Motoneuron",
+     "selected": true
+    },
+    {
+     "title": "Ingerület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Inger%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "Ingerületátvivő anyagok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Inger%C3%BClet%C3%A1tviv%C5%91_anyagok",
+     "selected": true
+    },
+    {
+     "title": "Dopamin",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dopamin",
+     "selected": true
+    },
+    {
+     "title": "Szerotonin",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szerotonin",
+     "selected": true
+    },
+    {
+     "title": "Glutaminsav",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Glutaminsav",
+     "selected": true
+    },
+    {
+     "title": "Gamma-Aminovajsav",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gamma-Aminovajsav",
+     "selected": true
+    },
+    {
+     "title": "Acetilkolin",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Acetilkolin",
+     "selected": true
+    },
+    {
+     "title": "Noradrenalin",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Noradrenalin",
+     "selected": true
+    },
+    {
+     "title": "Endorfinok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Endorfinok",
+     "selected": true
+    },
+    {
+     "title": "Oxitocin",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Oxitocin",
+     "selected": true
+    },
+    {
+     "title": "Ideg–izom ingerületáttevődés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ideg%E2%80%93izom_inger%C3%BClet%C3%A1ttev%C5%91d%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Agyi eredetű neurotróf faktor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyi_eredet%C5%B1_neurotr%C3%B3f_faktor",
+     "selected": true
+    },
+    {
+     "title": "Neuroplaszticitás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neuroplaszticit%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Hebb-szabály",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hebb-szab%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Konnektom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Konnektom",
+     "selected": true
+    },
+    {
+     "title": "Emlékezet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eml%C3%A9kezet",
+     "selected": true
+    },
+    {
+     "title": "Munkamemória",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Munkamem%C3%B3ria",
+     "selected": true
+    },
+    {
+     "title": "Epizodikus emlékezet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Epizodikus_eml%C3%A9kezet",
+     "selected": true
+    },
+    {
+     "title": "Szemantikus emlékezet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szemantikus_eml%C3%A9kezet",
+     "selected": true
+    },
+    {
+     "title": "Felejtési görbe",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Felejt%C3%A9si_g%C3%B6rbe",
+     "selected": true
+    },
+    {
+     "title": "Figyelem",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Figyelem",
+     "selected": true
+    },
+    {
+     "title": "Tudat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tudat",
+     "selected": true
+    },
+    {
+     "title": "Végrehajtó funkciók",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/V%C3%A9grehajt%C3%B3_funkci%C3%B3k",
+     "selected": true
+    },
+    {
+     "title": "Érzelem",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89rzelem",
+     "selected": true
+    },
+    {
+     "title": "Neurolingvisztika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neurolingvisztika",
+     "selected": true
+    },
+    {
+     "title": "Észlelés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89szlel%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Tapintás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tapint%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Fájdalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%A1jdalom",
+     "selected": true
+    },
+    {
+     "title": "Szinesztézia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szineszt%C3%A9zia",
+     "selected": true
+    },
+    {
+     "title": "Lokalizáció (neurológia)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lokaliz%C3%A1ci%C3%B3_%28neurol%C3%B3gia%29",
+     "selected": true
+    },
+    {
+     "title": "Agyhasítás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyhas%C3%ADt%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Empátia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Emp%C3%A1tia",
+     "selected": true
+    },
+    {
+     "title": "Tudatelmélet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tudatelm%C3%A9let",
+     "selected": true
+    },
+    {
+     "title": "Alvás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alv%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Cirkadián ritmus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cirkadi%C3%A1n_ritmus",
+     "selected": true
+    },
+    {
+     "title": "Fantomvégtag",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fantomv%C3%A9gtag",
+     "selected": true
+    },
+    {
+     "title": "Eidetikus memória",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eidetikus_mem%C3%B3ria",
+     "selected": true
+    },
+    {
+     "title": "Hipermnézia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hipermn%C3%A9zia",
+     "selected": true
+    },
+    {
+     "title": "Kognitív idegtudomány",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kognit%C3%ADv_idegtudom%C3%A1ny",
+     "selected": true
+    },
+    {
+     "title": "Idegtudomány",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Idegtudom%C3%A1ny",
+     "selected": true
+    },
+    {
+     "title": "Neurológia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neurol%C3%B3gia",
+     "selected": true
+    },
+    {
+     "title": "Neuropszichológia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neuropszichol%C3%B3gia",
+     "selected": true
+    },
+    {
+     "title": "Agyi képalkotás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyi_k%C3%A9palkot%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Elektroenkefalográfia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Elektroenkefalogr%C3%A1fia",
+     "selected": true
+    },
+    {
+     "title": "Magnetoenkefalográfia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magnetoenkefalogr%C3%A1fia",
+     "selected": true
+    },
+    {
+     "title": "Mágnesesrezonancia-képalkotás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A1gnesesrezonancia-k%C3%A9palkot%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Funkcionális mágneses rezonanciavizsgálat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Funkcion%C3%A1lis_m%C3%A1gneses_rezonanciavizsg%C3%A1lat",
+     "selected": true
+    },
+    {
+     "title": "Pozitronemissziós tomográfia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pozitronemisszi%C3%B3s_tomogr%C3%A1fia",
+     "selected": true
+    },
+    {
+     "title": "Transzkraniális mágneses stimuláció",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Transzkrani%C3%A1lis_m%C3%A1gneses_stimul%C3%A1ci%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Mély agyi stimuláció",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A9ly_agyi_stimul%C3%A1ci%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Optogenetika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Optogenetika",
+     "selected": true
+    },
+    {
+     "title": "Golgi-festés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Golgi-fest%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Cochleáris implantátum",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cochle%C3%A1ris_implant%C3%A1tum",
+     "selected": true
+    },
+    {
+     "title": "Alzheimer-kór",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alzheimer-k%C3%B3r",
+     "selected": true
+    },
+    {
+     "title": "Parkinson-kór",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Parkinson-k%C3%B3r",
+     "selected": true
+    },
+    {
+     "title": "Huntington-kór",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Huntington-k%C3%B3r",
+     "selected": true
+    },
+    {
+     "title": "Sclerosis multiplex",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sclerosis_multiplex",
+     "selected": true
+    },
+    {
+     "title": "Amiotrófiás laterálszklerózis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amiotr%C3%B3fi%C3%A1s_later%C3%A1lszkler%C3%B3zis",
+     "selected": true
+    },
+    {
+     "title": "Agyi érkatasztrófa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyi_%C3%A9rkatasztr%C3%B3fa",
+     "selected": true
+    },
+    {
+     "title": "Epilepszia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Epilepszia",
+     "selected": true
+    },
+    {
+     "title": "Migrén",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Migr%C3%A9n",
+     "selected": true
+    },
+    {
+     "title": "Agyrázkódás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyr%C3%A1zk%C3%B3d%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Kóma (orvostudomány)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%B3ma_%28orvostudom%C3%A1ny%29",
+     "selected": true
+    },
+    {
+     "title": "Bezártságszindróma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bez%C3%A1rts%C3%A1gszindr%C3%B3ma",
+     "selected": true
+    },
+    {
+     "title": "Afázia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Af%C3%A1zia",
+     "selected": true
+    },
+    {
+     "title": "Apraxia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Apraxia",
+     "selected": true
+    },
+    {
+     "title": "Agnózia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agn%C3%B3zia",
+     "selected": true
+    },
+    {
+     "title": "Prozopagnózia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Prozopagn%C3%B3zia",
+     "selected": true
+    },
+    {
+     "title": "Amnézia (emlékezet)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amn%C3%A9zia_%28eml%C3%A9kezet%29",
+     "selected": true
+    },
+    {
+     "title": "Korszakov-szindróma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Korszakov-szindr%C3%B3ma",
+     "selected": true
+    },
+    {
+     "title": "Demencia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Demencia",
+     "selected": true
+    },
+    {
+     "title": "Neglekt szindróma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neglekt_szindr%C3%B3ma",
+     "selected": true
+    },
+    {
+     "title": "Anozognózia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Anozogn%C3%B3zia",
+     "selected": true
+    },
+    {
+     "title": "Idegenkéz-szindróma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Idegenk%C3%A9z-szindr%C3%B3ma",
+     "selected": true
+    },
+    {
+     "title": "Ataxia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ataxia",
+     "selected": true
+    },
+    {
+     "title": "Esszenciális tremor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Esszenci%C3%A1lis_tremor",
+     "selected": true
+    },
+    {
+     "title": "Tourette-szindróma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tourette-szindr%C3%B3ma",
+     "selected": true
+    },
+    {
+     "title": "Diszlexia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Diszlexia",
+     "selected": true
+    },
+    {
+     "title": "Figyelemhiányos hiperaktivitás-zavar",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Figyelemhi%C3%A1nyos_hiperaktivit%C3%A1s-zavar",
+     "selected": true
+    },
+    {
+     "title": "Agyvelőgyulladás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyvel%C5%91gyullad%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Agyhártyagyulladás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyh%C3%A1rtyagyullad%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Encephalitis lethargica",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Encephalitis_lethargica",
+     "selected": true
+    },
+    {
+     "title": "Creutzfeldt–Jakob-szindróma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Creutzfeldt%E2%80%93Jakob-szindr%C3%B3ma",
+     "selected": true
+    },
+    {
+     "title": "Prion",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Prion",
+     "selected": true
+    },
+    {
+     "title": "Agydaganat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agydaganat",
+     "selected": true
+    },
+    {
+     "title": "Agyi aneurizma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyi_aneurizma",
+     "selected": true
+    },
+    {
+     "title": "Narkolepszia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Narkolepszia",
+     "selected": true
+    },
+    {
+     "title": "Tau-fehérje",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tau-feh%C3%A9rje",
+     "selected": true
+    },
+    {
+     "title": "Lobotómia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lobot%C3%B3mia",
+     "selected": true
+    },
+    {
+     "title": "Santiago Ramón y Cajal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+     "selected": true
+    },
+    {
+     "title": "Camillo Golgi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Camillo_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Paul Broca",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Paul_Broca",
+     "selected": true
+    },
+    {
+     "title": "Carl Wernicke",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Carl_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Charcot",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jean-Martin_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Charles Scott Sherrington",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Charles_Scott_Sherrington",
+     "selected": true
+    },
+    {
+     "title": "Edgar Douglas Adrian",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Edgar_Douglas_Adrian",
+     "selected": true
+    },
+    {
+     "title": "Otto Loewi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Otto_Loewi",
+     "selected": true
+    },
+    {
+     "title": "Henry Hallett Dale",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Henry_Hallett_Dale",
+     "selected": true
+    },
+    {
+     "title": "Alan Lloyd Hodgkin",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alan_Lloyd_Hodgkin",
+     "selected": true
+    },
+    {
+     "title": "Andrew Huxley",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Andrew_Huxley",
+     "selected": true
+    },
+    {
+     "title": "John Carew Eccles",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/John_Carew_Eccles",
+     "selected": true
+    },
+    {
+     "title": "Bernard Katz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bernard_Katz",
+     "selected": true
+    },
+    {
+     "title": "Arvid Carlsson",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Arvid_Carlsson",
+     "selected": true
+    },
+    {
+     "title": "Paul Greengard",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Paul_Greengard",
+     "selected": true
+    },
+    {
+     "title": "Eric Kandel",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eric_Kandel",
+     "selected": true
+    },
+    {
+     "title": "Roger W. Sperry",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Roger_W._Sperry",
+     "selected": true
+    },
+    {
+     "title": "David Hunter Hubel",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/David_Hunter_Hubel",
+     "selected": true
+    },
+    {
+     "title": "Torsten Wiesel",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Torsten_Wiesel",
+     "selected": true
+    },
+    {
+     "title": "Donald O. Hebb",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Donald_O._Hebb",
+     "selected": true
+    },
+    {
+     "title": "Alekszandr Romanovics Lurija",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alekszandr_Romanovics_Lurija",
+     "selected": true
+    },
+    {
+     "title": "Oliver Sacks",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Oliver_Sacks",
+     "selected": true
+    },
+    {
+     "title": "Antonio Damasio",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Antonio_Damasio",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Changeux",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jean-Pierre_Changeux",
+     "selected": true
+    },
+    {
+     "title": "Stanislas Dehaene",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Stanislas_Dehaene",
+     "selected": true
+    },
+    {
+     "title": "John O’Keefe",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/John_O%E2%80%99Keefe",
+     "selected": true
+    },
+    {
+     "title": "Edvard Moser",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Edvard_Moser",
+     "selected": true
+    },
+    {
+     "title": "May-Britt Moser",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/May-Britt_Moser",
+     "selected": true
+    },
+    {
+     "title": "Rita Levi-Montalcini",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rita_Levi-Montalcini",
+     "selected": true
+    },
+    {
+     "title": "Stanley B. Prusiner",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Stanley_B._Prusiner",
+     "selected": true
+    },
+    {
+     "title": "Franz Gall",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Franz_Gall",
+     "selected": true
+    },
+    {
+     "title": "Frenológia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Frenol%C3%B3gia",
+     "selected": true
+    },
+    {
+     "title": "Marie-Jean-Pierre Flourens",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Marie-Jean-Pierre_Flourens",
+     "selected": true
+    },
+    {
+     "title": "Luigi Galvani",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Luigi_Galvani",
+     "selected": true
+    },
+    {
+     "title": "Hermann Ludwig von Helmholtz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hermann_Ludwig_von_Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "James Parkinson",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/James_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "Guillaume-Benjamin Duchenne",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Guillaume-Benjamin_Duchenne",
+     "selected": true
+    },
+    {
+     "title": "António Egas Moniz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ant%C3%B3nio_Egas_Moniz",
+     "selected": true
+    },
+    {
+     "title": "Andreas Vesalius",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Andreas_Vesalius",
+     "selected": true
+    },
+    {
+     "title": "Galénosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gal%C3%A9nosz",
+     "selected": true
+    },
+    {
+     "title": "Hérophilosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%A9rophilosz",
+     "selected": true
+    },
+    {
+     "title": "Edwin Smith-papirusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Edwin_Smith-papirusz",
+     "selected": true
+    },
+    {
+     "title": "Phineas Gage",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Phineas_Gage",
+     "selected": true
+    },
+    {
+     "title": "Szolomon Venyiaminovics Seresevszkij",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szolomon_Venyiaminovics_Seresevszkij",
+     "selected": true
+    },
+    {
+     "title": "Lenhossék Mihály",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lenhoss%C3%A9k_Mih%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Schaffer Károly",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Schaffer_K%C3%A1roly",
+     "selected": true
+    },
+    {
+     "title": "Környey István",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%B6rnyey_Istv%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Lissák Kálmán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Liss%C3%A1k_K%C3%A1lm%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Szentágothai János",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szent%C3%A1gothai_J%C3%A1nos",
+     "selected": true
+    },
+    {
+     "title": "Grastyán Endre",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Grasty%C3%A1n_Endre",
+     "selected": true
+    },
+    {
+     "title": "Hámori József",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%A1mori_J%C3%B3zsef",
+     "selected": true
+    },
+    {
+     "title": "Freund Tamás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Freund_Tam%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Buzsáki György",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Buzs%C3%A1ki_Gy%C3%B6rgy",
+     "selected": true
+    },
+    {
+     "title": "Ivan Petrovics Pavlov",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ivan_Petrovics_Pavlov",
+     "selected": true
+    },
+    {
+     "title": "Az agykapacitás 10 százalékának mítosza",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Az_agykapacit%C3%A1s_10_sz%C3%A1zal%C3%A9k%C3%A1nak_m%C3%ADtosza",
+     "selected": true
+    },
+    {
+     "title": "Ébredések (film)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89bred%C3%A9sek_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Test-lélek probléma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Test-l%C3%A9lek_probl%C3%A9ma",
+     "selected": true
+    },
+    {
+     "title": "Jean-Dominique Bauby",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jean-Dominique_Bauby",
+     "selected": true
+    },
+    {
+     "title": "Agymanók",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyman%C3%B3k",
+     "selected": true
+    },
+    {
+     "title": "Trepanáció",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Trepan%C3%A1ci%C3%B3",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Az agy felépítése",
+     "level": 1,
+     "article_keys": [
+      "hu:title:agy",
+      "hu:title:emberi agy",
+      "hu:title:idegrendszer",
+      "hu:title:központi idegrendszer",
+      "hu:title:agykéreg",
+      "hu:title:neocortex",
+      "hu:title:elsődleges látókéreg",
+      "hu:title:insula (anatómia)",
+      "hu:title:hippokampusz",
+      "hu:title:amigdala",
+      "hu:title:kérgestest",
+      "hu:title:talamusz",
+      "hu:title:hipotalamusz",
+      "hu:title:feketeállomány",
+      "hu:title:kisagy",
+      "hu:title:agytörzs",
+      "hu:title:nyúltvelő",
+      "hu:title:középagy",
+      "hu:title:gerincvelő",
+      "hu:title:agyalapi mirigy",
+      "hu:title:tobozmirigy",
+      "hu:title:agyhártyák",
+      "hu:title:agy-gerincvelői folyadék",
+      "hu:title:agykamrák",
+      "hu:title:agyidegek",
+      "hu:title:broca-terület",
+      "hu:title:wernicke-terület",
+      "hu:title:agyféltekék"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Az idegsejtek, üzeneteik és változásaik",
+     "level": 1,
+     "article_keys": [
+      "hu:title:idegsejt",
+      "hu:title:szinapszis",
+      "hu:title:asztrocita",
+      "hu:title:schwann-sejt",
+      "hu:title:tükörneuron",
+      "hu:title:motoneuron",
+      "hu:title:ingerület",
+      "hu:title:ingerületátvivő anyagok",
+      "hu:title:dopamin",
+      "hu:title:szerotonin",
+      "hu:title:glutaminsav",
+      "hu:title:gamma-aminovajsav",
+      "hu:title:acetilkolin",
+      "hu:title:noradrenalin",
+      "hu:title:endorfinok",
+      "hu:title:oxitocin",
+      "hu:title:ideg–izom ingerületáttevődés",
+      "hu:title:agyi eredetű neurotróf faktor",
+      "hu:title:neuroplaszticitás",
+      "hu:title:hebb-szabály",
+      "hu:title:konnektom"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Emlékezet, érzékelés és gondolkodás",
+     "level": 1,
+     "article_keys": [
+      "hu:title:emlékezet",
+      "hu:title:munkamemória",
+      "hu:title:epizodikus emlékezet",
+      "hu:title:szemantikus emlékezet",
+      "hu:title:felejtési görbe",
+      "hu:title:figyelem",
+      "hu:title:tudat",
+      "hu:title:végrehajtó funkciók",
+      "hu:title:érzelem",
+      "hu:title:neurolingvisztika",
+      "hu:title:észlelés",
+      "hu:title:tapintás",
+      "hu:title:fájdalom",
+      "hu:title:szinesztézia",
+      "hu:title:lokalizáció (neurológia)",
+      "hu:title:agyhasítás",
+      "hu:title:empátia",
+      "hu:title:tudatelmélet",
+      "hu:title:alvás",
+      "hu:title:cirkadián ritmus",
+      "hu:title:fantomvégtag",
+      "hu:title:eidetikus memória",
+      "hu:title:hipermnézia",
+      "hu:title:kognitív idegtudomány"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Látni és mérni az agyat",
+     "level": 1,
+     "article_keys": [
+      "hu:title:idegtudomány",
+      "hu:title:neurológia",
+      "hu:title:neuropszichológia",
+      "hu:title:agyi képalkotás",
+      "hu:title:elektroenkefalográfia",
+      "hu:title:magnetoenkefalográfia",
+      "hu:title:mágnesesrezonancia-képalkotás",
+      "hu:title:funkcionális mágneses rezonanciavizsgálat",
+      "hu:title:pozitronemissziós tomográfia",
+      "hu:title:transzkraniális mágneses stimuláció",
+      "hu:title:mély agyi stimuláció",
+      "hu:title:optogenetika",
+      "hu:title:golgi-festés",
+      "hu:title:cochleáris implantátum"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Betegségek és zavarok",
+     "level": 1,
+     "article_keys": [
+      "hu:title:alzheimer-kór",
+      "hu:title:parkinson-kór",
+      "hu:title:huntington-kór",
+      "hu:title:sclerosis multiplex",
+      "hu:title:amiotrófiás laterálszklerózis",
+      "hu:title:agyi érkatasztrófa",
+      "hu:title:epilepszia",
+      "hu:title:migrén",
+      "hu:title:agyrázkódás",
+      "hu:title:kóma (orvostudomány)",
+      "hu:title:bezártságszindróma",
+      "hu:title:afázia",
+      "hu:title:apraxia",
+      "hu:title:agnózia",
+      "hu:title:prozopagnózia",
+      "hu:title:amnézia (emlékezet)",
+      "hu:title:korszakov-szindróma",
+      "hu:title:demencia",
+      "hu:title:neglekt szindróma",
+      "hu:title:anozognózia",
+      "hu:title:idegenkéz-szindróma",
+      "hu:title:ataxia",
+      "hu:title:esszenciális tremor",
+      "hu:title:tourette-szindróma",
+      "hu:title:diszlexia",
+      "hu:title:figyelemhiányos hiperaktivitás-zavar",
+      "hu:title:agyvelőgyulladás",
+      "hu:title:agyhártyagyulladás",
+      "hu:title:encephalitis lethargica",
+      "hu:title:creutzfeldt–jakob-szindróma",
+      "hu:title:prion",
+      "hu:title:agydaganat",
+      "hu:title:agyi aneurizma",
+      "hu:title:narkolepszia",
+      "hu:title:tau-fehérje",
+      "hu:title:lobotómia"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Tudósok és híres betegek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:santiago ramón y cajal",
+      "hu:title:camillo golgi",
+      "hu:title:paul broca",
+      "hu:title:carl wernicke",
+      "hu:title:jean-martin charcot",
+      "hu:title:charles scott sherrington",
+      "hu:title:edgar douglas adrian",
+      "hu:title:otto loewi",
+      "hu:title:henry hallett dale",
+      "hu:title:alan lloyd hodgkin",
+      "hu:title:andrew huxley",
+      "hu:title:john carew eccles",
+      "hu:title:bernard katz",
+      "hu:title:arvid carlsson",
+      "hu:title:paul greengard",
+      "hu:title:eric kandel",
+      "hu:title:roger w. sperry",
+      "hu:title:david hunter hubel",
+      "hu:title:torsten wiesel",
+      "hu:title:donald o. hebb",
+      "hu:title:alekszandr romanovics lurija",
+      "hu:title:oliver sacks",
+      "hu:title:antonio damasio",
+      "hu:title:jean-pierre changeux",
+      "hu:title:stanislas dehaene",
+      "hu:title:john o’keefe",
+      "hu:title:edvard moser",
+      "hu:title:may-britt moser",
+      "hu:title:rita levi-montalcini",
+      "hu:title:stanley b. prusiner",
+      "hu:title:franz gall",
+      "hu:title:frenológia",
+      "hu:title:marie-jean-pierre flourens",
+      "hu:title:luigi galvani",
+      "hu:title:hermann ludwig von helmholtz",
+      "hu:title:james parkinson",
+      "hu:title:guillaume-benjamin duchenne",
+      "hu:title:antónio egas moniz",
+      "hu:title:andreas vesalius",
+      "hu:title:galénosz",
+      "hu:title:hérophilosz",
+      "hu:title:edwin smith-papirusz",
+      "hu:title:phineas gage",
+      "hu:title:szolomon venyiaminovics seresevszkij",
+      "hu:title:lenhossék mihály",
+      "hu:title:schaffer károly",
+      "hu:title:környey istván",
+      "hu:title:lissák kálmán",
+      "hu:title:szentágothai jános",
+      "hu:title:grastyán endre",
+      "hu:title:hámori józsef",
+      "hu:title:freund tamás",
+      "hu:title:buzsáki györgy",
+      "hu:title:ivan petrovics pavlov"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Tévhitek, könyvek és filmek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:az agykapacitás 10 százalékának mítosza",
+      "hu:title:ébredések (film)",
+      "hu:title:test-lélek probléma",
+      "hu:title:jean-dominique bauby",
+      "hu:title:agymanók",
+      "hu:title:trepanáció"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:agy",
+    "hu:title:emberi agy",
+    "hu:title:idegrendszer",
+    "hu:title:központi idegrendszer",
+    "hu:title:agykéreg",
+    "hu:title:neocortex",
+    "hu:title:elsődleges látókéreg",
+    "hu:title:insula (anatómia)",
+    "hu:title:hippokampusz",
+    "hu:title:amigdala",
+    "hu:title:kérgestest",
+    "hu:title:talamusz",
+    "hu:title:hipotalamusz",
+    "hu:title:feketeállomány",
+    "hu:title:kisagy",
+    "hu:title:agytörzs",
+    "hu:title:nyúltvelő",
+    "hu:title:középagy",
+    "hu:title:gerincvelő",
+    "hu:title:agyalapi mirigy",
+    "hu:title:tobozmirigy",
+    "hu:title:agyhártyák",
+    "hu:title:agy-gerincvelői folyadék",
+    "hu:title:agykamrák",
+    "hu:title:agyidegek",
+    "hu:title:broca-terület",
+    "hu:title:wernicke-terület",
+    "hu:title:agyféltekék",
+    "hu:title:idegsejt",
+    "hu:title:szinapszis",
+    "hu:title:asztrocita",
+    "hu:title:schwann-sejt",
+    "hu:title:tükörneuron",
+    "hu:title:motoneuron",
+    "hu:title:ingerület",
+    "hu:title:ingerületátvivő anyagok",
+    "hu:title:dopamin",
+    "hu:title:szerotonin",
+    "hu:title:glutaminsav",
+    "hu:title:gamma-aminovajsav",
+    "hu:title:acetilkolin",
+    "hu:title:noradrenalin",
+    "hu:title:endorfinok",
+    "hu:title:oxitocin",
+    "hu:title:ideg–izom ingerületáttevődés",
+    "hu:title:agyi eredetű neurotróf faktor",
+    "hu:title:neuroplaszticitás",
+    "hu:title:hebb-szabály",
+    "hu:title:konnektom",
+    "hu:title:emlékezet",
+    "hu:title:munkamemória",
+    "hu:title:epizodikus emlékezet",
+    "hu:title:szemantikus emlékezet",
+    "hu:title:felejtési görbe",
+    "hu:title:figyelem",
+    "hu:title:tudat",
+    "hu:title:végrehajtó funkciók",
+    "hu:title:érzelem",
+    "hu:title:neurolingvisztika",
+    "hu:title:észlelés",
+    "hu:title:tapintás",
+    "hu:title:fájdalom",
+    "hu:title:szinesztézia",
+    "hu:title:lokalizáció (neurológia)",
+    "hu:title:agyhasítás",
+    "hu:title:empátia",
+    "hu:title:tudatelmélet",
+    "hu:title:alvás",
+    "hu:title:cirkadián ritmus",
+    "hu:title:fantomvégtag",
+    "hu:title:eidetikus memória",
+    "hu:title:hipermnézia",
+    "hu:title:kognitív idegtudomány",
+    "hu:title:idegtudomány",
+    "hu:title:neurológia",
+    "hu:title:neuropszichológia",
+    "hu:title:agyi képalkotás",
+    "hu:title:elektroenkefalográfia",
+    "hu:title:magnetoenkefalográfia",
+    "hu:title:mágnesesrezonancia-képalkotás",
+    "hu:title:funkcionális mágneses rezonanciavizsgálat",
+    "hu:title:pozitronemissziós tomográfia",
+    "hu:title:transzkraniális mágneses stimuláció",
+    "hu:title:mély agyi stimuláció",
+    "hu:title:optogenetika",
+    "hu:title:golgi-festés",
+    "hu:title:cochleáris implantátum",
+    "hu:title:alzheimer-kór",
+    "hu:title:parkinson-kór",
+    "hu:title:huntington-kór",
+    "hu:title:sclerosis multiplex",
+    "hu:title:amiotrófiás laterálszklerózis",
+    "hu:title:agyi érkatasztrófa",
+    "hu:title:epilepszia",
+    "hu:title:migrén",
+    "hu:title:agyrázkódás",
+    "hu:title:kóma (orvostudomány)",
+    "hu:title:bezártságszindróma",
+    "hu:title:afázia",
+    "hu:title:apraxia",
+    "hu:title:agnózia",
+    "hu:title:prozopagnózia",
+    "hu:title:amnézia (emlékezet)",
+    "hu:title:korszakov-szindróma",
+    "hu:title:demencia",
+    "hu:title:neglekt szindróma",
+    "hu:title:anozognózia",
+    "hu:title:idegenkéz-szindróma",
+    "hu:title:ataxia",
+    "hu:title:esszenciális tremor",
+    "hu:title:tourette-szindróma",
+    "hu:title:diszlexia",
+    "hu:title:figyelemhiányos hiperaktivitás-zavar",
+    "hu:title:agyvelőgyulladás",
+    "hu:title:agyhártyagyulladás",
+    "hu:title:encephalitis lethargica",
+    "hu:title:creutzfeldt–jakob-szindróma",
+    "hu:title:prion",
+    "hu:title:agydaganat",
+    "hu:title:agyi aneurizma",
+    "hu:title:narkolepszia",
+    "hu:title:tau-fehérje",
+    "hu:title:lobotómia",
+    "hu:title:santiago ramón y cajal",
+    "hu:title:camillo golgi",
+    "hu:title:paul broca",
+    "hu:title:carl wernicke",
+    "hu:title:jean-martin charcot",
+    "hu:title:charles scott sherrington",
+    "hu:title:edgar douglas adrian",
+    "hu:title:otto loewi",
+    "hu:title:henry hallett dale",
+    "hu:title:alan lloyd hodgkin",
+    "hu:title:andrew huxley",
+    "hu:title:john carew eccles",
+    "hu:title:bernard katz",
+    "hu:title:arvid carlsson",
+    "hu:title:paul greengard",
+    "hu:title:eric kandel",
+    "hu:title:roger w. sperry",
+    "hu:title:david hunter hubel",
+    "hu:title:torsten wiesel",
+    "hu:title:donald o. hebb",
+    "hu:title:alekszandr romanovics lurija",
+    "hu:title:oliver sacks",
+    "hu:title:antonio damasio",
+    "hu:title:jean-pierre changeux",
+    "hu:title:stanislas dehaene",
+    "hu:title:john o’keefe",
+    "hu:title:edvard moser",
+    "hu:title:may-britt moser",
+    "hu:title:rita levi-montalcini",
+    "hu:title:stanley b. prusiner",
+    "hu:title:franz gall",
+    "hu:title:frenológia",
+    "hu:title:marie-jean-pierre flourens",
+    "hu:title:luigi galvani",
+    "hu:title:hermann ludwig von helmholtz",
+    "hu:title:james parkinson",
+    "hu:title:guillaume-benjamin duchenne",
+    "hu:title:antónio egas moniz",
+    "hu:title:andreas vesalius",
+    "hu:title:galénosz",
+    "hu:title:hérophilosz",
+    "hu:title:edwin smith-papirusz",
+    "hu:title:phineas gage",
+    "hu:title:szolomon venyiaminovics seresevszkij",
+    "hu:title:lenhossék mihály",
+    "hu:title:schaffer károly",
+    "hu:title:környey istván",
+    "hu:title:lissák kálmán",
+    "hu:title:szentágothai jános",
+    "hu:title:grastyán endre",
+    "hu:title:hámori józsef",
+    "hu:title:freund tamás",
+    "hu:title:buzsáki györgy",
+    "hu:title:ivan petrovics pavlov",
+    "hu:title:az agykapacitás 10 százalékának mítosza",
+    "hu:title:ébredések (film)",
+    "hu:title:test-lélek probléma",
+    "hu:title:jean-dominique bauby",
+    "hu:title:agymanók",
+    "hu:title:trepanáció"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}

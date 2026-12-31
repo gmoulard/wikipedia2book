@@ -1,0 +1,952 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-uk-mosty",
+   "name": "Мости",
+   "book_title": "Мости",
+   "book_subtitle": "Арки, троси та великі переправи",
+   "book_author": "Створено за допомогою Wikipedia2Book - MCP",
+   "description": "Як будують міст, хто їх придумував і які з них найвідоміші: від римського акведука до сучасних рекордів, із розділом про мости України.",
+   "introduction": "Як відібрано статті цієї книги\nКнига розповідає про мости. За основу взято французьку книгу тієї ж бібліотеки, укладену автоматично; тут статті дібрано наново: вилучено ті, що стосувалися теми лише побіжно, і додано мости України, а також статті про Євгена та Бориса Патонів.\n\nУ книзі вісім розділів. Перший розрізняє види мостів: аркові, підвісні, вантові, розвідні, понтонні. Другий описує матеріали, частини моста й сили, що діють на нього, від балки до резонансу. Третій представляє інженерів. Четвертий веде старовинними мостами Європи, п’ятий — мостами Києва, Дніпра, Запоріжжя, Кам’янця-Подільського та інших міст України. Три останні збирають великі переправи Європи, Північної Америки й Азії.\n\nЩо містить кожна стаття\nКожна стаття — це офіційний PDF Вікіпедії без змін, у тому вигляді, який вона має в день створення книги, тому два примірники з різними датами можуть відрізнятися. Зміст веде на першу сторінку кожної статті, сторінки пронумеровано.\n\nСвітлини та вірш\nНа обкладинці — естакада метро в Нідерландах, на останній сторінці — Пон-дю-Гар у Франції. Завершує книгу уривок із вірша Юрія Федьковича «До мого брата Олекси Чернявського, що збудував міст на Черемші у Розтоках», взятого з Вікіджерел.\n\nЩо слід мати на увазі\nДобірка неповна, і статті не було прочитано від початку до кінця. Вікіпедію пишуть добровольці: перевіряйте важливі для вас відомості за вказаними джерелами. Рекорди довжини й висоти швидко застарівають, а стан мостів України міг змінитися через війну.\n\nЯк змінити цю книгу\nВідкрийте її у Wikipedia2Book, щоб вилучити, додати або перемістити статті, потім створіть PDF і експортуйте файл JSON, щоб її зберегти. Тексти статей поширюються за ліцензією CC BY-SA 4.0; кожна світлина має власну ліцензію, зазначену на сторінці файлу.",
+   "conclusion": "До мого брата Олекси Чернявського (уривок) — Юрій Федькович\n\nМостив мій братик мости\nЗ білої риби кості,\nЗ каменя дорогого,\nЗ перстеня золотого.\n\nМости, брате Олексику,\nМости ти, мій друже,\nЄднай нашу Буковину\nЗ Червоною Русев.\nНай Черемош запінений,\nІ Чорний, і Білий,\nІз братію із руською\nНас більше не ділить.\nНай возьметься однов силов\nДо одної справи:\nДобувати батьківської\nІ волі, і слави.\n\nДжерело: Wikisource, https://uk.wikisource.org/wiki/%D0%94%D0%BE_%D0%BC%D0%BE%D0%B3%D0%BE_%D0%B1%D1%80%D0%B0%D1%82%D0%B0_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B8_%D0%A7%D0%B5%D1%80%D0%BD%D1%8F%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C_%D1%89%D0%BE_%D0%B7%D0%B1%D1%83%D0%B4%D1%83%D0%B2%D0%B0%D0%B2_%D0%BC%D1%96%D1%81%D1%82_%D0%BD%D0%B0_%D0%A7%D0%B5%D1%80%D0%B5%D0%BC%D1%88%D1%96_%D1%83_%D0%A0%D0%BE%D0%B7%D1%82%D0%BE%D0%BA%D0%B0%D1%85",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Віадук",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Пішохідний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%88%D0%BE%D1%85%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Арковий міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Підвісний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B4%D0%B2%D1%96%D1%81%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Вантовий міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Розвідний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Залізничний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BB%D1%96%D0%B7%D0%BD%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Дерев'яний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2%27%D1%8F%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Розкривний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%BA%D1%80%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Вертикально-підйомний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BF%D1%96%D0%B4%D0%B9%D0%BE%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Поворотний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Міст-пором",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82-%D0%BF%D0%BE%D1%80%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Понтонний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D1%82%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Водний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Акведук",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D0%B2%D0%B5%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Мости інків",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82%D0%B8_%D1%96%D0%BD%D0%BA%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Міст у нікуди",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D1%83_%D0%BD%D1%96%D0%BA%D1%83%D0%B4%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Бетон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%82%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Цемент",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Залізобетон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BB%D1%96%D0%B7%D0%BE%D0%B1%D0%B5%D1%82%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Корозія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Балка (конструкція)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%28%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D1%96%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Ферма (конструкція)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%BC%D0%B0_%28%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D1%96%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Арка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Прогонова будова",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0_%D0%B1%D1%83%D0%B4%D0%BE%D0%B2%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Відтяг (будівництво)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%B4%D1%82%D1%8F%D0%B3_%28%D0%B1%D1%83%D0%B4%D1%96%D0%B2%D0%BD%D0%B8%D1%86%D1%82%D0%B2%D0%BE%29",
+     "selected": true
+    },
+    {
+     "title": "Трос",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Риштування",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B8%D1%88%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Кружало",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D0%B6%D0%B0%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Резонанс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B7%D0%BE%D0%BD%D0%B0%D0%BD%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Аеродинамічна труба",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%B5%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D1%96%D1%87%D0%BD%D0%B0_%D1%82%D1%80%D1%83%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Такомський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Фауст Вранчич",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B0%D1%83%D1%81%D1%82_%D0%92%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Томас Телфорд",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC%D0%B0%D1%81_%D0%A2%D0%B5%D0%BB%D1%84%D0%BE%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Клод-Луї Нав'є",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%BE%D0%B4-%D0%9B%D1%83%D1%97_%D0%9D%D0%B0%D0%B2%27%D1%94",
+     "selected": true
+    },
+    {
+     "title": "Луї Віка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D1%97_%D0%92%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Джон Роблінг",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD_%D0%A0%D0%BE%D0%B1%D0%BB%D1%96%D0%BD%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Гюстав Ейфель",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%8E%D1%81%D1%82%D0%B0%D0%B2_%D0%95%D0%B9%D1%84%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Патон Євген Оскарович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D0%BE%D0%BD_%D0%84%D0%B2%D0%B3%D0%B5%D0%BD_%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Патон Борис Євгенович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D0%BE%D0%BD_%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%84%D0%B2%D0%B3%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Сантьяго Калатрава",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D1%82%D1%8C%D1%8F%D0%B3%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B0%D1%82%D1%80%D0%B0%D0%B2%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пон-дю-Гар",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD-%D0%B4%D1%8E-%D0%93%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Карлів міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB%D1%96%D0%B2_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Понте Веккйо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D1%82%D0%B5_%D0%92%D0%B5%D0%BA%D0%BA%D0%B9%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Старий міст (Мостар)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%28%D0%9C%D0%BE%D1%81%D1%82%D0%B0%D1%80%29",
+     "selected": true
+    },
+    {
+     "title": "Пон-Неф",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD-%D0%9D%D0%B5%D1%84",
+     "selected": true
+    },
+    {
+     "title": "Міст Ріальто",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%A0%D1%96%D0%B0%D0%BB%D1%8C%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ланцюговий міст Сечені",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%BD%D1%86%D1%8E%D0%B3%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%D0%A1%D0%B5%D1%87%D0%B5%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Міст Дона Луїша I",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%94%D0%BE%D0%BD%D0%B0_%D0%9B%D1%83%D1%97%D1%88%D0%B0_I",
+     "selected": true
+    },
+    {
+     "title": "Тауерський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D1%83%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Замковий міст (Кам'янець-Подільський)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%28%D0%9A%D0%B0%D0%BC%27%D1%8F%D0%BD%D0%B5%D1%86%D1%8C-%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%29",
+     "selected": true
+    },
+    {
+     "title": "Новопланівський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D0%BF%D0%BB%D0%B0%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Ланцюговий міст (Київ)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%BD%D1%86%D1%8E%D0%B3%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%28%D0%9A%D0%B8%D1%97%D0%B2%29",
+     "selected": true
+    },
+    {
+     "title": "Міст Патона",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%9F%D0%B0%D1%82%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Міст Метро",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%9C%D0%B5%D1%82%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Дарницький міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B0%D1%80%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Південний міст (Київ)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B2%D0%B4%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%28%D0%9A%D0%B8%D1%97%D0%B2%29",
+     "selected": true
+    },
+    {
+     "title": "Подільський мостовий перехід",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D1%96%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Пішохідно-велосипедний міст через Володимирський узвіз",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%88%D0%BE%D1%85%D1%96%D0%B4%D0%BD%D0%BE-%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%83%D0%B7%D0%B2%D1%96%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Мерефо-Херсонський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%B5%D1%84%D0%BE-%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Мости Преображенського",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82%D0%B8_%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Крюківський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%8E%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Антонівський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Віадук Гарабі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%B0%D0%B4%D1%83%D0%BA_%D0%93%D0%B0%D1%80%D0%B0%D0%B1%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Віадук Мійо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%B0%D0%B4%D1%83%D0%BA_%D0%9C%D1%96%D0%B9%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Міст Трьох Країн",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%A2%D1%80%D1%8C%D0%BE%D1%85_%D0%9A%D1%80%D0%B0%D1%97%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Міст Нормандії",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D0%BD%D0%B4%D1%96%D1%97",
+     "selected": true
+    },
+    {
+     "title": "Підвісний міст через Менай",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B4%D0%B2%D1%96%D1%81%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9C%D0%B5%D0%BD%D0%B0%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Підвісний міст через Конві",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B4%D0%B2%D1%96%D1%81%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9A%D0%BE%D0%BD%D0%B2%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Форт-Брідж",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D1%82-%D0%91%D1%80%D1%96%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Гамбер (міст)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%BC%D0%B1%D0%B5%D1%80_%28%D0%BC%D1%96%D1%81%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Міст Великий Бельт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%91%D0%B5%D0%BB%D1%8C%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Міст Ріо-Антіріо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%A0%D1%96%D0%BE-%D0%90%D0%BD%D1%82%D1%96%D1%80%D1%96%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ересуннський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D1%80%D0%B5%D1%81%D1%83%D0%BD%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Бруклінський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%80%D1%83%D0%BA%D0%BB%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Квебекський міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B5%D0%B1%D0%B5%D0%BA%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Міст між Сан-Франциско і Оклендом",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%BC%D1%96%D0%B6_%D0%A1%D0%B0%D0%BD-%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%81%D0%BA%D0%BE_%D1%96_%D0%9E%D0%BA%D0%BB%D0%B5%D0%BD%D0%B4%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Міст Джорджа Вашингтона",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B6%D0%B0_%D0%92%D0%B0%D1%88%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Міст Веррацано-Нерроуз",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%92%D0%B5%D1%80%D1%80%D0%B0%D1%86%D0%B0%D0%BD%D0%BE-%D0%9D%D0%B5%D1%80%D1%80%D0%BE%D1%83%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Міст Золота Брама",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0_%D0%91%D1%80%D0%B0%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Золоті Ворота (протока)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D1%96_%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_%28%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Великий міст протоки Акасі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%B8_%D0%90%D0%BA%D0%B0%D1%81%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Міст Султана Селіма Явуза",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%B0_%D0%A1%D0%B5%D0%BB%D1%96%D0%BC%D0%B0_%D0%AF%D0%B2%D1%83%D0%B7%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Чанаккале-1915 (міст)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B0%D0%BD%D0%B0%D0%BA%D0%BA%D0%B0%D0%BB%D0%B5-1915_%28%D0%BC%D1%96%D1%81%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Міст на острів Руський",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D1%96%D0%B2_%D0%A0%D1%83%D1%81%D1%8C%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Міст Цзін Ма",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%A6%D0%B7%D1%96%D0%BD_%D0%9C%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Міст Цзян'інь",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%A6%D0%B7%D1%8F%D0%BD%27%D1%96%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Жуньянський висячий міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%96%D1%83%D0%BD%D1%8C%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D1%81%D1%8F%D1%87%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Міст Лупу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%9B%D1%83%D0%BF%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Сутун міст через річку Янцзи",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%83%D1%82%D1%83%D0%BD_%D0%BC%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D1%80%D1%96%D1%87%D0%BA%D1%83_%D0%AF%D0%BD%D1%86%D0%B7%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Міст Сіхоумень",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D0%A1%D1%96%D1%85%D0%BE%D1%83%D0%BC%D0%B5%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Шанхайські міст та тунель через Янцзи",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BD%D1%85%D0%B0%D0%B9%D1%81%D1%8C%D0%BA%D1%96_%D0%BC%D1%96%D1%81%D1%82_%D1%82%D0%B0_%D1%82%D1%83%D0%BD%D0%B5%D0%BB%D1%8C_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%AF%D0%BD%D1%86%D0%B7%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Міст через затоку Ханчжоувань",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%B7%D0%B0%D1%82%D0%BE%D0%BA%D1%83_%D0%A5%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%D0%B2%D0%B0%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Дан'ян-Куньшаньський віадук",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B0%D0%BD%27%D1%8F%D0%BD-%D0%9A%D1%83%D0%BD%D1%8C%D1%88%D0%B0%D0%BD%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B2%D1%96%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Тяньцзіньський віадук",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%8F%D0%BD%D1%8C%D1%86%D0%B7%D1%96%D0%BD%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B2%D1%96%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Види мостів",
+     "level": 1,
+     "article_keys": [
+      "uk:title:міст",
+      "uk:title:віадук",
+      "uk:title:пішохідний міст",
+      "uk:title:арковий міст",
+      "uk:title:підвісний міст",
+      "uk:title:вантовий міст",
+      "uk:title:розвідний міст",
+      "uk:title:залізничний міст",
+      "uk:title:дерев'яний міст",
+      "uk:title:розкривний міст",
+      "uk:title:вертикально-підйомний міст",
+      "uk:title:поворотний міст",
+      "uk:title:міст-пором",
+      "uk:title:понтонний міст",
+      "uk:title:водний міст",
+      "uk:title:акведук",
+      "uk:title:мости інків",
+      "uk:title:міст у нікуди"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Матеріали, елементи та сили",
+     "level": 1,
+     "article_keys": [
+      "uk:title:бетон",
+      "uk:title:цемент",
+      "uk:title:залізобетон",
+      "uk:title:корозія",
+      "uk:title:балка (конструкція)",
+      "uk:title:ферма (конструкція)",
+      "uk:title:арка",
+      "uk:title:прогонова будова",
+      "uk:title:відтяг (будівництво)",
+      "uk:title:трос",
+      "uk:title:риштування",
+      "uk:title:кружало",
+      "uk:title:резонанс",
+      "uk:title:аеродинамічна труба",
+      "uk:title:такомський міст"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Інженери",
+     "level": 1,
+     "article_keys": [
+      "uk:title:фауст вранчич",
+      "uk:title:томас телфорд",
+      "uk:title:клод-луї нав'є",
+      "uk:title:луї віка",
+      "uk:title:джон роблінг",
+      "uk:title:гюстав ейфель",
+      "uk:title:патон євген оскарович",
+      "uk:title:патон борис євгенович",
+      "uk:title:сантьяго калатрава"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Старовинні мости Європи",
+     "level": 1,
+     "article_keys": [
+      "uk:title:пон-дю-гар",
+      "uk:title:карлів міст",
+      "uk:title:понте веккйо",
+      "uk:title:старий міст (мостар)",
+      "uk:title:пон-неф",
+      "uk:title:міст ріальто",
+      "uk:title:ланцюговий міст сечені",
+      "uk:title:міст дона луїша i",
+      "uk:title:тауерський міст"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Мости України",
+     "level": 1,
+     "article_keys": [
+      "uk:title:замковий міст (кам'янець-подільський)",
+      "uk:title:новопланівський міст",
+      "uk:title:ланцюговий міст (київ)",
+      "uk:title:міст патона",
+      "uk:title:міст метро",
+      "uk:title:дарницький міст",
+      "uk:title:південний міст (київ)",
+      "uk:title:подільський мостовий перехід",
+      "uk:title:пішохідно-велосипедний міст через володимирський узвіз",
+      "uk:title:мерефо-херсонський міст",
+      "uk:title:мости преображенського",
+      "uk:title:крюківський міст",
+      "uk:title:антонівський міст"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Великі мости й віадуки Європи",
+     "level": 1,
+     "article_keys": [
+      "uk:title:віадук гарабі",
+      "uk:title:віадук мійо",
+      "uk:title:міст трьох країн",
+      "uk:title:міст нормандії",
+      "uk:title:підвісний міст через менай",
+      "uk:title:підвісний міст через конві",
+      "uk:title:форт-брідж",
+      "uk:title:гамбер (міст)",
+      "uk:title:міст великий бельт",
+      "uk:title:міст ріо-антіріо",
+      "uk:title:ересуннський міст"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Мости Північної Америки",
+     "level": 1,
+     "article_keys": [
+      "uk:title:бруклінський міст",
+      "uk:title:квебекський міст",
+      "uk:title:міст між сан-франциско і оклендом",
+      "uk:title:міст джорджа вашингтона",
+      "uk:title:міст веррацано-нерроуз",
+      "uk:title:міст золота брама",
+      "uk:title:золоті ворота (протока)"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Мости Азії",
+     "level": 1,
+     "article_keys": [
+      "uk:title:великий міст протоки акасі",
+      "uk:title:міст султана селіма явуза",
+      "uk:title:чанаккале-1915 (міст)",
+      "uk:title:міст на острів руський",
+      "uk:title:міст цзін ма",
+      "uk:title:міст цзян'інь",
+      "uk:title:жуньянський висячий міст",
+      "uk:title:міст лупу",
+      "uk:title:сутун міст через річку янцзи",
+      "uk:title:міст сіхоумень",
+      "uk:title:шанхайські міст та тунель через янцзи",
+      "uk:title:міст через затоку ханчжоувань",
+      "uk:title:дан'ян-куньшаньський віадук",
+      "uk:title:тяньцзіньський віадук"
+     ]
+    }
+   ],
+   "article_order": [
+    "uk:title:міст",
+    "uk:title:віадук",
+    "uk:title:пішохідний міст",
+    "uk:title:арковий міст",
+    "uk:title:підвісний міст",
+    "uk:title:вантовий міст",
+    "uk:title:розвідний міст",
+    "uk:title:залізничний міст",
+    "uk:title:дерев'яний міст",
+    "uk:title:розкривний міст",
+    "uk:title:вертикально-підйомний міст",
+    "uk:title:поворотний міст",
+    "uk:title:міст-пором",
+    "uk:title:понтонний міст",
+    "uk:title:водний міст",
+    "uk:title:акведук",
+    "uk:title:мости інків",
+    "uk:title:міст у нікуди",
+    "uk:title:бетон",
+    "uk:title:цемент",
+    "uk:title:залізобетон",
+    "uk:title:корозія",
+    "uk:title:балка (конструкція)",
+    "uk:title:ферма (конструкція)",
+    "uk:title:арка",
+    "uk:title:прогонова будова",
+    "uk:title:відтяг (будівництво)",
+    "uk:title:трос",
+    "uk:title:риштування",
+    "uk:title:кружало",
+    "uk:title:резонанс",
+    "uk:title:аеродинамічна труба",
+    "uk:title:такомський міст",
+    "uk:title:фауст вранчич",
+    "uk:title:томас телфорд",
+    "uk:title:клод-луї нав'є",
+    "uk:title:луї віка",
+    "uk:title:джон роблінг",
+    "uk:title:гюстав ейфель",
+    "uk:title:патон євген оскарович",
+    "uk:title:патон борис євгенович",
+    "uk:title:сантьяго калатрава",
+    "uk:title:пон-дю-гар",
+    "uk:title:карлів міст",
+    "uk:title:понте веккйо",
+    "uk:title:старий міст (мостар)",
+    "uk:title:пон-неф",
+    "uk:title:міст ріальто",
+    "uk:title:ланцюговий міст сечені",
+    "uk:title:міст дона луїша i",
+    "uk:title:тауерський міст",
+    "uk:title:замковий міст (кам'янець-подільський)",
+    "uk:title:новопланівський міст",
+    "uk:title:ланцюговий міст (київ)",
+    "uk:title:міст патона",
+    "uk:title:міст метро",
+    "uk:title:дарницький міст",
+    "uk:title:південний міст (київ)",
+    "uk:title:подільський мостовий перехід",
+    "uk:title:пішохідно-велосипедний міст через володимирський узвіз",
+    "uk:title:мерефо-херсонський міст",
+    "uk:title:мости преображенського",
+    "uk:title:крюківський міст",
+    "uk:title:антонівський міст",
+    "uk:title:віадук гарабі",
+    "uk:title:віадук мійо",
+    "uk:title:міст трьох країн",
+    "uk:title:міст нормандії",
+    "uk:title:підвісний міст через менай",
+    "uk:title:підвісний міст через конві",
+    "uk:title:форт-брідж",
+    "uk:title:гамбер (міст)",
+    "uk:title:міст великий бельт",
+    "uk:title:міст ріо-антіріо",
+    "uk:title:ересуннський міст",
+    "uk:title:бруклінський міст",
+    "uk:title:квебекський міст",
+    "uk:title:міст між сан-франциско і оклендом",
+    "uk:title:міст джорджа вашингтона",
+    "uk:title:міст веррацано-нерроуз",
+    "uk:title:міст золота брама",
+    "uk:title:золоті ворота (протока)",
+    "uk:title:великий міст протоки акасі",
+    "uk:title:міст султана селіма явуза",
+    "uk:title:чанаккале-1915 (міст)",
+    "uk:title:міст на острів руський",
+    "uk:title:міст цзін ма",
+    "uk:title:міст цзян'інь",
+    "uk:title:жуньянський висячий міст",
+    "uk:title:міст лупу",
+    "uk:title:сутун міст через річку янцзи",
+    "uk:title:міст сіхоумень",
+    "uk:title:шанхайські міст та тунель через янцзи",
+    "uk:title:міст через затоку ханчжоувань",
+    "uk:title:дан'ян-куньшаньський віадук",
+    "uk:title:тяньцзіньський віадук"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

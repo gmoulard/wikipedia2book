@@ -1,0 +1,1546 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-mezopotamia",
+   "name": "Mezopotámia",
+   "book_title": "Mezopotámia",
+   "book_subtitle": "Sumer, Babilon, Asszíria",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "A Tigris és az Eufrátesz között városok, írás, törvénykönyvek és birodalmak születtek. Háromezer év agyagba írt története.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv az ókori Mezopotámiáról szól, a Tigris és az Eufrátesz közötti országról, a mai Irak és szomszédai földjén. A könyv ugyanennek a könyvtárnak az automatikusan összeállított francia kötetén alapul; a magyar szócikkeket a Wikidata hivatkozásai alapján kerestük meg. Városok, királyok, istenek, szövegek, emlékek és kutatók szerepelnek benne.\n\nA könyv nyolc fejezetből áll. Az első a folyókat, a tájat és a legkorábbi kultúrákat írja le. A következő négy időrendben halad: Sumer és Akkád, Babilon és szomszédai, Asszíria, majd az út II. Nabú-kudurri-uszurtól Nagy Sándorig és a pártusokig. A hatodik az istenekről és az elbeszélésekről szól, köztük a Gilgames-eposzról. A hetedik az ékírást, a számolást és a mesterségeket mutatja be. A nyolcadik elmeséli, hogyan fedezték fel újra ezt a civilizációt.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón az Istár-kapu látható a berlini Pergamonmuseumban, az utolsó oldalon az uri zikkurat. A könyvet a „Babilon vizénél” című vers zárja Juhász Gyula fordításában, a Wikiforrásból: a babiloni fogságba hurcoltak éneke, amelyről külön szócikk is szól.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. A legkorábbi uralkodók évszámai hozzávetőlegesek, és szerzőnként eltérnek.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "Babilon vizénél — Juhász Gyula fordítása\n\nBabilon vizénél ültünk,\nSionra emlékezve árván,\nSzomorú fűzre függesztettük,\nÉs nem vertünk ki dalt a hárfán.\nMert rabtartóink azt kívánták,\nHogy énekszóval énekeljünk,\nSionról szóljon az imádság,\nSionról, amit elvesztettünk.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/Babilon_viz%C3%A9n%C3%A9l",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mezopotámia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mezopot%C3%A1mia",
+     "selected": true
+    },
+    {
+     "title": "Tigris (folyó)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tigris_%28foly%C3%B3%29",
+     "selected": true
+    },
+    {
+     "title": "Eufrátesz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eufr%C3%A1tesz",
+     "selected": true
+    },
+    {
+     "title": "Termékeny félhold",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Term%C3%A9keny_f%C3%A9lhold",
+     "selected": true
+    },
+    {
+     "title": "Dzsazíra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dzsaz%C3%ADra",
+     "selected": true
+    },
+    {
+     "title": "Ókori Kelet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%93kori_Kelet",
+     "selected": true
+    },
+    {
+     "title": "Öntözés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%96nt%C3%B6z%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Tell",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tell",
+     "selected": true
+    },
+    {
+     "title": "Hasszuna-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hasszuna-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Szamarra-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szamarra-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Halaf-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Halaf-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Ubaid-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ubaid-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Uruk-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Uruk-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Dzsemdet Naszr-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dzsemdet_Naszr-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Sumer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sumer",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Eridu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eridu",
+     "selected": true
+    },
+    {
+     "title": "Ur",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ur",
+     "selected": true
+    },
+    {
+     "title": "Lagas",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lagas",
+     "selected": true
+    },
+    {
+     "title": "Ningírszu (település)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ning%C3%ADrszu_%28telep%C3%BCl%C3%A9s%29",
+     "selected": true
+    },
+    {
+     "title": "Umma (település)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Umma_%28telep%C3%BCl%C3%A9s%29",
+     "selected": true
+    },
+    {
+     "title": "Nippur",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nippur",
+     "selected": true
+    },
+    {
+     "title": "Kis (település)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kis_%28telep%C3%BCl%C3%A9s%29",
+     "selected": true
+    },
+    {
+     "title": "Suruppak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Suruppak",
+     "selected": true
+    },
+    {
+     "title": "Szippar",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szippar",
+     "selected": true
+    },
+    {
+     "title": "Sumer királylista",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sumer_kir%C3%A1lylista",
+     "selected": true
+    },
+    {
+     "title": "Éannatum",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89annatum",
+     "selected": true
+    },
+    {
+     "title": "Keselyűsztélé",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kesely%C5%B1szt%C3%A9l%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Uruinimgina",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Uruinimgina",
+     "selected": true
+    },
+    {
+     "title": "Lugalzaggeszi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lugalzaggeszi",
+     "selected": true
+    },
+    {
+     "title": "Subat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Subat",
+     "selected": true
+    },
+    {
+     "title": "Akkád Birodalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Akk%C3%A1d_Birodalom",
+     "selected": true
+    },
+    {
+     "title": "Agade",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agade",
+     "selected": true
+    },
+    {
+     "title": "Sarrukín akkád király",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sarruk%C3%ADn_akk%C3%A1d_kir%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Enhéduanna",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Enh%C3%A9duanna",
+     "selected": true
+    },
+    {
+     "title": "Narám-Szín akkád király",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nar%C3%A1m-Sz%C3%ADn_akk%C3%A1d_kir%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Narám-Szín sztéléje",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nar%C3%A1m-Sz%C3%ADn_szt%C3%A9l%C3%A9je",
+     "selected": true
+    },
+    {
+     "title": "Gutik",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gutik",
+     "selected": true
+    },
+    {
+     "title": "Gudea",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gudea",
+     "selected": true
+    },
+    {
+     "title": "III. uri dinasztia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/III._uri_dinasztia",
+     "selected": true
+    },
+    {
+     "title": "Ur-nammu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ur-nammu",
+     "selected": true
+    },
+    {
+     "title": "Sulgi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sulgi",
+     "selected": true
+    },
+    {
+     "title": "Babilónia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Babil%C3%B3nia",
+     "selected": true
+    },
+    {
+     "title": "Babilon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Babilon",
+     "selected": true
+    },
+    {
+     "title": "Amoriták",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amorit%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Íszín",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%8Dsz%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Larsza",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Larsza",
+     "selected": true
+    },
+    {
+     "title": "Esnunna",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Esnunna",
+     "selected": true
+    },
+    {
+     "title": "Mári",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A1ri",
+     "selected": true
+    },
+    {
+     "title": "Zimrí-Lim",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Zimr%C3%AD-Lim",
+     "selected": true
+    },
+    {
+     "title": "I. babiloni dinasztia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/I._babiloni_dinasztia",
+     "selected": true
+    },
+    {
+     "title": "Hammurapi babiloni király",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hammurapi_babiloni_kir%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Hammurapi törvényoszlopa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hammurapi_t%C3%B6rv%C3%A9nyoszlopa",
+     "selected": true
+    },
+    {
+     "title": "Szamszuilúna",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szamszuil%C3%BAna",
+     "selected": true
+    },
+    {
+     "title": "Hettiták",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hettit%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Kassúk",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kass%C3%BAk",
+     "selected": true
+    },
+    {
+     "title": "Dúr-Kurigalzu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/D%C3%BAr-Kurigalzu",
+     "selected": true
+    },
+    {
+     "title": "Kudurru",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kudurru",
+     "selected": true
+    },
+    {
+     "title": "Mitanni",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mitanni",
+     "selected": true
+    },
+    {
+     "title": "Hurrik",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hurrik",
+     "selected": true
+    },
+    {
+     "title": "Elám",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/El%C3%A1m",
+     "selected": true
+    },
+    {
+     "title": "Szúza",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%BAza",
+     "selected": true
+    },
+    {
+     "title": "Arámiak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ar%C3%A1miak",
+     "selected": true
+    },
+    {
+     "title": "Kháldok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kh%C3%A1ldok",
+     "selected": true
+    },
+    {
+     "title": "Ebla",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ebla",
+     "selected": true
+    },
+    {
+     "title": "Amarna-levelek",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amarna-levelek",
+     "selected": true
+    },
+    {
+     "title": "Asszíria",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Assz%C3%ADria",
+     "selected": true
+    },
+    {
+     "title": "Assur (település)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Assur_%28telep%C3%BCl%C3%A9s%29",
+     "selected": true
+    },
+    {
+     "title": "Kültepe",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%BCltepe",
+     "selected": true
+    },
+    {
+     "title": "I. Samsi-Adad",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/I._Samsi-Adad",
+     "selected": true
+    },
+    {
+     "title": "I. Tukulti-Ninurta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/I._Tukulti-Ninurta",
+     "selected": true
+    },
+    {
+     "title": "I. Tukulti-apil-ésarra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/I._Tukulti-apil-%C3%A9sarra",
+     "selected": true
+    },
+    {
+     "title": "Újasszír Birodalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%9Ajassz%C3%ADr_Birodalom",
+     "selected": true
+    },
+    {
+     "title": "II. Assur-nászir-apli",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/II._Assur-n%C3%A1szir-apli",
+     "selected": true
+    },
+    {
+     "title": "Kalhu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kalhu",
+     "selected": true
+    },
+    {
+     "title": "III. Sulmánu-asarídu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/III._Sulm%C3%A1nu-asar%C3%ADdu",
+     "selected": true
+    },
+    {
+     "title": "III. Sulmánu-asarídu Fekete obeliszkje",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/III._Sulm%C3%A1nu-asar%C3%ADdu_Fekete_obeliszkje",
+     "selected": true
+    },
+    {
+     "title": "Sammuramat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sammuramat",
+     "selected": true
+    },
+    {
+     "title": "Szemiramisz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szemiramisz",
+     "selected": true
+    },
+    {
+     "title": "III. Tukulti-apil-ésarra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/III._Tukulti-apil-%C3%A9sarra",
+     "selected": true
+    },
+    {
+     "title": "II. Sarrukín asszír király",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/II._Sarruk%C3%ADn_assz%C3%ADr_kir%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Dúr-Sarrukín",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/D%C3%BAr-Sarruk%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Lamasszu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lamasszu",
+     "selected": true
+    },
+    {
+     "title": "Szín-ahhé-eríba",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%ADn-ahh%C3%A9-er%C3%ADba",
+     "selected": true
+    },
+    {
+     "title": "Ninive (település)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ninive_%28telep%C3%BCl%C3%A9s%29",
+     "selected": true
+    },
+    {
+     "title": "Lákis ostroma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/L%C3%A1kis_ostroma",
+     "selected": true
+    },
+    {
+     "title": "Assur-ah-iddína",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Assur-ah-idd%C3%ADna",
+     "selected": true
+    },
+    {
+     "title": "Assur-bán-apli",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Assur-b%C3%A1n-apli",
+     "selected": true
+    },
+    {
+     "title": "Urartu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Urartu",
+     "selected": true
+    },
+    {
+     "title": "Médek",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A9dek",
+     "selected": true
+    },
+    {
+     "title": "Újbabiloni Birodalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%9Ajbabiloni_Birodalom",
+     "selected": true
+    },
+    {
+     "title": "Nabú-apal-uszur",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nab%C3%BA-apal-uszur",
+     "selected": true
+    },
+    {
+     "title": "II. Nabú-kudurri-uszur",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/II._Nab%C3%BA-kudurri-uszur",
+     "selected": true
+    },
+    {
+     "title": "Istár-kapu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ist%C3%A1r-kapu",
+     "selected": true
+    },
+    {
+     "title": "Étemenanki",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89temenanki",
+     "selected": true
+    },
+    {
+     "title": "Észagíla",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89szag%C3%ADla",
+     "selected": true
+    },
+    {
+     "title": "Bábel tornya",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/B%C3%A1bel_tornya",
+     "selected": true
+    },
+    {
+     "title": "Szemiramisz függőkertje",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szemiramisz_f%C3%BCgg%C5%91kertje",
+     "selected": true
+    },
+    {
+     "title": "Babiloni fogság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Babiloni_fogs%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Nabú-naid",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nab%C3%BA-naid",
+     "selected": true
+    },
+    {
+     "title": "Bél-sar-uszur",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/B%C3%A9l-sar-uszur",
+     "selected": true
+    },
+    {
+     "title": "II. Kurus perzsa király",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/II._Kurus_perzsa_kir%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Óperzsa Birodalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%93perzsa_Birodalom",
+     "selected": true
+    },
+    {
+     "title": "III. Alexandrosz makedón király",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/III._Alexandrosz_maked%C3%B3n_kir%C3%A1ly",
+     "selected": true
+    },
+    {
+     "title": "Szeleukida Birodalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szeleukida_Birodalom",
+     "selected": true
+    },
+    {
+     "title": "Szeleukeia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szeleukeia",
+     "selected": true
+    },
+    {
+     "title": "Bérósszosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/B%C3%A9r%C3%B3sszosz",
+     "selected": true
+    },
+    {
+     "title": "Pártus Birodalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/P%C3%A1rtus_Birodalom",
+     "selected": true
+    },
+    {
+     "title": "Ktésziphón",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kt%C3%A9sziph%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Hatra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hatra",
+     "selected": true
+    },
+    {
+     "title": "Az ókori Mezopotámia vallása",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Az_%C3%B3kori_Mezopot%C3%A1mia_vall%C3%A1sa",
+     "selected": true
+    },
+    {
+     "title": "An",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/An",
+     "selected": true
+    },
+    {
+     "title": "Enlil",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Enlil",
+     "selected": true
+    },
+    {
+     "title": "Enki",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Enki",
+     "selected": true
+    },
+    {
+     "title": "Istár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ist%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Dumuzi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dumuzi",
+     "selected": true
+    },
+    {
+     "title": "Ninhurszag",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ninhurszag",
+     "selected": true
+    },
+    {
+     "title": "Szín (isten)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%ADn_%28isten%29",
+     "selected": true
+    },
+    {
+     "title": "Samas",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Samas",
+     "selected": true
+    },
+    {
+     "title": "Marduk",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Marduk",
+     "selected": true
+    },
+    {
+     "title": "Assur (isten)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Assur_%28isten%29",
+     "selected": true
+    },
+    {
+     "title": "Ninurta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ninurta",
+     "selected": true
+    },
+    {
+     "title": "Nergal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nergal",
+     "selected": true
+    },
+    {
+     "title": "Ereskigal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ereskigal",
+     "selected": true
+    },
+    {
+     "title": "Tiamat (istennő)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tiamat_%28istenn%C5%91%29",
+     "selected": true
+    },
+    {
+     "title": "Pazuzu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pazuzu",
+     "selected": true
+    },
+    {
+     "title": "Lamastu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lamastu",
+     "selected": true
+    },
+    {
+     "title": "Annunakik",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Annunakik",
+     "selected": true
+    },
+    {
+     "title": "Zikkurat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Zikkurat",
+     "selected": true
+    },
+    {
+     "title": "Akítu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ak%C3%ADtu",
+     "selected": true
+    },
+    {
+     "title": "Enúma elis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/En%C3%BAma_elis",
+     "selected": true
+    },
+    {
+     "title": "Atrahaszísz-eposz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Atrahasz%C3%ADsz-eposz",
+     "selected": true
+    },
+    {
+     "title": "Gilgames",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gilgames",
+     "selected": true
+    },
+    {
+     "title": "Gilgames-eposz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gilgames-eposz",
+     "selected": true
+    },
+    {
+     "title": "Enkidu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Enkidu",
+     "selected": true
+    },
+    {
+     "title": "Ut-napistim",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ut-napistim",
+     "selected": true
+    },
+    {
+     "title": "Etana",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Etana",
+     "selected": true
+    },
+    {
+     "title": "Ékírás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89k%C3%ADr%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Agyagtábla",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyagt%C3%A1bla",
+     "selected": true
+    },
+    {
+     "title": "Pecséthenger",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pecs%C3%A9thenger",
+     "selected": true
+    },
+    {
+     "title": "Sumer nyelv",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sumer_nyelv",
+     "selected": true
+    },
+    {
+     "title": "Akkád nyelv",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Akk%C3%A1d_nyelv",
+     "selected": true
+    },
+    {
+     "title": "Akkád irodalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Akk%C3%A1d_irodalom",
+     "selected": true
+    },
+    {
+     "title": "Babiloni matematika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Babiloni_matematika",
+     "selected": true
+    },
+    {
+     "title": "Hatvanas számrendszer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hatvanas_sz%C3%A1mrendszer",
+     "selected": true
+    },
+    {
+     "title": "Babiloni csillagászat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Babiloni_csillag%C3%A1szat",
+     "selected": true
+    },
+    {
+     "title": "Éa-nászir panaszlevele",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89a-n%C3%A1szir_panaszlevele",
+     "selected": true
+    },
+    {
+     "title": "Mezopotámia művészete",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mezopot%C3%A1mia_m%C5%B1v%C3%A9szete",
+     "selected": true
+    },
+    {
+     "title": "Vályogépítkezés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/V%C3%A1lyog%C3%A9p%C3%ADtkez%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Uri hárfák és lírák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Uri_h%C3%A1rf%C3%A1k_%C3%A9s_l%C3%ADr%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Ninkaszi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ninkaszi",
+     "selected": true
+    },
+    {
+     "title": "Behisztuni felirat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Behisztuni_felirat",
+     "selected": true
+    },
+    {
+     "title": "Georg Friedrich Grotefend",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Georg_Friedrich_Grotefend",
+     "selected": true
+    },
+    {
+     "title": "Henry Creswicke Rawlinson",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Henry_Creswicke_Rawlinson",
+     "selected": true
+    },
+    {
+     "title": "Paul-Émile Botta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Paul-%C3%89mile_Botta",
+     "selected": true
+    },
+    {
+     "title": "Austen Henry Layard",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Austen_Henry_Layard",
+     "selected": true
+    },
+    {
+     "title": "Hormuzd Rassam",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hormuzd_Rassam",
+     "selected": true
+    },
+    {
+     "title": "George Smith (régész)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/George_Smith_%28r%C3%A9g%C3%A9sz%29",
+     "selected": true
+    },
+    {
+     "title": "Ernest de Sarzec",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ernest_de_Sarzec",
+     "selected": true
+    },
+    {
+     "title": "Robert Koldewey",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Robert_Koldewey",
+     "selected": true
+    },
+    {
+     "title": "Leonard Woolley",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Leonard_Woolley",
+     "selected": true
+    },
+    {
+     "title": "Pergamonmuseum",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pergamonmuseum",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "A két folyó országa",
+     "level": 1,
+     "article_keys": [
+      "hu:title:mezopotámia",
+      "hu:title:tigris (folyó)",
+      "hu:title:eufrátesz",
+      "hu:title:termékeny félhold",
+      "hu:title:dzsazíra",
+      "hu:title:ókori kelet",
+      "hu:title:öntözés",
+      "hu:title:tell",
+      "hu:title:hasszuna-kultúra",
+      "hu:title:szamarra-kultúra",
+      "hu:title:halaf-kultúra",
+      "hu:title:ubaid-kultúra",
+      "hu:title:uruk-kultúra",
+      "hu:title:dzsemdet naszr-kultúra"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sumer és Akkád",
+     "level": 1,
+     "article_keys": [
+      "hu:title:sumer",
+      "hu:title:uruk",
+      "hu:title:eridu",
+      "hu:title:ur",
+      "hu:title:lagas",
+      "hu:title:ningírszu (település)",
+      "hu:title:umma (település)",
+      "hu:title:nippur",
+      "hu:title:kis (település)",
+      "hu:title:suruppak",
+      "hu:title:szippar",
+      "hu:title:sumer királylista",
+      "hu:title:éannatum",
+      "hu:title:keselyűsztélé",
+      "hu:title:uruinimgina",
+      "hu:title:lugalzaggeszi",
+      "hu:title:subat",
+      "hu:title:akkád birodalom",
+      "hu:title:agade",
+      "hu:title:sarrukín akkád király",
+      "hu:title:enhéduanna",
+      "hu:title:narám-szín akkád király",
+      "hu:title:narám-szín sztéléje",
+      "hu:title:gutik",
+      "hu:title:gudea",
+      "hu:title:iii. uri dinasztia",
+      "hu:title:ur-nammu",
+      "hu:title:sulgi"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Babilon és szomszédai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:babilónia",
+      "hu:title:babilon",
+      "hu:title:amoriták",
+      "hu:title:íszín",
+      "hu:title:larsza",
+      "hu:title:esnunna",
+      "hu:title:mári",
+      "hu:title:zimrí-lim",
+      "hu:title:i. babiloni dinasztia",
+      "hu:title:hammurapi babiloni király",
+      "hu:title:hammurapi törvényoszlopa",
+      "hu:title:szamszuilúna",
+      "hu:title:hettiták",
+      "hu:title:kassúk",
+      "hu:title:dúr-kurigalzu",
+      "hu:title:kudurru",
+      "hu:title:mitanni",
+      "hu:title:hurrik",
+      "hu:title:elám",
+      "hu:title:szúza",
+      "hu:title:arámiak",
+      "hu:title:kháldok",
+      "hu:title:ebla",
+      "hu:title:amarna-levelek"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Asszíria",
+     "level": 1,
+     "article_keys": [
+      "hu:title:asszíria",
+      "hu:title:assur (település)",
+      "hu:title:kültepe",
+      "hu:title:i. samsi-adad",
+      "hu:title:i. tukulti-ninurta",
+      "hu:title:i. tukulti-apil-ésarra",
+      "hu:title:újasszír birodalom",
+      "hu:title:ii. assur-nászir-apli",
+      "hu:title:kalhu",
+      "hu:title:iii. sulmánu-asarídu",
+      "hu:title:iii. sulmánu-asarídu fekete obeliszkje",
+      "hu:title:sammuramat",
+      "hu:title:szemiramisz",
+      "hu:title:iii. tukulti-apil-ésarra",
+      "hu:title:ii. sarrukín asszír király",
+      "hu:title:dúr-sarrukín",
+      "hu:title:lamasszu",
+      "hu:title:szín-ahhé-eríba",
+      "hu:title:ninive (település)",
+      "hu:title:lákis ostroma",
+      "hu:title:assur-ah-iddína",
+      "hu:title:assur-bán-apli",
+      "hu:title:urartu",
+      "hu:title:médek"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Nabú-kudurri-uszurtól Nagy Sándorig",
+     "level": 1,
+     "article_keys": [
+      "hu:title:újbabiloni birodalom",
+      "hu:title:nabú-apal-uszur",
+      "hu:title:ii. nabú-kudurri-uszur",
+      "hu:title:istár-kapu",
+      "hu:title:étemenanki",
+      "hu:title:észagíla",
+      "hu:title:bábel tornya",
+      "hu:title:szemiramisz függőkertje",
+      "hu:title:babiloni fogság",
+      "hu:title:nabú-naid",
+      "hu:title:bél-sar-uszur",
+      "hu:title:ii. kurus perzsa király",
+      "hu:title:óperzsa birodalom",
+      "hu:title:iii. alexandrosz makedón király",
+      "hu:title:szeleukida birodalom",
+      "hu:title:szeleukeia",
+      "hu:title:bérósszosz",
+      "hu:title:pártus birodalom",
+      "hu:title:ktésziphón",
+      "hu:title:hatra"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Istenek és elbeszélések",
+     "level": 1,
+     "article_keys": [
+      "hu:title:az ókori mezopotámia vallása",
+      "hu:title:an",
+      "hu:title:enlil",
+      "hu:title:enki",
+      "hu:title:istár",
+      "hu:title:dumuzi",
+      "hu:title:ninhurszag",
+      "hu:title:szín (isten)",
+      "hu:title:samas",
+      "hu:title:marduk",
+      "hu:title:assur (isten)",
+      "hu:title:ninurta",
+      "hu:title:nergal",
+      "hu:title:ereskigal",
+      "hu:title:tiamat (istennő)",
+      "hu:title:pazuzu",
+      "hu:title:lamastu",
+      "hu:title:annunakik",
+      "hu:title:zikkurat",
+      "hu:title:akítu",
+      "hu:title:enúma elis",
+      "hu:title:atrahaszísz-eposz",
+      "hu:title:gilgames",
+      "hu:title:gilgames-eposz",
+      "hu:title:enkidu",
+      "hu:title:ut-napistim",
+      "hu:title:etana"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Írni, számolni, építeni",
+     "level": 1,
+     "article_keys": [
+      "hu:title:ékírás",
+      "hu:title:agyagtábla",
+      "hu:title:pecséthenger",
+      "hu:title:sumer nyelv",
+      "hu:title:akkád nyelv",
+      "hu:title:akkád irodalom",
+      "hu:title:babiloni matematika",
+      "hu:title:hatvanas számrendszer",
+      "hu:title:babiloni csillagászat",
+      "hu:title:éa-nászir panaszlevele",
+      "hu:title:mezopotámia művészete",
+      "hu:title:vályogépítkezés",
+      "hu:title:uri hárfák és lírák",
+      "hu:title:ninkaszi"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Az újrafelfedezés",
+     "level": 1,
+     "article_keys": [
+      "hu:title:behisztuni felirat",
+      "hu:title:georg friedrich grotefend",
+      "hu:title:henry creswicke rawlinson",
+      "hu:title:paul-émile botta",
+      "hu:title:austen henry layard",
+      "hu:title:hormuzd rassam",
+      "hu:title:george smith (régész)",
+      "hu:title:ernest de sarzec",
+      "hu:title:robert koldewey",
+      "hu:title:leonard woolley",
+      "hu:title:pergamonmuseum"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:mezopotámia",
+    "hu:title:tigris (folyó)",
+    "hu:title:eufrátesz",
+    "hu:title:termékeny félhold",
+    "hu:title:dzsazíra",
+    "hu:title:ókori kelet",
+    "hu:title:öntözés",
+    "hu:title:tell",
+    "hu:title:hasszuna-kultúra",
+    "hu:title:szamarra-kultúra",
+    "hu:title:halaf-kultúra",
+    "hu:title:ubaid-kultúra",
+    "hu:title:uruk-kultúra",
+    "hu:title:dzsemdet naszr-kultúra",
+    "hu:title:sumer",
+    "hu:title:uruk",
+    "hu:title:eridu",
+    "hu:title:ur",
+    "hu:title:lagas",
+    "hu:title:ningírszu (település)",
+    "hu:title:umma (település)",
+    "hu:title:nippur",
+    "hu:title:kis (település)",
+    "hu:title:suruppak",
+    "hu:title:szippar",
+    "hu:title:sumer királylista",
+    "hu:title:éannatum",
+    "hu:title:keselyűsztélé",
+    "hu:title:uruinimgina",
+    "hu:title:lugalzaggeszi",
+    "hu:title:subat",
+    "hu:title:akkád birodalom",
+    "hu:title:agade",
+    "hu:title:sarrukín akkád király",
+    "hu:title:enhéduanna",
+    "hu:title:narám-szín akkád király",
+    "hu:title:narám-szín sztéléje",
+    "hu:title:gutik",
+    "hu:title:gudea",
+    "hu:title:iii. uri dinasztia",
+    "hu:title:ur-nammu",
+    "hu:title:sulgi",
+    "hu:title:babilónia",
+    "hu:title:babilon",
+    "hu:title:amoriták",
+    "hu:title:íszín",
+    "hu:title:larsza",
+    "hu:title:esnunna",
+    "hu:title:mári",
+    "hu:title:zimrí-lim",
+    "hu:title:i. babiloni dinasztia",
+    "hu:title:hammurapi babiloni király",
+    "hu:title:hammurapi törvényoszlopa",
+    "hu:title:szamszuilúna",
+    "hu:title:hettiták",
+    "hu:title:kassúk",
+    "hu:title:dúr-kurigalzu",
+    "hu:title:kudurru",
+    "hu:title:mitanni",
+    "hu:title:hurrik",
+    "hu:title:elám",
+    "hu:title:szúza",
+    "hu:title:arámiak",
+    "hu:title:kháldok",
+    "hu:title:ebla",
+    "hu:title:amarna-levelek",
+    "hu:title:asszíria",
+    "hu:title:assur (település)",
+    "hu:title:kültepe",
+    "hu:title:i. samsi-adad",
+    "hu:title:i. tukulti-ninurta",
+    "hu:title:i. tukulti-apil-ésarra",
+    "hu:title:újasszír birodalom",
+    "hu:title:ii. assur-nászir-apli",
+    "hu:title:kalhu",
+    "hu:title:iii. sulmánu-asarídu",
+    "hu:title:iii. sulmánu-asarídu fekete obeliszkje",
+    "hu:title:sammuramat",
+    "hu:title:szemiramisz",
+    "hu:title:iii. tukulti-apil-ésarra",
+    "hu:title:ii. sarrukín asszír király",
+    "hu:title:dúr-sarrukín",
+    "hu:title:lamasszu",
+    "hu:title:szín-ahhé-eríba",
+    "hu:title:ninive (település)",
+    "hu:title:lákis ostroma",
+    "hu:title:assur-ah-iddína",
+    "hu:title:assur-bán-apli",
+    "hu:title:urartu",
+    "hu:title:médek",
+    "hu:title:újbabiloni birodalom",
+    "hu:title:nabú-apal-uszur",
+    "hu:title:ii. nabú-kudurri-uszur",
+    "hu:title:istár-kapu",
+    "hu:title:étemenanki",
+    "hu:title:észagíla",
+    "hu:title:bábel tornya",
+    "hu:title:szemiramisz függőkertje",
+    "hu:title:babiloni fogság",
+    "hu:title:nabú-naid",
+    "hu:title:bél-sar-uszur",
+    "hu:title:ii. kurus perzsa király",
+    "hu:title:óperzsa birodalom",
+    "hu:title:iii. alexandrosz makedón király",
+    "hu:title:szeleukida birodalom",
+    "hu:title:szeleukeia",
+    "hu:title:bérósszosz",
+    "hu:title:pártus birodalom",
+    "hu:title:ktésziphón",
+    "hu:title:hatra",
+    "hu:title:az ókori mezopotámia vallása",
+    "hu:title:an",
+    "hu:title:enlil",
+    "hu:title:enki",
+    "hu:title:istár",
+    "hu:title:dumuzi",
+    "hu:title:ninhurszag",
+    "hu:title:szín (isten)",
+    "hu:title:samas",
+    "hu:title:marduk",
+    "hu:title:assur (isten)",
+    "hu:title:ninurta",
+    "hu:title:nergal",
+    "hu:title:ereskigal",
+    "hu:title:tiamat (istennő)",
+    "hu:title:pazuzu",
+    "hu:title:lamastu",
+    "hu:title:annunakik",
+    "hu:title:zikkurat",
+    "hu:title:akítu",
+    "hu:title:enúma elis",
+    "hu:title:atrahaszísz-eposz",
+    "hu:title:gilgames",
+    "hu:title:gilgames-eposz",
+    "hu:title:enkidu",
+    "hu:title:ut-napistim",
+    "hu:title:etana",
+    "hu:title:ékírás",
+    "hu:title:agyagtábla",
+    "hu:title:pecséthenger",
+    "hu:title:sumer nyelv",
+    "hu:title:akkád nyelv",
+    "hu:title:akkád irodalom",
+    "hu:title:babiloni matematika",
+    "hu:title:hatvanas számrendszer",
+    "hu:title:babiloni csillagászat",
+    "hu:title:éa-nászir panaszlevele",
+    "hu:title:mezopotámia művészete",
+    "hu:title:vályogépítkezés",
+    "hu:title:uri hárfák és lírák",
+    "hu:title:ninkaszi",
+    "hu:title:behisztuni felirat",
+    "hu:title:georg friedrich grotefend",
+    "hu:title:henry creswicke rawlinson",
+    "hu:title:paul-émile botta",
+    "hu:title:austen henry layard",
+    "hu:title:hormuzd rassam",
+    "hu:title:george smith (régész)",
+    "hu:title:ernest de sarzec",
+    "hu:title:robert koldewey",
+    "hu:title:leonard woolley",
+    "hu:title:pergamonmuseum"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}

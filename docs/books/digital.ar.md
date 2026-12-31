@@ -28,5 +28,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2585%25D8%25AC%25D9%258A%25D8%25A7%25D8%25AA_%25D8%25A7%25D9%2584%25D8%25AD%25D8%25B1%25D8%25A9"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Server_Linux.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ويكي الكتب</span><h4>البرمجيات الحرة</h4><p class="sub">المبادئ والتاريخ</p><p class="note">بدايات البرمجيات الحرة وجنو/لينكس وأشهر البرامج.</p><p class="note count">5 صفحات</p><p class="note"><a href="https://ar.wikibooks.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D8%B1%D8%A9">الصفحة الأصلية والمؤلفون ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2585%25D8%25AC%25D9%258A%25D8%25A7%25D8%25AA_%25D8%25A7%25D9%2584%25D8%25AD%25D8%25B1%25D8%25A9">فتح</a></p></div>
 </div>
 
+## الكتب المولَّدة
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Far%2Fal-iliktruniyyat.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">مولَّد (MCP)</span><h4>الإلكترونيات</h4><p class="sub">الحاسوب والإلكترونيات: الترانزستور والثنائي والدارة المتكاملة…</p><p class="note">التحكم بتيار الإلكترونات لتضخيم الإشارات والحساب والاتصال: من الترانزستور إلى الرقاقة، ما يحرك الأجهزة من حولنا.</p><p class="note count">213 مقالةً · 1 مجلد</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Far%2Fal-iliktruniyyat.json">فتح</a><a class="yaml" href="catalogue/ar/al-iliktruniyyat.yaml">YAML</a></p></div>
+</div>
+
 الصور: ويكيميديا كومنز وويكيبيديا؛ راجع صفحة كل ملف لمعرفة المؤلف والترخيص. نصوص المقالات: CC BY-SA 4.0.

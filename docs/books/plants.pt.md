@@ -22,5 +22,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FAlfabeto_dos_vegetais"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tomatoes-on-the-bush.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikilivros</span><h4>Alfabeto dos vegetais</h4><p class="sub">Plantas e jardins</p><p class="note">Livro infantil do Wikijúnior: um vegetal por letra, de A a Z.</p><p class="note count">24 páginas</p><p class="note"><a href="https://pt.wikibooks.org/wiki/Alfabeto_dos_vegetais">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FAlfabeto_dos_vegetais">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fas-plantas-carnivoras.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>As plantas carnívoras</h4><p class="sub">Armadilhas, presas e solos pobres</p><p class="note">As plantas que capturam presas, arrumadas por tipo de armadilha: folhas que se fecham, pelos pegajosos, jarros e pequenos odres, além de plantas quase carnívoras.</p><p class="note count">46 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fas-plantas-carnivoras.json">Abrir</a><a class="yaml" href="catalogue/pt/as-plantas-carnivoras.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.

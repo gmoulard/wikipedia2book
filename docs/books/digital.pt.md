@@ -74,5 +74,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FVim"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Bram_Moolenaar_in_2007.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikilivros</span><h4>Vim</h4><p class="sub">Informática e eletrónica: Movendo, Modos de operação, Os saltos, …</p><p class="note">Mover, editar, procurar e substituir no editor de texto Vim.</p><p class="note count">22 páginas</p><p class="note"><a href="https://pt.wikibooks.org/wiki/Vim">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FVim">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-eletronica.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>A eletrónica</h4><p class="sub">Do eletrão ao circuito integrado</p><p class="note">A eletrónica controla a corrente dos eletrões para amplificar, calcular e comunicar. Do transístor ao microprocessador, está em quase todos os objetos que nos rodeiam.</p><p class="note count">203 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-eletronica.json">Abrir</a><a class="yaml" href="catalogue/pt/a-eletronica.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.

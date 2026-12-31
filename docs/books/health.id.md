@@ -23,5 +23,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FInformasi_Obat"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibuku</span><h4>Informasi Obat</h4><p class="sub">Obat-obatan</p><p class="note">Keterangan tentang berbagai obat dan penggunaannya.</p><p class="note count">78 halaman</p><p class="note"><a href="https://id.wikibooks.org/wiki/Informasi_Obat">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FInformasi_Obat">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fotak-dan-ilmu-saraf.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Otak dan Ilmu Saraf</h4><p class="sub">Sel saraf, ingatan, penyakit, dan penemuan</p><p class="note">Susunan otak, cara sel saraf berkirim pesan, ingatan dan kesadaran, penyakit, serta para ilmuwan dan pasien yang membuka rahasianya.</p><p class="note count">192 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fotak-dan-ilmu-saraf.json">Buka</a><a class="yaml" href="catalogue/id/otak-dan-ilmu-saraf.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.

@@ -1,0 +1,1780 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fa-miyan-rudan",
+   "name": "میان‌رودان",
+   "book_title": "میان‌رودان",
+   "book_subtitle": "دوران باستان و اسطوره‌ها: سومر، بابل، آشور…",
+   "book_author": "ساخته‌شده با Wikipedia2Book - MCP",
+   "description": "میان دجله و فرات، شهرها، خط، قانون‌نامه‌ها و امپراتوری‌ها پدید آمدند. تاریخی نوشته بر گل، از سومر تا بابل و نینوا.",
+   "introduction": "مقاله‌های این کتاب چگونه انتخاب شده‌اند\nاین کتاب از روی کتابی ساخته شده است که از ویکی‌پدیای فرانسوی فراهم آمده بود. برای هر مقالهٔ فرانسوی، مقالهٔ فارسی متناظر در ویکی‌داده جست‌وجو شد؛ سپس موضوع‌های بدون مقالهٔ فارسی، مقاله‌های بسیار کوتاه و مقاله‌های تکراری کنار گذاشته شدند. 188 مقاله باقی مانده است.\n\nفصل نخست سرزمین دو رود و کهن‌ترین فرهنگ‌های آن را نشان می‌دهد. فصل‌های دوم تا پنجم با زمان پیش می‌روند: شهرهای سومر و امپراتوری اکد، بابلِ حمورابی و همسایگانی چون ایلام، پادشاهان آشور، و سپس بابل نو، کوروش و هخامنشیان، اسکندر، سلوکیان و اشکانیان. فصل ششم دربارهٔ خدایان و حماسهٔ گیلگمش است و فصل هفتم دربارهٔ خط میخی، ریاضیات و هنر. فصل پایانی از کسانی می‌گوید که خط‌ها را خواندند و شهرها را از خاک بیرون آوردند. نام‌ها فراوان‌اند؛ برای آغاز، «بین‌النهرین»، «سومر» و «تمدن آشور» را بخوانید.\n\nمحتوای هر مقاله\nهر مقاله همان فایل رسمی PDF ویکی‌پدیا در روز ساخت کتاب است؛ بنابراین دو نسخه با تاریخ‌های متفاوت ممکن است با هم فرق داشته باشند. فهرست مطالب به صفحهٔ نخست هر مقاله می‌رسد و صفحه‌ها شماره‌گذاری شده‌اند.\n\nعکس‌ها و شعر\nروی جلد، دروازهٔ ایشتار در موزهٔ پرگامون برلین دیده می‌شود و در صفحهٔ آخر، زیگورات اور. شعر پایانی یازده بیت از قصیدهٔ خاقانی دربارهٔ ایوان مدائن بر کنار دجله است.\n\nمحدودیت‌هایی که باید بدانید\nاین گزیده کامل نیست و مقاله‌ها از آغاز تا پایان خوانده نشده‌اند. ویکی‌پدیا را داوطلبان می‌نویسند: اطلاعاتی را که برایتان مهم است با منابع ذکرشده بسنجید. برای تاریخ‌گذاری پادشاهان کهن چند روش وجود دارد و سال‌ها ممکن است در دو مقاله یکسان نباشند. نام خدایان و کسان نیز به شکل‌های گوناگون نوشته می‌شود؛ عنوان مقاله‌ها همان‌گونه که بود حفظ شد.\n\nتغییر دادن این کتاب\nآن را در Wikipedia2Book باز کنید تا مقاله‌ها را حذف، اضافه یا جابه‌جا کنید؛ سپس PDF خود را بسازید و برای نگهداری، فایل JSON را برون‌بری کنید. متن مقاله‌ها با مجوز CC BY-SA 4.0 منتشر شده است و هر عکس مجوز خود را دارد که در صفحهٔ پرونده‌اش آمده است.",
+   "conclusion": "هان ای دل عبرت‌بین (یازده بیت نخست) — خاقانی\n\nهان ای دل عبرت بین از دیده عبر کن هان\nایوان مدائن را آیینهٔ عبرت دان\n\nیک ره ز لب دجله منزل به مدائن کن\nوز دیده دوم دجله بر خاک مدائن ران\n\nخود دجله چنان گرید صد دجلهٔ خون گویی\nکز گرمی خونابش آتش چکد از مژگان\n\nبینی که لب دجله کف چون به دهان آرد\nگوئی ز تف آهش لب آبله زد چندان\n\nاز آتش حسرت بین بریان جگر دجله\nخود آب شنیدستی کاتش کندش بریان\n\nبر دجله‌گری نونو وز دیده زکاتش ده\nگرچه لب دریا هست از دجله زکات استان\n\nگر دجله درآمیزد باد لب و سوز دل\nنیمی شود افسرده، نیمی شود آتش‌دان\n\nتا سلسلهٔ ایوان بگسست مدائن را\nدر سلسله شد دجله، چون سلسله شد پیچان\n\nگه‌گه به زبان اشک آواز ده ایوان را\nتا بو که به گوش دل پاسخ شنوی ز ایوان\n\nدندانهٔ هر قصری پندی دهدت نو نو\nپند سر دندانه بشنو ز بن دندان\n\nگوید که تو از خاکی، ما خاک توایم اکنون\nگامی دو سه بر مانه و اشکی دو سه هم بفشان\n\nمنبع: Wikisource, https://fa.wikisource.org/wiki/%D8%AE%D8%A7%D9%82%D8%A7%D9%86%DB%8C_(%D9%82%D8%B5%D8%A7%DB%8C%D8%AF)/%D9%87%D8%A7%D9%86_%D8%A7%DB%8C_%D8%AF%D9%84_%D8%B9%D8%A8%D8%B1%D8%AA_%D8%A8%DB%8C%D9%86_%D8%A7%D8%B2_%D8%AF%DB%8C%D8%AF%D9%87_%D9%86%D8%B8%D8%B1_%DA%A9%D9%86_%D9%87%D8%A7%D9%86",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "بین‌النهرین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%E2%80%8C%D8%A7%D9%84%D9%86%D9%87%D8%B1%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "دجله",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%AC%D9%84%D9%87",
+     "selected": true
+    },
+    {
+     "title": "فرات",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D8%B1%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "سامانه رودخانه‌ای دجله–فرات",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D8%B1%D9%88%D8%AF%D8%AE%D8%A7%D9%86%D9%87%E2%80%8C%D8%A7%DB%8C_%D8%AF%D8%AC%D9%84%D9%87%E2%80%93%D9%81%D8%B1%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "هلال حاصلخیز",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D9%84%D8%A7%D9%84_%D8%AD%D8%A7%D8%B5%D9%84%D8%AE%DB%8C%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "مرداب‌های بین‌النهرین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B1%D8%AF%D8%A7%D8%A8%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A8%DB%8C%D9%86%E2%80%8C%D8%A7%D9%84%D9%86%D9%87%D8%B1%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جزیره (بین‌النهرین)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%B2%DB%8C%D8%B1%D9%87_%28%D8%A8%DB%8C%D9%86%E2%80%8C%D8%A7%D9%84%D9%86%D9%87%D8%B1%DB%8C%D9%86%29",
+     "selected": true
+    },
+    {
+     "title": "بین‌النهرین سفلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%E2%80%8C%D8%A7%D9%84%D9%86%D9%87%D8%B1%DB%8C%D9%86_%D8%B3%D9%81%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "خاور نزدیک باستان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AE%D8%A7%D9%88%D8%B1_%D9%86%D8%B2%D8%AF%DB%8C%DA%A9_%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "آبیاری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "تل (باستان‌شناسی)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%84_%28%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%E2%80%8C%D8%B4%D9%86%D8%A7%D8%B3%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "تمدن‌های باستانی غرب آسیا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%85%D8%AF%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C_%D8%BA%D8%B1%D8%A8_%D8%A2%D8%B3%DB%8C%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "فرهنگ حسونه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D8%B1%D9%87%D9%86%DA%AF_%D8%AD%D8%B3%D9%88%D9%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "فرهنگ سامراء",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D8%B1%D9%87%D9%86%DA%AF_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "فرهنگ حلافی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D8%B1%D9%87%D9%86%DA%AF_%D8%AD%D9%84%D8%A7%D9%81%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "دوره عبید",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%87_%D8%B9%D8%A8%DB%8C%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "دوره اوروک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%87_%D8%A7%D9%88%D8%B1%D9%88%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "دوره جمده نصر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%87_%D8%AC%D9%85%D8%AF%D9%87_%D9%86%D8%B5%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "سومر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%88%D9%85%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "دوره دودمانی نخست (میان‌رودان)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%87_%D8%AF%D9%88%D8%AF%D9%85%D8%A7%D9%86%DB%8C_%D9%86%D8%AE%D8%B3%D8%AA_%28%D9%85%DB%8C%D8%A7%D9%86%E2%80%8C%D8%B1%D9%88%D8%AF%D8%A7%D9%86%29",
+     "selected": true
+    },
+    {
+     "title": "اوروک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D8%B1%D9%88%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "اریدو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B1%DB%8C%D8%AF%D9%88",
+     "selected": true
+    },
+    {
+     "title": "اور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "لاگاش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A7%DA%AF%D8%A7%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "گیرسو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%DB%8C%D8%B1%D8%B3%D9%88",
+     "selected": true
+    },
+    {
+     "title": "اوما",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%85%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "نیپور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%BE%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "کیش (سومر)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%DB%8C%D8%B4_%28%D8%B3%D9%88%D9%85%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "شوروپاک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%88%D8%B1%D9%88%D9%BE%D8%A7%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "سیپار",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%BE%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "فهرست پادشاهان سومری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D9%87%D8%B1%D8%B3%D8%AA_%D9%BE%D8%A7%D8%AF%D8%B4%D8%A7%D9%87%D8%A7%D9%86_%D8%B3%D9%88%D9%85%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ایناتوم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D8%A7%D8%AA%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "اوروکاگینا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D8%B1%D9%88%DA%A9%D8%A7%DA%AF%DB%8C%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "لوگال‌زاگه‌سی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D9%88%DA%AF%D8%A7%D9%84%E2%80%8C%D8%B2%D8%A7%DA%AF%D9%87%E2%80%8C%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "گورستان شاهی اور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%D8%B1%D8%B3%D8%AA%D8%A7%D9%86_%D8%B4%D8%A7%D9%87%DB%8C_%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "پوآبی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%88%D8%A2%D8%A8%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "پرچم اور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%DA%86%D9%85_%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "امپراتوری اکد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C_%D8%A7%DA%A9%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "اکد (شهر)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DA%A9%D8%AF_%28%D8%B4%D9%87%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "سارگون بزرگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B1%DA%AF%D9%88%D9%86_%D8%A8%D8%B2%D8%B1%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "انهدوآنا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%87%D8%AF%D9%88%D8%A2%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "نارام سین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A7%D8%B1%D8%A7%D9%85_%D8%B3%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "سنگ‌نگاره نارام‌سین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%86%DA%AF%E2%80%8C%D9%86%DA%AF%D8%A7%D8%B1%D9%87_%D9%86%D8%A7%D8%B1%D8%A7%D9%85%E2%80%8C%D8%B3%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "گوتیان (قوم)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%D8%AA%DB%8C%D8%A7%D9%86_%28%D9%82%D9%88%D9%85%29",
+     "selected": true
+    },
+    {
+     "title": "گودئا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%D8%AF%D8%A6%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "دودمان سوم اور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%AF%D9%85%D8%A7%D9%86_%D8%B3%D9%88%D9%85_%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "اورنامو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D8%B1%D9%86%D8%A7%D9%85%D9%88",
+     "selected": true
+    },
+    {
+     "title": "شولگی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%88%D9%84%DA%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "زیگورات اور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%DB%8C%DA%AF%D9%88%D8%B1%D8%A7%D8%AA_%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "بابل (کشور)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84_%28%DA%A9%D8%B4%D9%88%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "بابل (دولت‌شهر)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84_%28%D8%AF%D9%88%D9%84%D8%AA%E2%80%8C%D8%B4%D9%87%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "مردم امور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B1%D8%AF%D9%85_%D8%A7%D9%85%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ایسن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D8%B3%D9%86",
+     "selected": true
+    },
+    {
+     "title": "لارسا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A7%D8%B1%D8%B3%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "اشنونا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B4%D9%86%D9%88%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "ماری (سوریه)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%DB%8C_%28%D8%B3%D9%88%D8%B1%DB%8C%D9%87%29",
+     "selected": true
+    },
+    {
+     "title": "زیمری لیم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%DB%8C%D9%85%D8%B1%DB%8C_%D9%84%DB%8C%D9%85",
+     "selected": true
+    },
+    {
+     "title": "امپراتوری بابل کهن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C_%D8%A8%D8%A7%D8%A8%D9%84_%DA%A9%D9%87%D9%86",
+     "selected": true
+    },
+    {
+     "title": "حمورابی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AD%D9%85%D9%88%D8%B1%D8%A7%D8%A8%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "قانون حمورابی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%AD%D9%85%D9%88%D8%B1%D8%A7%D8%A8%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "سامسو-ایلونا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%B3%D9%88-%D8%A7%DB%8C%D9%84%D9%88%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "هیتی‌ها",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%DB%8C%D8%AA%DB%8C%E2%80%8C%D9%87%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "کاسیان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D8%A7%D8%B3%DB%8C%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "دور کوریگالزو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1_%DA%A9%D9%88%D8%B1%DB%8C%DA%AF%D8%A7%D9%84%D8%B2%D9%88",
+     "selected": true
+    },
+    {
+     "title": "کودورو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%AF%D9%88%D8%B1%D9%88",
+     "selected": true
+    },
+    {
+     "title": "میتانی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%DB%8C%D8%AA%D8%A7%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "هوری‌ها",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D9%88%D8%B1%DB%8C%E2%80%8C%D9%87%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "تمدن ایلام",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%85%D8%AF%D9%86_%D8%A7%DB%8C%D9%84%D8%A7%D9%85",
+     "selected": true
+    },
+    {
+     "title": "شوش (شهر باستانی)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%88%D8%B4_%28%D8%B4%D9%87%D8%B1_%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "نبوکدنصر یکم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A8%D9%88%DA%A9%D8%AF%D9%86%D8%B5%D8%B1_%DB%8C%DA%A9%D9%85",
+     "selected": true
+    },
+    {
+     "title": "آرامی‌ها",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B1%D8%A7%D9%85%DB%8C%E2%80%8C%D9%87%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "کلده",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%AF%D9%87",
+     "selected": true
+    },
+    {
+     "title": "ابلا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%A8%D9%84%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "نامه‌های عمارنه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%B9%D9%85%D8%A7%D8%B1%D9%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "تمدن آشور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%85%D8%AF%D9%86_%D8%A2%D8%B4%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "آشور (شهر)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B4%D9%88%D8%B1_%28%D8%B4%D9%87%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "دوره آشوری کهن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%87_%D8%A2%D8%B4%D9%88%D8%B1%DB%8C_%DA%A9%D9%87%D9%86",
+     "selected": true
+    },
+    {
+     "title": "کول‌تپه (ترکیه)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%84%E2%80%8C%D8%AA%D9%BE%D9%87_%28%D8%AA%D8%B1%DA%A9%DB%8C%D9%87%29",
+     "selected": true
+    },
+    {
+     "title": "شمشی-ادد یکم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%85%D8%B4%DB%8C-%D8%A7%D8%AF%D8%AF_%DB%8C%DA%A9%D9%85",
+     "selected": true
+    },
+    {
+     "title": "امپراتوری آشور میانه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C_%D8%A2%D8%B4%D9%88%D8%B1_%D9%85%DB%8C%D8%A7%D9%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "توکولتی-نینورتای یکم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%88%DA%A9%D9%88%D9%84%D8%AA%DB%8C-%D9%86%DB%8C%D9%86%D9%88%D8%B1%D8%AA%D8%A7%DB%8C_%DB%8C%DA%A9%D9%85",
+     "selected": true
+    },
+    {
+     "title": "تیگلات-پیلسر یکم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%DB%8C%DA%AF%D9%84%D8%A7%D8%AA-%D9%BE%DB%8C%D9%84%D8%B3%D8%B1_%DB%8C%DA%A9%D9%85",
+     "selected": true
+    },
+    {
+     "title": "امپراتوری آشوری نو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C_%D8%A2%D8%B4%D9%88%D8%B1%DB%8C_%D9%86%D9%88",
+     "selected": true
+    },
+    {
+     "title": "آشور-ناصیر-پال دوم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B4%D9%88%D8%B1-%D9%86%D8%A7%D8%B5%DB%8C%D8%B1-%D9%BE%D8%A7%D9%84_%D8%AF%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "نمرود (شهر)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D9%85%D8%B1%D9%88%D8%AF_%28%D8%B4%D9%87%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "شلمنسر سوم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%84%D9%85%D9%86%D8%B3%D8%B1_%D8%B3%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "ابلیسک سیاه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%A8%D9%84%DB%8C%D8%B3%DA%A9_%D8%B3%DB%8C%D8%A7%D9%87",
+     "selected": true
+    },
+    {
+     "title": "شمورامات",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%85%D9%88%D8%B1%D8%A7%D9%85%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "سمیرامیس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%85%DB%8C%D8%B1%D8%A7%D9%85%DB%8C%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "تیگلات-پیلسر سوم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%DB%8C%DA%AF%D9%84%D8%A7%D8%AA-%D9%BE%DB%8C%D9%84%D8%B3%D8%B1_%D8%B3%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "سارگون دوم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B1%DA%AF%D9%88%D9%86_%D8%AF%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "دور شاروکین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1_%D8%B4%D8%A7%D8%B1%D9%88%DA%A9%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "گاو بال‌دار",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D8%A7%D9%88_%D8%A8%D8%A7%D9%84%E2%80%8C%D8%AF%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "سناخریب",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%86%D8%A7%D8%AE%D8%B1%DB%8C%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "نینوا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%86%D9%88%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "اسرحدون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D8%B1%D8%AD%D8%AF%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "آشوربانی‌پال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B4%D9%88%D8%B1%D8%A8%D8%A7%D9%86%DB%8C%E2%80%8C%D9%BE%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "کتابخانه آشوربانی‌پال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87_%D8%A2%D8%B4%D9%88%D8%B1%D8%A8%D8%A7%D9%86%DB%8C%E2%80%8C%D9%BE%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "اورارتو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D8%B1%D8%A7%D8%B1%D8%AA%D9%88",
+     "selected": true
+    },
+    {
+     "title": "قوم ماد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D9%88%D9%85_%D9%85%D8%A7%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "امپراتوری بابل نو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C_%D8%A8%D8%A7%D8%A8%D9%84_%D9%86%D9%88",
+     "selected": true
+    },
+    {
+     "title": "نابوپولاسار",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A7%D8%A8%D9%88%D9%BE%D9%88%D9%84%D8%A7%D8%B3%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "نبوکدنصر دوم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A8%D9%88%DA%A9%D8%AF%D9%86%D8%B5%D8%B1_%D8%AF%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "دروازه ایشتار",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87_%D8%A7%DB%8C%D8%B4%D8%AA%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "اتمنانکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D9%85%D9%86%D8%A7%D9%86%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اساگیلا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D8%A7%DA%AF%DB%8C%D9%84%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "برج بابل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D8%A7%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "باغ‌های معلق بابل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%BA%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%85%D8%B9%D9%84%D9%82_%D8%A8%D8%A7%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "اسارت بابلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D8%A7%D8%B1%D8%AA_%D8%A8%D8%A7%D8%A8%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "نبونید",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A8%D9%88%D9%86%DB%8C%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "بلشاصر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D9%84%D8%B4%D8%A7%D8%B5%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "سقوط بابل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%82%D9%88%D8%B7_%D8%A8%D8%A7%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "کوروش بزرگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%B1%D9%88%D8%B4_%D8%A8%D8%B2%D8%B1%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "استوانه کوروش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%D9%86%D9%87_%DA%A9%D9%88%D8%B1%D9%88%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "شاهنشاهی هخامنشی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D9%86%D8%B4%D8%A7%D9%87%DB%8C_%D9%87%D8%AE%D8%A7%D9%85%D9%86%D8%B4%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اسکندر مقدونی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%DA%A9%D9%86%D8%AF%D8%B1_%D9%85%D9%82%D8%AF%D9%88%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "امپراتوری سلوکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%DB%8C_%D8%B3%D9%84%D9%88%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "سلوکیه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%84%D9%88%DA%A9%DB%8C%D9%87",
+     "selected": true
+    },
+    {
+     "title": "بروس (کاهن)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D8%B3_%28%DA%A9%D8%A7%D9%87%D9%86%29",
+     "selected": true
+    },
+    {
+     "title": "شاهنشاهی اشکانی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D9%86%D8%B4%D8%A7%D9%87%DB%8C_%D8%A7%D8%B4%DA%A9%D8%A7%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "تیسفون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%DB%8C%D8%B3%D9%81%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "هترا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%AA%D8%B1%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "ادیان میان‌رودان باستان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AF%DB%8C%D8%A7%D9%86_%D9%85%DB%8C%D8%A7%D9%86%E2%80%8C%D8%B1%D9%88%D8%AF%D8%A7%D9%86_%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "آنو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D9%88",
+     "selected": true
+    },
+    {
+     "title": "انلیل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%84%DB%8C%D9%84",
+     "selected": true
+    },
+    {
+     "title": "انکی (خدای سومری)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%DA%A9%DB%8C_%28%D8%AE%D8%AF%D8%A7%DB%8C_%D8%B3%D9%88%D9%85%D8%B1%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "ایشتار",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D8%B4%D8%AA%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "تموز (اسطوره)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%85%D9%88%D8%B2_%28%D8%A7%D8%B3%D8%B7%D9%88%D8%B1%D9%87%29",
+     "selected": true
+    },
+    {
+     "title": "نینهورساگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%86%D9%87%D9%88%D8%B1%D8%B3%D8%A7%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "سین (خدای ماه)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%86_%28%D8%AE%D8%AF%D8%A7%DB%8C_%D9%85%D8%A7%D9%87%29",
+     "selected": true
+    },
+    {
+     "title": "شمش (ایزد)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%85%D8%B4_%28%D8%A7%DB%8C%D8%B2%D8%AF%29",
+     "selected": true
+    },
+    {
+     "title": "مردوک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B1%D8%AF%D9%88%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "نبو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A8%D9%88",
+     "selected": true
+    },
+    {
+     "title": "آشور (ایزد)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B4%D9%88%D8%B1_%28%D8%A7%DB%8C%D8%B2%D8%AF%29",
+     "selected": true
+    },
+    {
+     "title": "نینورتا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%86%D9%88%D8%B1%D8%AA%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "نرگال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%B1%DA%AF%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "ارشکیگال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B1%D8%B4%DA%A9%DB%8C%DA%AF%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "تیامات",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%DB%8C%D8%A7%D9%85%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "پازوزو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%A7%D8%B2%D9%88%D8%B2%D9%88",
+     "selected": true
+    },
+    {
+     "title": "لاماستو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A7%D9%85%D8%A7%D8%B3%D8%AA%D9%88",
+     "selected": true
+    },
+    {
+     "title": "آنوناکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D9%88%D9%86%D8%A7%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "زیگورات",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%DB%8C%DA%AF%D9%88%D8%B1%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "سال نو آشوری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%84_%D9%86%D9%88_%D8%A2%D8%B4%D9%88%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "انوما الیش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%D9%85%D8%A7_%D8%A7%D9%84%DB%8C%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "آترا-هاسیس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%AA%D8%B1%D8%A7-%D9%87%D8%A7%D8%B3%DB%8C%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "گیلگمش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%DB%8C%D9%84%DA%AF%D9%85%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "حماسه گیلگمش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AD%D9%85%D8%A7%D8%B3%D9%87_%DA%AF%DB%8C%D9%84%DA%AF%D9%85%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "انکیدو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%DA%A9%DB%8C%D8%AF%D9%88",
+     "selected": true
+    },
+    {
+     "title": "هومبابا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D9%88%D9%85%D8%A8%D8%A7%D8%A8%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "اوتنپیشتی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D8%AA%D9%86%D9%BE%DB%8C%D8%B4%D8%AA%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اتن (فرمانروا)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D9%86_%28%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%B1%D9%88%D8%A7%29",
+     "selected": true
+    },
+    {
+     "title": "خط میخی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%85%DB%8C%D8%AE%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "لوح رسی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D9%88%D8%AD_%D8%B1%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مهر استوانه‌ای",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%87%D8%B1_%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%D9%86%D9%87%E2%80%8C%D8%A7%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "کاتب",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D8%A7%D8%AA%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "زبان سومری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%D8%A8%D8%A7%D9%86_%D8%B3%D9%88%D9%85%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "زبان اکدی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%D8%A8%D8%A7%D9%86_%D8%A7%DA%A9%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ادبیات سومری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA_%D8%B3%D9%88%D9%85%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ادبیات اکدی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA_%D8%A7%DA%A9%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ریاضیات بابلیان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C%D8%A7%D8%AA_%D8%A8%D8%A7%D8%A8%D9%84%DB%8C%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "دستگاه اعداد پایه ۶۰",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87_%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF_%D9%BE%D8%A7%DB%8C%D9%87_%DB%B6%DB%B0",
+     "selected": true
+    },
+    {
+     "title": "پلیمپتن ۳۲۲",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%D9%85%D9%BE%D8%AA%D9%86_%DB%B3%DB%B2%DB%B2",
+     "selected": true
+    },
+    {
+     "title": "اخترشناسی بابلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AE%D8%AA%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C_%D8%A8%D8%A7%D8%A8%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مول.اپین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%84.%D8%A7%D9%BE%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "نقشه بابلی جهان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D9%82%D8%B4%D9%87_%D8%A8%D8%A7%D8%A8%D9%84%DB%8C_%D8%AC%D9%87%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "قانون اورنامو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%88%D8%B1%D9%86%D8%A7%D9%85%D9%88",
+     "selected": true
+    },
+    {
+     "title": "لوح شکایت به ایا-ناصر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D9%88%D8%AD_%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA_%D8%A8%D9%87_%D8%A7%DB%8C%D8%A7-%D9%86%D8%A7%D8%B5%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "هنر بین‌النهرین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D9%86%D8%B1_%D8%A8%DB%8C%D9%86%E2%80%8C%D8%A7%D9%84%D9%86%D9%87%D8%B1%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "خشت خام",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AE%D8%B4%D8%AA_%D8%AE%D8%A7%D9%85",
+     "selected": true
+    },
+    {
+     "title": "چنگ‌های اور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%86%D9%86%DA%AF%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "تخته اور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%AE%D8%AA%D9%87_%D8%A7%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "نینکاسی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%86%DA%A9%D8%A7%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "آشورشناسی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B4%D9%88%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "سنگ‌نوشته بیستون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%86%DA%AF%E2%80%8C%D9%86%D9%88%D8%B4%D8%AA%D9%87_%D8%A8%DB%8C%D8%B3%D8%AA%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "گئورگ فریدریش گروتفند",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D8%A6%D9%88%D8%B1%DA%AF_%D9%81%D8%B1%DB%8C%D8%AF%D8%B1%DB%8C%D8%B4_%DA%AF%D8%B1%D9%88%D8%AA%D9%81%D9%86%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "هنری راولینسون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D9%86%D8%B1%DB%8C_%D8%B1%D8%A7%D9%88%D9%84%DB%8C%D9%86%D8%B3%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ادوارد هینکس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AF%D9%88%D8%A7%D8%B1%D8%AF_%D9%87%DB%8C%D9%86%DA%A9%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "یولیوس اوپرت",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DB%8C%D9%88%D9%84%DB%8C%D9%88%D8%B3_%D8%A7%D9%88%D9%BE%D8%B1%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "آستن هنری لایارد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B3%D8%AA%D9%86_%D9%87%D9%86%D8%B1%DB%8C_%D9%84%D8%A7%DB%8C%D8%A7%D8%B1%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "هرمزد رسام",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%B1%D9%85%D8%B2%D8%AF_%D8%B1%D8%B3%D8%A7%D9%85",
+     "selected": true
+    },
+    {
+     "title": "جرج اسمیت (آشورشناس)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%B1%D8%AC_%D8%A7%D8%B3%D9%85%DB%8C%D8%AA_%28%D8%A2%D8%B4%D9%88%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%29",
+     "selected": true
+    },
+    {
+     "title": "رابرت کلدوی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%A7%D8%A8%D8%B1%D8%AA_%DA%A9%D9%84%D8%AF%D9%88%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "گرترود بل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D8%B1%D8%AA%D8%B1%D9%88%D8%AF_%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "لئونارد وولی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A6%D9%88%D9%86%D8%A7%D8%B1%D8%AF_%D9%88%D9%88%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ساموئل نوآ کریمر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D9%88%D8%A6%D9%84_%D9%86%D9%88%D8%A2_%DA%A9%D8%B1%DB%8C%D9%85%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "موزه پرگامون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%B2%D9%87_%D9%BE%D8%B1%DA%AF%D8%A7%D9%85%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "موزه ملی عراق",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%B2%D9%87_%D9%85%D9%84%DB%8C_%D8%B9%D8%B1%D8%A7%D9%82",
+     "selected": true
+    },
+    {
+     "title": "تخریب میراث فرهنگی توسط داعش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%AE%D8%B1%DB%8C%D8%A8_%D9%85%DB%8C%D8%B1%D8%A7%D8%AB_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D8%AA%D9%88%D8%B3%D8%B7_%D8%AF%D8%A7%D8%B9%D8%B4",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "سرزمین میان دو رود",
+     "level": 1,
+     "article_keys": [
+      "fa:title:بین‌النهرین",
+      "fa:title:دجله",
+      "fa:title:فرات",
+      "fa:title:سامانه رودخانه‌ای دجله–فرات",
+      "fa:title:هلال حاصلخیز",
+      "fa:title:مرداب‌های بین‌النهرین",
+      "fa:title:جزیره (بین‌النهرین)",
+      "fa:title:بین‌النهرین سفلی",
+      "fa:title:خاور نزدیک باستان",
+      "fa:title:آبیاری",
+      "fa:title:تل (باستان‌شناسی)",
+      "fa:title:تمدن‌های باستانی غرب آسیا",
+      "fa:title:فرهنگ حسونه",
+      "fa:title:فرهنگ سامراء",
+      "fa:title:فرهنگ حلافی",
+      "fa:title:دوره عبید",
+      "fa:title:دوره اوروک",
+      "fa:title:دوره جمده نصر"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "سومر و اکد",
+     "level": 1,
+     "article_keys": [
+      "fa:title:سومر",
+      "fa:title:دوره دودمانی نخست (میان‌رودان)",
+      "fa:title:اوروک",
+      "fa:title:اریدو",
+      "fa:title:اور",
+      "fa:title:لاگاش",
+      "fa:title:گیرسو",
+      "fa:title:اوما",
+      "fa:title:نیپور",
+      "fa:title:کیش (سومر)",
+      "fa:title:شوروپاک",
+      "fa:title:سیپار",
+      "fa:title:فهرست پادشاهان سومری",
+      "fa:title:ایناتوم",
+      "fa:title:اوروکاگینا",
+      "fa:title:لوگال‌زاگه‌سی",
+      "fa:title:گورستان شاهی اور",
+      "fa:title:پوآبی",
+      "fa:title:پرچم اور",
+      "fa:title:امپراتوری اکد",
+      "fa:title:اکد (شهر)",
+      "fa:title:سارگون بزرگ",
+      "fa:title:انهدوآنا",
+      "fa:title:نارام سین",
+      "fa:title:سنگ‌نگاره نارام‌سین",
+      "fa:title:گوتیان (قوم)",
+      "fa:title:گودئا",
+      "fa:title:دودمان سوم اور",
+      "fa:title:اورنامو",
+      "fa:title:شولگی",
+      "fa:title:زیگورات اور"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "بابل و همسایگانش",
+     "level": 1,
+     "article_keys": [
+      "fa:title:بابل (کشور)",
+      "fa:title:بابل (دولت‌شهر)",
+      "fa:title:مردم امور",
+      "fa:title:ایسن",
+      "fa:title:لارسا",
+      "fa:title:اشنونا",
+      "fa:title:ماری (سوریه)",
+      "fa:title:زیمری لیم",
+      "fa:title:امپراتوری بابل کهن",
+      "fa:title:حمورابی",
+      "fa:title:قانون حمورابی",
+      "fa:title:سامسو-ایلونا",
+      "fa:title:هیتی‌ها",
+      "fa:title:کاسیان",
+      "fa:title:دور کوریگالزو",
+      "fa:title:کودورو",
+      "fa:title:میتانی",
+      "fa:title:هوری‌ها",
+      "fa:title:تمدن ایلام",
+      "fa:title:شوش (شهر باستانی)",
+      "fa:title:نبوکدنصر یکم",
+      "fa:title:آرامی‌ها",
+      "fa:title:کلده",
+      "fa:title:ابلا",
+      "fa:title:نامه‌های عمارنه"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "آشور",
+     "level": 1,
+     "article_keys": [
+      "fa:title:تمدن آشور",
+      "fa:title:آشور (شهر)",
+      "fa:title:دوره آشوری کهن",
+      "fa:title:کول‌تپه (ترکیه)",
+      "fa:title:شمشی-ادد یکم",
+      "fa:title:امپراتوری آشور میانه",
+      "fa:title:توکولتی-نینورتای یکم",
+      "fa:title:تیگلات-پیلسر یکم",
+      "fa:title:امپراتوری آشوری نو",
+      "fa:title:آشور-ناصیر-پال دوم",
+      "fa:title:نمرود (شهر)",
+      "fa:title:شلمنسر سوم",
+      "fa:title:ابلیسک سیاه",
+      "fa:title:شمورامات",
+      "fa:title:سمیرامیس",
+      "fa:title:تیگلات-پیلسر سوم",
+      "fa:title:سارگون دوم",
+      "fa:title:دور شاروکین",
+      "fa:title:گاو بال‌دار",
+      "fa:title:سناخریب",
+      "fa:title:نینوا",
+      "fa:title:اسرحدون",
+      "fa:title:آشوربانی‌پال",
+      "fa:title:کتابخانه آشوربانی‌پال",
+      "fa:title:اورارتو",
+      "fa:title:قوم ماد"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "از نبوکدنصر تا تیسفون",
+     "level": 1,
+     "article_keys": [
+      "fa:title:امپراتوری بابل نو",
+      "fa:title:نابوپولاسار",
+      "fa:title:نبوکدنصر دوم",
+      "fa:title:دروازه ایشتار",
+      "fa:title:اتمنانکی",
+      "fa:title:اساگیلا",
+      "fa:title:برج بابل",
+      "fa:title:باغ‌های معلق بابل",
+      "fa:title:اسارت بابلی",
+      "fa:title:نبونید",
+      "fa:title:بلشاصر",
+      "fa:title:سقوط بابل",
+      "fa:title:کوروش بزرگ",
+      "fa:title:استوانه کوروش",
+      "fa:title:شاهنشاهی هخامنشی",
+      "fa:title:اسکندر مقدونی",
+      "fa:title:امپراتوری سلوکی",
+      "fa:title:سلوکیه",
+      "fa:title:بروس (کاهن)",
+      "fa:title:شاهنشاهی اشکانی",
+      "fa:title:تیسفون",
+      "fa:title:هترا"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "خدایان و داستان‌ها",
+     "level": 1,
+     "article_keys": [
+      "fa:title:ادیان میان‌رودان باستان",
+      "fa:title:آنو",
+      "fa:title:انلیل",
+      "fa:title:انکی (خدای سومری)",
+      "fa:title:ایشتار",
+      "fa:title:تموز (اسطوره)",
+      "fa:title:نینهورساگ",
+      "fa:title:سین (خدای ماه)",
+      "fa:title:شمش (ایزد)",
+      "fa:title:مردوک",
+      "fa:title:نبو",
+      "fa:title:آشور (ایزد)",
+      "fa:title:نینورتا",
+      "fa:title:نرگال",
+      "fa:title:ارشکیگال",
+      "fa:title:تیامات",
+      "fa:title:پازوزو",
+      "fa:title:لاماستو",
+      "fa:title:آنوناکی",
+      "fa:title:زیگورات",
+      "fa:title:سال نو آشوری",
+      "fa:title:انوما الیش",
+      "fa:title:آترا-هاسیس",
+      "fa:title:گیلگمش",
+      "fa:title:حماسه گیلگمش",
+      "fa:title:انکیدو",
+      "fa:title:هومبابا",
+      "fa:title:اوتنپیشتی",
+      "fa:title:اتن (فرمانروا)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "نوشتن، شمردن، ساختن",
+     "level": 1,
+     "article_keys": [
+      "fa:title:خط میخی",
+      "fa:title:لوح رسی",
+      "fa:title:مهر استوانه‌ای",
+      "fa:title:کاتب",
+      "fa:title:زبان سومری",
+      "fa:title:زبان اکدی",
+      "fa:title:ادبیات سومری",
+      "fa:title:ادبیات اکدی",
+      "fa:title:ریاضیات بابلیان",
+      "fa:title:دستگاه اعداد پایه ۶۰",
+      "fa:title:پلیمپتن ۳۲۲",
+      "fa:title:اخترشناسی بابلی",
+      "fa:title:مول.اپین",
+      "fa:title:نقشه بابلی جهان",
+      "fa:title:قانون اورنامو",
+      "fa:title:لوح شکایت به ایا-ناصر",
+      "fa:title:هنر بین‌النهرین",
+      "fa:title:خشت خام",
+      "fa:title:چنگ‌های اور",
+      "fa:title:تخته اور",
+      "fa:title:نینکاسی"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "کشف دوباره",
+     "level": 1,
+     "article_keys": [
+      "fa:title:آشورشناسی",
+      "fa:title:سنگ‌نوشته بیستون",
+      "fa:title:گئورگ فریدریش گروتفند",
+      "fa:title:هنری راولینسون",
+      "fa:title:ادوارد هینکس",
+      "fa:title:یولیوس اوپرت",
+      "fa:title:آستن هنری لایارد",
+      "fa:title:هرمزد رسام",
+      "fa:title:جرج اسمیت (آشورشناس)",
+      "fa:title:رابرت کلدوی",
+      "fa:title:گرترود بل",
+      "fa:title:لئونارد وولی",
+      "fa:title:ساموئل نوآ کریمر",
+      "fa:title:موزه پرگامون",
+      "fa:title:موزه ملی عراق",
+      "fa:title:تخریب میراث فرهنگی توسط داعش"
+     ]
+    }
+   ],
+   "article_order": [
+    "fa:title:بین‌النهرین",
+    "fa:title:دجله",
+    "fa:title:فرات",
+    "fa:title:سامانه رودخانه‌ای دجله–فرات",
+    "fa:title:هلال حاصلخیز",
+    "fa:title:مرداب‌های بین‌النهرین",
+    "fa:title:جزیره (بین‌النهرین)",
+    "fa:title:بین‌النهرین سفلی",
+    "fa:title:خاور نزدیک باستان",
+    "fa:title:آبیاری",
+    "fa:title:تل (باستان‌شناسی)",
+    "fa:title:تمدن‌های باستانی غرب آسیا",
+    "fa:title:فرهنگ حسونه",
+    "fa:title:فرهنگ سامراء",
+    "fa:title:فرهنگ حلافی",
+    "fa:title:دوره عبید",
+    "fa:title:دوره اوروک",
+    "fa:title:دوره جمده نصر",
+    "fa:title:سومر",
+    "fa:title:دوره دودمانی نخست (میان‌رودان)",
+    "fa:title:اوروک",
+    "fa:title:اریدو",
+    "fa:title:اور",
+    "fa:title:لاگاش",
+    "fa:title:گیرسو",
+    "fa:title:اوما",
+    "fa:title:نیپور",
+    "fa:title:کیش (سومر)",
+    "fa:title:شوروپاک",
+    "fa:title:سیپار",
+    "fa:title:فهرست پادشاهان سومری",
+    "fa:title:ایناتوم",
+    "fa:title:اوروکاگینا",
+    "fa:title:لوگال‌زاگه‌سی",
+    "fa:title:گورستان شاهی اور",
+    "fa:title:پوآبی",
+    "fa:title:پرچم اور",
+    "fa:title:امپراتوری اکد",
+    "fa:title:اکد (شهر)",
+    "fa:title:سارگون بزرگ",
+    "fa:title:انهدوآنا",
+    "fa:title:نارام سین",
+    "fa:title:سنگ‌نگاره نارام‌سین",
+    "fa:title:گوتیان (قوم)",
+    "fa:title:گودئا",
+    "fa:title:دودمان سوم اور",
+    "fa:title:اورنامو",
+    "fa:title:شولگی",
+    "fa:title:زیگورات اور",
+    "fa:title:بابل (کشور)",
+    "fa:title:بابل (دولت‌شهر)",
+    "fa:title:مردم امور",
+    "fa:title:ایسن",
+    "fa:title:لارسا",
+    "fa:title:اشنونا",
+    "fa:title:ماری (سوریه)",
+    "fa:title:زیمری لیم",
+    "fa:title:امپراتوری بابل کهن",
+    "fa:title:حمورابی",
+    "fa:title:قانون حمورابی",
+    "fa:title:سامسو-ایلونا",
+    "fa:title:هیتی‌ها",
+    "fa:title:کاسیان",
+    "fa:title:دور کوریگالزو",
+    "fa:title:کودورو",
+    "fa:title:میتانی",
+    "fa:title:هوری‌ها",
+    "fa:title:تمدن ایلام",
+    "fa:title:شوش (شهر باستانی)",
+    "fa:title:نبوکدنصر یکم",
+    "fa:title:آرامی‌ها",
+    "fa:title:کلده",
+    "fa:title:ابلا",
+    "fa:title:نامه‌های عمارنه",
+    "fa:title:تمدن آشور",
+    "fa:title:آشور (شهر)",
+    "fa:title:دوره آشوری کهن",
+    "fa:title:کول‌تپه (ترکیه)",
+    "fa:title:شمشی-ادد یکم",
+    "fa:title:امپراتوری آشور میانه",
+    "fa:title:توکولتی-نینورتای یکم",
+    "fa:title:تیگلات-پیلسر یکم",
+    "fa:title:امپراتوری آشوری نو",
+    "fa:title:آشور-ناصیر-پال دوم",
+    "fa:title:نمرود (شهر)",
+    "fa:title:شلمنسر سوم",
+    "fa:title:ابلیسک سیاه",
+    "fa:title:شمورامات",
+    "fa:title:سمیرامیس",
+    "fa:title:تیگلات-پیلسر سوم",
+    "fa:title:سارگون دوم",
+    "fa:title:دور شاروکین",
+    "fa:title:گاو بال‌دار",
+    "fa:title:سناخریب",
+    "fa:title:نینوا",
+    "fa:title:اسرحدون",
+    "fa:title:آشوربانی‌پال",
+    "fa:title:کتابخانه آشوربانی‌پال",
+    "fa:title:اورارتو",
+    "fa:title:قوم ماد",
+    "fa:title:امپراتوری بابل نو",
+    "fa:title:نابوپولاسار",
+    "fa:title:نبوکدنصر دوم",
+    "fa:title:دروازه ایشتار",
+    "fa:title:اتمنانکی",
+    "fa:title:اساگیلا",
+    "fa:title:برج بابل",
+    "fa:title:باغ‌های معلق بابل",
+    "fa:title:اسارت بابلی",
+    "fa:title:نبونید",
+    "fa:title:بلشاصر",
+    "fa:title:سقوط بابل",
+    "fa:title:کوروش بزرگ",
+    "fa:title:استوانه کوروش",
+    "fa:title:شاهنشاهی هخامنشی",
+    "fa:title:اسکندر مقدونی",
+    "fa:title:امپراتوری سلوکی",
+    "fa:title:سلوکیه",
+    "fa:title:بروس (کاهن)",
+    "fa:title:شاهنشاهی اشکانی",
+    "fa:title:تیسفون",
+    "fa:title:هترا",
+    "fa:title:ادیان میان‌رودان باستان",
+    "fa:title:آنو",
+    "fa:title:انلیل",
+    "fa:title:انکی (خدای سومری)",
+    "fa:title:ایشتار",
+    "fa:title:تموز (اسطوره)",
+    "fa:title:نینهورساگ",
+    "fa:title:سین (خدای ماه)",
+    "fa:title:شمش (ایزد)",
+    "fa:title:مردوک",
+    "fa:title:نبو",
+    "fa:title:آشور (ایزد)",
+    "fa:title:نینورتا",
+    "fa:title:نرگال",
+    "fa:title:ارشکیگال",
+    "fa:title:تیامات",
+    "fa:title:پازوزو",
+    "fa:title:لاماستو",
+    "fa:title:آنوناکی",
+    "fa:title:زیگورات",
+    "fa:title:سال نو آشوری",
+    "fa:title:انوما الیش",
+    "fa:title:آترا-هاسیس",
+    "fa:title:گیلگمش",
+    "fa:title:حماسه گیلگمش",
+    "fa:title:انکیدو",
+    "fa:title:هومبابا",
+    "fa:title:اوتنپیشتی",
+    "fa:title:اتن (فرمانروا)",
+    "fa:title:خط میخی",
+    "fa:title:لوح رسی",
+    "fa:title:مهر استوانه‌ای",
+    "fa:title:کاتب",
+    "fa:title:زبان سومری",
+    "fa:title:زبان اکدی",
+    "fa:title:ادبیات سومری",
+    "fa:title:ادبیات اکدی",
+    "fa:title:ریاضیات بابلیان",
+    "fa:title:دستگاه اعداد پایه ۶۰",
+    "fa:title:پلیمپتن ۳۲۲",
+    "fa:title:اخترشناسی بابلی",
+    "fa:title:مول.اپین",
+    "fa:title:نقشه بابلی جهان",
+    "fa:title:قانون اورنامو",
+    "fa:title:لوح شکایت به ایا-ناصر",
+    "fa:title:هنر بین‌النهرین",
+    "fa:title:خشت خام",
+    "fa:title:چنگ‌های اور",
+    "fa:title:تخته اور",
+    "fa:title:نینکاسی",
+    "fa:title:آشورشناسی",
+    "fa:title:سنگ‌نوشته بیستون",
+    "fa:title:گئورگ فریدریش گروتفند",
+    "fa:title:هنری راولینسون",
+    "fa:title:ادوارد هینکس",
+    "fa:title:یولیوس اوپرت",
+    "fa:title:آستن هنری لایارد",
+    "fa:title:هرمزد رسام",
+    "fa:title:جرج اسمیت (آشورشناس)",
+    "fa:title:رابرت کلدوی",
+    "fa:title:گرترود بل",
+    "fa:title:لئونارد وولی",
+    "fa:title:ساموئل نوآ کریمر",
+    "fa:title:موزه پرگامون",
+    "fa:title:موزه ملی عراق",
+    "fa:title:تخریب میراث فرهنگی توسط داعش"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}

@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3ALin_Xiangru%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E3%2582%25B5%25E3%2583%25BC%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%25B3%25E6%259C%259D"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">ウィキペディア</span><h4>サーサーン朝</h4><p class="sub">古代ペルシアの王朝</p><p class="note">歴代の王、戦い、遺跡、文化からサーサーン朝を知る一冊。</p><p class="note count">63 記事</p><p class="note"><a href="https://ja.wikipedia.org/wiki/%E5%88%A9%E7%94%A8%E8%80%85:Lin_Xiangru/%E3%83%96%E3%83%83%E3%82%AF/%E3%82%B5%E3%83%BC%E3%82%B5%E3%83%BC%E3%83%B3%E6%9C%9D">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3ALin_Xiangru%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E3%2582%25B5%25E3%2583%25BC%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%25B3%25E6%259C%259D">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fmesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>メソポタミア</h4><p class="sub">古代と神話：シュメール、バビロン、アッシリア……</p><p class="note">ティグリス川とユーフラテス川のあいだに、都市、文字、法典、帝国が生まれました。粘土に刻まれた歴史をたどります。</p><p class="note count">161 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fmesopotamia.json">開く</a><a class="yaml" href="catalogue/ja/mesopotamia.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

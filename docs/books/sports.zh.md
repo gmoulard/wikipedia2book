@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E6%2597%25A5%25E6%259C%25AC%25E9%25BA%25BB%25E5%25B0%2587"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Mahjong_game.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>日本麻將</h4><p class="sub">规则、役种与点数</p><p class="note">从麻将牌和牌型讲起，介绍日本麻将的役种以及与台湾麻将的不同。</p><p class="note count">19 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E6%97%A5%E6%9C%AC%E9%BA%BB%E5%B0%87">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E6%2597%25A5%25E6%259C%25AC%25E9%25BA%25BB%25E5%25B0%2587">打开</a></p></div>
 </div>
 
+## 生成的图书
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Flanqiu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>篮球</h4><p class="sub">体育与游戏：规则、NBA、传奇球星……</p><p class="note">1891年，篮球诞生在美国的一座体育馆里，后来成为风靡世界的运动。本书介绍规则、NBA、著名球员和各项赛事。</p><p class="note count">79 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Flanqiu.json">打开</a><a class="yaml" href="catalogue/zh/lanqiu.yaml">YAML</a></p></div>
+</div>
+
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。

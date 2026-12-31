@@ -24,5 +24,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FYunani_Kuno"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibuku</span><h4>Yunani Kuno</h4><p class="sub">Peradaban Yunani</p><p class="note">Buku sejarah Wikibuku tentang Yunani kuno.</p><p class="note count">232 halaman</p><p class="note"><a href="https://id.wikibooks.org/wiki/Yunani_Kuno">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FYunani_Kuno">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fmesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Mesopotamia</h4><p class="sub">Sumeria, Babilonia, dan Asyur</p><p class="note">Di antara Sungai Tigris dan Efrat lahir kota, aksara paku, undang-undang, dan kekaisaran. Sejarah, dewa, dan kisah yang tertulis di atas tanah liat.</p><p class="note count">162 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fmesopotamia.json">Buka</a><a class="yaml" href="catalogue/id/mesopotamia.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.

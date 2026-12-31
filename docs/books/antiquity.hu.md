@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3AConstan%2FK%25C3%25B6nyvek%2FR%25C3%25B3ma"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/ForumRomana1.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Róma</h4><p class="sub">Vallás, politika, művészet</p><p class="note">Az ókori Róma, az etruszkoktól a birodalomig.</p><p class="note count">62 szócikk</p><p class="note"><a href="https://hu.wikipedia.org/wiki/Szerkeszt%C5%91:Constan/K%C3%B6nyvek/R%C3%B3ma">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3AConstan%2FK%25C3%25B6nyvek%2FR%25C3%25B3ma">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fmezopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Mezopotámia</h4><p class="sub">Sumer, Babilon, Asszíria</p><p class="note">A Tigris és az Eufrátesz között városok, írás, törvénykönyvek és birodalmak születtek. Háromezer év agyagba írt története.</p><p class="note count">162 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fmezopotamia.json">Megnyitás</a><a class="yaml" href="catalogue/hu/mezopotamia.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.

@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← 所有主题</a></p>
 
-图书即将推出。
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fmeisuobudamiya.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>美索不达米亚</h4><p class="sub">古代与神话：苏美尔、巴比伦、亚述……</p><p class="note">底格里斯河与幼发拉底河之间，诞生了城市、文字、法典和帝国。从苏美尔到巴比伦，历史刻在泥板上。</p><p class="note count">159 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fmeisuobudamiya.json">打开</a><a class="yaml" href="catalogue/zh/meisuobudamiya.yaml">YAML</a></p></div>
+</div>
 
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。

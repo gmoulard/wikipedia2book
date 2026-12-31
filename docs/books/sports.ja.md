@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3ASadano_tikuwa%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E9%25A1%2595%25E5%25BD%25B0%25E9%25A6%25AC"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">ウィキペディア</span><h4>JRA顕彰馬</h4><p class="sub">日本競馬の名馬たち</p><p class="note">顕彰馬に選ばれた競走馬の記事を集めた一冊。</p><p class="note count">11 記事</p><p class="note"><a href="https://ja.wikipedia.org/wiki/%E5%88%A9%E7%94%A8%E8%80%85:Sadano_tikuwa/%E3%83%96%E3%83%83%E3%82%AF/%E9%A1%95%E5%BD%B0%E9%A6%AC">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3ASadano_tikuwa%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E9%25A1%2595%25E5%25BD%25B0%25E9%25A6%25AC">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fbasukettoboru.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>バスケットボール</h4><p class="sub">スポーツとゲーム：ポジション、NBA、伝説の選手……</p><p class="note">1891年にアメリカの体育館で生まれ、世界に広まったスポーツ。競技のきほん、NBA、名選手、国際大会を紹介します。</p><p class="note count">79 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fbasukettoboru.json">開く</a><a class="yaml" href="catalogue/ja/basukettoboru.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E6%2596%2599%25E7%2590%2586%25E6%259C%25AC"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ウィキブックス</span><h4>料理本</h4><p class="sub">材料・道具・調理法</p><p class="note">料理の基礎、道具、技法、さまざまな料理をまとめた大部の本。</p><p class="note count">159 ページ</p><p class="note"><a href="https://ja.wikibooks.org/wiki/%E6%96%99%E7%90%86%E6%9C%AC">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E6%2596%2599%25E7%2590%2586%25E6%259C%25AC">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fitaria-ryori.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>イタリア料理</h4><p class="sub">食べ物と飲み物：パスタ、ピザ、チーズ、ティラミス……</p><p class="note">古代ローマの食卓から今日のピッツェリアまで。パスタとソース、パン、チーズ、地方の味、菓子、コーヒーとワインを集めました。</p><p class="note count">209 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fitaria-ryori.json">開く</a><a class="yaml" href="catalogue/ja/itaria-ryori.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

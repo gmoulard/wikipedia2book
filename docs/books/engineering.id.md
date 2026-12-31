@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikipedia.org%2Fwiki%2FPengguna%3APutra_Ariyadi%2FBuku%2Fkimia_teknik"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Teknik kimia</h4><p class="sub">Dasar-dasarnya</p><p class="note">Teknik kimia, atom, unsur, dan massa atom.</p><p class="note count">31 artikel</p><p class="note"><a href="https://id.wikipedia.org/wiki/Pengguna:Putra_Ariyadi/Buku/kimia_teknik">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikipedia.org%2Fwiki%2FPengguna%3APutra_Ariyadi%2FBuku%2Fkimia_teknik">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fjembatan.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Jembatan</h4><p class="sub">Lengkung, kabel, dan bentang besar</p><p class="note">Jenis jembatan, bahan dan gayanya, serta jembatan terkenal di dunia, dengan bab khusus tentang jembatan di Indonesia dari Ampera sampai Suramadu.</p><p class="note count">71 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fjembatan.json">Buka</a><a class="yaml" href="catalogue/id/jembatan.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.

@@ -1,0 +1,540 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-masozrave-rostliny",
+   "name": "Masožravé rostliny",
+   "book_title": "Masožravé rostliny",
+   "book_subtitle": "Rosnatky, láčkovky, špirlice a bublinatky",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Rostliny, které chytají kořist: lepkavé listy, sklapovací pasti, džbánky i podtlakové měchýřky, a druhy na hranici masožravosti.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha představuje masožravé rostliny na 51 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat.\n\nPrvní kapitola vysvětluje, proč rostliny chytají kořist, na jakých rašeliništích rostou a kdo je zkoumal. Další kapitoly je řadí podle čeledí a pastí: rosnatky s lepkavými listy a sklapovací mucholapku, láčkovky s jejich džbánky, špirlice a jejich příbuzné, tučnice a nakonec bublinatky, které kořist nasávají. Poslední kapitola shrnuje další rody a rostliny, jejichž masožravost je jen částečná nebo sporná.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce je láčka druhu Nepenthes rafflesiana s mravencem na okraji, na poslední straně list rosnatky kapské s lepkavými tentakulemi. Báseň o masožravkách jsme na Wikizdrojích nenašli; knihu proto uzavírají Květiny Stéphana Mallarméa v překladu Jaroslava Vrchlického.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Mnoho druhů, hlavně láčkovek a bublinatek, zatím český článek nemá.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "Květiny — Stéphane Mallarmé, přeložil Jaroslav Vrchlický\n\nZe zlata lavin, jimiž azur plál\nv den stvoření a z hvězd věčného sněhu,\nmůj Bože, velké kalichy jsi stkal\npro mladou zem, jež dýchala jen něhu…\n\nKosatce žluté s šíjí labutí\na božský vavřín vyhostěných duchů,\njak prsty serafů ve vzplanutí\nkdy rdí se nachem panenského vzduchu.\n\nA hyacintů šperk, myrt luzný sníh\na růži rovnou tělu ženy v plání,\ntu Herodias zahrad zářících,\nkrev horká kterou rosí bez ustání.\n\nTy stvořil’s štkající běl lilií,\njež vznášejí se vždy na vzdechů moři,\njichž vůně valný obzor opijí\na snivě k luně slzící se noří.\n\nVšak hossana za květů nádheru,\nhod očí, jiskření hvězd zemí šírou,\nzni tobě za mystických večerů\na jásot, Otče, kadidlem i lyrou,\n\nŽe stvořil’s ten květ s bájným kalichem,\nty Bože silný, Bože spravedlivý,\nsmrt balsamickou jenž má v lůně svém\npro básníky mdlé, život jež rve divý.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/Modern%C3%AD_b%C3%A1sn%C3%ADci_francouz%C5%A1t%C3%AD/Kv%C4%9Btiny",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Masožravá rostlina",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Maso%C5%BErav%C3%A1_rostlina",
+     "selected": true
+    },
+    {
+     "title": "Charles Darwin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Charles_Darwin",
+     "selected": true
+    },
+    {
+     "title": "Joseph Dalton Hooker",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Joseph_Dalton_Hooker",
+     "selected": true
+    },
+    {
+     "title": "Nektar",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nektar",
+     "selected": true
+    },
+    {
+     "title": "Enzym",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Enzym",
+     "selected": true
+    },
+    {
+     "title": "Rašeliniště",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ra%C5%A1elini%C5%A1t%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Rašeliník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ra%C5%A1elin%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Úmluva o mezinárodním obchodu s ohroženými druhy volně žijících živočichů a planě rostoucích rostlin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C3%9Amluva_o_mezin%C3%A1rodn%C3%ADm_obchodu_s_ohro%C5%BEen%C3%BDmi_druhy_voln%C4%9B_%C5%BEij%C3%ADc%C3%ADch_%C5%BEivo%C4%8Dich%C5%AF_a_plan%C4%9B_rostouc%C3%ADch_rostlin",
+     "selected": true
+    },
+    {
+     "title": "Rosnatkovité",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rosnatkovit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Mucholapka podivná",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mucholapka_podivn%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Aldrovandka měchýřkatá",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Aldrovandka_m%C4%9Bch%C3%BD%C5%99kat%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Rosnatka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rosnatka",
+     "selected": true
+    },
+    {
+     "title": "Rosnatka okrouhlolistá",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rosnatka_okrouhlolist%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Rosnatka anglická",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rosnatka_anglick%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Rosnatka kapská",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rosnatka_kapsk%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Rosnatka královská",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rosnatka_kr%C3%A1lovsk%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Láčkovka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/L%C3%A1%C4%8Dkovka",
+     "selected": true
+    },
+    {
+     "title": "Láčkovka lemovaná",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/L%C3%A1%C4%8Dkovka_lemovan%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Láčkovka soudečková",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/L%C3%A1%C4%8Dkovka_soude%C4%8Dkov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Láčkovka Lowova",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/L%C3%A1%C4%8Dkovka_Lowova",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes pervillei",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nepenthes_pervillei",
+     "selected": true
+    },
+    {
+     "title": "Láčkovka rádža",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/L%C3%A1%C4%8Dkovka_r%C3%A1d%C5%BEa",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes truncata",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nepenthes_truncata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes adnata",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nepenthes_adnata",
+     "selected": true
+    },
+    {
+     "title": "Špirlicovité",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0pirlicovit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Špirlice",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0pirlice",
+     "selected": true
+    },
+    {
+     "title": "Špirlice nachová",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0pirlice_nachov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Darlingtonie kalifornská",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Darlingtonie_kalifornsk%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Heliamfora",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Heliamfora",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora minor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Heliamphora_minor",
+     "selected": true
+    },
+    {
+     "title": "Láčkovice australská",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/L%C3%A1%C4%8Dkovice_australsk%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Bublinatkovité",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bublinatkovit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Tučnice",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tu%C4%8Dnice",
+     "selected": true
+    },
+    {
+     "title": "Tučnice obecná",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tu%C4%8Dnice_obecn%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Tučnice velkokvětá",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tu%C4%8Dnice_velkokv%C4%9Bt%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Genlisea",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Genlisea",
+     "selected": true
+    },
+    {
+     "title": "Bublinatka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bublinatka",
+     "selected": true
+    },
+    {
+     "title": "Bublinatka obecná",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bublinatka_obecn%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Bublinatka jižní",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bublinatka_ji%C5%BEn%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Bublinatka menší",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bublinatka_men%C5%A1%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Bublinatka bledožlutá",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bublinatka_bledo%C5%BElut%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Bublinatka opomíjená",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bublinatka_opom%C3%ADjen%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Byblis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Byblis",
+     "selected": true
+    },
+    {
+     "title": "Byblis gigantea",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Byblis_gigantea",
+     "selected": true
+    },
+    {
+     "title": "Rosnolist lusitánský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rosnolist_lusit%C3%A1nsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Triphyophyllum peltatum",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Triphyophyllum_peltatum",
+     "selected": true
+    },
+    {
+     "title": "Ibicella lutea",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ibicella_lutea",
+     "selected": true
+    },
+    {
+     "title": "Brocchinie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Brocchinie",
+     "selected": true
+    },
+    {
+     "title": "Paepalanthus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Paepalanthus",
+     "selected": true
+    },
+    {
+     "title": "Kokoška pastuší tobolka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Koko%C5%A1ka_pastu%C5%A1%C3%AD_tobolka",
+     "selected": true
+    },
+    {
+     "title": "Štětka (rod)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0t%C4%9Btka_%28rod%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Život z kořisti",
+     "level": 1,
+     "article_keys": [
+      "cs:title:masožravá rostlina",
+      "cs:title:charles darwin",
+      "cs:title:joseph dalton hooker",
+      "cs:title:nektar",
+      "cs:title:enzym",
+      "cs:title:rašeliniště",
+      "cs:title:rašeliník",
+      "cs:title:úmluva o mezinárodním obchodu s ohroženými druhy volně žijících živočichů a planě rostoucích rostlin"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Rosnatky, mucholapka a aldrovandka",
+     "level": 1,
+     "article_keys": [
+      "cs:title:rosnatkovité",
+      "cs:title:mucholapka podivná",
+      "cs:title:aldrovandka měchýřkatá",
+      "cs:title:rosnatka",
+      "cs:title:rosnatka okrouhlolistá",
+      "cs:title:rosnatka anglická",
+      "cs:title:rosnatka kapská",
+      "cs:title:rosnatka královská"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Láčkovky",
+     "level": 1,
+     "article_keys": [
+      "cs:title:láčkovka",
+      "cs:title:láčkovka lemovaná",
+      "cs:title:láčkovka soudečková",
+      "cs:title:láčkovka lowova",
+      "cs:title:nepenthes pervillei",
+      "cs:title:láčkovka rádža",
+      "cs:title:nepenthes truncata",
+      "cs:title:nepenthes adnata"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Špirlice, darlingtonie a heliamfory",
+     "level": 1,
+     "article_keys": [
+      "cs:title:špirlicovité",
+      "cs:title:špirlice",
+      "cs:title:špirlice nachová",
+      "cs:title:darlingtonie kalifornská",
+      "cs:title:heliamfora",
+      "cs:title:heliamphora minor",
+      "cs:title:láčkovice australská"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Tučnice a genlisea",
+     "level": 1,
+     "article_keys": [
+      "cs:title:bublinatkovité",
+      "cs:title:tučnice",
+      "cs:title:tučnice obecná",
+      "cs:title:tučnice velkokvětá",
+      "cs:title:genlisea"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Bublinatky",
+     "level": 1,
+     "article_keys": [
+      "cs:title:bublinatka",
+      "cs:title:bublinatka obecná",
+      "cs:title:bublinatka jižní",
+      "cs:title:bublinatka menší",
+      "cs:title:bublinatka bledožlutá",
+      "cs:title:bublinatka opomíjená"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Další masožravky a hraniční případy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:byblis",
+      "cs:title:byblis gigantea",
+      "cs:title:rosnolist lusitánský",
+      "cs:title:triphyophyllum peltatum",
+      "cs:title:ibicella lutea",
+      "cs:title:brocchinie",
+      "cs:title:paepalanthus",
+      "cs:title:kokoška pastuší tobolka",
+      "cs:title:štětka (rod)"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:masožravá rostlina",
+    "cs:title:charles darwin",
+    "cs:title:joseph dalton hooker",
+    "cs:title:nektar",
+    "cs:title:enzym",
+    "cs:title:rašeliniště",
+    "cs:title:rašeliník",
+    "cs:title:úmluva o mezinárodním obchodu s ohroženými druhy volně žijících živočichů a planě rostoucích rostlin",
+    "cs:title:rosnatkovité",
+    "cs:title:mucholapka podivná",
+    "cs:title:aldrovandka měchýřkatá",
+    "cs:title:rosnatka",
+    "cs:title:rosnatka okrouhlolistá",
+    "cs:title:rosnatka anglická",
+    "cs:title:rosnatka kapská",
+    "cs:title:rosnatka královská",
+    "cs:title:láčkovka",
+    "cs:title:láčkovka lemovaná",
+    "cs:title:láčkovka soudečková",
+    "cs:title:láčkovka lowova",
+    "cs:title:nepenthes pervillei",
+    "cs:title:láčkovka rádža",
+    "cs:title:nepenthes truncata",
+    "cs:title:nepenthes adnata",
+    "cs:title:špirlicovité",
+    "cs:title:špirlice",
+    "cs:title:špirlice nachová",
+    "cs:title:darlingtonie kalifornská",
+    "cs:title:heliamfora",
+    "cs:title:heliamphora minor",
+    "cs:title:láčkovice australská",
+    "cs:title:bublinatkovité",
+    "cs:title:tučnice",
+    "cs:title:tučnice obecná",
+    "cs:title:tučnice velkokvětá",
+    "cs:title:genlisea",
+    "cs:title:bublinatka",
+    "cs:title:bublinatka obecná",
+    "cs:title:bublinatka jižní",
+    "cs:title:bublinatka menší",
+    "cs:title:bublinatka bledožlutá",
+    "cs:title:bublinatka opomíjená",
+    "cs:title:byblis",
+    "cs:title:byblis gigantea",
+    "cs:title:rosnolist lusitánský",
+    "cs:title:triphyophyllum peltatum",
+    "cs:title:ibicella lutea",
+    "cs:title:brocchinie",
+    "cs:title:paepalanthus",
+    "cs:title:kokoška pastuší tobolka",
+    "cs:title:štětka (rod)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Nepenthes_rafflesiana_ant.jpg",
+    "title": "Nepenthes_rafflesiana_ant.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Drosera_capensis_Luc_Viatour.jpg",
+    "title": "Drosera_capensis_Luc_Viatour.jpg"
+   }
+  }
+ ]
+}

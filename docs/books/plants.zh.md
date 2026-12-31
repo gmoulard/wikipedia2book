@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E7%25B4%2590%25E7%25B4%2584%25E6%25A4%258D%25E7%2589%25A9%25E5%259C%2596%25E9%2591%2591"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Magnolia_sieboldii_flower_1.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>紐約植物圖鑑</h4><p class="sub">纽约州的原生与外来植物</p><p class="note">译自纽约植物志，按目和属排列，收录学名、英文名称和图片。</p><p class="note count">36 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E7%B4%90%E7%B4%84%E6%A4%8D%E7%89%A9%E5%9C%96%E9%91%91">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E7%25B4%2590%25E7%25B4%2584%25E6%25A4%258D%25E7%2589%25A9%25E5%259C%2596%25E9%2591%2591">打开</a></p></div>
 </div>
 
+## 生成的图书
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshichong-zhiwu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>食虫植物</h4><p class="sub">植物与园艺：捕蝇草、猪笼草、茅膏菜……</p><p class="note">有些植物会捕捉猎物：有的叶片能合拢，有的长满黏毛，有的像瓶子，有的能把猎物吸进去。本书按陷阱的类型逐一介绍。</p><p class="note count">103 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshichong-zhiwu.json">打开</a><a class="yaml" href="catalogue/zh/shichong-zhiwu.yaml">YAML</a></p></div>
+</div>
+
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。

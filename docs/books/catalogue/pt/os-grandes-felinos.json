@@ -1,0 +1,1285 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pt-os-grandes-felinos",
+   "name": "Os grandes felinos",
+   "book_title": "Os grandes felinos",
+   "book_subtitle": "Leões, tigres, leopardos e outras feras",
+   "book_author": "Gerado por Wikipedia2Book - MCP",
+   "description": "O leão, o tigre, o leopardo, a onça-pintada, a chita e o puma: as espécies, os antepassados com dentes de sabre, a proteção e o lugar que ocupam na arte e nas histórias.",
+   "introduction": "Como foram escolhidos os artigos deste livro\nEste livro apresenta os grandes felinos: leões, tigres, leopardos, onças-pintadas, chitas e pumas. Parte de um livro em francês da mesma biblioteca, cujos artigos foram escolhidos um a um; aqui ficaram os que existem na Wikipédia em português.\n\nO livro tem oito capítulos. O primeiro descreve a família, os antepassados desaparecidos e os híbridos. Os quatro seguintes tratam do leão, do tigre, dos leopardos e da onça-pintada e, por fim, da chita, do puma e dos linces. O sexto fala da caça, da proteção e dos domadores. Os dois últimos reúnem os símbolos, os mitos e as obras de arte e, depois, os livros, os contos e os filmes.\n\nO que contém cada artigo\nCada artigo é o PDF oficial da Wikipédia, tal como está no dia em que o livro é gerado; duas cópias de datas diferentes podem, portanto, ser diferentes. O sumário leva à primeira página de cada artigo e as páginas são numeradas.\n\nAs fotografias e o poema\nA capa mostra um leão selvagem do Parque Nacional de Serenguéti, na Tanzânia, e a última página um tigre-de-sumatra no jardim zoológico nacional de Washington. A conclusão é a fábula em verso «O Leão e o Camundongo», de Olavo Bilac, tirada do Wikisource.\n\nLimites a conhecer\nA seleção não é completa e os artigos não foram lidos do princípio ao fim. A Wikipédia é escrita por voluntários: confira nas referências citadas as informações importantes. O gato doméstico e a maioria dos pequenos felinos ficaram de fora.\n\nAdaptar este livro\nAbra-o no Wikipedia2Book para retirar, acrescentar ou mover artigos, depois gere o PDF e exporte o ficheiro JSON para o conservar. Os textos estão sob a licença CC BY-SA 4.0; cada fotografia tem a sua própria licença, indicada na página do seu ficheiro.",
+   "conclusion": "O Leão e o Camundongo, de Olavo Bilac\n\nUm camundongo humilde e pobre\nFoi um dia cair nas garras de um leão.\nE esse animal possante e nobre\nNão o matou por compaixão.\n\nOra, tempos depois, passeando descuidoso,\nNuma armadilha o leão caiu:\nUrrou de raiva e dor, estorceu-se furioso...\nCom todo o seu vigor as cordas não partiu.\n\nEntão, o mesmo fraco e pequenino rato\nChegou: viu a aflição do robusto animal,\nE, não querendo ser ingrato,\nTanto as cordas roeu, que as partiu afinal...\n\nVede bem: um favor, feito aos que estão sofrendo,\nPode sempre trazer em paga outro favor.\nE o mais forte de nós, do orgulho esquecendo,\nDeve os fracos tratar com caridade e amor.\n\nFonte: Wikisource, https://pt.wikisource.org/wiki/O_Le%C3%A3o_e_o_Camundongo",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Felídeos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fel%C3%ADdeos",
+     "selected": true
+    },
+    {
+     "title": "Pantherinae",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pantherinae",
+     "selected": true
+    },
+    {
+     "title": "Panthera",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera",
+     "selected": true
+    },
+    {
+     "title": "Felíneos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fel%C3%ADneos",
+     "selected": true
+    },
+    {
+     "title": "Feliformia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Feliformia",
+     "selected": true
+    },
+    {
+     "title": "Vibrissa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Vibrissa",
+     "selected": true
+    },
+    {
+     "title": "Rugido",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Rugido",
+     "selected": true
+    },
+    {
+     "title": "Ronrom",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ronrom",
+     "selected": true
+    },
+    {
+     "title": "Melanismo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Melanismo",
+     "selected": true
+    },
+    {
+     "title": "Melanismo em felinos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Melanismo_em_felinos",
+     "selected": true
+    },
+    {
+     "title": "Leucismo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leucismo",
+     "selected": true
+    },
+    {
+     "title": "Proailurus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proailurus",
+     "selected": true
+    },
+    {
+     "title": "Pseudaelurus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pseudaelurus",
+     "selected": true
+    },
+    {
+     "title": "Machairodontinae",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Machairodontinae",
+     "selected": true
+    },
+    {
+     "title": "Smilodon",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Smilodon",
+     "selected": true
+    },
+    {
+     "title": "Homotherium",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Homotherium",
+     "selected": true
+    },
+    {
+     "title": "Machairodus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Machairodus",
+     "selected": true
+    },
+    {
+     "title": "Megantereon",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Megantereon",
+     "selected": true
+    },
+    {
+     "title": "Dinofelis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dinofelis",
+     "selected": true
+    },
+    {
+     "title": "Xenosmilus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Xenosmilus",
+     "selected": true
+    },
+    {
+     "title": "Panthera atrox",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_atrox",
+     "selected": true
+    },
+    {
+     "title": "Panthera gombaszoegensis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_gombaszoegensis",
+     "selected": true
+    },
+    {
+     "title": "Panthera palaeosinensis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_palaeosinensis",
+     "selected": true
+    },
+    {
+     "title": "Panthera zdanskyi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_zdanskyi",
+     "selected": true
+    },
+    {
+     "title": "Guepardo-americano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Guepardo-americano",
+     "selected": true
+    },
+    {
+     "title": "Acinonyx pardinensis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Acinonyx_pardinensis",
+     "selected": true
+    },
+    {
+     "title": "Ligre",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ligre",
+     "selected": true
+    },
+    {
+     "title": "Tigreão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Leopon",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopon",
+     "selected": true
+    },
+    {
+     "title": "Pumapardo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pumapardo",
+     "selected": true
+    },
+    {
+     "title": "Leão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Leão-branco",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o-branco",
+     "selected": true
+    },
+    {
+     "title": "Leão-do-atlas",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o-do-atlas",
+     "selected": true
+    },
+    {
+     "title": "Leão-asiático",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o-asi%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Cecil (leão)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cecil_%28le%C3%A3o%29",
+     "selected": true
+    },
+    {
+     "title": "Joy Adamson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Joy_Adamson",
+     "selected": true
+    },
+    {
+     "title": "Parque Nacional da Floresta de Gir",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Floresta_de_Gir",
+     "selected": true
+    },
+    {
+     "title": "Parque Nacional de Serenguéti",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_de_Serengu%C3%A9ti",
+     "selected": true
+    },
+    {
+     "title": "Parque Nacional Kruger",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_Kruger",
+     "selected": true
+    },
+    {
+     "title": "Masai Mara",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Masai_Mara",
+     "selected": true
+    },
+    {
+     "title": "Tigre",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre",
+     "selected": true
+    },
+    {
+     "title": "Tigre-de-bengala",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-de-bengala",
+     "selected": true
+    },
+    {
+     "title": "Tigre-siberiano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-siberiano",
+     "selected": true
+    },
+    {
+     "title": "Tigre-de-sumatra",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-de-sumatra",
+     "selected": true
+    },
+    {
+     "title": "Tigre-da-indochina",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-da-indochina",
+     "selected": true
+    },
+    {
+     "title": "Tigre-malaio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-malaio",
+     "selected": true
+    },
+    {
+     "title": "Tigre-do-sul-da-china",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-do-sul-da-china",
+     "selected": true
+    },
+    {
+     "title": "Tigre-de-java",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-de-java",
+     "selected": true
+    },
+    {
+     "title": "Tigre-de-bali",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-de-bali",
+     "selected": true
+    },
+    {
+     "title": "Tigre-do-cáspio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre-do-c%C3%A1spio",
+     "selected": true
+    },
+    {
+     "title": "Panthera tigris trinilensis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_tigris_trinilensis",
+     "selected": true
+    },
+    {
+     "title": "Tigre dourado",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre_dourado",
+     "selected": true
+    },
+    {
+     "title": "Tigre azul",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre_azul",
+     "selected": true
+    },
+    {
+     "title": "Tigre de Champawat",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre_de_Champawat",
+     "selected": true
+    },
+    {
+     "title": "Jim Corbett",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jim_Corbett",
+     "selected": true
+    },
+    {
+     "title": "Sundarbans",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sundarbans",
+     "selected": true
+    },
+    {
+     "title": "Parque Nacional dos Sundarbans",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_dos_Sundarbans",
+     "selected": true
+    },
+    {
+     "title": "Parque Nacional de Ranthambore",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_de_Ranthambore",
+     "selected": true
+    },
+    {
+     "title": "Parque Nacional Bandhavgarh",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_Bandhavgarh",
+     "selected": true
+    },
+    {
+     "title": "Jim Corbett National Park",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jim_Corbett_National_Park",
+     "selected": true
+    },
+    {
+     "title": "Panthera pardus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_pardus",
+     "selected": true
+    },
+    {
+     "title": "Panthera pardus pardus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_pardus_pardus",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-de-amur",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-de-amur",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-do-norte-da-china",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-do-norte-da-china",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-de-java",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-de-java",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-persa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-persa",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-da-arábia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-da-ar%C3%A1bia",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-indiano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-indiano",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-do-ceilão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-do-ceil%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-de-zanzibar",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-de-zanzibar",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-do-atlas",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-do-atlas",
+     "selected": true
+    },
+    {
+     "title": "Leopardo-das-neves",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leopardo-das-neves",
+     "selected": true
+    },
+    {
+     "title": "George Schaller",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/George_Schaller",
+     "selected": true
+    },
+    {
+     "title": "Neofelis nebulosa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neofelis_nebulosa",
+     "selected": true
+    },
+    {
+     "title": "Neofelis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neofelis",
+     "selected": true
+    },
+    {
+     "title": "Neofelis diardi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neofelis_diardi",
+     "selected": true
+    },
+    {
+     "title": "Panthera onca",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Panthera_onca",
+     "selected": true
+    },
+    {
+     "title": "Pantanal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pantanal",
+     "selected": true
+    },
+    {
+     "title": "Alan Rabinowitz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Alan_Rabinowitz",
+     "selected": true
+    },
+    {
+     "title": "Acinonyx jubatus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Acinonyx_jubatus",
+     "selected": true
+    },
+    {
+     "title": "Acinonyx jubatus venaticus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Acinonyx_jubatus_venaticus",
+     "selected": true
+    },
+    {
+     "title": "Puma concolor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Puma_concolor",
+     "selected": true
+    },
+    {
+     "title": "Puma (género)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Puma_%28g%C3%A9nero%29",
+     "selected": true
+    },
+    {
+     "title": "Puma concolor coryi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Puma_concolor_coryi",
+     "selected": true
+    },
+    {
+     "title": "Puma concolor couguar",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Puma_concolor_couguar",
+     "selected": true
+    },
+    {
+     "title": "Lince",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lince",
+     "selected": true
+    },
+    {
+     "title": "Lince-euroasiático",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lince-euroasi%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Lince-ibérico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lince-ib%C3%A9rico",
+     "selected": true
+    },
+    {
+     "title": "Lince-do-canadá",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lince-do-canad%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Lince-pardo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lince-pardo",
+     "selected": true
+    },
+    {
+     "title": "Convenção sobre o Comércio Internacional das Espécies Silvestres Ameaçadas de Extinção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Conven%C3%A7%C3%A3o_sobre_o_Com%C3%A9rcio_Internacional_das_Esp%C3%A9cies_Silvestres_Amea%C3%A7adas_de_Extin%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Caça furtiva",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ca%C3%A7a_furtiva",
+     "selected": true
+    },
+    {
+     "title": "Caça esportiva",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ca%C3%A7a_esportiva",
+     "selected": true
+    },
+    {
+     "title": "Siegfried & Roy",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Siegfried_%26_Roy",
+     "selected": true
+    },
+    {
+     "title": "Joe Exotic",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Joe_Exotic",
+     "selected": true
+    },
+    {
+     "title": "Menagerie",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Menagerie",
+     "selected": true
+    },
+    {
+     "title": "Damnatio ad bestias",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Damnatio_ad_bestias",
+     "selected": true
+    },
+    {
+     "title": "Veação",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Vea%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Representações culturais de leões",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Representa%C3%A7%C3%B5es_culturais_de_le%C3%B5es",
+     "selected": true
+    },
+    {
+     "title": "Leão (heráldica)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_%28her%C3%A1ldica%29",
+     "selected": true
+    },
+    {
+     "title": "Leão de São Marcos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_de_S%C3%A3o_Marcos",
+     "selected": true
+    },
+    {
+     "title": "Leão de Belfort",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_de_Belfort",
+     "selected": true
+    },
+    {
+     "title": "Leão de Nemeia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_de_Nemeia",
+     "selected": true
+    },
+    {
+     "title": "Sacmis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sacmis",
+     "selected": true
+    },
+    {
+     "title": "Esfinge (mitologia egípcia)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Esfinge_%28mitologia_eg%C3%ADpcia%29",
+     "selected": true
+    },
+    {
+     "title": "Narasinha",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Narasinha",
+     "selected": true
+    },
+    {
+     "title": "Durga",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Durga",
+     "selected": true
+    },
+    {
+     "title": "Leo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leo",
+     "selected": true
+    },
+    {
+     "title": "Dança do leão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dan%C3%A7a_do_le%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Shishi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Shishi",
+     "selected": true
+    },
+    {
+     "title": "Homem-leão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Homem-le%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Tigre Branco (China)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigre_Branco_%28China%29",
+     "selected": true
+    },
+    {
+     "title": "Homem-tigre (mitologia)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Homem-tigre_%28mitologia%29",
+     "selected": true
+    },
+    {
+     "title": "Ândrocles e o Leão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/%C3%82ndrocles_e_o_Le%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Daniel na cova dos leões",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Daniel_na_cova_dos_le%C3%B5es",
+     "selected": true
+    },
+    {
+     "title": "Leão de Judá",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_de_Jud%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Löwendenkmal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/L%C3%B6wendenkmal",
+     "selected": true
+    },
+    {
+     "title": "Portão dos Leões",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Port%C3%A3o_dos_Le%C3%B5es",
+     "selected": true
+    },
+    {
+     "title": "Antoine-Louis Barye",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Antoine-Louis_Barye",
+     "selected": true
+    },
+    {
+     "title": "A Cigana Adormecida",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/A_Cigana_Adormecida",
+     "selected": true
+    },
+    {
+     "title": "Caverna de Chauvet",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Caverna_de_Chauvet",
+     "selected": true
+    },
+    {
+     "title": "O Livro da Selva",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/O_Livro_da_Selva",
+     "selected": true
+    },
+    {
+     "title": "Bagheera",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bagheera",
+     "selected": true
+    },
+    {
+     "title": "O Rei Leão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/O_Rei_Le%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "A Vida de Pi (romance)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/A_Vida_de_Pi_%28romance%29",
+     "selected": true
+    },
+    {
+     "title": "Life of Pi (filme)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Life_of_Pi_%28filme%29",
+     "selected": true
+    },
+    {
+     "title": "Uma Paixão no Deserto",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Uma_Paix%C3%A3o_no_Deserto",
+     "selected": true
+    },
+    {
+     "title": "Tigrão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tigr%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "The Ghost and the Darkness",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/The_Ghost_and_the_Darkness",
+     "selected": true
+    },
+    {
+     "title": "Homens e Feras",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Homens_e_Feras",
+     "selected": true
+    },
+    {
+     "title": "Jungle Taitei",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jungle_Taitei",
+     "selected": true
+    },
+    {
+     "title": "Bringing Up Baby",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bringing_Up_Baby",
+     "selected": true
+    },
+    {
+     "title": "Daktari",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Daktari",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "A família e as suas origens",
+     "level": 1,
+     "article_keys": [
+      "pt:title:felídeos",
+      "pt:title:pantherinae",
+      "pt:title:panthera",
+      "pt:title:felíneos",
+      "pt:title:feliformia",
+      "pt:title:vibrissa",
+      "pt:title:rugido",
+      "pt:title:ronrom",
+      "pt:title:melanismo",
+      "pt:title:melanismo em felinos",
+      "pt:title:leucismo",
+      "pt:title:proailurus",
+      "pt:title:pseudaelurus",
+      "pt:title:machairodontinae",
+      "pt:title:smilodon",
+      "pt:title:homotherium",
+      "pt:title:machairodus",
+      "pt:title:megantereon",
+      "pt:title:dinofelis",
+      "pt:title:xenosmilus",
+      "pt:title:panthera atrox",
+      "pt:title:panthera gombaszoegensis",
+      "pt:title:panthera palaeosinensis",
+      "pt:title:panthera zdanskyi",
+      "pt:title:guepardo-americano",
+      "pt:title:acinonyx pardinensis",
+      "pt:title:ligre",
+      "pt:title:tigreão",
+      "pt:title:leopon",
+      "pt:title:pumapardo"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "O leão",
+     "level": 1,
+     "article_keys": [
+      "pt:title:leão",
+      "pt:title:leão-branco",
+      "pt:title:leão-do-atlas",
+      "pt:title:leão-asiático",
+      "pt:title:cecil (leão)",
+      "pt:title:joy adamson",
+      "pt:title:parque nacional da floresta de gir",
+      "pt:title:parque nacional de serenguéti",
+      "pt:title:parque nacional kruger",
+      "pt:title:masai mara"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "O tigre",
+     "level": 1,
+     "article_keys": [
+      "pt:title:tigre",
+      "pt:title:tigre-de-bengala",
+      "pt:title:tigre-siberiano",
+      "pt:title:tigre-de-sumatra",
+      "pt:title:tigre-da-indochina",
+      "pt:title:tigre-malaio",
+      "pt:title:tigre-do-sul-da-china",
+      "pt:title:tigre-de-java",
+      "pt:title:tigre-de-bali",
+      "pt:title:tigre-do-cáspio",
+      "pt:title:panthera tigris trinilensis",
+      "pt:title:tigre dourado",
+      "pt:title:tigre azul",
+      "pt:title:tigre de champawat",
+      "pt:title:jim corbett",
+      "pt:title:sundarbans",
+      "pt:title:parque nacional dos sundarbans",
+      "pt:title:parque nacional de ranthambore",
+      "pt:title:parque nacional bandhavgarh",
+      "pt:title:jim corbett national park"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Os leopardos e a onça-pintada",
+     "level": 1,
+     "article_keys": [
+      "pt:title:panthera pardus",
+      "pt:title:panthera pardus pardus",
+      "pt:title:leopardo-de-amur",
+      "pt:title:leopardo-do-norte-da-china",
+      "pt:title:leopardo-de-java",
+      "pt:title:leopardo-persa",
+      "pt:title:leopardo-da-arábia",
+      "pt:title:leopardo-indiano",
+      "pt:title:leopardo-do-ceilão",
+      "pt:title:leopardo-de-zanzibar",
+      "pt:title:leopardo-do-atlas",
+      "pt:title:leopardo-das-neves",
+      "pt:title:george schaller",
+      "pt:title:neofelis nebulosa",
+      "pt:title:neofelis",
+      "pt:title:neofelis diardi",
+      "pt:title:panthera onca",
+      "pt:title:pantanal",
+      "pt:title:alan rabinowitz"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "A chita, o puma e os linces",
+     "level": 1,
+     "article_keys": [
+      "pt:title:acinonyx jubatus",
+      "pt:title:acinonyx jubatus venaticus",
+      "pt:title:puma concolor",
+      "pt:title:puma (género)",
+      "pt:title:puma concolor coryi",
+      "pt:title:puma concolor couguar",
+      "pt:title:lince",
+      "pt:title:lince-euroasiático",
+      "pt:title:lince-ibérico",
+      "pt:title:lince-do-canadá",
+      "pt:title:lince-pardo"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Caça, proteção e domadores",
+     "level": 1,
+     "article_keys": [
+      "pt:title:convenção sobre o comércio internacional das espécies silvestres ameaçadas de extinção",
+      "pt:title:caça furtiva",
+      "pt:title:caça esportiva",
+      "pt:title:siegfried & roy",
+      "pt:title:joe exotic",
+      "pt:title:menagerie",
+      "pt:title:damnatio ad bestias",
+      "pt:title:veação"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Símbolos, mitos e obras de arte",
+     "level": 1,
+     "article_keys": [
+      "pt:title:representações culturais de leões",
+      "pt:title:leão (heráldica)",
+      "pt:title:leão de são marcos",
+      "pt:title:leão de belfort",
+      "pt:title:leão de nemeia",
+      "pt:title:sacmis",
+      "pt:title:esfinge (mitologia egípcia)",
+      "pt:title:narasinha",
+      "pt:title:durga",
+      "pt:title:leo",
+      "pt:title:dança do leão",
+      "pt:title:shishi",
+      "pt:title:homem-leão",
+      "pt:title:tigre branco (china)",
+      "pt:title:homem-tigre (mitologia)",
+      "pt:title:ândrocles e o leão",
+      "pt:title:daniel na cova dos leões",
+      "pt:title:leão de judá",
+      "pt:title:löwendenkmal",
+      "pt:title:portão dos leões",
+      "pt:title:antoine-louis barye",
+      "pt:title:a cigana adormecida",
+      "pt:title:caverna de chauvet"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Livros, contos e filmes",
+     "level": 1,
+     "article_keys": [
+      "pt:title:o livro da selva",
+      "pt:title:bagheera",
+      "pt:title:o rei leão",
+      "pt:title:a vida de pi (romance)",
+      "pt:title:life of pi (filme)",
+      "pt:title:uma paixão no deserto",
+      "pt:title:tigrão",
+      "pt:title:the ghost and the darkness",
+      "pt:title:homens e feras",
+      "pt:title:jungle taitei",
+      "pt:title:bringing up baby",
+      "pt:title:daktari"
+     ]
+    }
+   ],
+   "article_order": [
+    "pt:title:felídeos",
+    "pt:title:pantherinae",
+    "pt:title:panthera",
+    "pt:title:felíneos",
+    "pt:title:feliformia",
+    "pt:title:vibrissa",
+    "pt:title:rugido",
+    "pt:title:ronrom",
+    "pt:title:melanismo",
+    "pt:title:melanismo em felinos",
+    "pt:title:leucismo",
+    "pt:title:proailurus",
+    "pt:title:pseudaelurus",
+    "pt:title:machairodontinae",
+    "pt:title:smilodon",
+    "pt:title:homotherium",
+    "pt:title:machairodus",
+    "pt:title:megantereon",
+    "pt:title:dinofelis",
+    "pt:title:xenosmilus",
+    "pt:title:panthera atrox",
+    "pt:title:panthera gombaszoegensis",
+    "pt:title:panthera palaeosinensis",
+    "pt:title:panthera zdanskyi",
+    "pt:title:guepardo-americano",
+    "pt:title:acinonyx pardinensis",
+    "pt:title:ligre",
+    "pt:title:tigreão",
+    "pt:title:leopon",
+    "pt:title:pumapardo",
+    "pt:title:leão",
+    "pt:title:leão-branco",
+    "pt:title:leão-do-atlas",
+    "pt:title:leão-asiático",
+    "pt:title:cecil (leão)",
+    "pt:title:joy adamson",
+    "pt:title:parque nacional da floresta de gir",
+    "pt:title:parque nacional de serenguéti",
+    "pt:title:parque nacional kruger",
+    "pt:title:masai mara",
+    "pt:title:tigre",
+    "pt:title:tigre-de-bengala",
+    "pt:title:tigre-siberiano",
+    "pt:title:tigre-de-sumatra",
+    "pt:title:tigre-da-indochina",
+    "pt:title:tigre-malaio",
+    "pt:title:tigre-do-sul-da-china",
+    "pt:title:tigre-de-java",
+    "pt:title:tigre-de-bali",
+    "pt:title:tigre-do-cáspio",
+    "pt:title:panthera tigris trinilensis",
+    "pt:title:tigre dourado",
+    "pt:title:tigre azul",
+    "pt:title:tigre de champawat",
+    "pt:title:jim corbett",
+    "pt:title:sundarbans",
+    "pt:title:parque nacional dos sundarbans",
+    "pt:title:parque nacional de ranthambore",
+    "pt:title:parque nacional bandhavgarh",
+    "pt:title:jim corbett national park",
+    "pt:title:panthera pardus",
+    "pt:title:panthera pardus pardus",
+    "pt:title:leopardo-de-amur",
+    "pt:title:leopardo-do-norte-da-china",
+    "pt:title:leopardo-de-java",
+    "pt:title:leopardo-persa",
+    "pt:title:leopardo-da-arábia",
+    "pt:title:leopardo-indiano",
+    "pt:title:leopardo-do-ceilão",
+    "pt:title:leopardo-de-zanzibar",
+    "pt:title:leopardo-do-atlas",
+    "pt:title:leopardo-das-neves",
+    "pt:title:george schaller",
+    "pt:title:neofelis nebulosa",
+    "pt:title:neofelis",
+    "pt:title:neofelis diardi",
+    "pt:title:panthera onca",
+    "pt:title:pantanal",
+    "pt:title:alan rabinowitz",
+    "pt:title:acinonyx jubatus",
+    "pt:title:acinonyx jubatus venaticus",
+    "pt:title:puma concolor",
+    "pt:title:puma (género)",
+    "pt:title:puma concolor coryi",
+    "pt:title:puma concolor couguar",
+    "pt:title:lince",
+    "pt:title:lince-euroasiático",
+    "pt:title:lince-ibérico",
+    "pt:title:lince-do-canadá",
+    "pt:title:lince-pardo",
+    "pt:title:convenção sobre o comércio internacional das espécies silvestres ameaçadas de extinção",
+    "pt:title:caça furtiva",
+    "pt:title:caça esportiva",
+    "pt:title:siegfried & roy",
+    "pt:title:joe exotic",
+    "pt:title:menagerie",
+    "pt:title:damnatio ad bestias",
+    "pt:title:veação",
+    "pt:title:representações culturais de leões",
+    "pt:title:leão (heráldica)",
+    "pt:title:leão de são marcos",
+    "pt:title:leão de belfort",
+    "pt:title:leão de nemeia",
+    "pt:title:sacmis",
+    "pt:title:esfinge (mitologia egípcia)",
+    "pt:title:narasinha",
+    "pt:title:durga",
+    "pt:title:leo",
+    "pt:title:dança do leão",
+    "pt:title:shishi",
+    "pt:title:homem-leão",
+    "pt:title:tigre branco (china)",
+    "pt:title:homem-tigre (mitologia)",
+    "pt:title:ândrocles e o leão",
+    "pt:title:daniel na cova dos leões",
+    "pt:title:leão de judá",
+    "pt:title:löwendenkmal",
+    "pt:title:portão dos leões",
+    "pt:title:antoine-louis barye",
+    "pt:title:a cigana adormecida",
+    "pt:title:caverna de chauvet",
+    "pt:title:o livro da selva",
+    "pt:title:bagheera",
+    "pt:title:o rei leão",
+    "pt:title:a vida de pi (romance)",
+    "pt:title:life of pi (filme)",
+    "pt:title:uma paixão no deserto",
+    "pt:title:tigrão",
+    "pt:title:the ghost and the darkness",
+    "pt:title:homens e feras",
+    "pt:title:jungle taitei",
+    "pt:title:bringing up baby",
+    "pt:title:daktari"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "title": "011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sumatran_Tiger_at_Smithsonian%27s_National_Zoo.jpg",
+    "title": "Sumatran_Tiger_at_Smithsonian's_National_Zoo.jpg"
+   }
+  }
+ ]
+}

@@ -23,5 +23,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikipedia.org%2Fwiki%2FWikipedia%3ABuku%2FBuku_Refrensi_Siswa"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Sains kelas enam, bab satu</h4><p class="sub">Ciri khusus hewan</p><p class="note">Bunglon, burung hantu, cecak, ikan pemanah, dan kelelawar.</p><p class="note count">15 artikel</p><p class="note"><a href="https://id.wikipedia.org/wiki/Wikipedia:Buku/Buku_Refrensi_Siswa">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikipedia.org%2Fwiki%2FWikipedia%3ABuku%2FBuku_Refrensi_Siswa">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fkucing-besar.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Kucing Besar</h4><p class="sub">Singa, harimau, macan tutul, jaguar, dan citah</p><p class="note">Kehidupan kucing besar dari sabana Afrika sampai hutan Sumatra dan Jawa, asal-usulnya, serta tempatnya dalam mitos, seni, dan cerita.</p><p class="note count">105 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fkucing-besar.json">Buka</a><a class="yaml" href="catalogue/id/kucing-besar.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.

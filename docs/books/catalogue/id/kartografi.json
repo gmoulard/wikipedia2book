@@ -1,0 +1,587 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-id-kartografi",
+   "name": "Kartografi",
+   "book_title": "Kartografi",
+   "book_subtitle": "Peta, bola dunia, dan proyeksi",
+   "book_author": "Dibuat oleh Wikipedia2Book - MCP",
+   "description": "Cara menggambarkan dunia pada peta: dari lempeng tanah liat, Ptolemaeus, dan Mercator sampai satelit dan peta digital.",
+   "introduction": "Cara memilih artikel dalam buku ini\nBuku ini memperkenalkan kartografi melalui 57 artikel Wikipedia bahasa Indonesia. Titik tolaknya adalah sebuah buku berbahasa Prancis dari perpustakaan yang sama, yang disusun secara otomatis; artikel bahasa Indonesianya dicari melalui tautan Wikidata. Halaman di luar pokok bahasan dikeluarkan, dan Badan Informasi Geospasial Indonesia ditambahkan.\n\nBab pertama menjelaskan apa itu peta, atlas, dan bola dunia. Bab kedua mengikuti sejarahnya, dari gambaran kuno tentang Bumi melalui Ptolemaeus dan al-Idrisi sampai Gerardus Mercator. Bab ketiga membahas garis lintang, garis bujur, dan penentuan posisi dengan satelit. Bab keempat menunjukkan berbagai cara memindahkan Bumi yang bulat ke bidang datar. Kemudian datang jenis-jenis peta, dan akhirnya sistem informasi geografis, peta digital, serta lembaga pemetaan.\n\nIsi setiap artikel\nSetiap artikel adalah PDF resmi Wikipedia, apa adanya pada hari Anda membuat buku ini, sehingga dua salinan dari tanggal yang berbeda dapat berbeda isinya. Daftar isi mengarah ke halaman pertama setiap artikel, dan halaman-halamannya diberi nomor.\n\nFoto dan puisi\nSampul depan menampilkan gambar peta pada lempeng tanah liat dari Ga-Sur dengan keterangan berbahasa Prancis, dan halaman terakhir peta dunia dalam proyeksi Mercator. Kami tidak menemukan puisi tentang peta di Wikisource; penutupnya adalah «Cintaku Jauh di Pulau» karya Chairil Anwar, kisah sebuah pelayaran.\n\nBatasan yang perlu diketahui\nPilihan ini tidak lengkap dan artikelnya belum dibaca dari awal sampai akhir. Wikipedia ditulis oleh sukarelawan: periksalah informasi yang penting bagi Anda pada rujukan yang dicantumkan. Banyak proyeksi dan peta bersejarah belum dimuat.\n\nMengubah buku ini\nBukalah di Wikipedia2Book untuk menghapus, menambah, atau memindahkan artikel, lalu buat PDF Anda dan ekspor berkas JSON untuk menyimpannya. Teks artikel berada di bawah lisensi CC BY-SA 4.0; setiap foto memiliki lisensi sendiri yang tercantum di halaman berkasnya.",
+   "conclusion": "Cintaku Jauh di Pulau — Chairil Anwar\n\nCintaku jauh di pulau,\ngadis manis, sekarang iseng sendiri.\n\nPerahu melancar, bulan memancar,\ndi leher kukalungkan ole-ole buat si pacar.\nangin membantu, laut terang, tapi terasa\naku tidak 'kan sampai padanya.\n\nDi air yang tenang, di angin mendayu,\ndi perasaan penghabisan segala melaju\nAjal bertakhta, sambil berkata\n\"Tujukan perahu ke pangkuanku saja\".\n\nAmboi! Jalan sudah bertahun kutempuh !\nPerahu yang bersama 'kan merapuh !\nMengapa Ajal memanggil dulu\nSebelum sempat berpeluk dengan cintaku?!\n\nManisku jauh di pulau,\nkalau 'ku mati, dia mati iseng sendiri.\n\nSumber: Wikisource, https://id.wikisource.org/wiki/Cintaku_Jauh_di_Pulau",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kartografi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kartografi",
+     "selected": true
+    },
+    {
+     "title": "Peta",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta",
+     "selected": true
+    },
+    {
+     "title": "Atlas",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Atlas",
+     "selected": true
+    },
+    {
+     "title": "Bola dunia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Bola_dunia",
+     "selected": true
+    },
+    {
+     "title": "Peta dunia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_dunia",
+     "selected": true
+    },
+    {
+     "title": "Utara",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Utara",
+     "selected": true
+    },
+    {
+     "title": "Geografi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Geografi",
+     "selected": true
+    },
+    {
+     "title": "Kartografi fantasi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kartografi_fantasi",
+     "selected": true
+    },
+    {
+     "title": "Sejarah kartografi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sejarah_kartografi",
+     "selected": true
+    },
+    {
+     "title": "Peta T dan O",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_T_dan_O",
+     "selected": true
+    },
+    {
+     "title": "Muhammad al-Idrisi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Muhammad_al-Idrisi",
+     "selected": true
+    },
+    {
+     "title": "Dikaiarkhos",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dikaiarkhos",
+     "selected": true
+    },
+    {
+     "title": "Eudoksos dari Knidos",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Eudoksos_dari_Knidos",
+     "selected": true
+    },
+    {
+     "title": "Marinus dari Tirus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Marinus_dari_Tirus",
+     "selected": true
+    },
+    {
+     "title": "Bumi datar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Bumi_datar",
+     "selected": true
+    },
+    {
+     "title": "Klaudius Ptolemaeus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Klaudius_Ptolemaeus",
+     "selected": true
+    },
+    {
+     "title": "Gerardus Mercator",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Gerardus_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Sistem koordinat geografi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sistem_koordinat_geografi",
+     "selected": true
+    },
+    {
+     "title": "Garis lintang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Garis_lintang",
+     "selected": true
+    },
+    {
+     "title": "Garis bujur",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Garis_bujur",
+     "selected": true
+    },
+    {
+     "title": "Sejarah garis bujur",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sejarah_garis_bujur",
+     "selected": true
+    },
+    {
+     "title": "Meridian (geografi)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Meridian_%28geografi%29",
+     "selected": true
+    },
+    {
+     "title": "Kutub Selatan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kutub_Selatan",
+     "selected": true
+    },
+    {
+     "title": "Lingkaran besar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lingkaran_besar",
+     "selected": true
+    },
+    {
+     "title": "Loksodrom",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Loksodrom",
+     "selected": true
+    },
+    {
+     "title": "Geolokasi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Geolokasi",
+     "selected": true
+    },
+    {
+     "title": "Sistem Pemosisi Global",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sistem_Pemosisi_Global",
+     "selected": true
+    },
+    {
+     "title": "Penerima sinyal Sistem Pemosisi Global",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penerima_sinyal_Sistem_Pemosisi_Global",
+     "selected": true
+    },
+    {
+     "title": "Pemetaan dan lokalisasi serentak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pemetaan_dan_lokalisasi_serentak",
+     "selected": true
+    },
+    {
+     "title": "Proyeksi peta",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyeksi_peta",
+     "selected": true
+    },
+    {
+     "title": "Proyeksi Mercator",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyeksi_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Proyeksi silinder Miller",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyeksi_silinder_Miller",
+     "selected": true
+    },
+    {
+     "title": "Proyeksi kerucut konformal Lambert",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyeksi_kerucut_konformal_Lambert",
+     "selected": true
+    },
+    {
+     "title": "Proyeksi Bonne",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyeksi_Bonne",
+     "selected": true
+    },
+    {
+     "title": "Proyeksi stereografik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyeksi_stereografik",
+     "selected": true
+    },
+    {
+     "title": "Lambert azimut setara luas",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lambert_azimut_setara_luas",
+     "selected": true
+    },
+    {
+     "title": "Proyeksi Robinson",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyeksi_Robinson",
+     "selected": true
+    },
+    {
+     "title": "Peta Dymaxion",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_Dymaxion",
+     "selected": true
+    },
+    {
+     "title": "Peta topografi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_topografi",
+     "selected": true
+    },
+    {
+     "title": "Peta laut",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_laut",
+     "selected": true
+    },
+    {
+     "title": "Peta jalan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_jalan",
+     "selected": true
+    },
+    {
+     "title": "Peta timbul",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_timbul",
+     "selected": true
+    },
+    {
+     "title": "Peta tematik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_tematik",
+     "selected": true
+    },
+    {
+     "title": "Kartogram",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kartogram",
+     "selected": true
+    },
+    {
+     "title": "Peta bahasa",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_bahasa",
+     "selected": true
+    },
+    {
+     "title": "Peta bergambar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Peta_bergambar",
+     "selected": true
+    },
+    {
+     "title": "Institut géographique national",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Institut_g%C3%A9ographique_national",
+     "selected": true
+    },
+    {
+     "title": "Direktif INSPIRE",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Direktif_INSPIRE",
+     "selected": true
+    },
+    {
+     "title": "Efemeris",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Efemeris",
+     "selected": true
+    },
+    {
+     "title": "Mars Global Surveyor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Mars_Global_Surveyor",
+     "selected": true
+    },
+    {
+     "title": "Sistem informasi geografis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sistem_informasi_geografis",
+     "selected": true
+    },
+    {
+     "title": "Geomatika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Geomatika",
+     "selected": true
+    },
+    {
+     "title": "Pemetaan web",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pemetaan_web",
+     "selected": true
+    },
+    {
+     "title": "Google Earth",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Google_Earth",
+     "selected": true
+    },
+    {
+     "title": "Program Landsat",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Program_Landsat",
+     "selected": true
+    },
+    {
+     "title": "Badan Intelijen-Geospasial Nasional (Amerika Serikat)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Badan_Intelijen-Geospasial_Nasional_%28Amerika_Serikat%29",
+     "selected": true
+    },
+    {
+     "title": "Badan Informasi Geospasial",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Badan_Informasi_Geospasial",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Apa itu peta",
+     "level": 1,
+     "article_keys": [
+      "id:title:kartografi",
+      "id:title:peta",
+      "id:title:atlas",
+      "id:title:bola dunia",
+      "id:title:peta dunia",
+      "id:title:utara",
+      "id:title:geografi",
+      "id:title:kartografi fantasi"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Dari peta pertama ke Mercator",
+     "level": 1,
+     "article_keys": [
+      "id:title:sejarah kartografi",
+      "id:title:peta t dan o",
+      "id:title:muhammad al-idrisi",
+      "id:title:dikaiarkhos",
+      "id:title:eudoksos dari knidos",
+      "id:title:marinus dari tirus",
+      "id:title:bumi datar",
+      "id:title:klaudius ptolemaeus",
+      "id:title:gerardus mercator"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Lintang, bujur, dan posisi",
+     "level": 1,
+     "article_keys": [
+      "id:title:sistem koordinat geografi",
+      "id:title:garis lintang",
+      "id:title:garis bujur",
+      "id:title:sejarah garis bujur",
+      "id:title:meridian (geografi)",
+      "id:title:kutub selatan",
+      "id:title:lingkaran besar",
+      "id:title:loksodrom",
+      "id:title:geolokasi",
+      "id:title:sistem pemosisi global",
+      "id:title:penerima sinyal sistem pemosisi global",
+      "id:title:pemetaan dan lokalisasi serentak"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Proyeksi peta",
+     "level": 1,
+     "article_keys": [
+      "id:title:proyeksi peta",
+      "id:title:proyeksi mercator",
+      "id:title:proyeksi silinder miller",
+      "id:title:proyeksi kerucut konformal lambert",
+      "id:title:proyeksi bonne",
+      "id:title:proyeksi stereografik",
+      "id:title:lambert azimut setara luas",
+      "id:title:proyeksi robinson",
+      "id:title:peta dymaxion"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Peta topografi, laut, jalan, dan tematik",
+     "level": 1,
+     "article_keys": [
+      "id:title:peta topografi",
+      "id:title:peta laut",
+      "id:title:peta jalan",
+      "id:title:peta timbul",
+      "id:title:peta tematik",
+      "id:title:kartogram",
+      "id:title:peta bahasa",
+      "id:title:peta bergambar"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Peta digital dan lembaga pemetaan",
+     "level": 1,
+     "article_keys": [
+      "id:title:institut géographique national",
+      "id:title:direktif inspire",
+      "id:title:efemeris",
+      "id:title:mars global surveyor",
+      "id:title:sistem informasi geografis",
+      "id:title:geomatika",
+      "id:title:pemetaan web",
+      "id:title:google earth",
+      "id:title:program landsat",
+      "id:title:badan intelijen-geospasial nasional (amerika serikat)",
+      "id:title:badan informasi geospasial"
+     ]
+    }
+   ],
+   "article_order": [
+    "id:title:kartografi",
+    "id:title:peta",
+    "id:title:atlas",
+    "id:title:bola dunia",
+    "id:title:peta dunia",
+    "id:title:utara",
+    "id:title:geografi",
+    "id:title:kartografi fantasi",
+    "id:title:sejarah kartografi",
+    "id:title:peta t dan o",
+    "id:title:muhammad al-idrisi",
+    "id:title:dikaiarkhos",
+    "id:title:eudoksos dari knidos",
+    "id:title:marinus dari tirus",
+    "id:title:bumi datar",
+    "id:title:klaudius ptolemaeus",
+    "id:title:gerardus mercator",
+    "id:title:sistem koordinat geografi",
+    "id:title:garis lintang",
+    "id:title:garis bujur",
+    "id:title:sejarah garis bujur",
+    "id:title:meridian (geografi)",
+    "id:title:kutub selatan",
+    "id:title:lingkaran besar",
+    "id:title:loksodrom",
+    "id:title:geolokasi",
+    "id:title:sistem pemosisi global",
+    "id:title:penerima sinyal sistem pemosisi global",
+    "id:title:pemetaan dan lokalisasi serentak",
+    "id:title:proyeksi peta",
+    "id:title:proyeksi mercator",
+    "id:title:proyeksi silinder miller",
+    "id:title:proyeksi kerucut konformal lambert",
+    "id:title:proyeksi bonne",
+    "id:title:proyeksi stereografik",
+    "id:title:lambert azimut setara luas",
+    "id:title:proyeksi robinson",
+    "id:title:peta dymaxion",
+    "id:title:peta topografi",
+    "id:title:peta laut",
+    "id:title:peta jalan",
+    "id:title:peta timbul",
+    "id:title:peta tematik",
+    "id:title:kartogram",
+    "id:title:peta bahasa",
+    "id:title:peta bergambar",
+    "id:title:institut géographique national",
+    "id:title:direktif inspire",
+    "id:title:efemeris",
+    "id:title:mars global surveyor",
+    "id:title:sistem informasi geografis",
+    "id:title:geomatika",
+    "id:title:pemetaan web",
+    "id:title:google earth",
+    "id:title:program landsat",
+    "id:title:badan intelijen-geospasial nasional (amerika serikat)",
+    "id:title:badan informasi geospasial"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}

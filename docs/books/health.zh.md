@@ -28,5 +28,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E8%2597%25A5%25E7%2589%25A9%25E5%258C%2596%25E5%25AD%25B8"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/FlattenedRoundPills.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>藥物化學</h4><p class="sub">药物标靶与药物设计</p><p class="note">介绍蛋白质、酶和受体等药物标靶、药物代谢，以及抗精神病药等专题。</p><p class="note count">15 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E8%97%A5%E7%89%A9%E5%8C%96%E5%AD%B8">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E8%2597%25A5%25E7%2589%25A9%25E5%258C%2596%25E5%25AD%25B8">打开</a></p></div>
 </div>
 
+## 生成的图书
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdanao-yu-shenjing-kexue.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>大脑与神经科学</h4><p class="sub">健康与人体：神经元、记忆、阿尔茨海默病……</p><p class="note">大脑的结构、神经元与突触、记忆与意识、成像技术、疾病，还有学者与著名病例：大脑是什么样的，人们又是怎样认识它的。</p><p class="note count">250 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdanao-yu-shenjing-kexue.json">打开</a><a class="yaml" href="catalogue/zh/danao-yu-shenjing-kexue.yaml">YAML</a></p></div>
+</div>
+
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
