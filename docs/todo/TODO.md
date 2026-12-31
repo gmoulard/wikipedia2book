@@ -71,7 +71,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-60 | Livres générés (MCP) en tchèque : 10 livres (cs) | TODO-30dec26-16:50-633 | LOT-49, LOT-43 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot60 · claude/zealous-fermi-gzczyj · 2026-12-31 07:00 |
 | LOT-61 | Livres générés (MCP) en coréen : 10 livres (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [?] claude/zealous-fermi-gzczyj |
 | LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [ ] |
-| LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot63 · claude/zealous-fermi-gzczyj · 2026-12-31 12:05 |
+| LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [?] claude/zealous-fermi-gzczyj |
 | LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot64 · claude/zealous-fermi-gzczyj · 2026-12-31 07:00 |
 
 ## 0. Suivi et statistiques
