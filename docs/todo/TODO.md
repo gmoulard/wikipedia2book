@@ -126,7 +126,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-85](item/TODO-30dec26-00h25-85.md)**: Livre « L'art moderne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-135](item/TODO-30dec26-00h25-135.md)**: Livre « La sculpture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [ ] **[TODO-30dec26-00:25-246](item/TODO-30dec26-00h25-246.md)**: Livre « Les contes et légendes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-379](item/TODO-30dec26-00h25-379.md)**: Livre « Les migrations humaines » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-379](item/TODO-30dec26-00h25-379.md)**: Livre « Les migrations humaines » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [ ] **[TODO-30dec26-00:25-807](item/TODO-30dec26-00h25-807.md)**: Livre « Les jeux de cartes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-949](item/TODO-30dec26-00h25-949.md)**: Livre « Les femmes scientifiques » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:26-562](item/TODO-30dec26-00h26-562.md)**: Livre « La sexualité » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
