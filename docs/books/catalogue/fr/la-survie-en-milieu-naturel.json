@@ -1,0 +1,623 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-survie-en-milieu-naturel",
+   "name": "La survie en milieu naturel",
+   "book_title": "La survie en milieu naturel",
+   "book_subtitle": "Abri, eau, feu et orientation",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Perdu loin de tout, il faut d'abord se protéger, boire, se chauffer et se repérer. Ce livre rassemble les notions qui permettent de comprendre ces gestes.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre rassemble ce qu'il faut savoir pour comprendre comment on tient, loin des secours, dans la nature. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent, dans l'ordre des urgences. Le premier décrit les dangers pour le corps et les premiers secours. Le deuxième traite de l'abri et du feu, le troisième de l'eau et des moyens de la rendre plus sûre. Le quatrième parle de nourriture sauvage, avec ses pièges. Le cinquième explique comment trouver sa direction et se signaler. Le dernier réunit des outils, des animaux et des phénomènes à connaître avant de partir.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un bivouac en Nouvelle-Zélande, et la dernière page un feu. La conclusion est « La Mort du loup (fin) », de Alfred de Vigny, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Une encyclopédie n'est pas un stage : ne mangez jamais une plante ou un champignon sur la seule foi d'une lecture, et prévenez quelqu'un avant de partir.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Mort du loup (fin) — Alfred de Vigny\n\nHélas ! ai-je pensé, malgré ce grand nom d’Hommes,\nQue j’ai honte de nous, débiles que nous sommes !\nComment on doit quitter la vie et tous ses maux,\nC’est vous qui le savez, sublimes animaux !\nÀ voir ce que l’on fut sur terre et ce qu’on laisse,\nSeul, le silence est grand ; tout le reste est faiblesse.\n— Ah ! je t’ai bien compris, sauvage voyageur,\nEt ton dernier regard m’est allé jusqu’au cœur !\nIl disait : « Si tu peux, fais que ton âme arrive,\nÀ force de rester studieuse et pensive,\nJusqu’à ce haut degré de stoïque fierté\nOù, naissant dans les bois, j’ai tout d’abord monté.\nGémir, pleurer, prier, est également lâche.\nFais énergiquement ta longue et lourde tâche\nDans la voie où le sort a voulu t’appeler,\nPuis après, comme moi, souffre et meurs sans parler.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Destin%C3%A9es_(recueil)/La_Mort_du_loup",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Hypothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Hyperthermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyperthermie",
+     "selected": true
+    },
+    {
+     "title": "Déshydratation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9shydratation",
+     "selected": true
+    },
+    {
+     "title": "Pathologie liée à la chaleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pathologie_li%C3%A9e_%C3%A0_la_chaleur",
+     "selected": true
+    },
+    {
+     "title": "Gelure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gelure",
+     "selected": true
+    },
+    {
+     "title": "Premiers secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premiers_secours",
+     "selected": true
+    },
+    {
+     "title": "Trousse de secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trousse_de_secours",
+     "selected": true
+    },
+    {
+     "title": "Couverture de survie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couverture_de_survie",
+     "selected": true
+    },
+    {
+     "title": "Bivouac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bivouac",
+     "selected": true
+    },
+    {
+     "title": "Igloo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Igloo",
+     "selected": true
+    },
+    {
+     "title": "Hutte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hutte",
+     "selected": true
+    },
+    {
+     "title": "Tente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tente",
+     "selected": true
+    },
+    {
+     "title": "Sac de couchage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_de_couchage",
+     "selected": true
+    },
+    {
+     "title": "Feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu",
+     "selected": true
+    },
+    {
+     "title": "Allume-feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allume-feu",
+     "selected": true
+    },
+    {
+     "title": "Briquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Briquet",
+     "selected": true
+    },
+    {
+     "title": "Allumette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allumette",
+     "selected": true
+    },
+    {
+     "title": "Amadou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amadou",
+     "selected": true
+    },
+    {
+     "title": "Silex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Silex",
+     "selected": true
+    },
+    {
+     "title": "Pierre à feu (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_%C3%A0_feu_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Eau potable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_potable",
+     "selected": true
+    },
+    {
+     "title": "Traitement de l'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traitement_de_l%27eau",
+     "selected": true
+    },
+    {
+     "title": "Filtration solide-liquide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filtration_solide-liquide",
+     "selected": true
+    },
+    {
+     "title": "Ébullition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89bullition",
+     "selected": true
+    },
+    {
+     "title": "Eau de Javel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_de_Javel",
+     "selected": true
+    },
+    {
+     "title": "Condensation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Condensation",
+     "selected": true
+    },
+    {
+     "title": "Source (hydrologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Source_%28hydrologie%29",
+     "selected": true
+    },
+    {
+     "title": "Gourde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gourde",
+     "selected": true
+    },
+    {
+     "title": "Cueillette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cueillette",
+     "selected": true
+    },
+    {
+     "title": "Plante alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Grande ortie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_ortie",
+     "selected": true
+    },
+    {
+     "title": "Grand Plantain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Plantain",
+     "selected": true
+    },
+    {
+     "title": "Mûre (fruit de la ronce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BBre_%28fruit_de_la_ronce%29",
+     "selected": true
+    },
+    {
+     "title": "Châtaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2taigne",
+     "selected": true
+    },
+    {
+     "title": "Liste de champignons toxiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liste_de_champignons_toxiques",
+     "selected": true
+    },
+    {
+     "title": "Amanite phalloïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Pêche sportive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_sportive",
+     "selected": true
+    },
+    {
+     "title": "Intoxication alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intoxication_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Orientation (géographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orientation_%28g%C3%A9ographie%29",
+     "selected": true
+    },
+    {
+     "title": "Boussole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boussole",
+     "selected": true
+    },
+    {
+     "title": "Carte topographique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_topographique",
+     "selected": true
+    },
+    {
+     "title": "Étoile polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89toile_polaire",
+     "selected": true
+    },
+    {
+     "title": "Croix du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Point cardinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_cardinal",
+     "selected": true
+    },
+    {
+     "title": "Cadran solaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cadran_solaire",
+     "selected": true
+    },
+    {
+     "title": "Signal de détresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Signal_de_d%C3%A9tresse",
+     "selected": true
+    },
+    {
+     "title": "SOS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SOS",
+     "selected": true
+    },
+    {
+     "title": "Miroir ardent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miroir_ardent",
+     "selected": true
+    },
+    {
+     "title": "Sifflet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sifflet",
+     "selected": true
+    },
+    {
+     "title": "Radiobalise de localisation des sinistres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiobalise_de_localisation_des_sinistres",
+     "selected": true
+    },
+    {
+     "title": "112 (numéro d'appel d'urgence)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/112_%28num%C3%A9ro_d%27appel_d%27urgence%29",
+     "selected": true
+    },
+    {
+     "title": "Nœud (lien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_%28lien%29",
+     "selected": true
+    },
+    {
+     "title": "Couteau suisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couteau_suisse",
+     "selected": true
+    },
+    {
+     "title": "Machette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machette",
+     "selected": true
+    },
+    {
+     "title": "Morsure de serpent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morsure_de_serpent",
+     "selected": true
+    },
+    {
+     "title": "Vipère aspic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_aspic",
+     "selected": true
+    },
+    {
+     "title": "Tique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tique",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Lyme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Lyme",
+     "selected": true
+    },
+    {
+     "title": "Foudre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foudre",
+     "selected": true
+    },
+    {
+     "title": "Avalanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avalanche",
+     "selected": true
+    },
+    {
+     "title": "Sables mouvants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sables_mouvants",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Comprendre la survie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hypothermie",
+      "fr:title:hyperthermie",
+      "fr:title:déshydratation",
+      "fr:title:pathologie liée à la chaleur",
+      "fr:title:gelure",
+      "fr:title:premiers secours",
+      "fr:title:trousse de secours",
+      "fr:title:couverture de survie"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "S'abriter et se chauffer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bivouac",
+      "fr:title:igloo",
+      "fr:title:hutte",
+      "fr:title:tente",
+      "fr:title:sac de couchage",
+      "fr:title:feu",
+      "fr:title:allume-feu",
+      "fr:title:briquet",
+      "fr:title:allumette",
+      "fr:title:amadou",
+      "fr:title:silex",
+      "fr:title:pierre à feu (outil)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Boire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:eau potable",
+      "fr:title:traitement de l'eau",
+      "fr:title:filtration solide-liquide",
+      "fr:title:ébullition",
+      "fr:title:eau de javel",
+      "fr:title:condensation",
+      "fr:title:source (hydrologie)",
+      "fr:title:gourde"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Se nourrir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cueillette",
+      "fr:title:plante alimentaire",
+      "fr:title:grande ortie",
+      "fr:title:grand plantain",
+      "fr:title:mûre (fruit de la ronce)",
+      "fr:title:châtaigne",
+      "fr:title:liste de champignons toxiques",
+      "fr:title:amanite phalloïde",
+      "fr:title:pêche sportive",
+      "fr:title:intoxication alimentaire"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "S'orienter et appeler à l'aide",
+     "level": 1,
+     "article_keys": [
+      "fr:title:orientation (géographie)",
+      "fr:title:boussole",
+      "fr:title:carte topographique",
+      "fr:title:étoile polaire",
+      "fr:title:croix du sud",
+      "fr:title:point cardinal",
+      "fr:title:cadran solaire",
+      "fr:title:signal de détresse",
+      "fr:title:sos",
+      "fr:title:miroir ardent",
+      "fr:title:sifflet",
+      "fr:title:radiobalise de localisation des sinistres",
+      "fr:title:112 (numéro d'appel d'urgence)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Gestes, outils et dangers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nœud (lien)",
+      "fr:title:couteau suisse",
+      "fr:title:machette",
+      "fr:title:morsure de serpent",
+      "fr:title:vipère aspic",
+      "fr:title:tique",
+      "fr:title:maladie de lyme",
+      "fr:title:foudre",
+      "fr:title:avalanche",
+      "fr:title:sables mouvants"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:hypothermie",
+    "fr:title:hyperthermie",
+    "fr:title:déshydratation",
+    "fr:title:pathologie liée à la chaleur",
+    "fr:title:gelure",
+    "fr:title:premiers secours",
+    "fr:title:trousse de secours",
+    "fr:title:couverture de survie",
+    "fr:title:bivouac",
+    "fr:title:igloo",
+    "fr:title:hutte",
+    "fr:title:tente",
+    "fr:title:sac de couchage",
+    "fr:title:feu",
+    "fr:title:allume-feu",
+    "fr:title:briquet",
+    "fr:title:allumette",
+    "fr:title:amadou",
+    "fr:title:silex",
+    "fr:title:pierre à feu (outil)",
+    "fr:title:eau potable",
+    "fr:title:traitement de l'eau",
+    "fr:title:filtration solide-liquide",
+    "fr:title:ébullition",
+    "fr:title:eau de javel",
+    "fr:title:condensation",
+    "fr:title:source (hydrologie)",
+    "fr:title:gourde",
+    "fr:title:cueillette",
+    "fr:title:plante alimentaire",
+    "fr:title:grande ortie",
+    "fr:title:grand plantain",
+    "fr:title:mûre (fruit de la ronce)",
+    "fr:title:châtaigne",
+    "fr:title:liste de champignons toxiques",
+    "fr:title:amanite phalloïde",
+    "fr:title:pêche sportive",
+    "fr:title:intoxication alimentaire",
+    "fr:title:orientation (géographie)",
+    "fr:title:boussole",
+    "fr:title:carte topographique",
+    "fr:title:étoile polaire",
+    "fr:title:croix du sud",
+    "fr:title:point cardinal",
+    "fr:title:cadran solaire",
+    "fr:title:signal de détresse",
+    "fr:title:sos",
+    "fr:title:miroir ardent",
+    "fr:title:sifflet",
+    "fr:title:radiobalise de localisation des sinistres",
+    "fr:title:112 (numéro d'appel d'urgence)",
+    "fr:title:nœud (lien)",
+    "fr:title:couteau suisse",
+    "fr:title:machette",
+    "fr:title:morsure de serpent",
+    "fr:title:vipère aspic",
+    "fr:title:tique",
+    "fr:title:maladie de lyme",
+    "fr:title:foudre",
+    "fr:title:avalanche",
+    "fr:title:sables mouvants"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tents_and_Brass_Monkey_Bivouac%2C_Lewis_Pass%2C_New_Zealand_32.jpg",
+    "title": "Tents_and_Brass_Monkey_Bivouac,_Lewis_Pass,_New_Zealand_32.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Feu_de_foyer.jpg",
+    "title": "Feu_de_foyer.jpg"
+   }
+  }
+ ]
+}

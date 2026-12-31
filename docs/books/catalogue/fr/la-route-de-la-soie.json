@@ -1,0 +1,650 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-route-de-la-soie",
+   "name": "La route de la soie",
+   "book_title": "La route de la soie",
+   "book_subtitle": "Caravanes, oasis et empires, d'est en ouest",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Pendant des siècles, la soie, les épices, les religions et les inventions ont voyagé de la Chine à la Méditerranée, d'oasis en oasis, à dos de chameau.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit les caravanes entre la Chine et la Méditerranée, avec les marchandises, les villes et les idées qu'elles ont reliées. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les routes, les bêtes de somme et les produits échangés. Le deuxième part de Chine et traverse le Gansu et le Taklamakan. Le troisième fait halte en Asie centrale, à Samarcande et à Boukhara. Le quatrième gagne la Perse, la Mésopotamie et la Méditerranée. Le cinquième suit les voyageurs et les conquérants. Le dernier parle des religions, de la peste, des redécouvertes et du projet chinois d'aujourd'hui.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la place du Régistan à Samarcande, et la dernière page des chameaux de Bactriane en Mongolie. La conclusion est « La Caravane », de Théophile Gautier, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les routes maritimes et les échanges avec l'Inde et la Corée sont peu développés.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Caravane — Théophile Gautier\n\nLa caravane humaine au Sahara du monde,\nPar ce chemin des ans qui n’a pas de retour,\nS’en va traînant le pied, brûlée aux feux du jour,\nEt buvant sur ses bras la sueur qui l’inonde.\n\nLe grand lion rugit et la tempête gronde ;\nA l’horizon fuyard, ni minaret, ni tour ;\nLa seule ombre qu’on ait, c’est l’ombre du vautour,\nQui traverse le ciel, cherchant sa proie immonde.\n\nL’on avance toujours, et voici que l’on voit\nQuelque chose de vert que l’on se montre au doigt :\nC’est un bois de cyprès, semé de blanches pierres.\n\nDieu, pour vous reposer, dans le désert du temps,\nComme des oasis, a mis les cimetières :\nCouchez-vous et dormez, voyageurs haletants.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Caravane_(Gautier)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Route de la soie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_de_la_soie",
+     "selected": true
+    },
+    {
+     "title": "Soie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soie",
+     "selected": true
+    },
+    {
+     "title": "Sériciculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9riciculture",
+     "selected": true
+    },
+    {
+     "title": "Caravane (convoi)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caravane_%28convoi%29",
+     "selected": true
+    },
+    {
+     "title": "Caravansérail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caravans%C3%A9rail",
+     "selected": true
+    },
+    {
+     "title": "Chameau de Bactriane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chameau_de_Bactriane",
+     "selected": true
+    },
+    {
+     "title": "Dromadaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dromadaire",
+     "selected": true
+    },
+    {
+     "title": "Histoire du commerce des épices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_commerce_des_%C3%A9pices",
+     "selected": true
+    },
+    {
+     "title": "Papier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papier",
+     "selected": true
+    },
+    {
+     "title": "Poudre noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poudre_noire",
+     "selected": true
+    },
+    {
+     "title": "Porcelaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porcelaine",
+     "selected": true
+    },
+    {
+     "title": "Jade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jade",
+     "selected": true
+    },
+    {
+     "title": "Xi'an",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xi%27an",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Han",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Han",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Tang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Tang",
+     "selected": true
+    },
+    {
+     "title": "Zhang Qian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhang_Qian",
+     "selected": true
+    },
+    {
+     "title": "Corridor du Hexi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corridor_du_Hexi",
+     "selected": true
+    },
+    {
+     "title": "Dunhuang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dunhuang",
+     "selected": true
+    },
+    {
+     "title": "Grottes de Mogao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_de_Mogao",
+     "selected": true
+    },
+    {
+     "title": "Grande Muraille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Muraille",
+     "selected": true
+    },
+    {
+     "title": "Désert du Taklamakan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_du_Taklamakan",
+     "selected": true
+    },
+    {
+     "title": "Kachgar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kachgar",
+     "selected": true
+    },
+    {
+     "title": "Tourfan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourfan",
+     "selected": true
+    },
+    {
+     "title": "Xuanzang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xuanzang",
+     "selected": true
+    },
+    {
+     "title": "Asie centrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asie_centrale",
+     "selected": true
+    },
+    {
+     "title": "Sogdiane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sogdiane",
+     "selected": true
+    },
+    {
+     "title": "Sogdiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sogdiens",
+     "selected": true
+    },
+    {
+     "title": "Samarcande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samarcande",
+     "selected": true
+    },
+    {
+     "title": "Boukhara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boukhara",
+     "selected": true
+    },
+    {
+     "title": "Khiva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Khiva",
+     "selected": true
+    },
+    {
+     "title": "Merv",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merv",
+     "selected": true
+    },
+    {
+     "title": "Bactriane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bactriane",
+     "selected": true
+    },
+    {
+     "title": "Empire kouchan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_kouchan",
+     "selected": true
+    },
+    {
+     "title": "Pamir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pamir",
+     "selected": true
+    },
+    {
+     "title": "Vallée de Ferghana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_Ferghana",
+     "selected": true
+    },
+    {
+     "title": "Alexandre le Grand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand",
+     "selected": true
+    },
+    {
+     "title": "Empire parthe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_parthe",
+     "selected": true
+    },
+    {
+     "title": "Sassanides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sassanides",
+     "selected": true
+    },
+    {
+     "title": "Ctésiphon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ct%C3%A9siphon",
+     "selected": true
+    },
+    {
+     "title": "Ispahan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ispahan",
+     "selected": true
+    },
+    {
+     "title": "Bagdad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bagdad",
+     "selected": true
+    },
+    {
+     "title": "Palmyre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palmyre",
+     "selected": true
+    },
+    {
+     "title": "Antioche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antioche",
+     "selected": true
+    },
+    {
+     "title": "Alep",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alep",
+     "selected": true
+    },
+    {
+     "title": "Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Venise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Venise",
+     "selected": true
+    },
+    {
+     "title": "Marco Polo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marco_Polo",
+     "selected": true
+    },
+    {
+     "title": "Le Livre de Marco Polo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Livre_de_Marco_Polo",
+     "selected": true
+    },
+    {
+     "title": "Ibn Battûta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ibn_Batt%C3%BBta",
+     "selected": true
+    },
+    {
+     "title": "Guillaume de Rubrouck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_de_Rubrouck",
+     "selected": true
+    },
+    {
+     "title": "Jean de Plan Carpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Plan_Carpin",
+     "selected": true
+    },
+    {
+     "title": "Gengis Khan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gengis_Khan",
+     "selected": true
+    },
+    {
+     "title": "Empire mongol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_mongol",
+     "selected": true
+    },
+    {
+     "title": "Kubilai Khan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kubilai_Khan",
+     "selected": true
+    },
+    {
+     "title": "Tamerlan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamerlan",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme",
+     "selected": true
+    },
+    {
+     "title": "Manichéisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manich%C3%A9isme",
+     "selected": true
+    },
+    {
+     "title": "Église de l'Orient",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_de_l%27Orient",
+     "selected": true
+    },
+    {
+     "title": "Art gréco-bouddhique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_gr%C3%A9co-bouddhique",
+     "selected": true
+    },
+    {
+     "title": "Peste noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_noire",
+     "selected": true
+    },
+    {
+     "title": "Aurel Stein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aurel_Stein",
+     "selected": true
+    },
+    {
+     "title": "Paul Pelliot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Pelliot",
+     "selected": true
+    },
+    {
+     "title": "Sven Hedin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sven_Hedin",
+     "selected": true
+    },
+    {
+     "title": "Nouvelle route de la soie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle_route_de_la_soie",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les routes et les marchandises",
+     "level": 1,
+     "article_keys": [
+      "fr:title:route de la soie",
+      "fr:title:soie",
+      "fr:title:sériciculture",
+      "fr:title:caravane (convoi)",
+      "fr:title:caravansérail",
+      "fr:title:chameau de bactriane",
+      "fr:title:dromadaire",
+      "fr:title:histoire du commerce des épices",
+      "fr:title:papier",
+      "fr:title:poudre noire",
+      "fr:title:porcelaine",
+      "fr:title:jade"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "En Chine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:xi'an",
+      "fr:title:dynastie han",
+      "fr:title:dynastie tang",
+      "fr:title:zhang qian",
+      "fr:title:corridor du hexi",
+      "fr:title:dunhuang",
+      "fr:title:grottes de mogao",
+      "fr:title:grande muraille",
+      "fr:title:désert du taklamakan",
+      "fr:title:kachgar",
+      "fr:title:tourfan",
+      "fr:title:xuanzang"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Au cœur de l'Asie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:asie centrale",
+      "fr:title:sogdiane",
+      "fr:title:sogdiens",
+      "fr:title:samarcande",
+      "fr:title:boukhara",
+      "fr:title:khiva",
+      "fr:title:merv",
+      "fr:title:bactriane",
+      "fr:title:empire kouchan",
+      "fr:title:pamir",
+      "fr:title:vallée de ferghana",
+      "fr:title:alexandre le grand"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Vers la Méditerranée",
+     "level": 1,
+     "article_keys": [
+      "fr:title:empire parthe",
+      "fr:title:sassanides",
+      "fr:title:ctésiphon",
+      "fr:title:ispahan",
+      "fr:title:bagdad",
+      "fr:title:palmyre",
+      "fr:title:antioche",
+      "fr:title:alep",
+      "fr:title:constantinople",
+      "fr:title:venise"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Voyageurs et conquérants",
+     "level": 1,
+     "article_keys": [
+      "fr:title:marco polo",
+      "fr:title:le livre de marco polo",
+      "fr:title:ibn battûta",
+      "fr:title:guillaume de rubrouck",
+      "fr:title:jean de plan carpin",
+      "fr:title:gengis khan",
+      "fr:title:empire mongol",
+      "fr:title:kubilai khan",
+      "fr:title:tamerlan"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Croyances et redécouvertes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bouddhisme",
+      "fr:title:manichéisme",
+      "fr:title:église de l'orient",
+      "fr:title:art gréco-bouddhique",
+      "fr:title:peste noire",
+      "fr:title:aurel stein",
+      "fr:title:paul pelliot",
+      "fr:title:sven hedin",
+      "fr:title:nouvelle route de la soie"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:route de la soie",
+    "fr:title:soie",
+    "fr:title:sériciculture",
+    "fr:title:caravane (convoi)",
+    "fr:title:caravansérail",
+    "fr:title:chameau de bactriane",
+    "fr:title:dromadaire",
+    "fr:title:histoire du commerce des épices",
+    "fr:title:papier",
+    "fr:title:poudre noire",
+    "fr:title:porcelaine",
+    "fr:title:jade",
+    "fr:title:xi'an",
+    "fr:title:dynastie han",
+    "fr:title:dynastie tang",
+    "fr:title:zhang qian",
+    "fr:title:corridor du hexi",
+    "fr:title:dunhuang",
+    "fr:title:grottes de mogao",
+    "fr:title:grande muraille",
+    "fr:title:désert du taklamakan",
+    "fr:title:kachgar",
+    "fr:title:tourfan",
+    "fr:title:xuanzang",
+    "fr:title:asie centrale",
+    "fr:title:sogdiane",
+    "fr:title:sogdiens",
+    "fr:title:samarcande",
+    "fr:title:boukhara",
+    "fr:title:khiva",
+    "fr:title:merv",
+    "fr:title:bactriane",
+    "fr:title:empire kouchan",
+    "fr:title:pamir",
+    "fr:title:vallée de ferghana",
+    "fr:title:alexandre le grand",
+    "fr:title:empire parthe",
+    "fr:title:sassanides",
+    "fr:title:ctésiphon",
+    "fr:title:ispahan",
+    "fr:title:bagdad",
+    "fr:title:palmyre",
+    "fr:title:antioche",
+    "fr:title:alep",
+    "fr:title:constantinople",
+    "fr:title:venise",
+    "fr:title:marco polo",
+    "fr:title:le livre de marco polo",
+    "fr:title:ibn battûta",
+    "fr:title:guillaume de rubrouck",
+    "fr:title:jean de plan carpin",
+    "fr:title:gengis khan",
+    "fr:title:empire mongol",
+    "fr:title:kubilai khan",
+    "fr:title:tamerlan",
+    "fr:title:bouddhisme",
+    "fr:title:manichéisme",
+    "fr:title:église de l'orient",
+    "fr:title:art gréco-bouddhique",
+    "fr:title:peste noire",
+    "fr:title:aurel stein",
+    "fr:title:paul pelliot",
+    "fr:title:sven hedin",
+    "fr:title:nouvelle route de la soie"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Registan_square_Samarkand.jpg",
+    "title": "Registan_square_Samarkand.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Camelus_bactrianus_in_western_Mongolia_06.jpg",
+    "title": "Camelus_bactrianus_in_western_Mongolia_06.jpg"
+   }
+  }
+ ]
+}
