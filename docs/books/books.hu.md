@@ -16,7 +16,7 @@ Ez a könyvtár kétféle könyvet tartalmaz.
 A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa meg ugyanezt a licencet); minden fotó licence a saját fájloldalán szerepel. Válasszon témát.
 
 <div class="stats">
-<div markdown="span">**2 könyv** generált</div>
+<div markdown="span">**3 könyv** generált</div>
 <div markdown="span">**193 könyv** a közreműködőktől</div>
 </div>
 
@@ -26,7 +26,7 @@ A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa
 <div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Állatok</h4></a><p>13 könyv</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Növények és kert</h4></a><p>6 könyv</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Tenger és víz</h4></a><p>0 könyv</p></div>
-<div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Föld és környezet</h4></a><p>3 könyv</p></div>
+<div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Föld és környezet</h4></a><p>4 könyv</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Világűr</h4></a><p>4 könyv</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Tudomány</h4></a><p>19 könyv</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Egészség és emberi test</h4></a><p>7 könyv</p></div>
