@@ -1,0 +1,1537 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-mesopotamia",
+   "name": "メソポタミア",
+   "book_title": "メソポタミア",
+   "book_subtitle": "古代と神話：シュメール、バビロン、アッシリア……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "ティグリス川とユーフラテス川のあいだに、都市、文字、法典、帝国が生まれました。粘土に刻まれた歴史をたどります。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。残った記事は161本です。\n\n第1章では、二つの川が流れる土地と、もっとも古い文化を紹介します。第2章から第5章は、時代の順に進みます。シュメールの都市国家とアッカド帝国、ハンムラビのバビロン、アッシリアの王たち、そして新バビロニアからペルシア、アレクサンドロスまでです。第6章は神々と「ギルガメシュ叙事詩」、第7章は楔形文字、数学、日用の品々、最後の章は碑文の解読と発掘にたずさわった人びとの話です。人名が多いので、まず「メソポタミア」「シュメール」「バビロン」「アッシリア」の4本を読むとよいでしょう。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙はベルリンのペルガモン博物館にあるイシュタル門、最後のページはウルのジッグラトです。結びには、土井晩翠が作詞した「荒城の月」を選びました。栄えた城の跡を、昔と変わらない月が照らしています。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 古代の王の年代にはいくつかの数え方があり、記事によって異なることがあります。神や人の名前の表記も一つではなく、この本では各記事の題名をそのまま使っています。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "荒城の月 — 土井晩翠\n\n春高楼の花の宴\n巡る盃影さして\n千代の松が枝分け出でし\n昔の光今いづこ\n\n秋陣営の霜の色\n鳴きゆく雁の数見せて\n植うる剣に照り沿ひし\n昔の光今いづこ\n\n今荒城の夜半の月\n変はらぬ光誰がためぞ\n垣に残るはただ葛\n松に歌ふはただ嵐\n\n天上影は変はらねど\n栄枯は移る世の姿\n映さむとてか今も尚\nああ荒城の夜半の月\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E8%8D%92%E5%9F%8E%E3%81%AE%E6%9C%88",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "メソポタミア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%BD%E3%83%9D%E3%82%BF%E3%83%9F%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "ティグリス川",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%82%B0%E3%83%AA%E3%82%B9%E5%B7%9D",
+     "selected": true
+    },
+    {
+     "title": "ユーフラテス川",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%BC%E3%83%95%E3%83%A9%E3%83%86%E3%82%B9%E5%B7%9D",
+     "selected": true
+    },
+    {
+     "title": "肥沃な三日月地帯",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%B2%83%E3%81%AA%E4%B8%89%E6%97%A5%E6%9C%88%E5%9C%B0%E5%B8%AF",
+     "selected": true
+    },
+    {
+     "title": "ジャズィーラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%BA%E3%82%A3%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "灌漑",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%81%8C%E6%BC%91",
+     "selected": true
+    },
+    {
+     "title": "遺丘",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%81%BA%E4%B8%98",
+     "selected": true
+    },
+    {
+     "title": "ハッスーナ文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%B9%E3%83%BC%E3%83%8A%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ウバイド文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%90%E3%82%A4%E3%83%89%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ウルク文化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%82%AF%E6%96%87%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "ジェムデト・ナスル期",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%A0%E3%83%87%E3%83%88%E3%83%BB%E3%83%8A%E3%82%B9%E3%83%AB%E6%9C%9F",
+     "selected": true
+    },
+    {
+     "title": "シュメール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "初期王朝時代 (メソポタミア)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%9D%E6%9C%9F%E7%8E%8B%E6%9C%9D%E6%99%82%E4%BB%A3_%28%E3%83%A1%E3%82%BD%E3%83%9D%E3%82%BF%E3%83%9F%E3%82%A2%29",
+     "selected": true
+    },
+    {
+     "title": "ウルク (メソポタミア)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%82%AF_%28%E3%83%A1%E3%82%BD%E3%83%9D%E3%82%BF%E3%83%9F%E3%82%A2%29",
+     "selected": true
+    },
+    {
+     "title": "エリドゥ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%89%E3%82%A5",
+     "selected": true
+    },
+    {
+     "title": "ウル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ラガシュ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%AC%E3%82%B7%E3%83%A5",
+     "selected": true
+    },
+    {
+     "title": "ウンマ (シュメールの都市国家)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%9E_%28%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AE%E9%83%BD%E5%B8%82%E5%9B%BD%E5%AE%B6%29",
+     "selected": true
+    },
+    {
+     "title": "ニップル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%83%E3%83%97%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "キシュ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%B7%E3%83%A5",
+     "selected": true
+    },
+    {
+     "title": "シュルッパク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%83%E3%83%91%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "シッパル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%83%E3%83%91%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "シュメール王名表",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB%E7%8E%8B%E5%90%8D%E8%A1%A8",
+     "selected": true
+    },
+    {
+     "title": "エアンナトゥム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A2%E3%83%B3%E3%83%8A%E3%83%88%E3%82%A5%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "ウルイニムギナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%82%A4%E3%83%8B%E3%83%A0%E3%82%AE%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "ルガルザゲシ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AC%E3%83%AB%E3%82%B6%E3%82%B2%E3%82%B7",
+     "selected": true
+    },
+    {
+     "title": "ウルのスタンダード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "アッカド帝国",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%AB%E3%83%89%E5%B8%9D%E5%9B%BD",
+     "selected": true
+    },
+    {
+     "title": "アッカド",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%AB%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "サルゴン (アッカド王)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AB%E3%82%B4%E3%83%B3_%28%E3%82%A2%E3%83%83%E3%82%AB%E3%83%89%E7%8E%8B%29",
+     "selected": true
+    },
+    {
+     "title": "エンヘドゥアンナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%83%98%E3%83%89%E3%82%A5%E3%82%A2%E3%83%B3%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "ナラム・シン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A9%E3%83%A0%E3%83%BB%E3%82%B7%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "グティ人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%86%E3%82%A3%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "グデア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%87%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "ウル第3王朝",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E7%AC%AC3%E7%8E%8B%E6%9C%9D",
+     "selected": true
+    },
+    {
+     "title": "ウル・ナンム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%83%BB%E3%83%8A%E3%83%B3%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "シュルギ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AB%E3%82%AE",
+     "selected": true
+    },
+    {
+     "title": "エ・テメン・ニグル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%BB%E3%83%86%E3%83%A1%E3%83%B3%E3%83%BB%E3%83%8B%E3%82%B0%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "バビロニア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%93%E3%83%AD%E3%83%8B%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "バビロン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%93%E3%83%AD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "アムル人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A0%E3%83%AB%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "イシン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ラルサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%AB%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "エシュヌンナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B7%E3%83%A5%E3%83%8C%E3%83%B3%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "マリ (シリア)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA_%28%E3%82%B7%E3%83%AA%E3%82%A2%29",
+     "selected": true
+    },
+    {
+     "title": "ジムリ・リム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A0%E3%83%AA%E3%83%BB%E3%83%AA%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "バビロン第1王朝",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%93%E3%83%AD%E3%83%B3%E7%AC%AC1%E7%8E%8B%E6%9C%9D",
+     "selected": true
+    },
+    {
+     "title": "ハンムラビ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%A0%E3%83%A9%E3%83%93",
+     "selected": true
+    },
+    {
+     "title": "ハンムラビ法典",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%A0%E3%83%A9%E3%83%93%E6%B3%95%E5%85%B8",
+     "selected": true
+    },
+    {
+     "title": "サムス・イルナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%AB%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "ヒッタイト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%83%E3%82%BF%E3%82%A4%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "カッシート人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%82%B7%E3%83%BC%E3%83%88%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "ミタンニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%BF%E3%83%B3%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "フルリ人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AB%E3%83%AA%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "エラム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%A9%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "スーサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "ネブカドネザル1世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%96%E3%82%AB%E3%83%89%E3%83%8D%E3%82%B6%E3%83%AB1%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "アラム人",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%83%A0%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "カルデア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%87%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "エブラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%96%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "アマルナ文書",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%AB%E3%83%8A%E6%96%87%E6%9B%B8",
+     "selected": true
+    },
+    {
+     "title": "アッシリア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%B7%E3%83%AA%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "アッシュル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "古アッシリア時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E3%82%A2%E3%83%83%E3%82%B7%E3%83%AA%E3%82%A2%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "キュルテペ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%83%AB%E3%83%86%E3%83%9A",
+     "selected": true
+    },
+    {
+     "title": "シャムシ・アダド1世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%A0%E3%82%B7%E3%83%BB%E3%82%A2%E3%83%80%E3%83%891%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "中アッシリア時代",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E3%82%A2%E3%83%83%E3%82%B7%E3%83%AA%E3%82%A2%E6%99%82%E4%BB%A3",
+     "selected": true
+    },
+    {
+     "title": "トゥクルティ・ニヌルタ1世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A5%E3%82%AF%E3%83%AB%E3%83%86%E3%82%A3%E3%83%BB%E3%83%8B%E3%83%8C%E3%83%AB%E3%82%BF1%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "ティグラト・ピレセル1世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%82%B0%E3%83%A9%E3%83%88%E3%83%BB%E3%83%94%E3%83%AC%E3%82%BB%E3%83%AB1%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "新アッシリア帝国",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E3%82%A2%E3%83%83%E3%82%B7%E3%83%AA%E3%82%A2%E5%B8%9D%E5%9B%BD",
+     "selected": true
+    },
+    {
+     "title": "アッシュル・ナツィルパル2世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%BB%E3%83%8A%E3%83%84%E3%82%A3%E3%83%AB%E3%83%91%E3%83%AB2%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "ニムルド",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A0%E3%83%AB%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "シャルマネセル3世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%9E%E3%83%8D%E3%82%BB%E3%83%AB3%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "黒色オベリスク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E8%89%B2%E3%82%AA%E3%83%99%E3%83%AA%E3%82%B9%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "サンムラマート",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%A0%E3%83%A9%E3%83%9E%E3%83%BC%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "セミラミス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%9F%E3%83%A9%E3%83%9F%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ティグラト・ピレセル3世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%82%B0%E3%83%A9%E3%83%88%E3%83%BB%E3%83%94%E3%83%AC%E3%82%BB%E3%83%AB3%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "サルゴン2世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AB%E3%82%B4%E3%83%B32%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "ドゥル・シャルキン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%A5%E3%83%AB%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%AD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "センナケリブ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%83%8A%E3%82%B1%E3%83%AA%E3%83%96",
+     "selected": true
+    },
+    {
+     "title": "ニネヴェ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%8D%E3%83%B4%E3%82%A7",
+     "selected": true
+    },
+    {
+     "title": "エサルハドン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B5%E3%83%AB%E3%83%8F%E3%83%89%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "アッシュルバニパル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%90%E3%83%8B%E3%83%91%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "アッシュルバニパルの図書館",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%90%E3%83%8B%E3%83%91%E3%83%AB%E3%81%AE%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+     "selected": true
+    },
+    {
+     "title": "ウラルトゥ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%A9%E3%83%AB%E3%83%88%E3%82%A5",
+     "selected": true
+    },
+    {
+     "title": "新バビロニア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%90%E3%83%93%E3%83%AD%E3%83%8B%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "ナボポラッサル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9C%E3%83%9D%E3%83%A9%E3%83%83%E3%82%B5%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ネブカドネザル2世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%96%E3%82%AB%E3%83%89%E3%83%8D%E3%82%B6%E3%83%AB2%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "イシュタル門",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%83%A5%E3%82%BF%E3%83%AB%E9%96%80",
+     "selected": true
+    },
+    {
+     "title": "エ・テメン・アン・キ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%BB%E3%83%86%E3%83%A1%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%AD",
+     "selected": true
+    },
+    {
+     "title": "エサギラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B5%E3%82%AE%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "バベルの塔",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%99%E3%83%AB%E3%81%AE%E5%A1%94",
+     "selected": true
+    },
+    {
+     "title": "バビロンの空中庭園",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%93%E3%83%AD%E3%83%B3%E3%81%AE%E7%A9%BA%E4%B8%AD%E5%BA%AD%E5%9C%92",
+     "selected": true
+    },
+    {
+     "title": "バビロン捕囚",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%93%E3%83%AD%E3%83%B3%E6%8D%95%E5%9B%9A",
+     "selected": true
+    },
+    {
+     "title": "ナボニドゥス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9C%E3%83%8B%E3%83%89%E3%82%A5%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ベルシャザル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%82%B7%E3%83%A3%E3%82%B6%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "キュロス2世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%83%AD%E3%82%B92%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "キュロス・シリンダー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%83%AD%E3%82%B9%E3%83%BB%E3%82%B7%E3%83%AA%E3%83%B3%E3%83%80%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "アケメネス朝",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B1%E3%83%A1%E3%83%8D%E3%82%B9%E6%9C%9D",
+     "selected": true
+    },
+    {
+     "title": "アレクサンドロス3世",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AD%E3%82%B93%E4%B8%96",
+     "selected": true
+    },
+    {
+     "title": "セレウコス朝",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AC%E3%82%A6%E3%82%B3%E3%82%B9%E6%9C%9D",
+     "selected": true
+    },
+    {
+     "title": "セレウキア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AC%E3%82%A6%E3%82%AD%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "ベロッソス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AD%E3%83%83%E3%82%BD%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "パルティア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AB%E3%83%86%E3%82%A3%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "クテシフォン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%86%E3%82%B7%E3%83%95%E3%82%A9%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ハトラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%88%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "アヌ (メソポタミア神話)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8C_%28%E3%83%A1%E3%82%BD%E3%83%9D%E3%82%BF%E3%83%9F%E3%82%A2%E7%A5%9E%E8%A9%B1%29",
+     "selected": true
+    },
+    {
+     "title": "エンリル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%83%AA%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "エンキ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%82%AD",
+     "selected": true
+    },
+    {
+     "title": "イシュタル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%83%A5%E3%82%BF%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "タンムーズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%B3%E3%83%A0%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "ニンフルサグ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%B3%E3%83%95%E3%83%AB%E3%82%B5%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "シン (メソポタミア神話)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%B3_%28%E3%83%A1%E3%82%BD%E3%83%9D%E3%82%BF%E3%83%9F%E3%82%A2%E7%A5%9E%E8%A9%B1%29",
+     "selected": true
+    },
+    {
+     "title": "シャマシュ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%9E%E3%82%B7%E3%83%A5",
+     "selected": true
+    },
+    {
+     "title": "マルドゥク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%83%89%E3%82%A5%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "ナブー (メソポタミア神話)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%96%E3%83%BC_%28%E3%83%A1%E3%82%BD%E3%83%9D%E3%82%BF%E3%83%9F%E3%82%A2%E7%A5%9E%E8%A9%B1%29",
+     "selected": true
+    },
+    {
+     "title": "アッシュル (神)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB_%28%E7%A5%9E%29",
+     "selected": true
+    },
+    {
+     "title": "ニヌルタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%8C%E3%83%AB%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "ネルガル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%AB%E3%82%AC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "エレシュキガル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AC%E3%82%B7%E3%83%A5%E3%82%AD%E3%82%AC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ティアマト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%82%A2%E3%83%9E%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "パズズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%BA%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "ラマシュトゥ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%9E%E3%82%B7%E3%83%A5%E3%83%88%E3%82%A5",
+     "selected": true
+    },
+    {
+     "title": "アヌンナキ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8C%E3%83%B3%E3%83%8A%E3%82%AD",
+     "selected": true
+    },
+    {
+     "title": "ジッグラト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%83%E3%82%B0%E3%83%A9%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "エヌマ・エリシュ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%8C%E3%83%9E%E3%83%BB%E3%82%A8%E3%83%AA%E3%82%B7%E3%83%A5",
+     "selected": true
+    },
+    {
+     "title": "ギルガメシュ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%AB%E3%82%AC%E3%83%A1%E3%82%B7%E3%83%A5",
+     "selected": true
+    },
+    {
+     "title": "ギルガメシュ叙事詩",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%AB%E3%82%AC%E3%83%A1%E3%82%B7%E3%83%A5%E5%8F%99%E4%BA%8B%E8%A9%A9",
+     "selected": true
+    },
+    {
+     "title": "エンキドゥ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%82%AD%E3%83%89%E3%82%A5",
+     "selected": true
+    },
+    {
+     "title": "フンババ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%B3%E3%83%90%E3%83%90",
+     "selected": true
+    },
+    {
+     "title": "エタナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%BF%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "楔形文字",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A5%94%E5%BD%A2%E6%96%87%E5%AD%97",
+     "selected": true
+    },
+    {
+     "title": "粘土板",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B2%98%E5%9C%9F%E6%9D%BF",
+     "selected": true
+    },
+    {
+     "title": "円筒印章",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%86%86%E7%AD%92%E5%8D%B0%E7%AB%A0",
+     "selected": true
+    },
+    {
+     "title": "スクライブ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%96",
+     "selected": true
+    },
+    {
+     "title": "シュメール語",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB%E8%AA%9E",
+     "selected": true
+    },
+    {
+     "title": "アッカド語",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%AB%E3%83%89%E8%AA%9E",
+     "selected": true
+    },
+    {
+     "title": "シュメール文学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB%E6%96%87%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "バビロニア数学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%93%E3%83%AD%E3%83%8B%E3%82%A2%E6%95%B0%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "六十進法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E5%8D%81%E9%80%B2%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "プリンプトン322",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%83%97%E3%83%88%E3%83%B3322",
+     "selected": true
+    },
+    {
+     "title": "楔形文字法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A5%94%E5%BD%A2%E6%96%87%E5%AD%97%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ウル・ナンム法典",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%83%BB%E3%83%8A%E3%83%B3%E3%83%A0%E6%B3%95%E5%85%B8",
+     "selected": true
+    },
+    {
+     "title": "エアナーシルへの苦情粘土板",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A2%E3%83%8A%E3%83%BC%E3%82%B7%E3%83%AB%E3%81%B8%E3%81%AE%E8%8B%A6%E6%83%85%E7%B2%98%E5%9C%9F%E6%9D%BF",
+     "selected": true
+    },
+    {
+     "title": "泥煉瓦",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%A5%E7%85%89%E7%93%A6",
+     "selected": true
+    },
+    {
+     "title": "ウルクの大杯",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%82%AF%E3%81%AE%E5%A4%A7%E6%9D%AF",
+     "selected": true
+    },
+    {
+     "title": "ウルの竪琴",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%81%AE%E7%AB%AA%E7%90%B4",
+     "selected": true
+    },
+    {
+     "title": "ウル王朝のゲーム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E7%8E%8B%E6%9C%9D%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "アッシリア学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%82%B7%E3%83%AA%E3%82%A2%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "ベヒストゥン碑文",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%92%E3%82%B9%E3%83%88%E3%82%A5%E3%83%B3%E7%A2%91%E6%96%87",
+     "selected": true
+    },
+    {
+     "title": "ゲオルク・フリードリヒ・グローテフェント",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%82%AA%E3%83%AB%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%86%E3%83%95%E3%82%A7%E3%83%B3%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ヘンリー・ローリンソン (初代準男爵)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%BD%E3%83%B3_%28%E5%88%9D%E4%BB%A3%E6%BA%96%E7%94%B7%E7%88%B5%29",
+     "selected": true
+    },
+    {
+     "title": "エドワード・ヒンクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%92%E3%83%B3%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ジュール・オッペール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%AA%E3%83%83%E3%83%9A%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ポール＝エミール・ボッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%AB%EF%BC%9D%E3%82%A8%E3%83%9F%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%9C%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "オースティン・ヘンリー・レヤード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%AC%E3%83%A4%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "ジョージ・スミス (考古学者)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%B9%E3%83%9F%E3%82%B9_%28%E8%80%83%E5%8F%A4%E5%AD%A6%E8%80%85%29",
+     "selected": true
+    },
+    {
+     "title": "ガートルード・ベル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%BC%E3%83%88%E3%83%AB%E3%83%BC%E3%83%89%E3%83%BB%E3%83%99%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "レオナード・ウーリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AA%E3%83%8A%E3%83%BC%E3%83%89%E3%83%BB%E3%82%A6%E3%83%BC%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ペルガモン博物館",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%AB%E3%82%AC%E3%83%A2%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "selected": true
+    },
+    {
+     "title": "イラク国立博物館",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%A9%E3%82%AF%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "二つの川のあいだの土地",
+     "level": 1,
+     "article_keys": [
+      "ja:title:メソポタミア",
+      "ja:title:ティグリス川",
+      "ja:title:ユーフラテス川",
+      "ja:title:肥沃な三日月地帯",
+      "ja:title:ジャズィーラ",
+      "ja:title:灌漑",
+      "ja:title:遺丘",
+      "ja:title:ハッスーナ文化",
+      "ja:title:ウバイド文化",
+      "ja:title:ウルク文化",
+      "ja:title:ジェムデト・ナスル期"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "シュメールとアッカド",
+     "level": 1,
+     "article_keys": [
+      "ja:title:シュメール",
+      "ja:title:初期王朝時代 (メソポタミア)",
+      "ja:title:ウルク (メソポタミア)",
+      "ja:title:エリドゥ",
+      "ja:title:ウル",
+      "ja:title:ラガシュ",
+      "ja:title:ウンマ (シュメールの都市国家)",
+      "ja:title:ニップル",
+      "ja:title:キシュ",
+      "ja:title:シュルッパク",
+      "ja:title:シッパル",
+      "ja:title:シュメール王名表",
+      "ja:title:エアンナトゥム",
+      "ja:title:ウルイニムギナ",
+      "ja:title:ルガルザゲシ",
+      "ja:title:ウルのスタンダード",
+      "ja:title:アッカド帝国",
+      "ja:title:アッカド",
+      "ja:title:サルゴン (アッカド王)",
+      "ja:title:エンヘドゥアンナ",
+      "ja:title:ナラム・シン",
+      "ja:title:グティ人",
+      "ja:title:グデア",
+      "ja:title:ウル第3王朝",
+      "ja:title:ウル・ナンム",
+      "ja:title:シュルギ",
+      "ja:title:エ・テメン・ニグル"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "バビロンとその隣国",
+     "level": 1,
+     "article_keys": [
+      "ja:title:バビロニア",
+      "ja:title:バビロン",
+      "ja:title:アムル人",
+      "ja:title:イシン",
+      "ja:title:ラルサ",
+      "ja:title:エシュヌンナ",
+      "ja:title:マリ (シリア)",
+      "ja:title:ジムリ・リム",
+      "ja:title:バビロン第1王朝",
+      "ja:title:ハンムラビ",
+      "ja:title:ハンムラビ法典",
+      "ja:title:サムス・イルナ",
+      "ja:title:ヒッタイト",
+      "ja:title:カッシート人",
+      "ja:title:ミタンニ",
+      "ja:title:フルリ人",
+      "ja:title:エラム",
+      "ja:title:スーサ",
+      "ja:title:ネブカドネザル1世",
+      "ja:title:アラム人",
+      "ja:title:カルデア",
+      "ja:title:エブラ",
+      "ja:title:アマルナ文書"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "アッシリア",
+     "level": 1,
+     "article_keys": [
+      "ja:title:アッシリア",
+      "ja:title:アッシュル",
+      "ja:title:古アッシリア時代",
+      "ja:title:キュルテペ",
+      "ja:title:シャムシ・アダド1世",
+      "ja:title:中アッシリア時代",
+      "ja:title:トゥクルティ・ニヌルタ1世",
+      "ja:title:ティグラト・ピレセル1世",
+      "ja:title:新アッシリア帝国",
+      "ja:title:アッシュル・ナツィルパル2世",
+      "ja:title:ニムルド",
+      "ja:title:シャルマネセル3世",
+      "ja:title:黒色オベリスク",
+      "ja:title:サンムラマート",
+      "ja:title:セミラミス",
+      "ja:title:ティグラト・ピレセル3世",
+      "ja:title:サルゴン2世",
+      "ja:title:ドゥル・シャルキン",
+      "ja:title:センナケリブ",
+      "ja:title:ニネヴェ",
+      "ja:title:エサルハドン",
+      "ja:title:アッシュルバニパル",
+      "ja:title:アッシュルバニパルの図書館",
+      "ja:title:ウラルトゥ"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "ネブカドネザル2世からアレクサンドロスへ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:新バビロニア",
+      "ja:title:ナボポラッサル",
+      "ja:title:ネブカドネザル2世",
+      "ja:title:イシュタル門",
+      "ja:title:エ・テメン・アン・キ",
+      "ja:title:エサギラ",
+      "ja:title:バベルの塔",
+      "ja:title:バビロンの空中庭園",
+      "ja:title:バビロン捕囚",
+      "ja:title:ナボニドゥス",
+      "ja:title:ベルシャザル",
+      "ja:title:キュロス2世",
+      "ja:title:キュロス・シリンダー",
+      "ja:title:アケメネス朝",
+      "ja:title:アレクサンドロス3世",
+      "ja:title:セレウコス朝",
+      "ja:title:セレウキア",
+      "ja:title:ベロッソス",
+      "ja:title:パルティア",
+      "ja:title:クテシフォン",
+      "ja:title:ハトラ"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "神々と物語",
+     "level": 1,
+     "article_keys": [
+      "ja:title:アヌ (メソポタミア神話)",
+      "ja:title:エンリル",
+      "ja:title:エンキ",
+      "ja:title:イシュタル",
+      "ja:title:タンムーズ",
+      "ja:title:ニンフルサグ",
+      "ja:title:シン (メソポタミア神話)",
+      "ja:title:シャマシュ",
+      "ja:title:マルドゥク",
+      "ja:title:ナブー (メソポタミア神話)",
+      "ja:title:アッシュル (神)",
+      "ja:title:ニヌルタ",
+      "ja:title:ネルガル",
+      "ja:title:エレシュキガル",
+      "ja:title:ティアマト",
+      "ja:title:パズズ",
+      "ja:title:ラマシュトゥ",
+      "ja:title:アヌンナキ",
+      "ja:title:ジッグラト",
+      "ja:title:エヌマ・エリシュ",
+      "ja:title:ギルガメシュ",
+      "ja:title:ギルガメシュ叙事詩",
+      "ja:title:エンキドゥ",
+      "ja:title:フンババ",
+      "ja:title:エタナ"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "書く、数える、建てる",
+     "level": 1,
+     "article_keys": [
+      "ja:title:楔形文字",
+      "ja:title:粘土板",
+      "ja:title:円筒印章",
+      "ja:title:スクライブ",
+      "ja:title:シュメール語",
+      "ja:title:アッカド語",
+      "ja:title:シュメール文学",
+      "ja:title:バビロニア数学",
+      "ja:title:六十進法",
+      "ja:title:プリンプトン322",
+      "ja:title:楔形文字法",
+      "ja:title:ウル・ナンム法典",
+      "ja:title:エアナーシルへの苦情粘土板",
+      "ja:title:泥煉瓦",
+      "ja:title:ウルクの大杯",
+      "ja:title:ウルの竪琴",
+      "ja:title:ウル王朝のゲーム"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "再発見",
+     "level": 1,
+     "article_keys": [
+      "ja:title:アッシリア学",
+      "ja:title:ベヒストゥン碑文",
+      "ja:title:ゲオルク・フリードリヒ・グローテフェント",
+      "ja:title:ヘンリー・ローリンソン (初代準男爵)",
+      "ja:title:エドワード・ヒンクス",
+      "ja:title:ジュール・オッペール",
+      "ja:title:ポール＝エミール・ボッタ",
+      "ja:title:オースティン・ヘンリー・レヤード",
+      "ja:title:ジョージ・スミス (考古学者)",
+      "ja:title:ガートルード・ベル",
+      "ja:title:レオナード・ウーリー",
+      "ja:title:ペルガモン博物館",
+      "ja:title:イラク国立博物館"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:メソポタミア",
+    "ja:title:ティグリス川",
+    "ja:title:ユーフラテス川",
+    "ja:title:肥沃な三日月地帯",
+    "ja:title:ジャズィーラ",
+    "ja:title:灌漑",
+    "ja:title:遺丘",
+    "ja:title:ハッスーナ文化",
+    "ja:title:ウバイド文化",
+    "ja:title:ウルク文化",
+    "ja:title:ジェムデト・ナスル期",
+    "ja:title:シュメール",
+    "ja:title:初期王朝時代 (メソポタミア)",
+    "ja:title:ウルク (メソポタミア)",
+    "ja:title:エリドゥ",
+    "ja:title:ウル",
+    "ja:title:ラガシュ",
+    "ja:title:ウンマ (シュメールの都市国家)",
+    "ja:title:ニップル",
+    "ja:title:キシュ",
+    "ja:title:シュルッパク",
+    "ja:title:シッパル",
+    "ja:title:シュメール王名表",
+    "ja:title:エアンナトゥム",
+    "ja:title:ウルイニムギナ",
+    "ja:title:ルガルザゲシ",
+    "ja:title:ウルのスタンダード",
+    "ja:title:アッカド帝国",
+    "ja:title:アッカド",
+    "ja:title:サルゴン (アッカド王)",
+    "ja:title:エンヘドゥアンナ",
+    "ja:title:ナラム・シン",
+    "ja:title:グティ人",
+    "ja:title:グデア",
+    "ja:title:ウル第3王朝",
+    "ja:title:ウル・ナンム",
+    "ja:title:シュルギ",
+    "ja:title:エ・テメン・ニグル",
+    "ja:title:バビロニア",
+    "ja:title:バビロン",
+    "ja:title:アムル人",
+    "ja:title:イシン",
+    "ja:title:ラルサ",
+    "ja:title:エシュヌンナ",
+    "ja:title:マリ (シリア)",
+    "ja:title:ジムリ・リム",
+    "ja:title:バビロン第1王朝",
+    "ja:title:ハンムラビ",
+    "ja:title:ハンムラビ法典",
+    "ja:title:サムス・イルナ",
+    "ja:title:ヒッタイト",
+    "ja:title:カッシート人",
+    "ja:title:ミタンニ",
+    "ja:title:フルリ人",
+    "ja:title:エラム",
+    "ja:title:スーサ",
+    "ja:title:ネブカドネザル1世",
+    "ja:title:アラム人",
+    "ja:title:カルデア",
+    "ja:title:エブラ",
+    "ja:title:アマルナ文書",
+    "ja:title:アッシリア",
+    "ja:title:アッシュル",
+    "ja:title:古アッシリア時代",
+    "ja:title:キュルテペ",
+    "ja:title:シャムシ・アダド1世",
+    "ja:title:中アッシリア時代",
+    "ja:title:トゥクルティ・ニヌルタ1世",
+    "ja:title:ティグラト・ピレセル1世",
+    "ja:title:新アッシリア帝国",
+    "ja:title:アッシュル・ナツィルパル2世",
+    "ja:title:ニムルド",
+    "ja:title:シャルマネセル3世",
+    "ja:title:黒色オベリスク",
+    "ja:title:サンムラマート",
+    "ja:title:セミラミス",
+    "ja:title:ティグラト・ピレセル3世",
+    "ja:title:サルゴン2世",
+    "ja:title:ドゥル・シャルキン",
+    "ja:title:センナケリブ",
+    "ja:title:ニネヴェ",
+    "ja:title:エサルハドン",
+    "ja:title:アッシュルバニパル",
+    "ja:title:アッシュルバニパルの図書館",
+    "ja:title:ウラルトゥ",
+    "ja:title:新バビロニア",
+    "ja:title:ナボポラッサル",
+    "ja:title:ネブカドネザル2世",
+    "ja:title:イシュタル門",
+    "ja:title:エ・テメン・アン・キ",
+    "ja:title:エサギラ",
+    "ja:title:バベルの塔",
+    "ja:title:バビロンの空中庭園",
+    "ja:title:バビロン捕囚",
+    "ja:title:ナボニドゥス",
+    "ja:title:ベルシャザル",
+    "ja:title:キュロス2世",
+    "ja:title:キュロス・シリンダー",
+    "ja:title:アケメネス朝",
+    "ja:title:アレクサンドロス3世",
+    "ja:title:セレウコス朝",
+    "ja:title:セレウキア",
+    "ja:title:ベロッソス",
+    "ja:title:パルティア",
+    "ja:title:クテシフォン",
+    "ja:title:ハトラ",
+    "ja:title:アヌ (メソポタミア神話)",
+    "ja:title:エンリル",
+    "ja:title:エンキ",
+    "ja:title:イシュタル",
+    "ja:title:タンムーズ",
+    "ja:title:ニンフルサグ",
+    "ja:title:シン (メソポタミア神話)",
+    "ja:title:シャマシュ",
+    "ja:title:マルドゥク",
+    "ja:title:ナブー (メソポタミア神話)",
+    "ja:title:アッシュル (神)",
+    "ja:title:ニヌルタ",
+    "ja:title:ネルガル",
+    "ja:title:エレシュキガル",
+    "ja:title:ティアマト",
+    "ja:title:パズズ",
+    "ja:title:ラマシュトゥ",
+    "ja:title:アヌンナキ",
+    "ja:title:ジッグラト",
+    "ja:title:エヌマ・エリシュ",
+    "ja:title:ギルガメシュ",
+    "ja:title:ギルガメシュ叙事詩",
+    "ja:title:エンキドゥ",
+    "ja:title:フンババ",
+    "ja:title:エタナ",
+    "ja:title:楔形文字",
+    "ja:title:粘土板",
+    "ja:title:円筒印章",
+    "ja:title:スクライブ",
+    "ja:title:シュメール語",
+    "ja:title:アッカド語",
+    "ja:title:シュメール文学",
+    "ja:title:バビロニア数学",
+    "ja:title:六十進法",
+    "ja:title:プリンプトン322",
+    "ja:title:楔形文字法",
+    "ja:title:ウル・ナンム法典",
+    "ja:title:エアナーシルへの苦情粘土板",
+    "ja:title:泥煉瓦",
+    "ja:title:ウルクの大杯",
+    "ja:title:ウルの竪琴",
+    "ja:title:ウル王朝のゲーム",
+    "ja:title:アッシリア学",
+    "ja:title:ベヒストゥン碑文",
+    "ja:title:ゲオルク・フリードリヒ・グローテフェント",
+    "ja:title:ヘンリー・ローリンソン (初代準男爵)",
+    "ja:title:エドワード・ヒンクス",
+    "ja:title:ジュール・オッペール",
+    "ja:title:ポール＝エミール・ボッタ",
+    "ja:title:オースティン・ヘンリー・レヤード",
+    "ja:title:ジョージ・スミス (考古学者)",
+    "ja:title:ガートルード・ベル",
+    "ja:title:レオナード・ウーリー",
+    "ja:title:ペルガモン博物館",
+    "ja:title:イラク国立博物館"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}
