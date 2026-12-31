@@ -1,0 +1,956 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-grece-d-aujourd-hui",
+   "name": "La Grèce d'aujourd'hui",
+   "book_title": "La Grèce d'aujourd'hui",
+   "book_subtitle": "De l'indépendance à nos jours",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "La Grèce moderne, ses îles et ses villes, la guerre d'indépendance, Venizélos, les colonels, la crise de la dette, Cavafy, Theodorákis et la cuisine.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la Grèce moderne : son territoire, son histoire depuis l'indépendance et sa culture. La Grèce antique, traitée dans d'autres livres, n'y figure que par les lieux que l'on visite aujourd'hui. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier décrit la géographie, les régions et les îles. Le deuxième visite Athènes, Thessalonique et les autres villes. Le troisième suit l'histoire de l'État moderne, de la guerre d'indépendance à la crise de la dette. Le quatrième parle de la société et de l'économie. Les lettres et les arts viennent ensuite, puis la table et les fêtes.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le village d'Oia, à Santorin, et la dernière page un monastère des Météores. La conclusion est « L'Enfant » de Victor Hugo, pris sur Wikisource, écrit après le massacre de Chio, pendant la guerre d'indépendance.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. L'histoire politique y tient plus de place que la vie quotidienne et les petites îles.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Enfant\n\nLes turcs ont passé là. Tout est ruine et deuil.\nChio, l’île des vins, n’est plus qu’un sombre écueil,\nChio, qu’ombrageaient les charmilles,\nChio, qui dans les flots reflétait ses grands bois,\nSes coteaux, ses palais, et le soir quelquefois\nUn chœur dansant de jeunes filles.\n\nTout est désert. Mais non ; seul près des murs noircis,\nUn enfant aux yeux bleus, un enfant grec, assis,\nCourbait sa tête humiliée ;\nIl avait pour asile, il avait pour appui\nUne blanche aubépine, une fleur, comme lui\nDans le grand ravage oubliée.\n\nAh ! pauvre enfant, pieds nus sur les rocs anguleux !\nHélas ! pour essuyer les pleurs de tes yeux bleus\nComme le ciel et comme l’onde,\nPour que dans leur azur, de larmes orageux,\nPasse le vif éclair de la joie et des jeux,\nPour relever ta tête blonde,\n\nQue veux-tu ? Bel enfant, que te faut-il donner\nPour rattacher gaîment et gaîment ramener\nEn boucles sur ta blanche épaule\nCes cheveux, qui du fer n’ont pas subi l’affront,\nEt qui pleurent épars autour de ton beau front,\nComme les feuilles sur le saule ?\n\nQui pourrait dissiper tes chagrins nébuleux ?\nEst-ce d’avoir ce lys, bleu comme tes yeux bleus,\nQui d’Iran borde le puits sombre ?\nOu le fruit du tuba, de cet arbre si grand,\nQu’un cheval au galop met, toujours en courant,\nCent ans à sortir de son ombre ?\n\nVeux-tu, pour me sourire, un bel oiseau des bois,\nQui chante avec un chant plus doux que le hautbois,\nPlus éclatant que les cymbales ?\nQue veux-tu ? fleur, beau fruit, ou l’oiseau merveilleux ?\n— Ami, dit l’enfant grec, dit l’enfant aux yeux bleus,\nJe veux de la poudre et des balles.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Orientales/L%E2%80%99Enfant",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Géographie de la Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_de_la_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Mer Égée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_%C3%89g%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Mer Ionienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_Ionienne",
+     "selected": true
+    },
+    {
+     "title": "Péloponnèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9loponn%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Macédoine (Grèce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mac%C3%A9doine_%28Gr%C3%A8ce%29",
+     "selected": true
+    },
+    {
+     "title": "Thrace occidentale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thrace_occidentale",
+     "selected": true
+    },
+    {
+     "title": "Épire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pire",
+     "selected": true
+    },
+    {
+     "title": "Thessalie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thessalie",
+     "selected": true
+    },
+    {
+     "title": "Crète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Eubée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eub%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Cyclades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclades",
+     "selected": true
+    },
+    {
+     "title": "Dodécanèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dod%C3%A9can%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Sporades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sporades",
+     "selected": true
+    },
+    {
+     "title": "Îles Ioniennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Ioniennes",
+     "selected": true
+    },
+    {
+     "title": "Santorin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Santorin",
+     "selected": true
+    },
+    {
+     "title": "Mykonos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mykonos",
+     "selected": true
+    },
+    {
+     "title": "Rhodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhodes",
+     "selected": true
+    },
+    {
+     "title": "Corfou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corfou",
+     "selected": true
+    },
+    {
+     "title": "Lesbos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lesbos",
+     "selected": true
+    },
+    {
+     "title": "Mont Olympe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Olympe",
+     "selected": true
+    },
+    {
+     "title": "Pinde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinde",
+     "selected": true
+    },
+    {
+     "title": "Météores",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9ores",
+     "selected": true
+    },
+    {
+     "title": "Mont Athos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Athos",
+     "selected": true
+    },
+    {
+     "title": "Canal de Corinthe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_de_Corinthe",
+     "selected": true
+    },
+    {
+     "title": "Gorges de Samaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorges_de_Samaria",
+     "selected": true
+    },
+    {
+     "title": "Climat méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Climat_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Athènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Le Pirée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Pir%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Thessalonique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thessalonique",
+     "selected": true
+    },
+    {
+     "title": "Patras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patras",
+     "selected": true
+    },
+    {
+     "title": "Héraklion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9raklion",
+     "selected": true
+    },
+    {
+     "title": "La Canée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Can%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Larissa (Thessalie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Larissa_%28Thessalie%29",
+     "selected": true
+    },
+    {
+     "title": "Vólos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%B3los",
+     "selected": true
+    },
+    {
+     "title": "Ioánnina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Io%C3%A1nnina",
+     "selected": true
+    },
+    {
+     "title": "Nauplie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nauplie",
+     "selected": true
+    },
+    {
+     "title": "Kalamáta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kalam%C3%A1ta",
+     "selected": true
+    },
+    {
+     "title": "Kavála",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kav%C3%A1la",
+     "selected": true
+    },
+    {
+     "title": "Pláka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pl%C3%A1ka",
+     "selected": true
+    },
+    {
+     "title": "Place Sýntagma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Place_S%C3%BDntagma",
+     "selected": true
+    },
+    {
+     "title": "Acropole d'Athènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acropole_d%27Ath%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Musée de l'Acropole d'Athènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Acropole_d%27Ath%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Guerre d'indépendance grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_d%27ind%C3%A9pendance_grecque",
+     "selected": true
+    },
+    {
+     "title": "Massacre de Chios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massacre_de_Chios",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Navarin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Navarin",
+     "selected": true
+    },
+    {
+     "title": "Ioánnis Kapodístrias",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Io%C3%A1nnis_Kapod%C3%ADstrias",
+     "selected": true
+    },
+    {
+     "title": "Othon Ier (roi de Grèce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Othon_Ier_%28roi_de_Gr%C3%A8ce%29",
+     "selected": true
+    },
+    {
+     "title": "Elefthérios Venizélos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elefth%C3%A9rios_Veniz%C3%A9los",
+     "selected": true
+    },
+    {
+     "title": "Grande Idée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Id%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Guerre gréco-turque (1919-1922)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_gr%C3%A9co-turque_%281919-1922%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre italo-grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_italo-grecque",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Guerre civile grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_civile_grecque",
+     "selected": true
+    },
+    {
+     "title": "Dictature des colonels",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dictature_des_colonels",
+     "selected": true
+    },
+    {
+     "title": "Konstantínos Karamanlís (1907-1998)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Konstant%C3%ADnos_Karamanl%C3%ADs_%281907-1998%29",
+     "selected": true
+    },
+    {
+     "title": "Andréas Papandréou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9as_Papandr%C3%A9ou",
+     "selected": true
+    },
+    {
+     "title": "Crise de la dette publique grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_de_la_dette_publique_grecque",
+     "selected": true
+    },
+    {
+     "title": "Politique en Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_en_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Parlement grec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parlement_grec",
+     "selected": true
+    },
+    {
+     "title": "Démographie de la Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mographie_de_la_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Économie de la Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Tourisme en Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourisme_en_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Marine marchande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marine_marchande",
+     "selected": true
+    },
+    {
+     "title": "Église de Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_de_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Grec moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grec_moderne",
+     "selected": true
+    },
+    {
+     "title": "Alphabet grec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alphabet_grec",
+     "selected": true
+    },
+    {
+     "title": "Diaspora grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_grecque",
+     "selected": true
+    },
+    {
+     "title": "Chypre (pays)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chypre_%28pays%29",
+     "selected": true
+    },
+    {
+     "title": "Union européenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_europ%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Dionýsios Solomós",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dion%C3%BDsios_Solom%C3%B3s",
+     "selected": true
+    },
+    {
+     "title": "Constantin Cavafy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_Cavafy",
+     "selected": true
+    },
+    {
+     "title": "Georges Séféris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_S%C3%A9f%C3%A9ris",
+     "selected": true
+    },
+    {
+     "title": "Odysséas Elýtis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odyss%C3%A9as_El%C3%BDtis",
+     "selected": true
+    },
+    {
+     "title": "Níkos Kazantzákis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%ADkos_Kazantz%C3%A1kis",
+     "selected": true
+    },
+    {
+     "title": "Yánnis Rítsos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Y%C3%A1nnis_R%C3%ADtsos",
+     "selected": true
+    },
+    {
+     "title": "Míkis Theodorákis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%ADkis_Theodor%C3%A1kis",
+     "selected": true
+    },
+    {
+     "title": "Mános Hadjidákis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A1nos_Hadjid%C3%A1kis",
+     "selected": true
+    },
+    {
+     "title": "Maria Callas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maria_Callas",
+     "selected": true
+    },
+    {
+     "title": "Melina Mercouri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Melina_Mercouri",
+     "selected": true
+    },
+    {
+     "title": "Theo Angelopoulos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theo_Angelopoulos",
+     "selected": true
+    },
+    {
+     "title": "Zorba le Grec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zorba_le_Grec",
+     "selected": true
+    },
+    {
+     "title": "Rébétiko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9b%C3%A9tiko",
+     "selected": true
+    },
+    {
+     "title": "Bouzouki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouzouki",
+     "selected": true
+    },
+    {
+     "title": "Sirtaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirtaki",
+     "selected": true
+    },
+    {
+     "title": "Cuisine grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_grecque",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive",
+     "selected": true
+    },
+    {
+     "title": "Feta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feta",
+     "selected": true
+    },
+    {
+     "title": "Moussaka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moussaka",
+     "selected": true
+    },
+    {
+     "title": "Souvláki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souvl%C3%A1ki",
+     "selected": true
+    },
+    {
+     "title": "Tzatzíki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tzatz%C3%ADki",
+     "selected": true
+    },
+    {
+     "title": "Ouzo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouzo",
+     "selected": true
+    },
+    {
+     "title": "Retsina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Retsina",
+     "selected": true
+    },
+    {
+     "title": "Baklava",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baklava",
+     "selected": true
+    },
+    {
+     "title": "Pâques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2ques",
+     "selected": true
+    },
+    {
+     "title": "Komboloï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kombolo%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Jeux olympiques d'été de 2004",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2004",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Géographie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grèce",
+      "fr:title:géographie de la grèce",
+      "fr:title:mer égée",
+      "fr:title:mer ionienne",
+      "fr:title:péloponnèse",
+      "fr:title:macédoine (grèce)",
+      "fr:title:thrace occidentale",
+      "fr:title:épire",
+      "fr:title:thessalie",
+      "fr:title:crète",
+      "fr:title:eubée",
+      "fr:title:cyclades",
+      "fr:title:dodécanèse",
+      "fr:title:sporades",
+      "fr:title:îles ioniennes",
+      "fr:title:santorin",
+      "fr:title:mykonos",
+      "fr:title:rhodes",
+      "fr:title:corfou",
+      "fr:title:lesbos",
+      "fr:title:mont olympe",
+      "fr:title:pinde",
+      "fr:title:météores",
+      "fr:title:mont athos",
+      "fr:title:canal de corinthe",
+      "fr:title:gorges de samaria",
+      "fr:title:climat méditerranéen"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Villes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:athènes",
+      "fr:title:le pirée",
+      "fr:title:thessalonique",
+      "fr:title:patras",
+      "fr:title:héraklion",
+      "fr:title:la canée",
+      "fr:title:larissa (thessalie)",
+      "fr:title:vólos",
+      "fr:title:ioánnina",
+      "fr:title:nauplie",
+      "fr:title:kalamáta",
+      "fr:title:kavála",
+      "fr:title:pláka",
+      "fr:title:place sýntagma",
+      "fr:title:acropole d'athènes",
+      "fr:title:musée de l'acropole d'athènes"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "L'État moderne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de la grèce",
+      "fr:title:guerre d'indépendance grecque",
+      "fr:title:massacre de chios",
+      "fr:title:bataille de navarin",
+      "fr:title:ioánnis kapodístrias",
+      "fr:title:othon ier (roi de grèce)",
+      "fr:title:elefthérios venizélos",
+      "fr:title:grande idée",
+      "fr:title:guerre gréco-turque (1919-1922)",
+      "fr:title:guerre italo-grecque",
+      "fr:title:bataille de grèce",
+      "fr:title:guerre civile grecque",
+      "fr:title:dictature des colonels",
+      "fr:title:konstantínos karamanlís (1907-1998)",
+      "fr:title:andréas papandréou",
+      "fr:title:crise de la dette publique grecque"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Société et économie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:politique en grèce",
+      "fr:title:parlement grec",
+      "fr:title:démographie de la grèce",
+      "fr:title:économie de la grèce",
+      "fr:title:tourisme en grèce",
+      "fr:title:marine marchande",
+      "fr:title:église de grèce",
+      "fr:title:grec moderne",
+      "fr:title:alphabet grec",
+      "fr:title:diaspora grecque",
+      "fr:title:chypre (pays)",
+      "fr:title:union européenne"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Lettres et arts",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dionýsios solomós",
+      "fr:title:constantin cavafy",
+      "fr:title:georges séféris",
+      "fr:title:odysséas elýtis",
+      "fr:title:níkos kazantzákis",
+      "fr:title:yánnis rítsos",
+      "fr:title:míkis theodorákis",
+      "fr:title:mános hadjidákis",
+      "fr:title:maria callas",
+      "fr:title:melina mercouri",
+      "fr:title:theo angelopoulos",
+      "fr:title:zorba le grec",
+      "fr:title:rébétiko",
+      "fr:title:bouzouki",
+      "fr:title:sirtaki"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "À table et en fête",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine grecque",
+      "fr:title:huile d'olive",
+      "fr:title:feta",
+      "fr:title:moussaka",
+      "fr:title:souvláki",
+      "fr:title:tzatzíki",
+      "fr:title:ouzo",
+      "fr:title:retsina",
+      "fr:title:baklava",
+      "fr:title:pâques",
+      "fr:title:komboloï",
+      "fr:title:jeux olympiques d'été de 2004"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:grèce",
+    "fr:title:géographie de la grèce",
+    "fr:title:mer égée",
+    "fr:title:mer ionienne",
+    "fr:title:péloponnèse",
+    "fr:title:macédoine (grèce)",
+    "fr:title:thrace occidentale",
+    "fr:title:épire",
+    "fr:title:thessalie",
+    "fr:title:crète",
+    "fr:title:eubée",
+    "fr:title:cyclades",
+    "fr:title:dodécanèse",
+    "fr:title:sporades",
+    "fr:title:îles ioniennes",
+    "fr:title:santorin",
+    "fr:title:mykonos",
+    "fr:title:rhodes",
+    "fr:title:corfou",
+    "fr:title:lesbos",
+    "fr:title:mont olympe",
+    "fr:title:pinde",
+    "fr:title:météores",
+    "fr:title:mont athos",
+    "fr:title:canal de corinthe",
+    "fr:title:gorges de samaria",
+    "fr:title:climat méditerranéen",
+    "fr:title:athènes",
+    "fr:title:le pirée",
+    "fr:title:thessalonique",
+    "fr:title:patras",
+    "fr:title:héraklion",
+    "fr:title:la canée",
+    "fr:title:larissa (thessalie)",
+    "fr:title:vólos",
+    "fr:title:ioánnina",
+    "fr:title:nauplie",
+    "fr:title:kalamáta",
+    "fr:title:kavála",
+    "fr:title:pláka",
+    "fr:title:place sýntagma",
+    "fr:title:acropole d'athènes",
+    "fr:title:musée de l'acropole d'athènes",
+    "fr:title:histoire de la grèce",
+    "fr:title:guerre d'indépendance grecque",
+    "fr:title:massacre de chios",
+    "fr:title:bataille de navarin",
+    "fr:title:ioánnis kapodístrias",
+    "fr:title:othon ier (roi de grèce)",
+    "fr:title:elefthérios venizélos",
+    "fr:title:grande idée",
+    "fr:title:guerre gréco-turque (1919-1922)",
+    "fr:title:guerre italo-grecque",
+    "fr:title:bataille de grèce",
+    "fr:title:guerre civile grecque",
+    "fr:title:dictature des colonels",
+    "fr:title:konstantínos karamanlís (1907-1998)",
+    "fr:title:andréas papandréou",
+    "fr:title:crise de la dette publique grecque",
+    "fr:title:politique en grèce",
+    "fr:title:parlement grec",
+    "fr:title:démographie de la grèce",
+    "fr:title:économie de la grèce",
+    "fr:title:tourisme en grèce",
+    "fr:title:marine marchande",
+    "fr:title:église de grèce",
+    "fr:title:grec moderne",
+    "fr:title:alphabet grec",
+    "fr:title:diaspora grecque",
+    "fr:title:chypre (pays)",
+    "fr:title:union européenne",
+    "fr:title:dionýsios solomós",
+    "fr:title:constantin cavafy",
+    "fr:title:georges séféris",
+    "fr:title:odysséas elýtis",
+    "fr:title:níkos kazantzákis",
+    "fr:title:yánnis rítsos",
+    "fr:title:míkis theodorákis",
+    "fr:title:mános hadjidákis",
+    "fr:title:maria callas",
+    "fr:title:melina mercouri",
+    "fr:title:theo angelopoulos",
+    "fr:title:zorba le grec",
+    "fr:title:rébétiko",
+    "fr:title:bouzouki",
+    "fr:title:sirtaki",
+    "fr:title:cuisine grecque",
+    "fr:title:huile d'olive",
+    "fr:title:feta",
+    "fr:title:moussaka",
+    "fr:title:souvláki",
+    "fr:title:tzatzíki",
+    "fr:title:ouzo",
+    "fr:title:retsina",
+    "fr:title:baklava",
+    "fr:title:pâques",
+    "fr:title:komboloï",
+    "fr:title:jeux olympiques d'été de 2004"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santorini_Oia.jpg",
+    "title": "Santorini_Oia.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Monastery_of_Rousanou_in_mist%2C_Meteora%2C_Greece.jpg",
+    "title": "Monastery_of_Rousanou_in_mist,_Meteora,_Greece.jpg"
+   }
+  }
+ ]
+}
