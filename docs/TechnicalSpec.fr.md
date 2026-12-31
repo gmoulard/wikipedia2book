@@ -147,6 +147,7 @@ Les endpoints GET peuvent être ouverts directement dans la barre d'adresse :
 * Générer directement le PDF d'un livre construit depuis une ou plusieurs sources : `http://localhost:8000/api/pdf/from-source?source=https%3A%2F%2Ffr.wikibooks.org%2Fwiki%2FCosmologie`, par exemple `https://wikipedia2book.toolforge.org/api/pdf/from-source?source=b:Cosmologie`. Paramètres : `source` (répétable, 50 au plus, même lecture que le champ Sources, `main.parse_source_line`, à garder alignée sur `parseSourceLine` de `app.js`), `language` (langue des titres ajoutés au PDF, `fr` par défaut), `wiki` (langue des titres sans préfixe, par défaut `language`) et `summary=1` pour ajouter aussi la page de sommaire d'un livre de Wikilivres ou d'une œuvre de Wikisource, qui sinon donne ses sous-pages sans le sommaire, sans question. Une page de livre Wikipédia donne ses articles et ses chapitres ; plusieurs sources se suivent dans l'ordre, sans doublon, les articles sans chapitre en tête quand le livre en a ; le titre du livre est celui de l'unique page de livre ou sommaire, sinon le premier article. Erreurs : 404 (aucune page exacte pour une source, nommée dans le message), 422 (paramètre manquant ou source invalide), 502 (Wikipédia injoignable). Un livre de Wikilivres avec une version PDF (section 3.1 de la spécification fonctionnelle) y devient ce fichier (`UploadedDocument` avec `pdf_version`), et un livre fait seulement de versions PDF les donne telles quelles. Tests : `tests/test_resolve_source.py`.
 
 * Donner un livre par un lien : `POST http://localhost:8000/api/pdf/link` (corps : un livre, comme `POST /api/pdf` ; `language` et `volume` facultatifs) rend `{"url": …}`. Ouvrir cette adresse (`GET /api/pdf/from-link`) génère le PDF. Le lien contient tout le livre, rien n'est gardé sur le serveur ; détail et limites en section 1.14.
+* Suivre une génération demandée par un lien : ouverte dans un navigateur (`Accept` contenant `text/html`), l'une des adresses `GET` qui génèrent un PDF (`/api/pdf/from-source`, `/api/pdf/from-json`, `/api/pdf/from-link`, `/api/books/generate-from-wikipedia-book`) rend la page d'avancement `generation.html` (`main.show_progress_page`, `request_limits.asks_for_progress_page`), qui ne compte pas comme une génération. Cette page rappelle la même adresse avec `progress=1`, qui rend le flux de `POST /api/pdf/stream` (étapes, puis PDF ; l'événement `done` porte aussi `name`, le nom du fichier). Tout autre client (`curl`, script) reçoit le PDF directement, comme avant. Dans le journal d'accès, l'appel de la page est écrit `/api/pdf/from-link?progress=1` et n'est pas compté comme une ouverture de lien. Code partagé avec l'application : `pdf-progress.js`. Tests : `tests/test_pdf_stream.py`.
 
 * Vérifier que le service répond : `http://localhost:8000/health`.
 
@@ -790,6 +791,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   | 1.27.4 | 2026-12-29 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.28.0 | 2026-12-30 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.29.0 | 2026-12-30 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.31.0 | 2026-12-31 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 
   Une ligne par passage, une colonne par scénario. ✅ ok ; <span class="bench-new">nouveau</span> : premier passage du scénario, pas encore de référence ; ⚠️ à surveiller et ❌ régression, avec entre parenthèses l'écart du temps *application par page* à la référence ; ❌ échec : la génération n'a pas abouti ; case vide : scénario non joué. Toutes les mesures (pages, phases *Wikipédia*, *Application*, *Transfert*, *Total*, écart) sont dans [benchmark-results.csv](benchmark-results.csv), une ligne par scénario et par passage.
   <!-- benchmark-table:end -->
@@ -842,6 +844,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   * Passage du 2026-12-29 dans le workflow, version 1.27.4 (commit `5c5bc36` : mise à jour de pypdf en 7.4.2), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps de l'application par page 33 à 38 % plus court que la référence.
   * Passage du 2026-12-30 dans le workflow, version 1.28.0 (couverture avec photo : texte blanc sur dégradé), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps de l'application par page 1 à 21 % plus court que la référence.
   * Passage du 2026-12-30 dans le workflow, version 1.29.0 (commit `1a51f8e` : boutons et pied de page de l'accueil), niveau maximal (version mineure) : `ok` sur les huit scénarios, temps de l'application par page de 17 % plus court à 5 % plus long que la référence ; les écarts du temps total viennent du téléchargement chez Wikipédia.
+  * Passage du 2026-12-31 dans le workflow, niveau `max`, version 1.31.0 (commit `41795084` : page d'avancement des liens vers un PDF), avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 6 à 25 % sous la référence. Le temps *Wikipédia*, plus long que la référence pour `50-pages`, `200-pages` et `livre-reference-images`, ne dépend pas de l'application.
 
 ### 1.12 Test aux limites
 
@@ -1162,6 +1165,8 @@ Wikipedia2Book/
 │       ├── manifest.webmanifest, sw.js, icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png   (application installable ; sw.js servi à /sw.js, sans cache)
 │       ├── styles.css
 │       ├── app.js
+│       ├── pdf-progress.js   (avancement de la génération, partagé par l'application et la page d'avancement)
+│       ├── generation.html, generation.js   (page d'avancement d'un lien vers un PDF)
 │       ├── i18n.js
 │       ├── admin.html, admin.js, admin.css
 │       ├── Wikipedia2bookLogo.png
