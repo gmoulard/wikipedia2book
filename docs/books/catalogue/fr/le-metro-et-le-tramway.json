@@ -1,0 +1,425 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-metro-et-le-tramway",
+   "name": "Le métro et le tramway",
+   "book_title": "Le métro et le tramway",
+   "book_subtitle": "Transports urbains",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Sous la chaussée ou au milieu de la rue, le métro et le tramway font vivre la ville. Leur histoire, leur technique et des réseaux célèbres.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre réunit les deux grands transports sur rails de la ville. Les articles ont été choisis pour l'histoire, la technique et quelques réseaux représentatifs. Les chapitres s'intitulent « Se déplacer en ville », « Histoire », « La technique », « En France », « Dans le monde », « Exploiter ».\n\nAprès les définitions vient l'histoire, des voitures à chevaux aux premières lignes souterraines. Un chapitre technique précède la visite de réseaux français puis étrangers, et le livre se termine par l'exploitation quotidienne. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes images viennent des articles sur le métro et le tramway. La conclusion est le sonnet « À une passante » de Charles Baudelaire, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les lignes s'allongent : les plans à jour sont chez les exploitants. Certains réseaux importants manquent ici.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "À une passante — Baudelaire\n\nLa rue assourdissante autour de moi hurlait.\nLongue, mince, en grand deuil, douleur majestueuse,\nUne femme passa, d’une main fastueuse\nSoulevant, balançant le feston et l’ourlet ;\n\nAgile et noble, avec sa jambe de statue.\nMoi, je buvais, crispé comme un extravagant,\nDans son œil, ciel livide où germe l’ouragan,\nLa douceur qui fascine et le plaisir qui tue.\n\nUn éclair… puis la nuit ! — Fugitive beauté\nDont le regard m’a fait soudainement renaître,\nNe te verrai-je plus que dans l’éternité ?\nAilleurs, bien loin d’ici ! trop tard ! jamais peut-être !\nCar j’ignore où tu fuis, tu ne sais où je vais,\nÔ toi que j’eusse aimée, ô toi qui le savais !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_%281861%29/%C3%80_une_passante",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Transport en commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transport_en_commun",
+     "selected": true
+    },
+    {
+     "title": "Métro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro",
+     "selected": true
+    },
+    {
+     "title": "Tramway",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramway",
+     "selected": true
+    },
+    {
+     "title": "Métro léger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_l%C3%A9ger",
+     "selected": true
+    },
+    {
+     "title": "Train de banlieue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Train_de_banlieue",
+     "selected": true
+    },
+    {
+     "title": "Correspondance (transports)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Correspondance_%28transports%29",
+     "selected": true
+    },
+    {
+     "title": "Histoire du métro de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_m%C3%A9tro_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Fulgence Bienvenüe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fulgence_Bienven%C3%BCe",
+     "selected": true
+    },
+    {
+     "title": "Hector Guimard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hector_Guimard",
+     "selected": true
+    },
+    {
+     "title": "Tramway hippomobile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramway_hippomobile",
+     "selected": true
+    },
+    {
+     "title": "Werner von Siemens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Werner_von_Siemens",
+     "selected": true
+    },
+    {
+     "title": "Voie ferrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voie_ferr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Alimentation par le sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation_par_le_sol",
+     "selected": true
+    },
+    {
+     "title": "Caténaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cat%C3%A9naire",
+     "selected": true
+    },
+    {
+     "title": "Troisième rail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_rail",
+     "selected": true
+    },
+    {
+     "title": "Signalisation ferroviaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Signalisation_ferroviaire",
+     "selected": true
+    },
+    {
+     "title": "Transports guidés urbains automatiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transports_guid%C3%A9s_urbains_automatiques",
+     "selected": true
+    },
+    {
+     "title": "Métro sur pneumatiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_sur_pneumatiques",
+     "selected": true
+    },
+    {
+     "title": "Porte palière (métro)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porte_pali%C3%A8re_%28m%C3%A9tro%29",
+     "selected": true
+    },
+    {
+     "title": "Métro de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Métro de Lyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Lyon",
+     "selected": true
+    },
+    {
+     "title": "Métro de Marseille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Marseille",
+     "selected": true
+    },
+    {
+     "title": "Métro de Lille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Lille",
+     "selected": true
+    },
+    {
+     "title": "Métro de Toulouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Toulouse",
+     "selected": true
+    },
+    {
+     "title": "Tramway de Nantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramway_de_Nantes",
+     "selected": true
+    },
+    {
+     "title": "Tramway de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramway_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Grand Paris Express",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Paris_Express",
+     "selected": true
+    },
+    {
+     "title": "Métro de Londres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Londres",
+     "selected": true
+    },
+    {
+     "title": "Métro de Moscou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Moscou",
+     "selected": true
+    },
+    {
+     "title": "Métro de New York",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_New_York",
+     "selected": true
+    },
+    {
+     "title": "Métro de Tokyo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Tokyo",
+     "selected": true
+    },
+    {
+     "title": "Métro de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Tramway de Melbourne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramway_de_Melbourne",
+     "selected": true
+    },
+    {
+     "title": "Tramway de Lisbonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramway_de_Lisbonne",
+     "selected": true
+    },
+    {
+     "title": "Régie autonome des transports parisiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gie_autonome_des_transports_parisiens",
+     "selected": true
+    },
+    {
+     "title": "Station de métro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Station_de_m%C3%A9tro",
+     "selected": true
+    },
+    {
+     "title": "Heure de pointe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heure_de_pointe",
+     "selected": true
+    },
+    {
+     "title": "Billetterie informatisée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Billetterie_informatis%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Accessibilité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accessibilit%C3%A9",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Se déplacer en ville",
+     "level": 1,
+     "article_keys": [
+      "fr:title:transport en commun",
+      "fr:title:métro",
+      "fr:title:tramway",
+      "fr:title:métro léger",
+      "fr:title:train de banlieue",
+      "fr:title:correspondance (transports)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire du métro de paris",
+      "fr:title:fulgence bienvenüe",
+      "fr:title:hector guimard",
+      "fr:title:tramway hippomobile",
+      "fr:title:werner von siemens"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La technique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:voie ferrée",
+      "fr:title:alimentation par le sol",
+      "fr:title:caténaire",
+      "fr:title:troisième rail",
+      "fr:title:signalisation ferroviaire",
+      "fr:title:transports guidés urbains automatiques",
+      "fr:title:métro sur pneumatiques",
+      "fr:title:porte palière (métro)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "En France",
+     "level": 1,
+     "article_keys": [
+      "fr:title:métro de paris",
+      "fr:title:métro de lyon",
+      "fr:title:métro de marseille",
+      "fr:title:métro de lille",
+      "fr:title:métro de toulouse",
+      "fr:title:tramway de nantes",
+      "fr:title:tramway de strasbourg",
+      "fr:title:grand paris express"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Dans le monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:métro de londres",
+      "fr:title:métro de moscou",
+      "fr:title:métro de new york",
+      "fr:title:métro de tokyo",
+      "fr:title:métro de montréal",
+      "fr:title:tramway de melbourne",
+      "fr:title:tramway de lisbonne"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Exploiter",
+     "level": 1,
+     "article_keys": [
+      "fr:title:régie autonome des transports parisiens",
+      "fr:title:station de métro",
+      "fr:title:heure de pointe",
+      "fr:title:billetterie informatisée",
+      "fr:title:accessibilité"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:transport en commun",
+    "fr:title:métro",
+    "fr:title:tramway",
+    "fr:title:métro léger",
+    "fr:title:train de banlieue",
+    "fr:title:correspondance (transports)",
+    "fr:title:histoire du métro de paris",
+    "fr:title:fulgence bienvenüe",
+    "fr:title:hector guimard",
+    "fr:title:tramway hippomobile",
+    "fr:title:werner von siemens",
+    "fr:title:voie ferrée",
+    "fr:title:alimentation par le sol",
+    "fr:title:caténaire",
+    "fr:title:troisième rail",
+    "fr:title:signalisation ferroviaire",
+    "fr:title:transports guidés urbains automatiques",
+    "fr:title:métro sur pneumatiques",
+    "fr:title:porte palière (métro)",
+    "fr:title:métro de paris",
+    "fr:title:métro de lyon",
+    "fr:title:métro de marseille",
+    "fr:title:métro de lille",
+    "fr:title:métro de toulouse",
+    "fr:title:tramway de nantes",
+    "fr:title:tramway de strasbourg",
+    "fr:title:grand paris express",
+    "fr:title:métro de londres",
+    "fr:title:métro de moscou",
+    "fr:title:métro de new york",
+    "fr:title:métro de tokyo",
+    "fr:title:métro de montréal",
+    "fr:title:tramway de melbourne",
+    "fr:title:tramway de lisbonne",
+    "fr:title:régie autonome des transports parisiens",
+    "fr:title:station de métro",
+    "fr:title:heure de pointe",
+    "fr:title:billetterie informatisée",
+    "fr:title:accessibilité"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:ShinjukuStaMarunouchiJP13.jpg",
+    "title": "ShinjukuStaMarunouchiJP13.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Nantes_Tramway_R02.jpg",
+    "title": "Nantes_Tramway_R02.jpg"
+   }
+  }
+ ]
+}
