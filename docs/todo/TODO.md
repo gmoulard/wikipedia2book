@@ -94,6 +94,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-248](item/TODO-30dec26-00h25-248.md)**: Livre « L'Antarctique » dans la bibliothèque des livres (demande du 30/12/2026) : français fait, anglais à faire. Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-767](item/TODO-30dec26-00h25-767.md)**: Livre « Les navigateurs solitaires » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-898](item/TODO-30dec26-00h25-898.md)**: Livre « Les trésors engloutis » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-276](item/TODO-30dec26-00h25-276.md)**: Livre « La route de la soie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais, ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-636](item/TODO-30dec26-00h25-636.md)**: Livre « L'escalade » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais, ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-181](item/TODO-30dec26-00h25-181.md)**: Livre « La spéléologie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais, ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-99](item/TODO-30dec26-00h25-99.md)**: Livre « L'alpinisme » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais, ouverture depuis le site publié.
