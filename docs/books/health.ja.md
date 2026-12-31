@@ -34,7 +34,7 @@ nav_exclude: true
 ## 自動生成の本
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fno-to-shinkei-kagaku.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>脳と神経科学</h4><p class="sub">健康と身体：神経細胞、記憶、アルツハイマー病……</p><p class="note">脳のつくり、神経細胞とシナプス、記憶と意識、画像検査、病気、研究者と有名な症例。脳のすがたと、それを知ろうとした歩みを集めました。</p><p class="note count">237 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fno-to-shinkei-kagaku.json">開く</a><a class="yaml" href="catalogue/ja/no-to-shinkei-kagaku.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fno-to-shinkei-kagaku.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>脳と神経科学</h4><p class="sub">健康と身体：神経細胞、記憶、アルツハイマー病……</p><p class="note">脳のつくり、神経細胞とシナプス、記憶と意識、画像検査、病気、研究者と有名な症例。脳のすがたと、それを知ろうとした歩みを集めました。</p><p class="note count">239 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fno-to-shinkei-kagaku.json">開く</a><a class="yaml" href="catalogue/ja/no-to-shinkei-kagaku.yaml">YAML</a></p></div>
 </div>
 
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。
