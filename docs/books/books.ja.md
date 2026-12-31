@@ -17,7 +17,7 @@ title: 本
 記事の本文は CC BY-SA 4.0 で提供されています（出典を明記し、同じライセンスを継承してください）。写真のライセンスは各ファイルのページを参照してください。テーマを選んでください。
 
 <div class="stats">
-<div markdown="span">**6 冊** 自動生成</div>
+<div markdown="span">**7 冊** 自動生成</div>
 <div markdown="span">**64 冊** 投稿者による本</div>
 </div>
 
@@ -31,7 +31,7 @@ title: 本
 <div class="card" style="display:none"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>宇宙</h4></a><p>0 冊</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>科学</h4></a><p>4 冊</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>健康と身体</h4></a><p>15 冊</p></div>
-<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>コンピュータと電子工学</h4></a><p>1 冊</p></div>
+<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>コンピュータと電子工学</h4></a><p>2 冊</p></div>
 <div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>工学と技術</h4></a><p>1 冊</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>交通</h4></a><p>8 冊</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>海軍</h4></a><p>0 冊</p></div>

@@ -1,0 +1,2005 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-denshi-kogaku",
+   "name": "電子工学",
+   "book_title": "電子工学",
+   "book_subtitle": "コンピュータと電子工学：トランジスタ、ダイオード、集積回路……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "電子の流れを操り、信号を増幅し、計算し、通信する。トランジスタからチップまで、身のまわりの機器を支える技術を紹介します。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。さらに都市やインターネットのサービスなど、主題と関係の薄い記事を外し、206本にまとめました。\n\nはじめの5章は基礎です。電気の用語、原子と電子、半導体の材料、回路を取り上げます。次の4章では、抵抗器、コンデンサ、ダイオード、トランジスタ、サイリスタ、真空管といった部品を一つずつ見ていきます。そのあと、部品を組み合わせた増幅や変換の回路、論理回路と集積回路、チップの製造、マイクロプロセッサへと進みます。最後は、光と電波、応用、発明者と企業です。はじめて学ぶ方は順番に、基礎のある方は部品の章から引いてください。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙はさまざまな形のトランジスタ、最後のページは半導体ダイオードです。結びには、宮沢賢治の「星めぐりの歌」を選びました。さそりの赤い目玉など、夜空に光る星をたどる歌です。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 記事を集めた本であり、回路設計の教科書ではありません。実験の手順も載っていません。家庭用の電源に触れると感電の危険があります。企業や製品の状況は変わりやすいため、最新の記事で確かめてください。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "星めぐりの歌 — 宮沢賢治\n\nあかいめだまの　さそり\nひろげた鷲の　　つばさ\nあをいめだまの　小いぬ、\nひかりのへびの　とぐろ。\n\nオリオンは高く　うたひ\nつゆとしもとを　おとす、\nアンドロメダの　くもは\nさかなのくちの　かたち。\n\n大ぐまのあしを　きたに\n五つのばした　　ところ。\n小熊のひたいの　うへは\nそらのめぐりの　めあて。\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E6%98%9F%E3%82%81%E3%81%90%E3%82%8A%E3%81%AE%E6%AD%8C",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "電子工学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E5%B7%A5%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "電気工学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E5%B7%A5%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "アナログ回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%83%AD%E3%82%B0%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "デジタル回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "マイクロエレクトロニクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "パワーエレクトロニクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AF%E3%83%BC%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "光エレクトロニクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "組み込みシステム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "制御工学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%B6%E5%BE%A1%E5%B7%A5%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "計算機科学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "デジタル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "アナログ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%83%AD%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "電気",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97",
+     "selected": true
+    },
+    {
+     "title": "電流",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B5%81",
+     "selected": true
+    },
+    {
+     "title": "電圧",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%9C%A7",
+     "selected": true
+    },
+    {
+     "title": "電場",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%A0%B4",
+     "selected": true
+    },
+    {
+     "title": "電磁気学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E7%A3%81%E6%B0%97%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "交流",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%A4%E6%B5%81",
+     "selected": true
+    },
+    {
+     "title": "直流",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%B5%81",
+     "selected": true
+    },
+    {
+     "title": "周波数",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E6%B3%A2%E6%95%B0",
+     "selected": true
+    },
+    {
+     "title": "電気抵抗",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E6%8A%B5%E6%8A%97",
+     "selected": true
+    },
+    {
+     "title": "コンダクタンス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "電気伝導率",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E4%BC%9D%E5%B0%8E%E7%8E%87",
+     "selected": true
+    },
+    {
+     "title": "電気伝導体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E4%BC%9D%E5%B0%8E%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "絶縁体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%B6%E7%B8%81%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "静電容量",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E9%9B%BB%E5%AE%B9%E9%87%8F",
+     "selected": true
+    },
+    {
+     "title": "インピーダンス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%94%E3%83%BC%E3%83%80%E3%83%B3%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "リアクタンス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "アドミタンス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%9F%E3%82%BF%E3%83%B3%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "インダクタンス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ボルト (単位)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%AB%E3%83%88_%28%E5%8D%98%E4%BD%8D%29",
+     "selected": true
+    },
+    {
+     "title": "ヘルツ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%AB%E3%83%84",
+     "selected": true
+    },
+    {
+     "title": "短絡",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E7%B5%A1",
+     "selected": true
+    },
+    {
+     "title": "電子",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "電子殻",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E6%AE%BB",
+     "selected": true
+    },
+    {
+     "title": "電子配置",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E9%85%8D%E7%BD%AE",
+     "selected": true
+    },
+    {
+     "title": "電気用図記号",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E7%94%A8%E5%9B%B3%E8%A8%98%E5%8F%B7",
+     "selected": true
+    },
+    {
+     "title": "電子親和力",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E8%A6%AA%E5%92%8C%E5%8A%9B",
+     "selected": true
+    },
+    {
+     "title": "正孔",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%AD%94",
+     "selected": true
+    },
+    {
+     "title": "トンネル効果",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E5%8A%B9%E6%9E%9C",
+     "selected": true
+    },
+    {
+     "title": "量子力学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "金属",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B1%9E",
+     "selected": true
+    },
+    {
+     "title": "電気化学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E5%8C%96%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "電極",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%A5%B5",
+     "selected": true
+    },
+    {
+     "title": "アノード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8E%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "カソード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BD%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "半導体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E5%B0%8E%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "真性半導体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E6%80%A7%E5%8D%8A%E5%B0%8E%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "Pn接合",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Pn%E6%8E%A5%E5%90%88",
+     "selected": true
+    },
+    {
+     "title": "空乏層",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E4%B9%8F%E5%B1%A4",
+     "selected": true
+    },
+    {
+     "title": "ケイ素",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E7%B4%A0",
+     "selected": true
+    },
+    {
+     "title": "ゲルマニウム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%AB%E3%83%9E%E3%83%8B%E3%82%A6%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "シリコンゲルマニウム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E3%82%B2%E3%83%AB%E3%83%9E%E3%83%8B%E3%82%A6%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "二酸化ケイ素",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%85%B8%E5%8C%96%E3%82%B1%E3%82%A4%E7%B4%A0",
+     "selected": true
+    },
+    {
+     "title": "ワイドギャップ半導体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%83%89%E3%82%AE%E3%83%A3%E3%83%83%E3%83%97%E5%8D%8A%E5%B0%8E%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "有機半導体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%A9%9F%E5%8D%8A%E5%B0%8E%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "ヒ化ガリウム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E5%8C%96%E3%82%AC%E3%83%AA%E3%82%A6%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "窒化ガリウム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AA%92%E5%8C%96%E3%82%AC%E3%83%AA%E3%82%A6%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "炭化ケイ素",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%82%AD%E5%8C%96%E3%82%B1%E3%82%A4%E7%B4%A0",
+     "selected": true
+    },
+    {
+     "title": "硫化モリブデン(IV)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A1%AB%E5%8C%96%E3%83%A2%E3%83%AA%E3%83%96%E3%83%87%E3%83%B3%28IV%29",
+     "selected": true
+    },
+    {
+     "title": "方鉛鉱",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E9%89%9B%E9%89%B1",
+     "selected": true
+    },
+    {
+     "title": "電気回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "電子回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "クロック同期設計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E5%90%8C%E6%9C%9F%E8%A8%AD%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "ブール回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%BC%E3%83%AB%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "RC回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/RC%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "LC回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/LC%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "RLC回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/RLC%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "電子部品",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E9%83%A8%E5%93%81",
+     "selected": true
+    },
+    {
+     "title": "半導体素子",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E5%B0%8E%E4%BD%93%E7%B4%A0%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "開閉器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E9%96%89%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "抵抗器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%8A%B5%E6%8A%97%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "プルアップ抵抗",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97%E6%8A%B5%E6%8A%97",
+     "selected": true
+    },
+    {
+     "title": "ポテンショメータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%A1%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "サーミスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%BC%E3%83%9F%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "熱抵抗",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%86%B1%E6%8A%B5%E6%8A%97",
+     "selected": true
+    },
+    {
+     "title": "コンデンサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%87%E3%83%B3%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "バイパスコンデンサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%A4%E3%83%91%E3%82%B9%E3%82%B3%E3%83%B3%E3%83%87%E3%83%B3%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "電気二重層コンデンサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E4%BA%8C%E9%87%8D%E5%B1%A4%E3%82%B3%E3%83%B3%E3%83%87%E3%83%B3%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "インダクタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "ダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "ショットキーバリアダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%E3%82%AD%E3%83%BC%E3%83%90%E3%83%AA%E3%82%A2%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "ツェナーダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%A7%E3%83%8A%E3%83%BC%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "バリキャップ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AA%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "アバランシェダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%A7%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "トンネルダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "ASIC",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ASIC",
+     "selected": true
+    },
+    {
+     "title": "ガン・ダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%BB%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "トランジスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "バイポーラトランジスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%A4%E3%83%9D%E3%83%BC%E3%83%A9%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "電界効果トランジスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E7%95%8C%E5%8A%B9%E6%9E%9C%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "ユニジャンクショントランジスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "絶縁ゲートバイポーラトランジスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%B6%E7%B8%81%E3%82%B2%E3%83%BC%E3%83%88%E3%83%90%E3%82%A4%E3%83%9D%E3%83%BC%E3%83%A9%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "ウィリアム・ショックレー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%B7%E3%83%A7%E3%83%83%E3%82%AF%E3%83%AC%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "サイリスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "電源回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%BA%90%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "二次電池",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%AC%A1%E9%9B%BB%E6%B1%A0",
+     "selected": true
+    },
+    {
+     "title": "電池パック",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B1%A0%E3%83%91%E3%83%83%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "電池",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B1%A0",
+     "selected": true
+    },
+    {
+     "title": "真空管",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%A9%BA%E7%AE%A1",
+     "selected": true
+    },
+    {
+     "title": "水銀整流器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%8A%80%E6%95%B4%E6%B5%81%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "オペアンプ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%9A%E3%82%A2%E3%83%B3%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "発振回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%99%BA%E6%8C%AF%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "フィルタ回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "包絡線検波",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8C%85%E7%B5%A1%E7%B7%9A%E6%A4%9C%E6%B3%A2",
+     "selected": true
+    },
+    {
+     "title": "信号 (電気工学)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7_%28%E9%9B%BB%E6%B0%97%E5%B7%A5%E5%AD%A6%29",
+     "selected": true
+    },
+    {
+     "title": "信号処理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%87%A6%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "ホワイトノイズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%8E%E3%82%A4%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "アナログ-デジタル変換回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%83%AD%E3%82%B0-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%A4%89%E6%8F%9B%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "デジタル-アナログ変換回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB-%E3%82%A2%E3%83%8A%E3%83%AD%E3%82%B0%E5%A4%89%E6%8F%9B%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "センサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "電流計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B5%81%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "電圧計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%9C%A7%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "絶縁抵抗計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%B6%E7%B8%81%E6%8A%B5%E6%8A%97%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "回路計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E8%B7%AF%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "架線電流計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9E%B6%E7%B7%9A%E9%9B%BB%E6%B5%81%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "電力計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%8A%9B%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "論理回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%AB%96%E7%90%86%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "論理演算子",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%AB%96%E7%90%86%E6%BC%94%E7%AE%97%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "Diode–transistor logic",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Diode%E2%80%93transistor_logic",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "集積回路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%86%E7%A9%8D%E5%9B%9E%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "ムーアの法則",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%BC%E3%82%A2%E3%81%AE%E6%B3%95%E5%89%87",
+     "selected": true
+    },
+    {
+     "title": "プログラマブルロジックデバイス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%96%E3%83%AB%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "MEMS",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/MEMS",
+     "selected": true
+    },
+    {
+     "title": "EDA (半導体)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/EDA_%28%E5%8D%8A%E5%B0%8E%E4%BD%93%29",
+     "selected": true
+    },
+    {
+     "title": "インサーキット・エミュレータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88%E3%83%BB%E3%82%A8%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "半導体デバイス製造",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E8%A3%BD%E9%80%A0",
+     "selected": true
+    },
+    {
+     "title": "ファウンドリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "ウェハー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A7%E3%83%8F%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "エピタキシャル成長",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%94%E3%82%BF%E3%82%AD%E3%82%B7%E3%83%A3%E3%83%AB%E6%88%90%E9%95%B7",
+     "selected": true
+    },
+    {
+     "title": "フォトリソグラフィ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%88%E3%83%AA%E3%82%BD%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "エッチング (微細加工)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0_%28%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5%29",
+     "selected": true
+    },
+    {
+     "title": "プリント基板",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E5%9F%BA%E6%9D%BF",
+     "selected": true
+    },
+    {
+     "title": "コネクタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "プリンテッド・エレクトロニクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%83%86%E3%83%83%E3%83%89%E3%83%BB%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "マイクロプロセッサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%97%E3%83%AD%E3%82%BB%E3%83%83%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "マイクロコントローラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "ハードウェア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "演算装置",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%BC%94%E7%AE%97%E8%A3%85%E7%BD%AE",
+     "selected": true
+    },
+    {
+     "title": "並列計算",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%A6%E5%88%97%E8%A8%88%E7%AE%97",
+     "selected": true
+    },
+    {
+     "title": "ハードウェアマルチスレッディング",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%9E%E3%83%AB%E3%83%81%E3%82%B9%E3%83%AC%E3%83%83%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "マルチコア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%83%81%E3%82%B3%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "分散コンピューティング",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%86%E6%95%A3%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "デジタルシグナルプロセッサ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%B7%E3%82%B0%E3%83%8A%E3%83%AB%E3%83%97%E3%83%AD%E3%82%BB%E3%83%83%E3%82%B5",
+     "selected": true
+    },
+    {
+     "title": "GPU",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/GPU",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel486",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Intel486",
+     "selected": true
+    },
+    {
+     "title": "Intel Pentium (1993年)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Intel_Pentium_%281993%E5%B9%B4%29",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Intel Core 2",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Intel_Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "POWER4",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/POWER4",
+     "selected": true
+    },
+    {
+     "title": "記憶装置",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A8%98%E6%86%B6%E8%A3%85%E7%BD%AE",
+     "selected": true
+    },
+    {
+     "title": "Random Access Memory",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Random_Access_Memory",
+     "selected": true
+    },
+    {
+     "title": "コンピュータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "ノートパソコン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ビジコン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%82%B8%E3%82%B3%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "周辺機器",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8",
+     "selected": true
+    },
+    {
+     "title": "発光ダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%99%BA%E5%85%89%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "LED照明",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/LED%E7%85%A7%E6%98%8E",
+     "selected": true
+    },
+    {
+     "title": "有機エレクトロルミネッセンス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%A9%9F%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "フォトカプラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%88%E3%82%AB%E3%83%97%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "光電管",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E9%9B%BB%E7%AE%A1",
+     "selected": true
+    },
+    {
+     "title": "フォトダイオード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%88%E3%83%80%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "太陽電池",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E9%9B%BB%E6%B1%A0",
+     "selected": true
+    },
+    {
+     "title": "電気通信",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1",
+     "selected": true
+    },
+    {
+     "title": "ラジオ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B8%E3%82%AA",
+     "selected": true
+    },
+    {
+     "title": "アンテナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%86%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "スマートフォン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "電子音楽",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E9%9F%B3%E6%A5%BD",
+     "selected": true
+    },
+    {
+     "title": "ロボット工学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%B7%A5%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "電子戦",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E6%88%A6",
+     "selected": true
+    },
+    {
+     "title": "電子顕微鏡",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E9%A1%95%E5%BE%AE%E9%8F%A1",
+     "selected": true
+    },
+    {
+     "title": "ユリウス・エドガー・リリエンフェルト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%AA%E3%82%A6%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%89%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AB%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ジョン・バーディーン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%90%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ウォルター・ブラッテン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A9%E3%83%AB%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%96%E3%83%A9%E3%83%83%E3%83%86%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ジャック・キルビー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AD%E3%83%AB%E3%83%93%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ベル研究所",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E7%A0%94%E7%A9%B6%E6%89%80",
+     "selected": true
+    },
+    {
+     "title": "フェアチャイルドセミコンダクター",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%82%A2%E3%83%81%E3%83%A3%E3%82%A4%E3%83%AB%E3%83%89%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "インテル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "アドバンスト・マイクロ・デバイセズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BB%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%BB%E3%83%87%E3%83%90%E3%82%A4%E3%82%BB%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "Atmel",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Atmel",
+     "selected": true
+    },
+    {
+     "title": "フリースケール・セミコンダクタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "インフィニオン・テクノロジーズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%82%AA%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "マイクロンテクノロジー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%B3%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "モトローラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "ナショナル セミコンダクター",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB_%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "NVIDIA",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NVIDIA",
+     "selected": true
+    },
+    {
+     "title": "NXPセミコンダクターズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NXP%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "オン・セミコンダクター",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "フィリップス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "クアルコム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "ルネサスエレクトロニクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%8D%E3%82%B5%E3%82%B9%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "サムスン電子",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3%E9%9B%BB%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "SKハイニックス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/SK%E3%83%8F%E3%82%A4%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ソニーグループ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%8B%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "STマイクロエレクトロニクス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ST%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "テキサス・インスツルメンツ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%AD%E3%82%B5%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%84%E3%83%AB%E3%83%A1%E3%83%B3%E3%83%84",
+     "selected": true
+    },
+    {
+     "title": "東芝",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%8A%9D",
+     "selected": true
+    },
+    {
+     "title": "国際電気標準会議",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E9%9B%BB%E6%B0%97%E6%A8%99%E6%BA%96%E4%BC%9A%E8%AD%B0",
+     "selected": true
+    },
+    {
+     "title": "ノーベル物理学賞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%BC%E3%83%99%E3%83%AB%E7%89%A9%E7%90%86%E5%AD%A6%E8%B3%9E",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "電子工学を知る",
+     "level": 1,
+     "article_keys": [
+      "ja:title:電子工学",
+      "ja:title:電気工学",
+      "ja:title:アナログ回路",
+      "ja:title:デジタル回路",
+      "ja:title:マイクロエレクトロニクス",
+      "ja:title:パワーエレクトロニクス",
+      "ja:title:光エレクトロニクス",
+      "ja:title:組み込みシステム",
+      "ja:title:制御工学",
+      "ja:title:計算機科学",
+      "ja:title:デジタル",
+      "ja:title:アナログ"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "電気の基礎",
+     "level": 1,
+     "article_keys": [
+      "ja:title:電気",
+      "ja:title:電流",
+      "ja:title:電圧",
+      "ja:title:電場",
+      "ja:title:電磁気学",
+      "ja:title:交流",
+      "ja:title:直流",
+      "ja:title:周波数",
+      "ja:title:電気抵抗",
+      "ja:title:コンダクタンス",
+      "ja:title:電気伝導率",
+      "ja:title:電気伝導体",
+      "ja:title:絶縁体",
+      "ja:title:静電容量",
+      "ja:title:インピーダンス",
+      "ja:title:リアクタンス",
+      "ja:title:アドミタンス",
+      "ja:title:インダクタンス",
+      "ja:title:ボルト (単位)",
+      "ja:title:ヘルツ",
+      "ja:title:短絡"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "電子、原子、結晶",
+     "level": 1,
+     "article_keys": [
+      "ja:title:電子",
+      "ja:title:電子殻",
+      "ja:title:電子配置",
+      "ja:title:電気用図記号",
+      "ja:title:電子親和力",
+      "ja:title:正孔",
+      "ja:title:トンネル効果",
+      "ja:title:量子力学",
+      "ja:title:金属",
+      "ja:title:電気化学",
+      "ja:title:電極",
+      "ja:title:アノード",
+      "ja:title:カソード"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "半導体の材料",
+     "level": 1,
+     "article_keys": [
+      "ja:title:半導体",
+      "ja:title:真性半導体",
+      "ja:title:pn接合",
+      "ja:title:空乏層",
+      "ja:title:ケイ素",
+      "ja:title:ゲルマニウム",
+      "ja:title:シリコンゲルマニウム",
+      "ja:title:二酸化ケイ素",
+      "ja:title:ワイドギャップ半導体",
+      "ja:title:有機半導体",
+      "ja:title:ヒ化ガリウム",
+      "ja:title:窒化ガリウム",
+      "ja:title:炭化ケイ素",
+      "ja:title:硫化モリブデン(iv)",
+      "ja:title:方鉛鉱"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "電気回路",
+     "level": 1,
+     "article_keys": [
+      "ja:title:電気回路",
+      "ja:title:電子回路",
+      "ja:title:クロック同期設計",
+      "ja:title:ブール回路",
+      "ja:title:rc回路",
+      "ja:title:lc回路",
+      "ja:title:rlc回路"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "抵抗器、コンデンサ、インダクタ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:電子部品",
+      "ja:title:半導体素子",
+      "ja:title:開閉器",
+      "ja:title:抵抗器",
+      "ja:title:プルアップ抵抗",
+      "ja:title:ポテンショメータ",
+      "ja:title:サーミスタ",
+      "ja:title:熱抵抗",
+      "ja:title:コンデンサ",
+      "ja:title:バイパスコンデンサ",
+      "ja:title:電気二重層コンデンサ",
+      "ja:title:インダクタ"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "ダイオード",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ダイオード",
+      "ja:title:ショットキーバリアダイオード",
+      "ja:title:ツェナーダイオード",
+      "ja:title:バリキャップ",
+      "ja:title:アバランシェダイオード",
+      "ja:title:トンネルダイオード",
+      "ja:title:asic",
+      "ja:title:ガン・ダイオード"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "トランジスタ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:トランジスタ",
+      "ja:title:バイポーラトランジスタ",
+      "ja:title:電界効果トランジスタ",
+      "ja:title:mosfet",
+      "ja:title:ユニジャンクショントランジスタ",
+      "ja:title:絶縁ゲートバイポーラトランジスタ",
+      "ja:title:ウィリアム・ショックレー"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "電源、サイリスタ、真空管",
+     "level": 1,
+     "article_keys": [
+      "ja:title:サイリスタ",
+      "ja:title:電源回路",
+      "ja:title:二次電池",
+      "ja:title:電池パック",
+      "ja:title:電池",
+      "ja:title:真空管",
+      "ja:title:水銀整流器"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "増幅、発振、フィルタ",
+     "level": 1,
+     "article_keys": [
+      "ja:title:オペアンプ",
+      "ja:title:発振回路",
+      "ja:title:フィルタ回路",
+      "ja:title:包絡線検波",
+      "ja:title:信号 (電気工学)",
+      "ja:title:信号処理",
+      "ja:title:ホワイトノイズ"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "変換と計測",
+     "level": 1,
+     "article_keys": [
+      "ja:title:アナログ-デジタル変換回路",
+      "ja:title:デジタル-アナログ変換回路",
+      "ja:title:センサ",
+      "ja:title:電流計",
+      "ja:title:電圧計",
+      "ja:title:絶縁抵抗計",
+      "ja:title:回路計",
+      "ja:title:架線電流計",
+      "ja:title:電力計"
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "論理回路と集積回路",
+     "level": 1,
+     "article_keys": [
+      "ja:title:論理回路",
+      "ja:title:論理演算子",
+      "ja:title:diode–transistor logic",
+      "ja:title:cmos",
+      "ja:title:集積回路",
+      "ja:title:ムーアの法則",
+      "ja:title:プログラマブルロジックデバイス",
+      "ja:title:mems",
+      "ja:title:eda (半導体)",
+      "ja:title:インサーキット・エミュレータ"
+     ]
+    },
+    {
+     "id": "c13",
+     "title": "チップの製造と基板",
+     "level": 1,
+     "article_keys": [
+      "ja:title:半導体デバイス製造",
+      "ja:title:ファウンドリ",
+      "ja:title:ウェハー",
+      "ja:title:エピタキシャル成長",
+      "ja:title:フォトリソグラフィ",
+      "ja:title:エッチング (微細加工)",
+      "ja:title:プリント基板",
+      "ja:title:コネクタ",
+      "ja:title:プリンテッド・エレクトロニクス"
+     ]
+    },
+    {
+     "id": "c14",
+     "title": "マイクロプロセッサと記憶装置",
+     "level": 1,
+     "article_keys": [
+      "ja:title:マイクロプロセッサ",
+      "ja:title:マイクロコントローラ",
+      "ja:title:ハードウェア",
+      "ja:title:演算装置",
+      "ja:title:並列計算",
+      "ja:title:ハードウェアマルチスレッディング",
+      "ja:title:マルチコア",
+      "ja:title:分散コンピューティング",
+      "ja:title:デジタルシグナルプロセッサ",
+      "ja:title:gpu",
+      "ja:title:intel 4004",
+      "ja:title:intel 80386",
+      "ja:title:intel486",
+      "ja:title:intel pentium (1993年)",
+      "ja:title:pentium 4",
+      "ja:title:intel core 2",
+      "ja:title:athlon",
+      "ja:title:sparc",
+      "ja:title:power4",
+      "ja:title:記憶装置",
+      "ja:title:random access memory",
+      "ja:title:コンピュータ",
+      "ja:title:ノートパソコン",
+      "ja:title:ビジコン",
+      "ja:title:周辺機器"
+     ]
+    },
+    {
+     "id": "c15",
+     "title": "光、電波、音",
+     "level": 1,
+     "article_keys": [
+      "ja:title:発光ダイオード",
+      "ja:title:led照明",
+      "ja:title:有機エレクトロルミネッセンス",
+      "ja:title:フォトカプラ",
+      "ja:title:光電管",
+      "ja:title:フォトダイオード",
+      "ja:title:太陽電池",
+      "ja:title:電気通信",
+      "ja:title:ラジオ",
+      "ja:title:アンテナ",
+      "ja:title:スマートフォン",
+      "ja:title:電子音楽"
+     ]
+    },
+    {
+     "id": "c16",
+     "title": "電子工学の応用",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ロボット工学",
+      "ja:title:電子戦",
+      "ja:title:電子顕微鏡"
+     ]
+    },
+    {
+     "id": "c17",
+     "title": "発明者、企業、機関",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ユリウス・エドガー・リリエンフェルト",
+      "ja:title:ジョン・バーディーン",
+      "ja:title:ウォルター・ブラッテン",
+      "ja:title:ジャック・キルビー",
+      "ja:title:ベル研究所",
+      "ja:title:フェアチャイルドセミコンダクター",
+      "ja:title:ibm",
+      "ja:title:インテル",
+      "ja:title:アドバンスト・マイクロ・デバイセズ",
+      "ja:title:atmel",
+      "ja:title:フリースケール・セミコンダクタ",
+      "ja:title:インフィニオン・テクノロジーズ",
+      "ja:title:マイクロンテクノロジー",
+      "ja:title:モトローラ",
+      "ja:title:ナショナル セミコンダクター",
+      "ja:title:nvidia",
+      "ja:title:nxpセミコンダクターズ",
+      "ja:title:オン・セミコンダクター",
+      "ja:title:フィリップス",
+      "ja:title:クアルコム",
+      "ja:title:ルネサスエレクトロニクス",
+      "ja:title:サムスン電子",
+      "ja:title:skハイニックス",
+      "ja:title:ソニーグループ",
+      "ja:title:stマイクロエレクトロニクス",
+      "ja:title:テキサス・インスツルメンツ",
+      "ja:title:東芝",
+      "ja:title:国際電気標準会議",
+      "ja:title:ノーベル物理学賞"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:電子工学",
+    "ja:title:電気工学",
+    "ja:title:アナログ回路",
+    "ja:title:デジタル回路",
+    "ja:title:マイクロエレクトロニクス",
+    "ja:title:パワーエレクトロニクス",
+    "ja:title:光エレクトロニクス",
+    "ja:title:組み込みシステム",
+    "ja:title:制御工学",
+    "ja:title:計算機科学",
+    "ja:title:デジタル",
+    "ja:title:アナログ",
+    "ja:title:電気",
+    "ja:title:電流",
+    "ja:title:電圧",
+    "ja:title:電場",
+    "ja:title:電磁気学",
+    "ja:title:交流",
+    "ja:title:直流",
+    "ja:title:周波数",
+    "ja:title:電気抵抗",
+    "ja:title:コンダクタンス",
+    "ja:title:電気伝導率",
+    "ja:title:電気伝導体",
+    "ja:title:絶縁体",
+    "ja:title:静電容量",
+    "ja:title:インピーダンス",
+    "ja:title:リアクタンス",
+    "ja:title:アドミタンス",
+    "ja:title:インダクタンス",
+    "ja:title:ボルト (単位)",
+    "ja:title:ヘルツ",
+    "ja:title:短絡",
+    "ja:title:電子",
+    "ja:title:電子殻",
+    "ja:title:電子配置",
+    "ja:title:電気用図記号",
+    "ja:title:電子親和力",
+    "ja:title:正孔",
+    "ja:title:トンネル効果",
+    "ja:title:量子力学",
+    "ja:title:金属",
+    "ja:title:電気化学",
+    "ja:title:電極",
+    "ja:title:アノード",
+    "ja:title:カソード",
+    "ja:title:半導体",
+    "ja:title:真性半導体",
+    "ja:title:pn接合",
+    "ja:title:空乏層",
+    "ja:title:ケイ素",
+    "ja:title:ゲルマニウム",
+    "ja:title:シリコンゲルマニウム",
+    "ja:title:二酸化ケイ素",
+    "ja:title:ワイドギャップ半導体",
+    "ja:title:有機半導体",
+    "ja:title:ヒ化ガリウム",
+    "ja:title:窒化ガリウム",
+    "ja:title:炭化ケイ素",
+    "ja:title:硫化モリブデン(iv)",
+    "ja:title:方鉛鉱",
+    "ja:title:電気回路",
+    "ja:title:電子回路",
+    "ja:title:クロック同期設計",
+    "ja:title:ブール回路",
+    "ja:title:rc回路",
+    "ja:title:lc回路",
+    "ja:title:rlc回路",
+    "ja:title:電子部品",
+    "ja:title:半導体素子",
+    "ja:title:開閉器",
+    "ja:title:抵抗器",
+    "ja:title:プルアップ抵抗",
+    "ja:title:ポテンショメータ",
+    "ja:title:サーミスタ",
+    "ja:title:熱抵抗",
+    "ja:title:コンデンサ",
+    "ja:title:バイパスコンデンサ",
+    "ja:title:電気二重層コンデンサ",
+    "ja:title:インダクタ",
+    "ja:title:ダイオード",
+    "ja:title:ショットキーバリアダイオード",
+    "ja:title:ツェナーダイオード",
+    "ja:title:バリキャップ",
+    "ja:title:アバランシェダイオード",
+    "ja:title:トンネルダイオード",
+    "ja:title:asic",
+    "ja:title:ガン・ダイオード",
+    "ja:title:トランジスタ",
+    "ja:title:バイポーラトランジスタ",
+    "ja:title:電界効果トランジスタ",
+    "ja:title:mosfet",
+    "ja:title:ユニジャンクショントランジスタ",
+    "ja:title:絶縁ゲートバイポーラトランジスタ",
+    "ja:title:ウィリアム・ショックレー",
+    "ja:title:サイリスタ",
+    "ja:title:電源回路",
+    "ja:title:二次電池",
+    "ja:title:電池パック",
+    "ja:title:電池",
+    "ja:title:真空管",
+    "ja:title:水銀整流器",
+    "ja:title:オペアンプ",
+    "ja:title:発振回路",
+    "ja:title:フィルタ回路",
+    "ja:title:包絡線検波",
+    "ja:title:信号 (電気工学)",
+    "ja:title:信号処理",
+    "ja:title:ホワイトノイズ",
+    "ja:title:アナログ-デジタル変換回路",
+    "ja:title:デジタル-アナログ変換回路",
+    "ja:title:センサ",
+    "ja:title:電流計",
+    "ja:title:電圧計",
+    "ja:title:絶縁抵抗計",
+    "ja:title:回路計",
+    "ja:title:架線電流計",
+    "ja:title:電力計",
+    "ja:title:論理回路",
+    "ja:title:論理演算子",
+    "ja:title:diode–transistor logic",
+    "ja:title:cmos",
+    "ja:title:集積回路",
+    "ja:title:ムーアの法則",
+    "ja:title:プログラマブルロジックデバイス",
+    "ja:title:mems",
+    "ja:title:eda (半導体)",
+    "ja:title:インサーキット・エミュレータ",
+    "ja:title:半導体デバイス製造",
+    "ja:title:ファウンドリ",
+    "ja:title:ウェハー",
+    "ja:title:エピタキシャル成長",
+    "ja:title:フォトリソグラフィ",
+    "ja:title:エッチング (微細加工)",
+    "ja:title:プリント基板",
+    "ja:title:コネクタ",
+    "ja:title:プリンテッド・エレクトロニクス",
+    "ja:title:マイクロプロセッサ",
+    "ja:title:マイクロコントローラ",
+    "ja:title:ハードウェア",
+    "ja:title:演算装置",
+    "ja:title:並列計算",
+    "ja:title:ハードウェアマルチスレッディング",
+    "ja:title:マルチコア",
+    "ja:title:分散コンピューティング",
+    "ja:title:デジタルシグナルプロセッサ",
+    "ja:title:gpu",
+    "ja:title:intel 4004",
+    "ja:title:intel 80386",
+    "ja:title:intel486",
+    "ja:title:intel pentium (1993年)",
+    "ja:title:pentium 4",
+    "ja:title:intel core 2",
+    "ja:title:athlon",
+    "ja:title:sparc",
+    "ja:title:power4",
+    "ja:title:記憶装置",
+    "ja:title:random access memory",
+    "ja:title:コンピュータ",
+    "ja:title:ノートパソコン",
+    "ja:title:ビジコン",
+    "ja:title:周辺機器",
+    "ja:title:発光ダイオード",
+    "ja:title:led照明",
+    "ja:title:有機エレクトロルミネッセンス",
+    "ja:title:フォトカプラ",
+    "ja:title:光電管",
+    "ja:title:フォトダイオード",
+    "ja:title:太陽電池",
+    "ja:title:電気通信",
+    "ja:title:ラジオ",
+    "ja:title:アンテナ",
+    "ja:title:スマートフォン",
+    "ja:title:電子音楽",
+    "ja:title:ロボット工学",
+    "ja:title:電子戦",
+    "ja:title:電子顕微鏡",
+    "ja:title:ユリウス・エドガー・リリエンフェルト",
+    "ja:title:ジョン・バーディーン",
+    "ja:title:ウォルター・ブラッテン",
+    "ja:title:ジャック・キルビー",
+    "ja:title:ベル研究所",
+    "ja:title:フェアチャイルドセミコンダクター",
+    "ja:title:ibm",
+    "ja:title:インテル",
+    "ja:title:アドバンスト・マイクロ・デバイセズ",
+    "ja:title:atmel",
+    "ja:title:フリースケール・セミコンダクタ",
+    "ja:title:インフィニオン・テクノロジーズ",
+    "ja:title:マイクロンテクノロジー",
+    "ja:title:モトローラ",
+    "ja:title:ナショナル セミコンダクター",
+    "ja:title:nvidia",
+    "ja:title:nxpセミコンダクターズ",
+    "ja:title:オン・セミコンダクター",
+    "ja:title:フィリップス",
+    "ja:title:クアルコム",
+    "ja:title:ルネサスエレクトロニクス",
+    "ja:title:サムスン電子",
+    "ja:title:skハイニックス",
+    "ja:title:ソニーグループ",
+    "ja:title:stマイクロエレクトロニクス",
+    "ja:title:テキサス・インスツルメンツ",
+    "ja:title:東芝",
+    "ja:title:国際電気標準会議",
+    "ja:title:ノーベル物理学賞"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}
