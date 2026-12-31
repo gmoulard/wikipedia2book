@@ -16,21 +16,18 @@
   along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 
-const API = '';
 const state = {
   project: null,
   activeView: 'sources',
   suggestionSort: 'page',
   searchTimer: null,
   toastTimer: null,
-  missingPages: new Map(),
   isDirty: false,
   articleLimit: null,
   editionMode: 'simple',
   coverImageChosen: false,
 };
 
-const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
 function escapeHtml(value = '') {
@@ -40,57 +37,6 @@ function escapeHtml(value = '') {
 // NE PAS mettre dans un lien une adresse venue d'un livre JSON sans passer par safeUrl : ?json= charge un fichier de n'importe qui, et une adresse javascript: s'exécuterait au clic sur le site.
 function safeUrl(value) {
   return /^https:\/\//i.test(String(value || '')) ? String(value) : '#';
-}
-
-const SERVER_DOWN_STATUSES = new Set([502, 503, 504]);
-const PDF_AUTO_RETRIES = 2;
-const SERVER_WAIT_MS = 120000;
-const SERVER_POLL_MS = 3000;
-
-class ServerCrashError extends Error {}
-class RateLimitedError extends Error {}
-
-const CLIENT_TOKEN_KEY = 'w2b-client';
-let clientTokenValue = null;
-
-function clientToken() {
-  if (clientTokenValue) return clientTokenValue;
-  try { clientTokenValue = localStorage.getItem(CLIENT_TOKEN_KEY); } catch { /* localStorage indisponible */ }
-  if (!clientTokenValue || !/^[A-Za-z0-9-]{8,64}$/.test(clientTokenValue)) {
-    clientTokenValue = window.crypto?.randomUUID ? window.crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
-    try { localStorage.setItem(CLIENT_TOKEN_KEY, clientTokenValue); } catch { /* localStorage indisponible */ }
-  }
-  return clientTokenValue;
-}
-
-async function request(path, options = {}) {
-  let response;
-  try {
-    response = await fetch(`${API}${path}`, {
-      ...options,
-      headers: { ...(options.body ? { 'Content-Type': 'application/json' } : {}), ...options.headers },
-    });
-  } catch {
-    throw new ServerCrashError(t('progress.interrupted'));
-  }
-  if (!response.ok) {
-    let message = t('common.httpError', { status: response.status });
-    let detail = null;
-    try { const p = await response.json(); detail = p.detail; } catch { /* not json */ }
-    if (typeof detail === 'string') message = detail;
-    else if (detail?.code === 'too_many_articles') message = t('export.tooManyArticles', { count: detail.count, limit: detail.limit });
-    else if (detail?.code === 'request_too_large') message = t('export.requestTooLarge', { limit: Math.floor(detail.limit / 1000000) });
-    else if (detail?.message) message = detail.message;
-    let error;
-    if (response.status === 429) {
-      error = new RateLimitedError(message);
-      error.retryAfter = Math.max(1, Number(response.headers.get('Retry-After')) || detail?.retry_after || 30);
-    } else error = SERVER_DOWN_STATUSES.has(response.status) ? new ServerCrashError(message) : new Error(message);
-    if (detail?.code) error.detail = detail;
-    throw error;
-  }
-  if (response.status === 204) return null;
-  return response;
 }
 
 async function getJson(path, options) {
@@ -1461,143 +1407,6 @@ function collectLayoutSettings() {
   };
 }
 
-let pdfProgressTotal = 0;
-
-function showPdfProgress(event) {
-  if (event) pdfProgressTotal = event.total;
-  $('#pdfProgress').hidden = false;
-  $('#pdfProgressStep').textContent = event ? t('progress.step', { step: event.step, total: event.total }) : '';
-  $('#pdfProgressLabel').textContent = event ? t(`progress.${event.code}`, { title: event.title || '' }) : t('progress.starting');
-  $('#pdfProgressFill').style.width = event ? `${Math.round((event.step / event.total) * 100)}%` : '0%';
-}
-
-function showPdfDownload(received, size) {
-  const total = Math.max(pdfProgressTotal, 1);
-  const share = size ? Math.min(received / size, 1) : 1;
-  $('#pdfProgressStep').textContent = t('progress.step', { step: total, total });
-  $('#pdfProgressLabel').textContent = t('progress.download', { percent: Math.floor(share * 100) });
-  $('#pdfProgressFill').style.width = `${Math.round(((total - 1 + share) / total) * 100)}%`;
-}
-
-let pdfWaitTimer = null;
-
-function showPdfWait(seconds) {
-  clearInterval(pdfWaitTimer);
-  const end = Date.now() + seconds * 1000;
-  const tick = () => {
-    const left = Math.ceil((end - Date.now()) / 1000);
-    if (left <= 0) { hidePdfWait(); return; }
-    $('#pdfProgressWait').hidden = false;
-    $('#pdfProgressWait').textContent = t('progress.wait', { seconds: left });
-  };
-  tick();
-  pdfWaitTimer = setInterval(tick, 1000);
-}
-
-function showPdfLimited(seconds) {
-  clearInterval(pdfWaitTimer);
-  const end = Date.now() + seconds * 1000;
-  const tick = () => {
-    $('#pdfProgressWait').hidden = false;
-    $('#pdfProgressWait').textContent = t('progress.limited', { seconds: Math.max(0, Math.ceil((end - Date.now()) / 1000)) });
-  };
-  tick();
-  pdfWaitTimer = setInterval(tick, 1000);
-  return new Promise((resolve) => setTimeout(() => { hidePdfWait(); resolve(); }, seconds * 1000));
-}
-
-function showPdfBusy(seconds) {
-  clearInterval(pdfWaitTimer);
-  const start = Date.now() - seconds * 1000;
-  const tick = () => {
-    $('#pdfProgressWait').hidden = false;
-    $('#pdfProgressWait').textContent = t('progress.busy', { seconds: Math.floor((Date.now() - start) / 1000) });
-  };
-  tick();
-  pdfWaitTimer = setInterval(tick, 1000);
-}
-
-function hidePdfWait() {
-  clearInterval(pdfWaitTimer);
-  pdfWaitTimer = null;
-  $('#pdfProgressWait').hidden = true;
-}
-
-function hidePdfProgress() {
-  hidePdfWait();
-  $('#pdfProgressVolume').hidden = true;
-  $('#pdfProgressRetry').hidden = true;
-  $('#pdfProgress').hidden = true;
-}
-
-function showPdfRetry(attempt) {
-  $('#pdfProgressRetry').hidden = false;
-  $('#pdfProgressRetry').textContent = t('progress.retry', { attempt });
-}
-
-async function waitForServer() {
-  const end = Date.now() + SERVER_WAIT_MS;
-  while (Date.now() < end) {
-    await new Promise((resolve) => setTimeout(resolve, SERVER_POLL_MS));
-    try {
-      if ((await fetch(`${API}/health`, { cache: 'no-store' })).ok) return;
-    } catch {
-      continue;
-    }
-  }
-}
-
-function pdfStreamEvent(line) {
-  if (!line.trim()) return null;
-  const event = JSON.parse(line);
-  if (event.type === 'progress') { showPdfProgress(event); return null; }
-  if (event.type === 'wait') { showPdfWait(event.seconds); return null; }
-  if (event.type === 'busy') { showPdfBusy(event.seconds); return null; }
-  if (event.type === 'missing') { state.missingPages.set(event.url, event.title); return null; }
-  if (event.type === 'error') throw new Error(event.detail);
-  if (event.type === 'done') return event;
-  return null;
-}
-
-// NE PAS décoder le flux entier en texte : après le message « done », la suite est le PDF en binaire (event.size octets).
-async function streamPdf(project) {
-  const response = await request(`/api/pdf/stream?language=${encodeURIComponent(lang())}`, { method: 'POST', body: JSON.stringify(project), headers: { 'X-Wikipedia2Book-Client': clientToken() } });
-  const reader = response.body.getReader();
-  const decoder = new TextDecoder();
-  let pending = new Uint8Array(0);
-  let done = null;
-  const parts = [];
-  let received = 0;
-  for (;;) {
-    let chunk;
-    try {
-      chunk = await reader.read();
-    } catch {
-      throw new ServerCrashError(t('progress.interrupted'));
-    }
-    const { value, done: finished } = chunk;
-    if (value) {
-      if (done) { parts.push(value); received += value.length; }
-      else {
-        const merged = new Uint8Array(pending.length + value.length);
-        merged.set(pending);
-        merged.set(value, pending.length);
-        pending = merged;
-        let newline = pending.indexOf(10);
-        while (!done && newline !== -1) {
-          done = pdfStreamEvent(decoder.decode(pending.subarray(0, newline)));
-          pending = pending.subarray(newline + 1);
-          newline = pending.indexOf(10);
-        }
-        if (done && pending.length) { parts.push(pending); received += pending.length; pending = new Uint8Array(0); }
-      }
-      if (done) showPdfDownload(received, done.size);
-    }
-    if (done && received >= done.size) return new Blob(parts, { type: 'application/pdf' });
-    if (finished) throw new ServerCrashError(t('progress.interrupted'));
-  }
-}
-
 function countsTowardLimit(item) {
   return !item.kind;
 }
@@ -1656,26 +1465,8 @@ function volumeProject(project, items, index, total) {
   return copy;
 }
 
-async function generatePdf(project) {
-  let crashes = 0;
-  for (;;) {
-    try {
-      return await streamPdf(project);
-    } catch (error) {
-      // NE PAS compter un refus HTTP 429 comme un plantage : le serveur demande seulement d'attendre (limite par client, file pleine), on réessaie sans fin et sans rien demander.
-      if (error instanceof RateLimitedError) {
-        await showPdfLimited(error.retryAfter);
-        continue;
-      }
-      // NE PAS relancer sur une erreur renvoyée par le serveur (article introuvable, requête invalide…) : seul un plantage (connexion coupée, serveur en redémarrage) justifie de repartir de zéro.
-      if (!(error instanceof ServerCrashError)) throw error;
-      crashes += 1;
-      if (crashes > PDF_AUTO_RETRIES && !window.confirm(t('export.retryConfirm', { count: crashes }))) throw error;
-      showPdfProgress(null);
-      showPdfRetry(crashes);
-      await waitForServer();
-    }
-  }
+function sendProject(project) {
+  return request(`/api/pdf/stream?language=${encodeURIComponent(lang())}`, { method: 'POST', body: JSON.stringify(project), headers: { 'X-Wikipedia2Book-Client': clientToken() } });
 }
 
 function downloadPdf(blob, name) {
@@ -1699,12 +1490,12 @@ async function exportPdf() {
   buttons.forEach((b) => { b.disabled = true; });
   setSaveState(t('export.generating'));
   showPdfProgress(null);
-  state.missingPages = new Map();
+  missingPages.clear();
   try {
     let volumes = bookVolumes();
     if (!volumes) {
       try {
-        downloadPdf(await generatePdf(state.project), bookFileName(state.project));
+        downloadPdf((await generatePdf(() => sendProject(state.project))).blob, bookFileName(state.project));
       } catch (error) {
         if (error.detail?.code !== 'too_many_articles') throw error;
         state.articleLimit = error.detail.limit;
@@ -1723,11 +1514,12 @@ async function exportPdf() {
         $('#pdfProgressVolume').textContent = t('progress.volume', { index: index + 1, count: volumes.length });
         $('#pdfProgressVolume').title = notice;
         // NE PAS envoyer tout le livre en une requête : chaque volume reste sous la limite, et sa numérotation des pages repart de 1.
-        downloadPdf(await generatePdf(volumeProject(state.project, items, index, volumes.length)), `${bookFileName(state.project)}-${index + 1}`);
+        const volume = volumeProject(state.project, items, index, volumes.length);
+        downloadPdf((await generatePdf(() => sendProject(volume))).blob, `${bookFileName(state.project)}-${index + 1}`);
       }
     }
     setSaveState(state.isDirty ? t('export.toDownload') : t('export.loadedInMemory'));
-    const missing = [...state.missingPages.values()];
+    const missing = [...missingPages.values()];
     if (missing.length) showToast(t('export.readyWithoutMissing', { count: missing.length, titles: missing.join(', ') }), true, 15000);
     else showToast(t('export.ready'));
   } catch (error) {
