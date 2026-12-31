@@ -1,0 +1,950 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-uk-kartohrafiia",
+   "name": "Картографія",
+   "book_title": "Картографія",
+   "book_subtitle": "Від перших карт до супутників",
+   "book_author": "Створено за допомогою Wikipedia2Book - MCP",
+   "description": "Скласти карту — це зрозуміти, де ти є. Від Птолемея й портоланів до карт України Боплана, проєкції Меркатора та електронних карт.",
+   "introduction": "Як відібрано статті цієї книги\nКнига розповідає про карти та про тих, хто їх складав. За основу взято французьку книгу тієї ж бібліотеки, укладену автоматично; тут статті дібрано наново: вилучено випадкові теми, додано прилади, старовинні карти та розділ про картографування України.\n\nУ книзі дев’ять розділів. Перший пояснює, що таке карта, масштаб і умовні знаки. Другий і третій ідуть від античних географів до Птолемея, портоланів та атласів доби відкриттів. Четвертий присвячено картам України, від Боплана до Національного атласу. П’ятий — широті, довготі, приладам і вимірюванню Землі. Шостий і сьомий порівнюють проєкції. Восьмий описує карти рельєфу, надр і погоди. Останній розповідає про супутникову навігацію та цифрові карти.\n\nЩо містить кожна стаття\nКожна стаття — це офіційний PDF Вікіпедії без змін, у тому вигляді, який вона має в день створення книги, тому два примірники з різними датами можуть відрізнятися. Зміст веде на першу сторінку кожної статті, сторінки пронумеровано.\n\nСвітлини та вірш\nНа обкладинці — глиняна табличка з Га-Сура, на останній сторінці — карта в проєкції Меркатора. Завершує книгу сонет Жозе-Маріа де Ередіа «Конкістадори» в перекладі Миколи Зерова, взятий із Вікіджерел: мореплавці дивляться, як над незнаними водами сходять незнані зорі.\n\nЩо слід мати на увазі\nДобірка неповна, і статті не було прочитано від початку до кінця. Вікіпедію пишуть добровольці: перевіряйте важливі для вас відомості за вказаними джерелами. Будь-яка карта спотворює кулю: читайте властивості кожної проєкції, перш ніж порівнювати площі чи відстані.\n\nЯк змінити цю книгу\nВідкрийте її у Wikipedia2Book, щоб вилучити, додати або перемістити статті, потім створіть PDF і експортуйте файл JSON, щоб її зберегти. Тексти статей поширюються за ліцензією CC BY-SA 4.0; кожна світлина має власну ліцензію, зазначену на сторінці файлу.",
+   "conclusion": "Конкістадори — Жозе-Маріа де Ередіа, переклад Миколи Зерова\n\nМов зграю сторожких від падла шуляків,\nЯким докучили біда і безнадія, —\nЗ Палоса мертвого так поривала мрія\nНеситих, сміливих і хижих моряків.\n\nІх вабили скарби далеких берегів,\nДе щире золото в підземних жилах спіє,\nІ під пасатами їх щогли віковії\nХилились наперед до західних світів.\n\nВ чеканні славних діл і вчинків героїчних\nФосфорно-осяйна блакить морів тропічних\nЗлотистим маревом вінчала їхні сни;\n\nАбо, схилившися над хвилі неозорі,\nІз білих каравел дивилися вони,\nЯк від незнаних вод незнані сходять зорі.\n\nДжерело: Wikisource, https://uk.wikisource.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0/%D0%9A%D0%BE%D0%BD%D0%BA%D1%96%D1%81%D1%82%D0%B0%D0%B4%D0%BE%D1%80%D0%B8",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Картографія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Географія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Географічна карта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Атлас (книга)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%82%D0%BB%D0%B0%D1%81_%28%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Глобус",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D0%BE%D0%B1%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Карта світу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D1%81%D0%B2%D1%96%D1%82%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Масштаб",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1",
+     "selected": true
+    },
+    {
+     "title": "Умовні знаки",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BC%D0%BE%D0%B2%D0%BD%D1%96_%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Роза вітрів (картографія)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B0_%D0%B2%D1%96%D1%82%D1%80%D1%96%D0%B2_%28%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Ізолінія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%B7%D0%BE%D0%BB%D1%96%D0%BD%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Анаксімандр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BA%D1%81%D1%96%D0%BC%D0%B0%D0%BD%D0%B4%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Дикеарх",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D0%BA%D0%B5%D0%B0%D1%80%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Евдокс Кнідський",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%B2%D0%B4%D0%BE%D0%BA%D1%81_%D0%9A%D0%BD%D1%96%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Ератосфен",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D1%80%D0%B0%D1%82%D0%BE%D1%81%D1%84%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Марін Тірський",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%96%D0%BD_%D0%A2%D1%96%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Клавдій Птолемей",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B2%D0%B4%D1%96%D0%B9_%D0%9F%D1%82%D0%BE%D0%BB%D0%B5%D0%BC%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Географія (Птолемей)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F_%28%D0%9F%D1%82%D0%BE%D0%BB%D0%B5%D0%BC%D0%B5%D0%B9%29",
+     "selected": true
+    },
+    {
+     "title": "Пласка Земля",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%81%D0%BA%D0%B0_%D0%97%D0%B5%D0%BC%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Orbis terrae",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Orbis_terrae",
+     "selected": true
+    },
+    {
+     "title": "Мухаммад аль-Ідрісі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%83%D1%85%D0%B0%D0%BC%D0%BC%D0%B0%D0%B4_%D0%B0%D0%BB%D1%8C-%D0%86%D0%B4%D1%80%D1%96%D1%81%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Портолан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D0%BE%D0%BB%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Майорканська картографічна школа",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D0%BE%D1%80%D0%BA%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D0%B0_%D1%88%D0%BA%D0%BE%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Каталанський атлас",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B0%D1%82%D0%BB%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Терра інкогніта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D1%80%D0%B0_%D1%96%D0%BD%D0%BA%D0%BE%D0%B3%D0%BD%D1%96%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мартін Вальдземюллер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%82%D1%96%D0%BD_%D0%92%D0%B0%D0%BB%D1%8C%D0%B4%D0%B7%D0%B5%D0%BC%D1%8E%D0%BB%D0%BB%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Карта Пірі-реїса",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%9F%D1%96%D1%80%D1%96-%D1%80%D0%B5%D1%97%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Герард Меркатор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B0%D1%80%D0%B4_%D0%9C%D0%B5%D1%80%D0%BA%D0%B0%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Абрагам Ортеліус",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%B1%D1%80%D0%B0%D0%B3%D0%B0%D0%BC_%D0%9E%D1%80%D1%82%D0%B5%D0%BB%D1%96%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Гійом Левассер де Боплан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B9%D0%BE%D0%BC_%D0%9B%D0%B5%D0%B2%D0%B0%D1%81%D1%81%D0%B5%D1%80_%D0%B4%D0%B5_%D0%91%D0%BE%D0%BF%D0%BB%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Генеральна карта України",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%B0_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Опис України",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B8%D1%81_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Історичні плани Києва",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D1%96_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Рудницький Степан Львович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD_%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Кубійович Володимир Михайлович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%B1%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Національний атлас України",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D1%82%D0%BB%D0%B0%D1%81_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Географічні координати",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D1%96_%D0%BA%D0%BE%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%82%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Широта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B8%D1%80%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Паралель",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Довгота",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%B2%D0%B3%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Меридіан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%B8%D0%B4%D1%96%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Географічний полюс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D1%8E%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Гринвіцький меридіан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%BD%D0%B2%D1%96%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D1%80%D0%B8%D0%B4%D1%96%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Полярне коло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%B5_%D0%BA%D0%BE%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Південний полюс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B2%D0%B4%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D1%8E%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Велике коло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5_%D0%BA%D0%BE%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Локсодрома",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%BA%D1%81%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Північ",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B2%D0%BD%D1%96%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Південь",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B2%D0%B4%D0%B5%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Західна півкуля",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D1%85%D1%96%D0%B4%D0%BD%D0%B0_%D0%BF%D1%96%D0%B2%D0%BA%D1%83%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Навігація",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B2%D1%96%D0%B3%D0%B0%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Компас",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Астролябія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%BE%D0%BB%D1%8F%D0%B1%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Секстант",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BA%D1%81%D1%82%D0%B0%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Морський хронометр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%85%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Джон Гаррісон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD_%D0%93%D0%B0%D1%80%D1%80%D1%96%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Геодезія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B4%D0%B5%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Тріангуляція (геодезія)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D1%96%D0%B0%D0%BD%D0%B3%D1%83%D0%BB%D1%8F%D1%86%D1%96%D1%8F_%28%D0%B3%D0%B5%D0%BE%D0%B4%D0%B5%D0%B7%D1%96%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Дуга Струве",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B3%D0%B0_%D0%A1%D1%82%D1%80%D1%83%D0%B2%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Картографічна проєкція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Проєкція Меркатора",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%9C%D0%B5%D1%80%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Система координат UTM",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BA%D0%BE%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%82_UTM",
+     "selected": true
+    },
+    {
+     "title": "Проєкція Галла-Пітерса",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%93%D0%B0%D0%BB%D0%BB%D0%B0-%D0%9F%D1%96%D1%82%D0%B5%D1%80%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Еквідистантна циліндрична проєкція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BA%D0%B2%D1%96%D0%B4%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%BD%D0%B0_%D1%86%D0%B8%D0%BB%D1%96%D0%BD%D0%B4%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Проєкція Гаусса — Крюгера",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%93%D0%B0%D1%83%D1%81%D1%81%D0%B0_%E2%80%94_%D0%9A%D1%80%D1%8E%D0%B3%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проєкція Вернера",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%92%D0%B5%D1%80%D0%BD%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Стереографічна проєкція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%80%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Гномонічна проєкція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BD%D0%BE%D0%BC%D0%BE%D0%BD%D1%96%D1%87%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Проєкція Робінсона",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%A0%D0%BE%D0%B1%D1%96%D0%BD%D1%81%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Потрійна проєкція Вінкеля",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D1%80%D1%96%D0%B9%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%92%D1%96%D0%BD%D0%BA%D0%B5%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Проєкція Мольвейде",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%9C%D0%BE%D0%BB%D1%8C%D0%B2%D0%B5%D0%B9%D0%B4%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Equal Earth (проєкція)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Equal_Earth_%28%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Проєкція Дімаксіон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_%D0%94%D1%96%D0%BC%D0%B0%D0%BA%D1%81%D1%96%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Проєкція AuthaGraph",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%86%D1%96%D1%8F_AuthaGraph",
+     "selected": true
+    },
+    {
+     "title": "Топографія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Топографічна карта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гіпсометричні карти",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D1%81%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D1%96_%D0%BA%D0%B0%D1%80%D1%82%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Геологічна карта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%87%D0%BD%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Синоптична карта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%BE%D0%BF%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Супутникова навігація",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_%D0%BD%D0%B0%D0%B2%D1%96%D0%B3%D0%B0%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "ГЛОНАСС",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%9B%D0%9E%D0%9D%D0%90%D0%A1%D0%A1",
+     "selected": true
+    },
+    {
+     "title": "GPS-навігатор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/GPS-%D0%BD%D0%B0%D0%B2%D1%96%D0%B3%D0%B0%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Геолокація (інформатика)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%BB%D0%BE%D0%BA%D0%B0%D1%86%D1%96%D1%8F_%28%D1%96%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Одночасне визначання місцезнаходження та картографування",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BD%D0%BE%D1%87%D0%B0%D1%81%D0%BD%D0%B5_%D0%B2%D0%B8%D0%B7%D0%BD%D0%B0%D1%87%D0%B0%D0%BD%D0%BD%D1%8F_%D0%BC%D1%96%D1%81%D1%86%D0%B5%D0%B7%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F_%D1%82%D0%B0_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Геоінформаційна система",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%96%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Геоматика",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Онлайн-картографування",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "OpenStreetMap",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/OpenStreetMap",
+     "selected": true
+    },
+    {
+     "title": "Карти Google",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B8_Google",
+     "selected": true
+    },
+    {
+     "title": "Bing Maps",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Bing_Maps",
+     "selected": true
+    },
+    {
+     "title": "Google Earth",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Google_Earth",
+     "selected": true
+    },
+    {
+     "title": "Landsat",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Landsat",
+     "selected": true
+    },
+    {
+     "title": "Mars Global Surveyor",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Mars_Global_Surveyor",
+     "selected": true
+    },
+    {
+     "title": "INSPIRE",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/INSPIRE",
+     "selected": true
+    },
+    {
+     "title": "Національне агентство геопросторової розвідки",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5_%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%BE_%D0%B3%D0%B5%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D1%97_%D1%80%D0%BE%D0%B7%D0%B2%D1%96%D0%B4%D0%BA%D0%B8",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Що таке карта",
+     "level": 1,
+     "article_keys": [
+      "uk:title:картографія",
+      "uk:title:географія",
+      "uk:title:географічна карта",
+      "uk:title:атлас (книга)",
+      "uk:title:глобус",
+      "uk:title:карта світу",
+      "uk:title:масштаб",
+      "uk:title:умовні знаки",
+      "uk:title:роза вітрів (картографія)",
+      "uk:title:ізолінія"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Від перших карт до Середньовіччя",
+     "level": 1,
+     "article_keys": [
+      "uk:title:анаксімандр",
+      "uk:title:дикеарх",
+      "uk:title:евдокс кнідський",
+      "uk:title:ератосфен",
+      "uk:title:марін тірський",
+      "uk:title:клавдій птолемей",
+      "uk:title:географія (птолемей)",
+      "uk:title:пласка земля",
+      "uk:title:orbis terrae",
+      "uk:title:мухаммад аль-ідрісі",
+      "uk:title:портолан",
+      "uk:title:майорканська картографічна школа",
+      "uk:title:каталанський атлас",
+      "uk:title:терра інкогніта"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Великі відкриття та атласи",
+     "level": 1,
+     "article_keys": [
+      "uk:title:мартін вальдземюллер",
+      "uk:title:карта пірі-реїса",
+      "uk:title:герард меркатор",
+      "uk:title:абрагам ортеліус"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Україна на картах",
+     "level": 1,
+     "article_keys": [
+      "uk:title:гійом левассер де боплан",
+      "uk:title:генеральна карта україни",
+      "uk:title:опис україни",
+      "uk:title:історичні плани києва",
+      "uk:title:рудницький степан львович",
+      "uk:title:кубійович володимир михайлович",
+      "uk:title:національний атлас україни"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Координати та вимірювання Землі",
+     "level": 1,
+     "article_keys": [
+      "uk:title:географічні координати",
+      "uk:title:широта",
+      "uk:title:паралель",
+      "uk:title:довгота",
+      "uk:title:меридіан",
+      "uk:title:географічний полюс",
+      "uk:title:гринвіцький меридіан",
+      "uk:title:полярне коло",
+      "uk:title:південний полюс",
+      "uk:title:велике коло",
+      "uk:title:локсодрома",
+      "uk:title:північ",
+      "uk:title:південь",
+      "uk:title:західна півкуля",
+      "uk:title:навігація",
+      "uk:title:компас",
+      "uk:title:астролябія",
+      "uk:title:секстант",
+      "uk:title:морський хронометр",
+      "uk:title:джон гаррісон",
+      "uk:title:геодезія",
+      "uk:title:тріангуляція (геодезія)",
+      "uk:title:дуга струве"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Проєкції: Меркатор, циліндри, площини",
+     "level": 1,
+     "article_keys": [
+      "uk:title:картографічна проєкція",
+      "uk:title:проєкція меркатора",
+      "uk:title:система координат utm",
+      "uk:title:проєкція галла-пітерса",
+      "uk:title:еквідистантна циліндрична проєкція",
+      "uk:title:проєкція гаусса — крюгера",
+      "uk:title:проєкція вернера",
+      "uk:title:стереографічна проєкція",
+      "uk:title:гномонічна проєкція"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Інші проєкції",
+     "level": 1,
+     "article_keys": [
+      "uk:title:проєкція робінсона",
+      "uk:title:потрійна проєкція вінкеля",
+      "uk:title:проєкція мольвейде",
+      "uk:title:equal earth (проєкція)",
+      "uk:title:проєкція дімаксіон",
+      "uk:title:проєкція authagraph"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Карти рельєфу, надр і погоди",
+     "level": 1,
+     "article_keys": [
+      "uk:title:топографія",
+      "uk:title:топографічна карта",
+      "uk:title:гіпсометричні карти",
+      "uk:title:геологічна карта",
+      "uk:title:синоптична карта"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Супутники та цифрові карти",
+     "level": 1,
+     "article_keys": [
+      "uk:title:супутникова навігація",
+      "uk:title:gps",
+      "uk:title:глонасс",
+      "uk:title:gps-навігатор",
+      "uk:title:геолокація (інформатика)",
+      "uk:title:одночасне визначання місцезнаходження та картографування",
+      "uk:title:геоінформаційна система",
+      "uk:title:геоматика",
+      "uk:title:онлайн-картографування",
+      "uk:title:openstreetmap",
+      "uk:title:карти google",
+      "uk:title:bing maps",
+      "uk:title:google earth",
+      "uk:title:landsat",
+      "uk:title:mars global surveyor",
+      "uk:title:inspire",
+      "uk:title:національне агентство геопросторової розвідки"
+     ]
+    }
+   ],
+   "article_order": [
+    "uk:title:картографія",
+    "uk:title:географія",
+    "uk:title:географічна карта",
+    "uk:title:атлас (книга)",
+    "uk:title:глобус",
+    "uk:title:карта світу",
+    "uk:title:масштаб",
+    "uk:title:умовні знаки",
+    "uk:title:роза вітрів (картографія)",
+    "uk:title:ізолінія",
+    "uk:title:анаксімандр",
+    "uk:title:дикеарх",
+    "uk:title:евдокс кнідський",
+    "uk:title:ератосфен",
+    "uk:title:марін тірський",
+    "uk:title:клавдій птолемей",
+    "uk:title:географія (птолемей)",
+    "uk:title:пласка земля",
+    "uk:title:orbis terrae",
+    "uk:title:мухаммад аль-ідрісі",
+    "uk:title:портолан",
+    "uk:title:майорканська картографічна школа",
+    "uk:title:каталанський атлас",
+    "uk:title:терра інкогніта",
+    "uk:title:мартін вальдземюллер",
+    "uk:title:карта пірі-реїса",
+    "uk:title:герард меркатор",
+    "uk:title:абрагам ортеліус",
+    "uk:title:гійом левассер де боплан",
+    "uk:title:генеральна карта україни",
+    "uk:title:опис україни",
+    "uk:title:історичні плани києва",
+    "uk:title:рудницький степан львович",
+    "uk:title:кубійович володимир михайлович",
+    "uk:title:національний атлас україни",
+    "uk:title:географічні координати",
+    "uk:title:широта",
+    "uk:title:паралель",
+    "uk:title:довгота",
+    "uk:title:меридіан",
+    "uk:title:географічний полюс",
+    "uk:title:гринвіцький меридіан",
+    "uk:title:полярне коло",
+    "uk:title:південний полюс",
+    "uk:title:велике коло",
+    "uk:title:локсодрома",
+    "uk:title:північ",
+    "uk:title:південь",
+    "uk:title:західна півкуля",
+    "uk:title:навігація",
+    "uk:title:компас",
+    "uk:title:астролябія",
+    "uk:title:секстант",
+    "uk:title:морський хронометр",
+    "uk:title:джон гаррісон",
+    "uk:title:геодезія",
+    "uk:title:тріангуляція (геодезія)",
+    "uk:title:дуга струве",
+    "uk:title:картографічна проєкція",
+    "uk:title:проєкція меркатора",
+    "uk:title:система координат utm",
+    "uk:title:проєкція галла-пітерса",
+    "uk:title:еквідистантна циліндрична проєкція",
+    "uk:title:проєкція гаусса — крюгера",
+    "uk:title:проєкція вернера",
+    "uk:title:стереографічна проєкція",
+    "uk:title:гномонічна проєкція",
+    "uk:title:проєкція робінсона",
+    "uk:title:потрійна проєкція вінкеля",
+    "uk:title:проєкція мольвейде",
+    "uk:title:equal earth (проєкція)",
+    "uk:title:проєкція дімаксіон",
+    "uk:title:проєкція authagraph",
+    "uk:title:топографія",
+    "uk:title:топографічна карта",
+    "uk:title:гіпсометричні карти",
+    "uk:title:геологічна карта",
+    "uk:title:синоптична карта",
+    "uk:title:супутникова навігація",
+    "uk:title:gps",
+    "uk:title:глонасс",
+    "uk:title:gps-навігатор",
+    "uk:title:геолокація (інформатика)",
+    "uk:title:одночасне визначання місцезнаходження та картографування",
+    "uk:title:геоінформаційна система",
+    "uk:title:геоматика",
+    "uk:title:онлайн-картографування",
+    "uk:title:openstreetmap",
+    "uk:title:карти google",
+    "uk:title:bing maps",
+    "uk:title:google earth",
+    "uk:title:landsat",
+    "uk:title:mars global surveyor",
+    "uk:title:inspire",
+    "uk:title:національне агентство геопросторової розвідки"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}
