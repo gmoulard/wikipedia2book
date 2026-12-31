@@ -16,26 +16,26 @@ title: Книги
 Тексти статей поширюються за ліцензією CC BY-SA 4.0 (вказуйте джерело та зберігайте ту саму ліцензію); кожна фотографія має ліцензію, зазначену на сторінці її файлу. Оберіть тему.
 
 <div class="stats">
-<div markdown="span">**0 книг** створено за допомогою MCP</div>
+<div markdown="span">**10 книг** створено за допомогою MCP</div>
 <div markdown="span">**139 книг** від учасників</div>
 </div>
 
 ## Усі теми
 
 <div class="grid">
-<div class="card" style="display:none"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Тварини</h4></a><p>0 книг</p></div>
-<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Рослини та сад</h4></a><p>1 книга</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Тварини</h4></a><p>1 книга</p></div>
+<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Рослини та сад</h4></a><p>2 книги</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Море і вода</h4></a><p>0 книг</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Земля та довкілля</h4></a><p>4 книги</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Космос</h4></a><p>4 книги</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Науки</h4></a><p>12 книг</p></div>
-<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Здоров’я і тіло</h4></a><p>2 книги</p></div>
-<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Комп’ютери та електроніка</h4></a><p>32 книги</p></div>
-<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Техніка та інженерія</h4></a><p>4 книги</p></div>
+<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Здоров’я і тіло</h4></a><p>3 книги</p></div>
+<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Комп’ютери та електроніка</h4></a><p>33 книги</p></div>
+<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Техніка та інженерія</h4></a><p>5 книг</p></div>
 <div class="card" style="display:none"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Транспорт</h4></a><p>0 книг</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Військовий флот</h4></a><p>0 книг</p></div>
-<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Давній світ і міфологія</h4></a><p>3 книги</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Історія</h4></a><p>10 книг</p></div>
+<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Давній світ і міфологія</h4></a><p>4 книги</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Історія</h4></a><p>12 книг</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Видатні постаті</h4></a><p>4 книги</p></div>
 <div class="card"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Регіони</h4></a><p>11 книг</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>Світ і народи</h4></a><p>3 книги</p></div>
@@ -45,8 +45,8 @@ title: Книги
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Література і мови</h4></a><p>13 книг</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Мистецтво</h4></a><p>7 книг</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Музика та сцена</h4></a><p>5 книг</p></div>
-<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Їжа та напої</h4></a><p>1 книга</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Спорт та ігри</h4></a><p>4 книги</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Їжа та напої</h4></a><p>2 книги</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Спорт та ігри</h4></a><p>5 книг</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Дозвілля та колекції</h4></a><p>8 книг</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Винаходи, ремесла й професії</h4></a><p>0 книг</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Для дорослих (18+): сексуальність та еротична література</h4></a><p>0 книг</p></div>

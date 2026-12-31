@@ -1,0 +1,893 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-nl-basketbal",
+   "name": "Basketbal",
+   "book_title": "Basketbal",
+   "book_subtitle": "Regels, clubs en grote spelers",
+   "book_author": "Gemaakt door Wikipedia2Book - MCP",
+   "description": "Basketbal ontstond in 1891 in een Amerikaanse gymzaal en werd een wereldsport. De regels, de NBA, de grote spelers, de toernooien en het basketbal in Nederland en België.",
+   "introduction": "Hoe de artikelen van dit boek zijn gekozen\nDit boek gaat over basketbal. Het vertrekpunt is een Frans boek uit dezelfde bibliotheek, waarvan de artikelen een voor een zijn gekozen; hier staan de artikelen die ook op de Nederlandstalige Wikipedia bestaan. Het hoofdstuk over Frankrijk is vervangen door een hoofdstuk over Nederland en België.\n\nHet boek telt zes hoofdstukken. Het eerste herinnert aan James Naismith, de uitvinder van het spel, en legt de posities en enkele acties uit. Het tweede stelt de NBA voor, met de play-offs, de finale en een aantal clubs. Het derde brengt grote spelers samen, van George Mikan tot Victor Wembanyama. Het vierde is gewijd aan de nationale ploegen, competities, clubs en spelers van Nederland en België, met Ann Wauters en Emma Meesseman. Het vijfde gaat over de internationale toernooien. Het laatste toont andere manieren om te spelen: de Amerikaanse vrouwencompetitie, drie tegen drie, de rolstoel en de show.\n\nWat elk artikel bevat\nElk artikel is de officiële pdf van Wikipedia, ongewijzigd zoals die is op de dag waarop u het boek maakt. Twee exemplaren van verschillende datums kunnen dus verschillen. De inhoudsopgave verwijst naar de eerste pagina van elk artikel en de pagina's zijn genummerd.\n\nDe foto's en het gedicht\nOp het omslag staat Michael Jordan, op de laatste pagina James Naismith met een bal in de hand. Het slot is «De drijftol» van Hieronymus van Alphen, van Wikisource: een jongen neemt zich door zijn tol voor voortaan zonder dwang te leren.\n\nBeperkingen van de selectie\nDe selectie is niet volledig en de artikelen zijn niet van begin tot eind gelezen. Wikipedia wordt door vrijwilligers geschreven: controleer belangrijke informatie aan de hand van de vermelde bronnen. Uitslagen en selecties veranderen elk seizoen: let op de datum van elk artikel.\n\nDit boek aanpassen\nOpen het in Wikipedia2Book om artikelen te verwijderen, toe te voegen of te verplaatsen, maak daarna uw pdf en exporteer het JSON-bestand om het te bewaren. De teksten vallen onder de licentie CC BY-SA 4.0; elke foto heeft een eigen licentie, vermeld op de bestandspagina.",
+   "conclusion": "De drijftol, van Hieronymus van Alphen\n\nNooit loopt mijn drijftol zonder slagen;\nWant hou ik op, dan loopt hij niet.\nIk heb in al dat slaan verdriet,\nEn zal om ander speelgoed vragen.\n\nMaar is ’t ook zoo met Flipje niet?\nJa; had ik nimmer slaag te vrezen,\n’k Zou zelden in mijn boeken lezen,\nEn dat geeft vader ook verdriet.\n\nFoei dat ik van een tol moet leeren,\nMet vlijt te werken zonder dwang.\n’k Wil tot mijn straf, mijn leven lang\nGeen ander speelgoed meer begeeren.\n\nBron: Wikisource, https://nl.wikisource.org/wiki/Kleine_gedigten/De_drijftol",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Basketbal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Basketbal",
+     "selected": true
+    },
+    {
+     "title": "James Naismith",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/James_Naismith",
+     "selected": true
+    },
+    {
+     "title": "Pointguard",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pointguard",
+     "selected": true
+    },
+    {
+     "title": "Shooting guard",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Shooting_guard",
+     "selected": true
+    },
+    {
+     "title": "Small forward",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Small_forward",
+     "selected": true
+    },
+    {
+     "title": "Power forward",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Power_forward",
+     "selected": true
+    },
+    {
+     "title": "Center (basketbal)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Center_%28basketbal%29",
+     "selected": true
+    },
+    {
+     "title": "Dunk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dunk",
+     "selected": true
+    },
+    {
+     "title": "Driepunter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Driepunter",
+     "selected": true
+    },
+    {
+     "title": "Steal (sport)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Steal_%28sport%29",
+     "selected": true
+    },
+    {
+     "title": "Trainer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Trainer",
+     "selected": true
+    },
+    {
+     "title": "National Basketball Association",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "NBA Draft",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NBA_Draft",
+     "selected": true
+    },
+    {
+     "title": "NBA Playoffs",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NBA_Playoffs",
+     "selected": true
+    },
+    {
+     "title": "NBA Finale",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NBA_Finale",
+     "selected": true
+    },
+    {
+     "title": "NBA All-Star Game",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NBA_All-Star_Game",
+     "selected": true
+    },
+    {
+     "title": "NBA Most Valuable Player Award",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NBA_Most_Valuable_Player_Award",
+     "selected": true
+    },
+    {
+     "title": "American Basketball Association",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/American_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Boston Celtics",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Boston_Celtics",
+     "selected": true
+    },
+    {
+     "title": "Los Angeles Lakers",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Los_Angeles_Lakers",
+     "selected": true
+    },
+    {
+     "title": "Chicago Bulls",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Chicago_Bulls",
+     "selected": true
+    },
+    {
+     "title": "Golden State Warriors",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Golden_State_Warriors",
+     "selected": true
+    },
+    {
+     "title": "San Antonio Spurs",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/San_Antonio_Spurs",
+     "selected": true
+    },
+    {
+     "title": "New York Knicks",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/New_York_Knicks",
+     "selected": true
+    },
+    {
+     "title": "Miami Heat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Miami_Heat",
+     "selected": true
+    },
+    {
+     "title": "George Mikan",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/George_Mikan",
+     "selected": true
+    },
+    {
+     "title": "Bill Russell",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bill_Russell",
+     "selected": true
+    },
+    {
+     "title": "Wilt Chamberlain",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wilt_Chamberlain",
+     "selected": true
+    },
+    {
+     "title": "Jerry West",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Jerry_West",
+     "selected": true
+    },
+    {
+     "title": "Oscar Robertson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oscar_Robertson",
+     "selected": true
+    },
+    {
+     "title": "Kareem Abdul-Jabbar",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+     "selected": true
+    },
+    {
+     "title": "Julius Erving",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Julius_Erving",
+     "selected": true
+    },
+    {
+     "title": "Magic Johnson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Magic_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Larry Bird",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Larry_Bird",
+     "selected": true
+    },
+    {
+     "title": "Michael Jordan",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Michael_Jordan",
+     "selected": true
+    },
+    {
+     "title": "Scottie Pippen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Scottie_Pippen",
+     "selected": true
+    },
+    {
+     "title": "Charles Barkley",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Charles_Barkley",
+     "selected": true
+    },
+    {
+     "title": "Karl Malone",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Karl_Malone",
+     "selected": true
+    },
+    {
+     "title": "John Stockton",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/John_Stockton",
+     "selected": true
+    },
+    {
+     "title": "Hakeem Olajuwon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hakeem_Olajuwon",
+     "selected": true
+    },
+    {
+     "title": "Shaquille O'Neal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Shaquille_O%27Neal",
+     "selected": true
+    },
+    {
+     "title": "Allen Iverson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Allen_Iverson",
+     "selected": true
+    },
+    {
+     "title": "Tim Duncan",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tim_Duncan",
+     "selected": true
+    },
+    {
+     "title": "Kobe Bryant",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kobe_Bryant",
+     "selected": true
+    },
+    {
+     "title": "Dirk Nowitzki",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dirk_Nowitzki",
+     "selected": true
+    },
+    {
+     "title": "Tony Parker",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tony_Parker",
+     "selected": true
+    },
+    {
+     "title": "LeBron James",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/LeBron_James",
+     "selected": true
+    },
+    {
+     "title": "Kevin Durant",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kevin_Durant",
+     "selected": true
+    },
+    {
+     "title": "Stephen Curry (basketballer)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stephen_Curry_%28basketballer%29",
+     "selected": true
+    },
+    {
+     "title": "Giannis Antetokounmpo",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Giannis_Antetokounmpo",
+     "selected": true
+    },
+    {
+     "title": "Nikola Jokić",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nikola_Joki%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Rudy Gobert",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rudy_Gobert",
+     "selected": true
+    },
+    {
+     "title": "Victor Wembanyama",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Victor_Wembanyama",
+     "selected": true
+    },
+    {
+     "title": "Phil Jackson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Phil_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Nederlands basketbalteam (mannen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nederlands_basketbalteam_%28mannen%29",
+     "selected": true
+    },
+    {
+     "title": "Nederlands basketbalteam (vrouwen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nederlands_basketbalteam_%28vrouwen%29",
+     "selected": true
+    },
+    {
+     "title": "Belgisch basketbalteam (mannen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Belgisch_basketbalteam_%28mannen%29",
+     "selected": true
+    },
+    {
+     "title": "Belgisch basketbalteam (vrouwen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Belgisch_basketbalteam_%28vrouwen%29",
+     "selected": true
+    },
+    {
+     "title": "Nederlandse Basketball Bond",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nederlandse_Basketball_Bond",
+     "selected": true
+    },
+    {
+     "title": "Eredivisie (basketbal)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eredivisie_%28basketbal%29",
+     "selected": true
+    },
+    {
+     "title": "Eerste klasse basketbal (mannen België)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eerste_klasse_basketbal_%28mannen_Belgi%C3%AB%29",
+     "selected": true
+    },
+    {
+     "title": "BNXT League",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/BNXT_League",
+     "selected": true
+    },
+    {
+     "title": "Heroes Den Bosch",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Heroes_Den_Bosch",
+     "selected": true
+    },
+    {
+     "title": "Zorg en Zekerheid Leiden",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zorg_en_Zekerheid_Leiden",
+     "selected": true
+    },
+    {
+     "title": "Donar (basketbalclub)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Donar_%28basketbalclub%29",
+     "selected": true
+    },
+    {
+     "title": "BC Oostende",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/BC_Oostende",
+     "selected": true
+    },
+    {
+     "title": "Antwerp Giants",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Antwerp_Giants",
+     "selected": true
+    },
+    {
+     "title": "Spirou Charleroi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spirou_Charleroi",
+     "selected": true
+    },
+    {
+     "title": "Racing Mechelen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Racing_Mechelen",
+     "selected": true
+    },
+    {
+     "title": "Francisco Elson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Francisco_Elson",
+     "selected": true
+    },
+    {
+     "title": "Dan Gadzuric",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dan_Gadzuric",
+     "selected": true
+    },
+    {
+     "title": "Worthy de Jong",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Worthy_de_Jong",
+     "selected": true
+    },
+    {
+     "title": "Ann Wauters",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ann_Wauters",
+     "selected": true
+    },
+    {
+     "title": "Emma Meesseman",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Emma_Meesseman",
+     "selected": true
+    },
+    {
+     "title": "Fédération Internationale de Basketball",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_Internationale_de_Basketball",
+     "selected": true
+    },
+    {
+     "title": "Wereldkampioenschap basketbal mannen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wereldkampioenschap_basketbal_mannen",
+     "selected": true
+    },
+    {
+     "title": "Wereldkampioenschap basketbal vrouwen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wereldkampioenschap_basketbal_vrouwen",
+     "selected": true
+    },
+    {
+     "title": "Basketbal op de Olympische Zomerspelen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Basketbal_op_de_Olympische_Zomerspelen",
+     "selected": true
+    },
+    {
+     "title": "Basketbal op de Olympische Zomerspelen 1992",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Basketbal_op_de_Olympische_Zomerspelen_1992",
+     "selected": true
+    },
+    {
+     "title": "Amerikaans basketbalteam (mannen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Amerikaans_basketbalteam_%28mannen%29",
+     "selected": true
+    },
+    {
+     "title": "Europees kampioenschap basketbal mannen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Europees_kampioenschap_basketbal_mannen",
+     "selected": true
+    },
+    {
+     "title": "Europees kampioenschap basketbal vrouwen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Europees_kampioenschap_basketbal_vrouwen",
+     "selected": true
+    },
+    {
+     "title": "EuroLeague",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/EuroLeague",
+     "selected": true
+    },
+    {
+     "title": "EuroCup",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/EuroCup",
+     "selected": true
+    },
+    {
+     "title": "Women's National Basketball Association",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Women%27s_National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Sheryl Swoopes",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sheryl_Swoopes",
+     "selected": true
+    },
+    {
+     "title": "Lisa Leslie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lisa_Leslie",
+     "selected": true
+    },
+    {
+     "title": "Diana Taurasi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Diana_Taurasi",
+     "selected": true
+    },
+    {
+     "title": "3×3-basketbal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/3%C3%973-basketbal",
+     "selected": true
+    },
+    {
+     "title": "Rolstoelbasketbal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rolstoelbasketbal",
+     "selected": true
+    },
+    {
+     "title": "Harlem Globetrotters",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Harlem_Globetrotters",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Het spel en de regels",
+     "level": 1,
+     "article_keys": [
+      "nl:title:basketbal",
+      "nl:title:james naismith",
+      "nl:title:pointguard",
+      "nl:title:shooting guard",
+      "nl:title:small forward",
+      "nl:title:power forward",
+      "nl:title:center (basketbal)",
+      "nl:title:dunk",
+      "nl:title:driepunter",
+      "nl:title:steal (sport)",
+      "nl:title:trainer"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "De NBA",
+     "level": 1,
+     "article_keys": [
+      "nl:title:national basketball association",
+      "nl:title:nba draft",
+      "nl:title:nba playoffs",
+      "nl:title:nba finale",
+      "nl:title:nba all-star game",
+      "nl:title:nba most valuable player award",
+      "nl:title:american basketball association",
+      "nl:title:boston celtics",
+      "nl:title:los angeles lakers",
+      "nl:title:chicago bulls",
+      "nl:title:golden state warriors",
+      "nl:title:san antonio spurs",
+      "nl:title:new york knicks",
+      "nl:title:miami heat"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "De grote spelers",
+     "level": 1,
+     "article_keys": [
+      "nl:title:george mikan",
+      "nl:title:bill russell",
+      "nl:title:wilt chamberlain",
+      "nl:title:jerry west",
+      "nl:title:oscar robertson",
+      "nl:title:kareem abdul-jabbar",
+      "nl:title:julius erving",
+      "nl:title:magic johnson",
+      "nl:title:larry bird",
+      "nl:title:michael jordan",
+      "nl:title:scottie pippen",
+      "nl:title:charles barkley",
+      "nl:title:karl malone",
+      "nl:title:john stockton",
+      "nl:title:hakeem olajuwon",
+      "nl:title:shaquille o'neal",
+      "nl:title:allen iverson",
+      "nl:title:tim duncan",
+      "nl:title:kobe bryant",
+      "nl:title:dirk nowitzki",
+      "nl:title:tony parker",
+      "nl:title:lebron james",
+      "nl:title:kevin durant",
+      "nl:title:stephen curry (basketballer)",
+      "nl:title:giannis antetokounmpo",
+      "nl:title:nikola jokić",
+      "nl:title:rudy gobert",
+      "nl:title:victor wembanyama",
+      "nl:title:phil jackson"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Nederland en België",
+     "level": 1,
+     "article_keys": [
+      "nl:title:nederlands basketbalteam (mannen)",
+      "nl:title:nederlands basketbalteam (vrouwen)",
+      "nl:title:belgisch basketbalteam (mannen)",
+      "nl:title:belgisch basketbalteam (vrouwen)",
+      "nl:title:nederlandse basketball bond",
+      "nl:title:eredivisie (basketbal)",
+      "nl:title:eerste klasse basketbal (mannen belgië)",
+      "nl:title:bnxt league",
+      "nl:title:heroes den bosch",
+      "nl:title:zorg en zekerheid leiden",
+      "nl:title:donar (basketbalclub)",
+      "nl:title:bc oostende",
+      "nl:title:antwerp giants",
+      "nl:title:spirou charleroi",
+      "nl:title:racing mechelen",
+      "nl:title:francisco elson",
+      "nl:title:dan gadzuric",
+      "nl:title:worthy de jong",
+      "nl:title:ann wauters",
+      "nl:title:emma meesseman"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Internationale toernooien",
+     "level": 1,
+     "article_keys": [
+      "nl:title:fédération internationale de basketball",
+      "nl:title:wereldkampioenschap basketbal mannen",
+      "nl:title:wereldkampioenschap basketbal vrouwen",
+      "nl:title:basketbal op de olympische zomerspelen",
+      "nl:title:basketbal op de olympische zomerspelen 1992",
+      "nl:title:amerikaans basketbalteam (mannen)",
+      "nl:title:europees kampioenschap basketbal mannen",
+      "nl:title:europees kampioenschap basketbal vrouwen",
+      "nl:title:euroleague",
+      "nl:title:eurocup"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Andere manieren om te spelen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:women's national basketball association",
+      "nl:title:sheryl swoopes",
+      "nl:title:lisa leslie",
+      "nl:title:diana taurasi",
+      "nl:title:3×3-basketbal",
+      "nl:title:rolstoelbasketbal",
+      "nl:title:harlem globetrotters"
+     ]
+    }
+   ],
+   "article_order": [
+    "nl:title:basketbal",
+    "nl:title:james naismith",
+    "nl:title:pointguard",
+    "nl:title:shooting guard",
+    "nl:title:small forward",
+    "nl:title:power forward",
+    "nl:title:center (basketbal)",
+    "nl:title:dunk",
+    "nl:title:driepunter",
+    "nl:title:steal (sport)",
+    "nl:title:trainer",
+    "nl:title:national basketball association",
+    "nl:title:nba draft",
+    "nl:title:nba playoffs",
+    "nl:title:nba finale",
+    "nl:title:nba all-star game",
+    "nl:title:nba most valuable player award",
+    "nl:title:american basketball association",
+    "nl:title:boston celtics",
+    "nl:title:los angeles lakers",
+    "nl:title:chicago bulls",
+    "nl:title:golden state warriors",
+    "nl:title:san antonio spurs",
+    "nl:title:new york knicks",
+    "nl:title:miami heat",
+    "nl:title:george mikan",
+    "nl:title:bill russell",
+    "nl:title:wilt chamberlain",
+    "nl:title:jerry west",
+    "nl:title:oscar robertson",
+    "nl:title:kareem abdul-jabbar",
+    "nl:title:julius erving",
+    "nl:title:magic johnson",
+    "nl:title:larry bird",
+    "nl:title:michael jordan",
+    "nl:title:scottie pippen",
+    "nl:title:charles barkley",
+    "nl:title:karl malone",
+    "nl:title:john stockton",
+    "nl:title:hakeem olajuwon",
+    "nl:title:shaquille o'neal",
+    "nl:title:allen iverson",
+    "nl:title:tim duncan",
+    "nl:title:kobe bryant",
+    "nl:title:dirk nowitzki",
+    "nl:title:tony parker",
+    "nl:title:lebron james",
+    "nl:title:kevin durant",
+    "nl:title:stephen curry (basketballer)",
+    "nl:title:giannis antetokounmpo",
+    "nl:title:nikola jokić",
+    "nl:title:rudy gobert",
+    "nl:title:victor wembanyama",
+    "nl:title:phil jackson",
+    "nl:title:nederlands basketbalteam (mannen)",
+    "nl:title:nederlands basketbalteam (vrouwen)",
+    "nl:title:belgisch basketbalteam (mannen)",
+    "nl:title:belgisch basketbalteam (vrouwen)",
+    "nl:title:nederlandse basketball bond",
+    "nl:title:eredivisie (basketbal)",
+    "nl:title:eerste klasse basketbal (mannen belgië)",
+    "nl:title:bnxt league",
+    "nl:title:heroes den bosch",
+    "nl:title:zorg en zekerheid leiden",
+    "nl:title:donar (basketbalclub)",
+    "nl:title:bc oostende",
+    "nl:title:antwerp giants",
+    "nl:title:spirou charleroi",
+    "nl:title:racing mechelen",
+    "nl:title:francisco elson",
+    "nl:title:dan gadzuric",
+    "nl:title:worthy de jong",
+    "nl:title:ann wauters",
+    "nl:title:emma meesseman",
+    "nl:title:fédération internationale de basketball",
+    "nl:title:wereldkampioenschap basketbal mannen",
+    "nl:title:wereldkampioenschap basketbal vrouwen",
+    "nl:title:basketbal op de olympische zomerspelen",
+    "nl:title:basketbal op de olympische zomerspelen 1992",
+    "nl:title:amerikaans basketbalteam (mannen)",
+    "nl:title:europees kampioenschap basketbal mannen",
+    "nl:title:europees kampioenschap basketbal vrouwen",
+    "nl:title:euroleague",
+    "nl:title:eurocup",
+    "nl:title:women's national basketball association",
+    "nl:title:sheryl swoopes",
+    "nl:title:lisa leslie",
+    "nl:title:diana taurasi",
+    "nl:title:3×3-basketbal",
+    "nl:title:rolstoelbasketbal",
+    "nl:title:harlem globetrotters"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}

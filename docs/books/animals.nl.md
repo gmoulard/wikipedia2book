@@ -29,5 +29,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FHuisdierengids_rat"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Huisdierengids rat</h4><p class="sub">De tamme rat</p><p class="note">Herkomst, voortplanting, kooien en speelgoed.</p><p class="note count">16 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Huisdierengids_rat">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FHuisdierengids_rat">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-grote-katten.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>De grote katten</h4><p class="sub">Leeuwen, tijgers, luipaarden en andere jagers</p><p class="note">De leeuw, de tijger, de luipaard, de jaguar, de jachtluipaard en de poema: de soorten, hun voorouders met sabeltanden, hun bescherming en hun plaats in kunst en verhalen.</p><p class="note count">111 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-grote-katten.json">Openen</a><a class="yaml" href="catalogue/nl/de-grote-katten.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.

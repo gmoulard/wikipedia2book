@@ -1,0 +1,2311 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-uk-mozok-i-neironauky",
+   "name": "Мозок і нейронауки",
+   "book_title": "Мозок і нейронауки",
+   "book_subtitle": "Нейрони, пам'ять і відкриття",
+   "book_author": "Створено за допомогою Wikipedia2Book - MCP",
+   "description": "Будова мозку, нейрони й синапси, пам'ять і свідомість, хвороби, учені та знамениті пацієнти: як улаштовано мозок і як його вивчали.",
+   "introduction": "Як відібрано статті цієї книги\nКнига розповідає про мозок і про науки, які його вивчають. Це добірка французької книги тієї ж бібліотеки, укладеної автоматично; українські статті знайдено за посиланнями Вікіданих, а до розділу про вчених додано, зокрема, Володимира Беца, Данила Воронцова, Платона Костюка, Андрія Ромоданова й Олега Кришталя.\n\nУ книзі вісім розділів. Перший описує відділи мозку, другий — нейрони, синапси та нейромедіатори, третій — розвиток і пластичність. Четвертий присвячено пам’яті, увазі, відчуттям і сну. П’ятий показує методи дослідження, від електроенцефалографії до оптогенетики. Шостий описує хвороби та розлади, сьомий — учених і пацієнтів, на прикладі яких навчалися. Останній розглядає міфи, книги та фільми.\n\nЩо містить кожна стаття\nКожна стаття — це офіційний PDF Вікіпедії без змін, у тому вигляді, який вона має в день створення книги, тому два примірники з різними датами можуть відрізнятися. Зміст веде на першу сторінку кожної статті, сторінки пронумеровано.\n\nСвітлини та вірш\nНа обкладинці — клітини Пуркіньє, нейрони мозочка, під мікроскопом, на останній сторінці — Сантьяго Рамон-і-Кахаль. Завершує книгу початок вірша Тараса Шевченка «Думи мої, думи мої…», взятий із Вікіджерел за правописом видання 1876 року.\n\nЩо слід мати на увазі\nДобірка неповна, і статті не було прочитано від початку до кінця. Вікіпедію пишуть добровольці: перевіряйте важливі для вас відомості за вказаними джерелами. Книга не замінює лікаря: за будь-яких симптомів звертайтеся до фахівця.\n\nЯк змінити цю книгу\nВідкрийте її у Wikipedia2Book, щоб вилучити, додати або перемістити статті, потім створіть PDF і експортуйте файл JSON, щоб її зберегти. Тексти статей поширюються за ліцензією CC BY-SA 4.0; кожна світлина має власну ліцензію, зазначену на сторінці файлу.",
+   "conclusion": "Думи мої, думи мої! (уривок) — Тарас Шевченко\n\nДуми мої, думи мої!\nЛихо мені з вами!\nНа-що стали на папері\nСумними рядами?\nЧом вас вітер не розвіяв\nВ степу, як пилину?\nЧом вас лихо не приспало,\nЯк свою дитину?\nБо вас лихо на світ на сміх породило,\nПоливали слёзи... чом не затопили,\nНе винесли в море, не розмили в полі?\nНе питали б люде, що в мене болить,\nНе питали б, за що проклинаю долю,\nЧого нужу світом?... „Нічого робить!“\nНе сказали б на сміх...\n\nДжерело: Wikisource, https://uk.wikisource.org/wiki/%D0%9A%D0%BE%D0%B1%D0%B7%D0%B0%D1%80%D1%8C_(1876)/%D0%A2%D0%BE%D0%BC_1/%D0%94%D1%83%D0%BC%D0%B8_%D0%BC%D0%BE%D1%97%2C_%D0%B4%D1%83%D0%BC%D0%B8_%D0%BC%D0%BE%D1%97%21",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Головний мозок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BC%D0%BE%D0%B7%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Головний мозок людини",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BC%D0%BE%D0%B7%D0%BE%D0%BA_%D0%BB%D1%8E%D0%B4%D0%B8%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Нервова система",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B2%D0%BE%D0%B2%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Центральна нервова система",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%BD%D0%B5%D1%80%D0%B2%D0%BE%D0%B2%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кора головного мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B0_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Нова кора",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B0_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Лобова частка (мозок)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0_%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B0_%28%D0%BC%D0%BE%D0%B7%D0%BE%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Тім'яна частка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%96%D0%BC%27%D1%8F%D0%BD%D0%B0_%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Скронева частка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BA%D1%80%D0%BE%D0%BD%D0%B5%D0%B2%D0%B0_%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Потилична частка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B8%D0%BB%D0%B8%D1%87%D0%BD%D0%B0_%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Префронтальна кора",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%84%D1%80%D0%BE%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Зорова кора",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%BE%D1%80%D0%BE%D0%B2%D0%B0_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Острівцева кора",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%86%D0%B5%D0%B2%D0%B0_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гіпокамп",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D0%BE%D0%BA%D0%B0%D0%BC%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Мигдалеподібне тіло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B8%D0%B3%D0%B4%D0%B0%D0%BB%D0%B5%D0%BF%D0%BE%D0%B4%D1%96%D0%B1%D0%BD%D0%B5_%D1%82%D1%96%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мозолисте тіло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%B5_%D1%82%D1%96%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Таламус",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BB%D0%B0%D0%BC%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Гіпоталамус",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D0%BE%D1%82%D0%B0%D0%BB%D0%B0%D0%BC%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Смугасте тіло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BC%D1%83%D0%B3%D0%B0%D1%81%D1%82%D0%B5_%D1%82%D1%96%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Хвостате ядро",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%B5_%D1%8F%D0%B4%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Чорна речовина",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%BE%D1%80%D0%BD%D0%B0_%D1%80%D0%B5%D1%87%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Прилегле ядро",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BB%D0%B5%D0%B3%D0%BB%D0%B5_%D1%8F%D0%B4%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мозочок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%BE%D1%87%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Стовбур головного мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%BE%D0%B2%D0%B1%D1%83%D1%80_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Довгастий мозок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%B2%D0%B3%D0%B0%D1%81%D1%82%D0%B8%D0%B9_%D0%BC%D0%BE%D0%B7%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Середній мозок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9_%D0%BC%D0%BE%D0%B7%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Спинний мозок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BC%D0%BE%D0%B7%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Гіпофіз",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D0%BE%D1%84%D1%96%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Шишкоподібне тіло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B8%D1%88%D0%BA%D0%BE%D0%BF%D0%BE%D0%B4%D1%96%D0%B1%D0%BD%D0%B5_%D1%82%D1%96%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мозкові оболони",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%BA%D0%BE%D0%B2%D1%96_%D0%BE%D0%B1%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Спинномозкова рідина",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D0%BE%D0%B7%D0%BA%D0%BE%D0%B2%D0%B0_%D1%80%D1%96%D0%B4%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Шлуночки головного мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%BB%D1%83%D0%BD%D0%BE%D1%87%D0%BA%D0%B8_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Гематоенцефалічний бар'єр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BC%D0%B0%D1%82%D0%BE%D0%B5%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%B1%D0%B0%D1%80%27%D1%94%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Сіра речовина",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%96%D1%80%D0%B0_%D1%80%D0%B5%D1%87%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Черепні нерви",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%BD%D1%96_%D0%BD%D0%B5%D1%80%D0%B2%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Нюхова цибулина",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D1%8E%D1%85%D0%BE%D0%B2%D0%B0_%D1%86%D0%B8%D0%B1%D1%83%D0%BB%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Центр Брока",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80_%D0%91%D1%80%D0%BE%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Область Верніке",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_%D0%92%D0%B5%D1%80%D0%BD%D1%96%D0%BA%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Поля Бродмана",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8F_%D0%91%D1%80%D0%BE%D0%B4%D0%BC%D0%B0%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Півкулі головного мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B2%D0%BA%D1%83%D0%BB%D1%96_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Блакитна пляма (відділ мозку)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D0%BA%D0%B8%D1%82%D0%BD%D0%B0_%D0%BF%D0%BB%D1%8F%D0%BC%D0%B0_%28%D0%B2%D1%96%D0%B4%D0%B4%D1%96%D0%BB_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83%29",
+     "selected": true
+    },
+    {
+     "title": "Нейрон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Синапс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D0%BF%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Аксон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Дендрит нейрона",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D0%B4%D1%80%D0%B8%D1%82_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мієлін",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%94%D0%BB%D1%96%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Нейроглія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B3%D0%BB%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Астроцит",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%BE%D1%86%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Олігодендроцит",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D1%96%D0%B3%D0%BE%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D1%86%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Мікроглія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BA%D1%80%D0%BE%D0%B3%D0%BB%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Шваннівська клітина",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B2%D0%B0%D0%BD%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%BB%D1%96%D1%82%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Клітина Пуркіньє",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D1%96%D1%82%D0%B8%D0%BD%D0%B0_%D0%9F%D1%83%D1%80%D0%BA%D1%96%D0%BD%D1%8C%D1%94",
+     "selected": true
+    },
+    {
+     "title": "Інтернейрони",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Дзеркальні нейрони",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Мотонейрон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%82%D0%BE%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Просторові клітини",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D1%96_%D0%BA%D0%BB%D1%96%D1%82%D0%B8%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Grid-нейрон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Grid-%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Потенціал дії",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D1%96%D0%B0%D0%BB_%D0%B4%D1%96%D1%97",
+     "selected": true
+    },
+    {
+     "title": "Мембранний потенціал спокою",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BC%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D1%96%D0%B0%D0%BB_%D1%81%D0%BF%D0%BE%D0%BA%D0%BE%D1%8E",
+     "selected": true
+    },
+    {
+     "title": "Іонні канали",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BE%D0%BD%D0%BD%D1%96_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Кальцієві канали",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D1%8C%D1%86%D1%96%D1%94%D0%B2%D1%96_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Нейромедіатори",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BC%D0%B5%D0%B4%D1%96%D0%B0%D1%82%D0%BE%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Дофамін",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D1%84%D0%B0%D0%BC%D1%96%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Серотонін",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%BE%D1%82%D0%BE%D0%BD%D1%96%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Глутамінова кислота",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%82%D0%B0%D0%BC%D1%96%D0%BD%D0%BE%D0%B2%D0%B0_%D0%BA%D0%B8%D1%81%D0%BB%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гамма-аміномасляна кислота",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%BC%D0%BC%D0%B0-%D0%B0%D0%BC%D1%96%D0%BD%D0%BE%D0%BC%D0%B0%D1%81%D0%BB%D1%8F%D0%BD%D0%B0_%D0%BA%D0%B8%D1%81%D0%BB%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ацетилхолін",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%86%D0%B5%D1%82%D0%B8%D0%BB%D1%85%D0%BE%D0%BB%D1%96%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Норадреналін",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%B0%D0%B4%D1%80%D0%B5%D0%BD%D0%B0%D0%BB%D1%96%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Ендорфіни",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BD%D0%B4%D0%BE%D1%80%D1%84%D1%96%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Окситоцин",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BA%D1%81%D0%B8%D1%82%D0%BE%D1%86%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "NMDA-рецептор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/NMDA-%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Модель Ходжкіна — Хакслі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%A5%D0%BE%D0%B4%D0%B6%D0%BA%D1%96%D0%BD%D0%B0_%E2%80%94_%D0%A5%D0%B0%D0%BA%D1%81%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Рефлекс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%84%D0%BB%D0%B5%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "BDNF",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/BDNF",
+     "selected": true
+    },
+    {
+     "title": "Клітини Беца",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D1%96%D1%82%D0%B8%D0%BD%D0%B8_%D0%91%D0%B5%D1%86%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нейрогенез",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Нервова трубка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B2%D0%BE%D0%B2%D0%B0_%D1%82%D1%80%D1%83%D0%B1%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Елімінація синапсів",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D1%96%D0%BC%D1%96%D0%BD%D0%B0%D1%86%D1%96%D1%8F_%D1%81%D0%B8%D0%BD%D0%B0%D0%BF%D1%81%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Нейропластичність",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D1%96%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Довготривала потенціація",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%B2%D0%B3%D0%BE%D1%82%D1%80%D0%B8%D0%B2%D0%B0%D0%BB%D0%B0_%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D1%96%D0%B0%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Геббова теорія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%B1%D0%B1%D0%BE%D0%B2%D0%B0_%D1%82%D0%B5%D0%BE%D1%80%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Критичний період",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Коефіцієнт енцефалізації",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B5%D1%84%D1%96%D1%86%D1%96%D1%94%D0%BD%D1%82_%D0%B5%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%97",
+     "selected": true
+    },
+    {
+     "title": "Триєдиний мозок",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D1%94%D0%B4%D0%B8%D0%BD%D0%B8%D0%B9_%D0%BC%D0%BE%D0%B7%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Конектом",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%B5%D0%BA%D1%82%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Пам'ять",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Короткочасна пам'ять",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D1%87%D0%B0%D1%81%D0%BD%D0%B0_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Робоча пам'ять",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%BE%D1%87%D0%B0_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Епізодична пам'ять",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BF%D1%96%D0%B7%D0%BE%D0%B4%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Процедурна пам'ять",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%BD%D0%B0_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Забування",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B1%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Крива забування Еббінгауза",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%B2%D0%B0_%D0%B7%D0%B0%D0%B1%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%95%D0%B1%D0%B1%D1%96%D0%BD%D0%B3%D0%B0%D1%83%D0%B7%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Звикання",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B2%D0%B8%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Увага",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%B2%D0%B0%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Свідомість",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B2%D1%96%D0%B4%D0%BE%D0%BC%D1%96%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Важка проблема свідомості",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%B6%D0%BA%D0%B0_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0_%D1%81%D0%B2%D1%96%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Емоція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BC%D0%BE%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Система винагород",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%B2%D0%B8%D0%BD%D0%B0%D0%B3%D0%BE%D1%80%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Нейролінгвістика",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BB%D1%96%D0%BD%D0%B3%D0%B2%D1%96%D1%81%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Сприйняття",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D1%80%D0%B8%D0%B9%D0%BD%D1%8F%D1%82%D1%82%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Соматосенсорна система",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D1%81%D0%B5%D0%BD%D1%81%D0%BE%D1%80%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пропріоцепція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BF%D1%80%D1%96%D0%BE%D1%86%D0%B5%D0%BF%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Біль",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Ноцицепція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D1%86%D0%B8%D1%86%D0%B5%D0%BF%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Синестезія (психологія)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B5%D1%81%D1%82%D0%B5%D0%B7%D1%96%D1%8F_%28%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Міжпівкульна асиметрія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%B6%D0%BF%D1%96%D0%B2%D0%BA%D1%83%D0%BB%D1%8C%D0%BD%D0%B0_%D0%B0%D1%81%D0%B8%D0%BC%D0%B5%D1%82%D1%80%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Емпатія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BC%D0%BF%D0%B0%D1%82%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Модель психічного стану людини",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BF%D1%81%D0%B8%D1%85%D1%96%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D1%82%D0%B0%D0%BD%D1%83_%D0%BB%D1%8E%D0%B4%D0%B8%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Кортикальний гомункулус",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B3%D0%BE%D0%BC%D1%83%D0%BD%D0%BA%D1%83%D0%BB%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Сон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Циркадний ритм",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B8%D1%80%D0%BA%D0%B0%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%B8%D1%82%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Мережа пасивного режиму роботи мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%B5%D0%B6%D0%B0_%D0%BF%D0%B0%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D1%83_%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B8_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Гіпотеза соматичного маркера",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D0%BE%D1%82%D0%B5%D0%B7%D0%B0_%D1%81%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Фантомна кінцівка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B0%D0%BD%D1%82%D0%BE%D0%BC%D0%BD%D0%B0_%D0%BA%D1%96%D0%BD%D1%86%D1%96%D0%B2%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ейдетика",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%B9%D0%B4%D0%B5%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гіпермнезія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D0%B5%D1%80%D0%BC%D0%BD%D0%B5%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Когнітивна нейробіологія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B3%D0%BD%D1%96%D1%82%D0%B8%D0%B2%D0%BD%D0%B0_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%B1%D1%96%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Обчислювальна нейронаука",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%87%D0%B8%D1%81%D0%BB%D1%8E%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%B0%D1%83%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Умовний рефлекс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BC%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9_%D1%80%D0%B5%D1%84%D0%BB%D0%B5%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Нейронаука",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%B0%D1%83%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Неврологія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B2%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Нейропсихологія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Нейровізуалізація",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B2%D1%96%D0%B7%D1%83%D0%B0%D0%BB%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Електроенцефалографія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Магнітно-резонансна томографія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%BD%D1%96%D1%82%D0%BD%D0%BE-%D1%80%D0%B5%D0%B7%D0%BE%D0%BD%D0%B0%D0%BD%D1%81%D0%BD%D0%B0_%D1%82%D0%BE%D0%BC%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Функціональна магнітно-резонансна томографія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%BC%D0%B0%D0%B3%D0%BD%D1%96%D1%82%D0%BD%D0%BE-%D1%80%D0%B5%D0%B7%D0%BE%D0%BD%D0%B0%D0%BD%D1%81%D0%BD%D0%B0_%D1%82%D0%BE%D0%BC%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Дифузійна МРТ",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D1%84%D1%83%D0%B7%D1%96%D0%B9%D0%BD%D0%B0_%D0%9C%D0%A0%D0%A2",
+     "selected": true
+    },
+    {
+     "title": "Позитрон-емісійна томографія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B7%D0%B8%D1%82%D1%80%D0%BE%D0%BD-%D0%B5%D0%BC%D1%96%D1%81%D1%96%D0%B9%D0%BD%D0%B0_%D1%82%D0%BE%D0%BC%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Транскраніальна магнітна стимуляція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D1%80%D0%B0%D0%BD%D1%96%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%BC%D0%B0%D0%B3%D0%BD%D1%96%D1%82%D0%BD%D0%B0_%D1%81%D1%82%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Електрофізіологія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%84%D1%96%D0%B7%D1%96%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Patch-clamp",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Patch-clamp",
+     "selected": true
+    },
+    {
+     "title": "Оптогенетика",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проєкт Blue Brain",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%82_Blue_Brain",
+     "selected": true
+    },
+    {
+     "title": "Нейрокомп'ютерний інтерфейс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BA%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%B8%D0%B9_%D1%96%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Кохлеарний імплантат",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%85%D0%BB%D0%B5%D0%B0%D1%80%D0%BD%D0%B8%D0%B9_%D1%96%D0%BC%D0%BF%D0%BB%D0%B0%D0%BD%D1%82%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Штучний нейрон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D1%82%D1%83%D1%87%D0%BD%D0%B8%D0%B9_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Тиждень мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B6%D0%B4%D0%B5%D0%BD%D1%8C_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Нейродегенерація",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B4%D0%B5%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Хвороба Альцгеймера",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%80%D0%BE%D0%B1%D0%B0_%D0%90%D0%BB%D1%8C%D1%86%D0%B3%D0%B5%D0%B9%D0%BC%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Хвороба Паркінсона",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%80%D0%BE%D0%B1%D0%B0_%D0%9F%D0%B0%D1%80%D0%BA%D1%96%D0%BD%D1%81%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Хвороба Гантінгтона",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%80%D0%BE%D0%B1%D0%B0_%D0%93%D0%B0%D0%BD%D1%82%D1%96%D0%BD%D0%B3%D1%82%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Розсіяний склероз",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D1%81%D1%96%D1%8F%D0%BD%D0%B8%D0%B9_%D1%81%D0%BA%D0%BB%D0%B5%D1%80%D0%BE%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Бічний аміотрофічний склероз",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BC%D1%96%D0%BE%D1%82%D1%80%D0%BE%D1%84%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%81%D0%BA%D0%BB%D0%B5%D1%80%D0%BE%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Інсульт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Епілепсія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BF%D1%96%D0%BB%D0%B5%D0%BF%D1%81%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Мігрень",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%B3%D1%80%D0%B5%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Черепно-мозкова травма",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%BD%D0%BE-%D0%BC%D0%BE%D0%B7%D0%BA%D0%BE%D0%B2%D0%B0_%D1%82%D1%80%D0%B0%D0%B2%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Струс мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D1%83%D1%81_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Кома (медицина)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B0_%28%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Смерть мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Афазія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%84%D0%B0%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Апраксія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BF%D1%80%D0%B0%D0%BA%D1%81%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Агнозія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%B3%D0%BD%D0%BE%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Прозопагнозія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B7%D0%BE%D0%BF%D0%B0%D0%B3%D0%BD%D0%BE%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Амнезія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BC%D0%BD%D0%B5%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Синдром Корсакова",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D0%9A%D0%BE%D1%80%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Деменція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%B5%D0%BD%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Деменція з тільцями Леві",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%B5%D0%BD%D1%86%D1%96%D1%8F_%D0%B7_%D1%82%D1%96%D0%BB%D1%8C%D1%86%D1%8F%D0%BC%D0%B8_%D0%9B%D0%B5%D0%B2%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Анозогнозія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%BE%D0%B7%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Атаксія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BA%D1%81%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Синдром Туретта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D0%A2%D1%83%D1%80%D0%B5%D1%82%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Дислексія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D1%81%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Розлад дефіциту уваги та гіперактивності",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%BB%D0%B0%D0%B4_%D0%B4%D0%B5%D1%84%D1%96%D1%86%D0%B8%D1%82%D1%83_%D1%83%D0%B2%D0%B0%D0%B3%D0%B8_%D1%82%D0%B0_%D0%B3%D1%96%D0%BF%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Розлади аутистичного спектра",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%BB%D0%B0%D0%B4%D0%B8_%D0%B0%D1%83%D1%82%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Енцефаліт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D1%96%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Менінгіт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BD%D1%96%D0%BD%D0%B3%D1%96%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Летаргічний енцефаліт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%B5%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D1%96%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Хвороба Кройцфельда — Якоба",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%80%D0%BE%D0%B1%D0%B0_%D0%9A%D1%80%D0%BE%D0%B9%D1%86%D1%84%D0%B5%D0%BB%D1%8C%D0%B4%D0%B0_%E2%80%94_%D0%AF%D0%BA%D0%BE%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пріони",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D1%96%D0%BE%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Гідроцефалія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B4%D1%80%D0%BE%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Пухлина головного мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%83%D1%85%D0%BB%D0%B8%D0%BD%D0%B0_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Гліобластома",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%96%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Внутрішньочерепна аневризма",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BD%D1%83%D1%82%D1%80%D1%96%D1%88%D0%BD%D1%8C%D0%BE%D1%87%D0%B5%D1%80%D0%B5%D0%BF%D0%BD%D0%B0_%D0%B0%D0%BD%D0%B5%D0%B2%D1%80%D0%B8%D0%B7%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нарколепсія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%BA%D0%BE%D0%BB%D0%B5%D0%BF%D1%81%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "MAPT",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/MAPT",
+     "selected": true
+    },
+    {
+     "title": "Лоботомія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BE%D1%82%D0%BE%D0%BC%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Сантьяго Рамон-і-Кахаль",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D1%82%D1%8C%D1%8F%D0%B3%D0%BE_%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD-%D1%96-%D0%9A%D0%B0%D1%85%D0%B0%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Камілло Гольджі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D1%96%D0%BB%D0%BB%D0%BE_%D0%93%D0%BE%D0%BB%D1%8C%D0%B4%D0%B6%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Поль Брока",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8C_%D0%91%D1%80%D0%BE%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Карл Верніке",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB_%D0%92%D0%B5%D1%80%D0%BD%D1%96%D0%BA%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Жан-Мартен Шарко",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B0%D0%BD-%D0%9C%D0%B0%D1%80%D1%82%D0%B5%D0%BD_%D0%A8%D0%B0%D1%80%D0%BA%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Чарлз Скотт Шеррінгтон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B0%D1%80%D0%BB%D0%B7_%D0%A1%D0%BA%D0%BE%D1%82%D1%82_%D0%A8%D0%B5%D1%80%D1%80%D1%96%D0%BD%D0%B3%D1%82%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Едгар Дуглас Едріан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%B4%D0%B3%D0%B0%D1%80_%D0%94%D1%83%D0%B3%D0%BB%D0%B0%D1%81_%D0%95%D0%B4%D1%80%D1%96%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Отто Леві",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%82%D1%82%D0%BE_%D0%9B%D0%B5%D0%B2%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Генрі Дейл",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BD%D1%80%D1%96_%D0%94%D0%B5%D0%B9%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Алан Годжкін",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BB%D0%B0%D0%BD_%D0%93%D0%BE%D0%B4%D0%B6%D0%BA%D1%96%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Ендрю Філдінг Гакслі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BD%D0%B4%D1%80%D1%8E_%D0%A4%D1%96%D0%BB%D0%B4%D1%96%D0%BD%D0%B3_%D0%93%D0%B0%D0%BA%D1%81%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Джон Екклс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD_%D0%95%D0%BA%D0%BA%D0%BB%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Бернард Кац",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BD%D0%B0%D1%80%D0%B4_%D0%9A%D0%B0%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Арвід Карлссон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D0%B2%D1%96%D0%B4_%D0%9A%D0%B0%D1%80%D0%BB%D1%81%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Пол Грінгард",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB_%D0%93%D1%80%D1%96%D0%BD%D0%B3%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Ерік Кендел",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D1%80%D1%96%D0%BA_%D0%9A%D0%B5%D0%BD%D0%B4%D0%B5%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Роджер Сперрі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B4%D0%B6%D0%B5%D1%80_%D0%A1%D0%BF%D0%B5%D1%80%D1%80%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Девід Гантер Г'юбел",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D1%96%D0%B4_%D0%93%D0%B0%D0%BD%D1%82%D0%B5%D1%80_%D0%93%27%D1%8E%D0%B1%D0%B5%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Торстен Візел",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D1%81%D1%82%D0%B5%D0%BD_%D0%92%D1%96%D0%B7%D0%B5%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Вайлдер Пенфілд",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%B9%D0%BB%D0%B4%D0%B5%D1%80_%D0%9F%D0%B5%D0%BD%D1%84%D1%96%D0%BB%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Дональд Гебб",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%B4_%D0%93%D0%B5%D0%B1%D0%B1",
+     "selected": true
+    },
+    {
+     "title": "Лурія Олександр Романович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D1%80%D1%96%D1%8F_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Олівер Сакс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D1%96%D0%B2%D0%B5%D1%80_%D0%A1%D0%B0%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Жан-П'єр Шанже",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B0%D0%BD-%D0%9F%27%D1%94%D1%80_%D0%A8%D0%B0%D0%BD%D0%B6%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Станіслас Деан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BD%D1%96%D1%81%D0%BB%D0%B0%D1%81_%D0%94%D0%B5%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Джакомо Ріццолатті",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D0%BA%D0%BE%D0%BC%D0%BE_%D0%A0%D1%96%D1%86%D1%86%D0%BE%D0%BB%D0%B0%D1%82%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Джон О'Кіф (нейробіолог)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD_%D0%9E%27%D0%9A%D1%96%D1%84_%28%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%B1%D1%96%D0%BE%D0%BB%D0%BE%D0%B3%29",
+     "selected": true
+    },
+    {
+     "title": "Едвард Мозер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%B4%D0%B2%D0%B0%D1%80%D0%B4_%D0%9C%D0%BE%D0%B7%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мей-Бритт Мозер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B9-%D0%91%D1%80%D0%B8%D1%82%D1%82_%D0%9C%D0%BE%D0%B7%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Рита Леві-Монтальчині",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B8%D1%82%D0%B0_%D0%9B%D0%B5%D0%B2%D1%96-%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Стенлі Прузінер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BD%D0%BB%D1%96_%D0%9F%D1%80%D1%83%D0%B7%D1%96%D0%BD%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Франц Йозеф Галль",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86_%D0%99%D0%BE%D0%B7%D0%B5%D1%84_%D0%93%D0%B0%D0%BB%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Френологія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Луїджі Гальвані",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D1%97%D0%B4%D0%B6%D1%96_%D0%93%D0%B0%D0%BB%D1%8C%D0%B2%D0%B0%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Герман фон Гельмгольц",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD_%D1%84%D0%BE%D0%BD_%D0%93%D0%B5%D0%BB%D1%8C%D0%BC%D0%B3%D0%BE%D0%BB%D1%8C%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Корбініан Бродман",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B1%D1%96%D0%BD%D1%96%D0%B0%D0%BD_%D0%91%D1%80%D0%BE%D0%B4%D0%BC%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Алоїз Альцгеймер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BB%D0%BE%D1%97%D0%B7_%D0%90%D0%BB%D1%8C%D1%86%D0%B3%D0%B5%D0%B9%D0%BC%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Джеймс Паркінсон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81_%D0%9F%D0%B0%D1%80%D0%BA%D1%96%D0%BD%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Джон Хаглінгс Джексон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD_%D0%A5%D0%B0%D0%B3%D0%BB%D1%96%D0%BD%D0%B3%D1%81_%D0%94%D0%B6%D0%B5%D0%BA%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Дюшен де Булонь",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%8E%D1%88%D0%B5%D0%BD_%D0%B4%D0%B5_%D0%91%D1%83%D0%BB%D0%BE%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Августа Дежерін-Клюмпке",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_%D0%94%D0%B5%D0%B6%D0%B5%D1%80%D1%96%D0%BD-%D0%9A%D0%BB%D1%8E%D0%BC%D0%BF%D0%BA%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Сесіль Фогт-Муньє",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D1%96%D0%BB%D1%8C_%D0%A4%D0%BE%D0%B3%D1%82-%D0%9C%D1%83%D0%BD%D1%8C%D1%94",
+     "selected": true
+    },
+    {
+     "title": "Антоніо Еґаш Моніш",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D1%96%D0%BE_%D0%95%D2%91%D0%B0%D1%88_%D0%9C%D0%BE%D0%BD%D1%96%D1%88",
+     "selected": true
+    },
+    {
+     "title": "Андреас Везалій",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81_%D0%92%D0%B5%D0%B7%D0%B0%D0%BB%D1%96%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Клавдій Гален",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B2%D0%B4%D1%96%D0%B9_%D0%93%D0%B0%D0%BB%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Герофіл",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%BE%D1%84%D1%96%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Папірус Едвіна Сміта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D1%96%D1%80%D1%83%D1%81_%D0%95%D0%B4%D0%B2%D1%96%D0%BD%D0%B0_%D0%A1%D0%BC%D1%96%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Фінеас Гейдж",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BD%D0%B5%D0%B0%D1%81_%D0%93%D0%B5%D0%B9%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Генрі Молісон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BD%D1%80%D1%96_%D0%9C%D0%BE%D0%BB%D1%96%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Мозок Альберта Ейнштейна",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%BE%D0%BA_%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%B0_%D0%95%D0%B9%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кім Пік",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%96%D0%BC_%D0%9F%D1%96%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Карл Дейссерот",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB_%D0%94%D0%B5%D0%B9%D1%81%D1%81%D0%B5%D1%80%D0%BE%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Бец Володимир Олексійович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%86_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Сєченов Іван Михайлович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%94%D1%87%D0%B5%D0%BD%D0%BE%D0%B2_%D0%86%D0%B2%D0%B0%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Павлов Іван Петрович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2_%D0%86%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Воронцов Данило Семенович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D1%86%D0%BE%D0%B2_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%BE_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Костюк Платон Григорович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D1%8E%D0%BA_%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Ромоданов Андрій Петрович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BC%D0%BE%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2_%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Кришталь Олег Олександрович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%88%D1%82%D0%B0%D0%BB%D1%8C_%D0%9E%D0%BB%D0%B5%D0%B3_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Міф про використання 10% мозку",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%84_%D0%BF%D1%80%D0%BE_%D0%B2%D0%B8%D0%BA%D0%BE%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%8F_10%25_%D0%BC%D0%BE%D0%B7%D0%BA%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Чоловік, який сплутав дружину з капелюхом, та інші історії з лікарської практики",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%BE%D0%BB%D0%BE%D0%B2%D1%96%D0%BA%2C_%D1%8F%D0%BA%D0%B8%D0%B9_%D1%81%D0%BF%D0%BB%D1%83%D1%82%D0%B0%D0%B2_%D0%B4%D1%80%D1%83%D0%B6%D0%B8%D0%BD%D1%83_%D0%B7_%D0%BA%D0%B0%D0%BF%D0%B5%D0%BB%D1%8E%D1%85%D0%BE%D0%BC%2C_%D1%82%D0%B0_%D1%96%D0%BD%D1%88%D1%96_%D1%96%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%97_%D0%B7_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Пробудження (фільм, 1990)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B1%D1%83%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F_%28%D1%84%D1%96%D0%BB%D1%8C%D0%BC%2C_1990%29",
+     "selected": true
+    },
+    {
+     "title": "Мозок у колбі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%BE%D0%BA_%D1%83_%D0%BA%D0%BE%D0%BB%D0%B1%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Дихотомія розуму та тіла",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D1%85%D0%BE%D1%82%D0%BE%D0%BC%D1%96%D1%8F_%D1%80%D0%BE%D0%B7%D1%83%D0%BC%D1%83_%D1%82%D0%B0_%D1%82%D1%96%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нейроетика",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B5%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Жан-Домінік Бобі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B0%D0%BD-%D0%94%D0%BE%D0%BC%D1%96%D0%BD%D1%96%D0%BA_%D0%91%D0%BE%D0%B1%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Думками навиворіт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%BC%D0%BA%D0%B0%D0%BC%D0%B8_%D0%BD%D0%B0%D0%B2%D0%B8%D0%B2%D0%BE%D1%80%D1%96%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Ноотропні препарати",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BE%D1%82%D1%80%D0%BE%D0%BF%D0%BD%D1%96_%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Трепанація черепа",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BD%D0%B0%D1%86%D1%96%D1%8F_%D1%87%D0%B5%D1%80%D0%B5%D0%BF%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Клінічний урок у Сальпетрієрі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D1%96%D0%BD%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%83%D1%80%D0%BE%D0%BA_%D1%83_%D0%A1%D0%B0%D0%BB%D1%8C%D0%BF%D0%B5%D1%82%D1%80%D1%96%D1%94%D1%80%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Палац пам'яті",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B0%D1%86_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D1%96",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Будова мозку",
+     "level": 1,
+     "article_keys": [
+      "uk:title:головний мозок",
+      "uk:title:головний мозок людини",
+      "uk:title:нервова система",
+      "uk:title:центральна нервова система",
+      "uk:title:кора головного мозку",
+      "uk:title:нова кора",
+      "uk:title:лобова частка (мозок)",
+      "uk:title:тім'яна частка",
+      "uk:title:скронева частка",
+      "uk:title:потилична частка",
+      "uk:title:префронтальна кора",
+      "uk:title:зорова кора",
+      "uk:title:острівцева кора",
+      "uk:title:гіпокамп",
+      "uk:title:мигдалеподібне тіло",
+      "uk:title:мозолисте тіло",
+      "uk:title:таламус",
+      "uk:title:гіпоталамус",
+      "uk:title:смугасте тіло",
+      "uk:title:хвостате ядро",
+      "uk:title:чорна речовина",
+      "uk:title:прилегле ядро",
+      "uk:title:мозочок",
+      "uk:title:стовбур головного мозку",
+      "uk:title:довгастий мозок",
+      "uk:title:середній мозок",
+      "uk:title:спинний мозок",
+      "uk:title:гіпофіз",
+      "uk:title:шишкоподібне тіло",
+      "uk:title:мозкові оболони",
+      "uk:title:спинномозкова рідина",
+      "uk:title:шлуночки головного мозку",
+      "uk:title:гематоенцефалічний бар'єр",
+      "uk:title:сіра речовина",
+      "uk:title:черепні нерви",
+      "uk:title:нюхова цибулина",
+      "uk:title:центр брока",
+      "uk:title:область верніке",
+      "uk:title:поля бродмана",
+      "uk:title:півкулі головного мозку",
+      "uk:title:блакитна пляма (відділ мозку)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Нейрони та їхні сигнали",
+     "level": 1,
+     "article_keys": [
+      "uk:title:нейрон",
+      "uk:title:синапс",
+      "uk:title:аксон",
+      "uk:title:дендрит нейрона",
+      "uk:title:мієлін",
+      "uk:title:нейроглія",
+      "uk:title:астроцит",
+      "uk:title:олігодендроцит",
+      "uk:title:мікроглія",
+      "uk:title:шваннівська клітина",
+      "uk:title:клітина пуркіньє",
+      "uk:title:інтернейрони",
+      "uk:title:дзеркальні нейрони",
+      "uk:title:мотонейрон",
+      "uk:title:просторові клітини",
+      "uk:title:grid-нейрон",
+      "uk:title:потенціал дії",
+      "uk:title:мембранний потенціал спокою",
+      "uk:title:іонні канали",
+      "uk:title:кальцієві канали",
+      "uk:title:нейромедіатори",
+      "uk:title:дофамін",
+      "uk:title:серотонін",
+      "uk:title:глутамінова кислота",
+      "uk:title:гамма-аміномасляна кислота",
+      "uk:title:ацетилхолін",
+      "uk:title:норадреналін",
+      "uk:title:ендорфіни",
+      "uk:title:окситоцин",
+      "uk:title:nmda-рецептор",
+      "uk:title:модель ходжкіна — хакслі",
+      "uk:title:рефлекс",
+      "uk:title:bdnf",
+      "uk:title:клітини беца"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Народження й розвиток нервової системи",
+     "level": 1,
+     "article_keys": [
+      "uk:title:нейрогенез",
+      "uk:title:нервова трубка",
+      "uk:title:елімінація синапсів",
+      "uk:title:нейропластичність",
+      "uk:title:довготривала потенціація",
+      "uk:title:геббова теорія",
+      "uk:title:критичний період",
+      "uk:title:коефіцієнт енцефалізації",
+      "uk:title:триєдиний мозок",
+      "uk:title:конектом"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Пам'ять, відчуття та мислення",
+     "level": 1,
+     "article_keys": [
+      "uk:title:пам'ять",
+      "uk:title:короткочасна пам'ять",
+      "uk:title:робоча пам'ять",
+      "uk:title:епізодична пам'ять",
+      "uk:title:процедурна пам'ять",
+      "uk:title:забування",
+      "uk:title:крива забування еббінгауза",
+      "uk:title:звикання",
+      "uk:title:увага",
+      "uk:title:свідомість",
+      "uk:title:важка проблема свідомості",
+      "uk:title:емоція",
+      "uk:title:система винагород",
+      "uk:title:нейролінгвістика",
+      "uk:title:сприйняття",
+      "uk:title:соматосенсорна система",
+      "uk:title:пропріоцепція",
+      "uk:title:біль",
+      "uk:title:ноцицепція",
+      "uk:title:синестезія (психологія)",
+      "uk:title:міжпівкульна асиметрія",
+      "uk:title:емпатія",
+      "uk:title:модель психічного стану людини",
+      "uk:title:кортикальний гомункулус",
+      "uk:title:сон",
+      "uk:title:циркадний ритм",
+      "uk:title:мережа пасивного режиму роботи мозку",
+      "uk:title:гіпотеза соматичного маркера",
+      "uk:title:фантомна кінцівка",
+      "uk:title:ейдетика",
+      "uk:title:гіпермнезія",
+      "uk:title:когнітивна нейробіологія",
+      "uk:title:обчислювальна нейронаука",
+      "uk:title:умовний рефлекс"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Бачити й вимірювати мозок",
+     "level": 1,
+     "article_keys": [
+      "uk:title:нейронаука",
+      "uk:title:неврологія",
+      "uk:title:нейропсихологія",
+      "uk:title:нейровізуалізація",
+      "uk:title:електроенцефалографія",
+      "uk:title:магнітно-резонансна томографія",
+      "uk:title:функціональна магнітно-резонансна томографія",
+      "uk:title:дифузійна мрт",
+      "uk:title:позитрон-емісійна томографія",
+      "uk:title:транскраніальна магнітна стимуляція",
+      "uk:title:електрофізіологія",
+      "uk:title:patch-clamp",
+      "uk:title:оптогенетика",
+      "uk:title:проєкт blue brain",
+      "uk:title:нейрокомп'ютерний інтерфейс",
+      "uk:title:кохлеарний імплантат",
+      "uk:title:штучний нейрон",
+      "uk:title:тиждень мозку"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Хвороби та розлади",
+     "level": 1,
+     "article_keys": [
+      "uk:title:нейродегенерація",
+      "uk:title:хвороба альцгеймера",
+      "uk:title:хвороба паркінсона",
+      "uk:title:хвороба гантінгтона",
+      "uk:title:розсіяний склероз",
+      "uk:title:бічний аміотрофічний склероз",
+      "uk:title:інсульт",
+      "uk:title:епілепсія",
+      "uk:title:мігрень",
+      "uk:title:черепно-мозкова травма",
+      "uk:title:струс мозку",
+      "uk:title:кома (медицина)",
+      "uk:title:смерть мозку",
+      "uk:title:афазія",
+      "uk:title:апраксія",
+      "uk:title:агнозія",
+      "uk:title:прозопагнозія",
+      "uk:title:амнезія",
+      "uk:title:синдром корсакова",
+      "uk:title:деменція",
+      "uk:title:деменція з тільцями леві",
+      "uk:title:анозогнозія",
+      "uk:title:атаксія",
+      "uk:title:синдром туретта",
+      "uk:title:дислексія",
+      "uk:title:розлад дефіциту уваги та гіперактивності",
+      "uk:title:розлади аутистичного спектра",
+      "uk:title:енцефаліт",
+      "uk:title:менінгіт",
+      "uk:title:летаргічний енцефаліт",
+      "uk:title:хвороба кройцфельда — якоба",
+      "uk:title:пріони",
+      "uk:title:гідроцефалія",
+      "uk:title:пухлина головного мозку",
+      "uk:title:гліобластома",
+      "uk:title:внутрішньочерепна аневризма",
+      "uk:title:нарколепсія",
+      "uk:title:mapt",
+      "uk:title:лоботомія"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Учені та знамениті пацієнти",
+     "level": 1,
+     "article_keys": [
+      "uk:title:сантьяго рамон-і-кахаль",
+      "uk:title:камілло гольджі",
+      "uk:title:поль брока",
+      "uk:title:карл верніке",
+      "uk:title:жан-мартен шарко",
+      "uk:title:чарлз скотт шеррінгтон",
+      "uk:title:едгар дуглас едріан",
+      "uk:title:отто леві",
+      "uk:title:генрі дейл",
+      "uk:title:алан годжкін",
+      "uk:title:ендрю філдінг гакслі",
+      "uk:title:джон екклс",
+      "uk:title:бернард кац",
+      "uk:title:арвід карлссон",
+      "uk:title:пол грінгард",
+      "uk:title:ерік кендел",
+      "uk:title:роджер сперрі",
+      "uk:title:девід гантер г'юбел",
+      "uk:title:торстен візел",
+      "uk:title:вайлдер пенфілд",
+      "uk:title:дональд гебб",
+      "uk:title:лурія олександр романович",
+      "uk:title:олівер сакс",
+      "uk:title:жан-п'єр шанже",
+      "uk:title:станіслас деан",
+      "uk:title:джакомо ріццолатті",
+      "uk:title:джон о'кіф (нейробіолог)",
+      "uk:title:едвард мозер",
+      "uk:title:мей-бритт мозер",
+      "uk:title:рита леві-монтальчині",
+      "uk:title:стенлі прузінер",
+      "uk:title:франц йозеф галль",
+      "uk:title:френологія",
+      "uk:title:луїджі гальвані",
+      "uk:title:герман фон гельмгольц",
+      "uk:title:корбініан бродман",
+      "uk:title:алоїз альцгеймер",
+      "uk:title:джеймс паркінсон",
+      "uk:title:джон хаглінгс джексон",
+      "uk:title:дюшен де булонь",
+      "uk:title:августа дежерін-клюмпке",
+      "uk:title:сесіль фогт-муньє",
+      "uk:title:антоніо еґаш моніш",
+      "uk:title:андреас везалій",
+      "uk:title:клавдій гален",
+      "uk:title:герофіл",
+      "uk:title:папірус едвіна сміта",
+      "uk:title:фінеас гейдж",
+      "uk:title:генрі молісон",
+      "uk:title:мозок альберта ейнштейна",
+      "uk:title:кім пік",
+      "uk:title:карл дейссерот",
+      "uk:title:бец володимир олексійович",
+      "uk:title:сєченов іван михайлович",
+      "uk:title:павлов іван петрович",
+      "uk:title:воронцов данило семенович",
+      "uk:title:костюк платон григорович",
+      "uk:title:ромоданов андрій петрович",
+      "uk:title:кришталь олег олександрович"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Міфи, книги та фільми",
+     "level": 1,
+     "article_keys": [
+      "uk:title:міф про використання 10% мозку",
+      "uk:title:чоловік, який сплутав дружину з капелюхом, та інші історії з лікарської практики",
+      "uk:title:пробудження (фільм, 1990)",
+      "uk:title:мозок у колбі",
+      "uk:title:дихотомія розуму та тіла",
+      "uk:title:нейроетика",
+      "uk:title:жан-домінік бобі",
+      "uk:title:думками навиворіт",
+      "uk:title:ноотропні препарати",
+      "uk:title:трепанація черепа",
+      "uk:title:клінічний урок у сальпетрієрі",
+      "uk:title:палац пам'яті"
+     ]
+    }
+   ],
+   "article_order": [
+    "uk:title:головний мозок",
+    "uk:title:головний мозок людини",
+    "uk:title:нервова система",
+    "uk:title:центральна нервова система",
+    "uk:title:кора головного мозку",
+    "uk:title:нова кора",
+    "uk:title:лобова частка (мозок)",
+    "uk:title:тім'яна частка",
+    "uk:title:скронева частка",
+    "uk:title:потилична частка",
+    "uk:title:префронтальна кора",
+    "uk:title:зорова кора",
+    "uk:title:острівцева кора",
+    "uk:title:гіпокамп",
+    "uk:title:мигдалеподібне тіло",
+    "uk:title:мозолисте тіло",
+    "uk:title:таламус",
+    "uk:title:гіпоталамус",
+    "uk:title:смугасте тіло",
+    "uk:title:хвостате ядро",
+    "uk:title:чорна речовина",
+    "uk:title:прилегле ядро",
+    "uk:title:мозочок",
+    "uk:title:стовбур головного мозку",
+    "uk:title:довгастий мозок",
+    "uk:title:середній мозок",
+    "uk:title:спинний мозок",
+    "uk:title:гіпофіз",
+    "uk:title:шишкоподібне тіло",
+    "uk:title:мозкові оболони",
+    "uk:title:спинномозкова рідина",
+    "uk:title:шлуночки головного мозку",
+    "uk:title:гематоенцефалічний бар'єр",
+    "uk:title:сіра речовина",
+    "uk:title:черепні нерви",
+    "uk:title:нюхова цибулина",
+    "uk:title:центр брока",
+    "uk:title:область верніке",
+    "uk:title:поля бродмана",
+    "uk:title:півкулі головного мозку",
+    "uk:title:блакитна пляма (відділ мозку)",
+    "uk:title:нейрон",
+    "uk:title:синапс",
+    "uk:title:аксон",
+    "uk:title:дендрит нейрона",
+    "uk:title:мієлін",
+    "uk:title:нейроглія",
+    "uk:title:астроцит",
+    "uk:title:олігодендроцит",
+    "uk:title:мікроглія",
+    "uk:title:шваннівська клітина",
+    "uk:title:клітина пуркіньє",
+    "uk:title:інтернейрони",
+    "uk:title:дзеркальні нейрони",
+    "uk:title:мотонейрон",
+    "uk:title:просторові клітини",
+    "uk:title:grid-нейрон",
+    "uk:title:потенціал дії",
+    "uk:title:мембранний потенціал спокою",
+    "uk:title:іонні канали",
+    "uk:title:кальцієві канали",
+    "uk:title:нейромедіатори",
+    "uk:title:дофамін",
+    "uk:title:серотонін",
+    "uk:title:глутамінова кислота",
+    "uk:title:гамма-аміномасляна кислота",
+    "uk:title:ацетилхолін",
+    "uk:title:норадреналін",
+    "uk:title:ендорфіни",
+    "uk:title:окситоцин",
+    "uk:title:nmda-рецептор",
+    "uk:title:модель ходжкіна — хакслі",
+    "uk:title:рефлекс",
+    "uk:title:bdnf",
+    "uk:title:клітини беца",
+    "uk:title:нейрогенез",
+    "uk:title:нервова трубка",
+    "uk:title:елімінація синапсів",
+    "uk:title:нейропластичність",
+    "uk:title:довготривала потенціація",
+    "uk:title:геббова теорія",
+    "uk:title:критичний період",
+    "uk:title:коефіцієнт енцефалізації",
+    "uk:title:триєдиний мозок",
+    "uk:title:конектом",
+    "uk:title:пам'ять",
+    "uk:title:короткочасна пам'ять",
+    "uk:title:робоча пам'ять",
+    "uk:title:епізодична пам'ять",
+    "uk:title:процедурна пам'ять",
+    "uk:title:забування",
+    "uk:title:крива забування еббінгауза",
+    "uk:title:звикання",
+    "uk:title:увага",
+    "uk:title:свідомість",
+    "uk:title:важка проблема свідомості",
+    "uk:title:емоція",
+    "uk:title:система винагород",
+    "uk:title:нейролінгвістика",
+    "uk:title:сприйняття",
+    "uk:title:соматосенсорна система",
+    "uk:title:пропріоцепція",
+    "uk:title:біль",
+    "uk:title:ноцицепція",
+    "uk:title:синестезія (психологія)",
+    "uk:title:міжпівкульна асиметрія",
+    "uk:title:емпатія",
+    "uk:title:модель психічного стану людини",
+    "uk:title:кортикальний гомункулус",
+    "uk:title:сон",
+    "uk:title:циркадний ритм",
+    "uk:title:мережа пасивного режиму роботи мозку",
+    "uk:title:гіпотеза соматичного маркера",
+    "uk:title:фантомна кінцівка",
+    "uk:title:ейдетика",
+    "uk:title:гіпермнезія",
+    "uk:title:когнітивна нейробіологія",
+    "uk:title:обчислювальна нейронаука",
+    "uk:title:умовний рефлекс",
+    "uk:title:нейронаука",
+    "uk:title:неврологія",
+    "uk:title:нейропсихологія",
+    "uk:title:нейровізуалізація",
+    "uk:title:електроенцефалографія",
+    "uk:title:магнітно-резонансна томографія",
+    "uk:title:функціональна магнітно-резонансна томографія",
+    "uk:title:дифузійна мрт",
+    "uk:title:позитрон-емісійна томографія",
+    "uk:title:транскраніальна магнітна стимуляція",
+    "uk:title:електрофізіологія",
+    "uk:title:patch-clamp",
+    "uk:title:оптогенетика",
+    "uk:title:проєкт blue brain",
+    "uk:title:нейрокомп'ютерний інтерфейс",
+    "uk:title:кохлеарний імплантат",
+    "uk:title:штучний нейрон",
+    "uk:title:тиждень мозку",
+    "uk:title:нейродегенерація",
+    "uk:title:хвороба альцгеймера",
+    "uk:title:хвороба паркінсона",
+    "uk:title:хвороба гантінгтона",
+    "uk:title:розсіяний склероз",
+    "uk:title:бічний аміотрофічний склероз",
+    "uk:title:інсульт",
+    "uk:title:епілепсія",
+    "uk:title:мігрень",
+    "uk:title:черепно-мозкова травма",
+    "uk:title:струс мозку",
+    "uk:title:кома (медицина)",
+    "uk:title:смерть мозку",
+    "uk:title:афазія",
+    "uk:title:апраксія",
+    "uk:title:агнозія",
+    "uk:title:прозопагнозія",
+    "uk:title:амнезія",
+    "uk:title:синдром корсакова",
+    "uk:title:деменція",
+    "uk:title:деменція з тільцями леві",
+    "uk:title:анозогнозія",
+    "uk:title:атаксія",
+    "uk:title:синдром туретта",
+    "uk:title:дислексія",
+    "uk:title:розлад дефіциту уваги та гіперактивності",
+    "uk:title:розлади аутистичного спектра",
+    "uk:title:енцефаліт",
+    "uk:title:менінгіт",
+    "uk:title:летаргічний енцефаліт",
+    "uk:title:хвороба кройцфельда — якоба",
+    "uk:title:пріони",
+    "uk:title:гідроцефалія",
+    "uk:title:пухлина головного мозку",
+    "uk:title:гліобластома",
+    "uk:title:внутрішньочерепна аневризма",
+    "uk:title:нарколепсія",
+    "uk:title:mapt",
+    "uk:title:лоботомія",
+    "uk:title:сантьяго рамон-і-кахаль",
+    "uk:title:камілло гольджі",
+    "uk:title:поль брока",
+    "uk:title:карл верніке",
+    "uk:title:жан-мартен шарко",
+    "uk:title:чарлз скотт шеррінгтон",
+    "uk:title:едгар дуглас едріан",
+    "uk:title:отто леві",
+    "uk:title:генрі дейл",
+    "uk:title:алан годжкін",
+    "uk:title:ендрю філдінг гакслі",
+    "uk:title:джон екклс",
+    "uk:title:бернард кац",
+    "uk:title:арвід карлссон",
+    "uk:title:пол грінгард",
+    "uk:title:ерік кендел",
+    "uk:title:роджер сперрі",
+    "uk:title:девід гантер г'юбел",
+    "uk:title:торстен візел",
+    "uk:title:вайлдер пенфілд",
+    "uk:title:дональд гебб",
+    "uk:title:лурія олександр романович",
+    "uk:title:олівер сакс",
+    "uk:title:жан-п'єр шанже",
+    "uk:title:станіслас деан",
+    "uk:title:джакомо ріццолатті",
+    "uk:title:джон о'кіф (нейробіолог)",
+    "uk:title:едвард мозер",
+    "uk:title:мей-бритт мозер",
+    "uk:title:рита леві-монтальчині",
+    "uk:title:стенлі прузінер",
+    "uk:title:франц йозеф галль",
+    "uk:title:френологія",
+    "uk:title:луїджі гальвані",
+    "uk:title:герман фон гельмгольц",
+    "uk:title:корбініан бродман",
+    "uk:title:алоїз альцгеймер",
+    "uk:title:джеймс паркінсон",
+    "uk:title:джон хаглінгс джексон",
+    "uk:title:дюшен де булонь",
+    "uk:title:августа дежерін-клюмпке",
+    "uk:title:сесіль фогт-муньє",
+    "uk:title:антоніо еґаш моніш",
+    "uk:title:андреас везалій",
+    "uk:title:клавдій гален",
+    "uk:title:герофіл",
+    "uk:title:папірус едвіна сміта",
+    "uk:title:фінеас гейдж",
+    "uk:title:генрі молісон",
+    "uk:title:мозок альберта ейнштейна",
+    "uk:title:кім пік",
+    "uk:title:карл дейссерот",
+    "uk:title:бец володимир олексійович",
+    "uk:title:сєченов іван михайлович",
+    "uk:title:павлов іван петрович",
+    "uk:title:воронцов данило семенович",
+    "uk:title:костюк платон григорович",
+    "uk:title:ромоданов андрій петрович",
+    "uk:title:кришталь олег олександрович",
+    "uk:title:міф про використання 10% мозку",
+    "uk:title:чоловік, який сплутав дружину з капелюхом, та інші історії з лікарської практики",
+    "uk:title:пробудження (фільм, 1990)",
+    "uk:title:мозок у колбі",
+    "uk:title:дихотомія розуму та тіла",
+    "uk:title:нейроетика",
+    "uk:title:жан-домінік бобі",
+    "uk:title:думками навиворіт",
+    "uk:title:ноотропні препарати",
+    "uk:title:трепанація черепа",
+    "uk:title:клінічний урок у сальпетрієрі",
+    "uk:title:палац пам'яті"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}

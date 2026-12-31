@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fuk.wikibooks.org%2Fwiki%2F%25D0%259F%25D0%25BB%25D0%25B0%25D0%25B2%25D0%25B0%25D0%25BD%25D0%25BD%25D1%258F"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Вікіпідручник</span><h4>Плавання</h4><p class="sub">Навчання плаванню</p><p class="note">Стилі, техніка та вправи у воді.</p><p class="note count">8 сторінок</p><p class="note"><a href="https://uk.wikibooks.org/wiki/%D0%9F%D0%BB%D0%B0%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F">Оригінальна сторінка та автори ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fuk.wikibooks.org%2Fwiki%2F%25D0%259F%25D0%25BB%25D0%25B0%25D0%25B2%25D0%25B0%25D0%25BD%25D0%25BD%25D1%258F">Відкрити</a></p></div>
 </div>
 
+## Згенеровані книги
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fuk%2Fbasketbol.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Згенеровано (MCP)</span><h4>Баскетбол</h4><p class="sub">Від Джеймса Нейсміта до НБА та великих турнірів</p><p class="note">Баскетбол народився 1891 року в американському спортзалі й став світовим спортом. Правила, НБА, великі гравці, турніри та баскетбол в Україні.</p><p class="note count">96 статей · 1 том</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fuk%2Fbasketbol.json">Відкрити</a><a class="yaml" href="catalogue/uk/basketbol.yaml">YAML</a></p></div>
+</div>
+
 Фото: Wikimedia Commons і Вікіпедія; автори та ліцензії зазначені на сторінці кожного файлу. Тексти статей: CC BY-SA 4.0.

@@ -1,0 +1,795 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ar-al-jusur",
+   "name": "الجسور",
+   "book_title": "الجسور",
+   "book_subtitle": "الهندسة والتقنية: الجسور القوسية والمعلقة والمتحركة…",
+   "book_author": "أُنشئ بواسطة Wikipedia2Book - MCP",
+   "description": "تصل الجسور بين الضفاف وبين الناس. من جسر غار الروماني إلى جسر أكاشي كايكو، حكاية جسور شهيرة والتقنيات التي أقامتها.",
+   "introduction": "كيف اختيرت مقالات هذا الكتاب\nيستند هذا الكتاب إلى كتاب أُعِدّ من ويكيبيديا الفرنسية. بُحث في ويكي بيانات عن المقالة العربية المقابلة لكل مقالة فرنسية، ثم استُبعدت الموضوعات التي ليست لها مقالة عربية، والمقالات القصيرة جداً، والمكررة. واستُبعدت كذلك مقالات بعيدة عن الموضوع. وعدد المقالات الباقية 77.\n\nيعرض القسم الأول أنواع الجسور، ثم القوى التي تتحملها، والمواد التي تُبنى بها كالخرسانة، وأسماء أجزائها. تليه الجسور المتحركة والعائمة، ثم مهندسون مثل توماس تيلفورد وجون روبلينغ وأوثمار أمان. أما القسم الثاني فرحلة بين جسور حقيقية، تبدأ بالقناطر الرومانية وجسر ريالتو في البندقية، وتمر بأوروبا وأمريكا الشمالية، وتنتهي في آسيا مع جسر هوراه وجسور إسطنبول والصين. يمكنك أن تقرأه بالترتيب أو أن تبدأ بالمنطقة التي تهمك.\n\nمحتوى كل مقالة\nكل مقالة هي ملف PDF الرسمي من ويكيبيديا كما هو في يوم إنشاء الكتاب، ولذلك قد تختلف نسختان أُنشئتا في تاريخين مختلفين. يقود جدول المحتويات إلى الصفحة الأولى من كل مقالة، والصفحات مرقمة.\n\nالصور والقصيدة\nعلى الغلاف جسر لقطار حضري، وعلى الصفحة الأخيرة جسر غار في جنوب فرنسا. واختير للخاتمة بيتان لأبي فراس الحمداني يصف فيهما جسراً على الماء، كأنه سطر خُطّ على صفحة بيضاء.\n\nحدود ينبغي معرفتها\nهذه المجموعة ليست كاملة، ولم تُقرأ المقالات من أولها إلى آخرها. يكتب ويكيبيديا متطوعون: تحقق من المعلومات المهمة لك بالرجوع إلى المصادر المذكورة. أُعدّ الكتاب الأصلي في فرنسا، فلا يضم مقالات عن جسور البلدان العربية. أضف منها ما تشاء. والأرقام القياسية في الطول والارتفاع تتغير مع كل جسر جديد.\n\nتعديل هذا الكتاب\nافتحه في Wikipedia2Book لحذف مقالات أو إضافتها أو نقلها، ثم أنشئ ملف PDF وصدّر ملف JSON للاحتفاظ به. نصوص المقالات منشورة برخصة CC BY-SA 4.0، ولكل صورة رخصتها الخاصة المبينة في صفحة ملفها.",
+   "conclusion": "كأنما الماء عليه الجسر — أبو فراس الحمداني\n\nكَأنّمَا المَاءُ عَلَيْهِ الجِسْرُ\nدَرْجُ بَيَاضٍ خُطّ فيهِ سَطْرُ\n\nكأننا، لمَّـا استتبَّ العبرُ،\nأسرةُ \" موسى \" يومَ شقَّ البحرُ!\n\nالمصدر: Wikisource, https://ar.wikisource.org/wiki/%D9%83%D8%A3%D9%86%D9%85%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A1_%D8%B9%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%AC%D8%B3%D8%B1",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "جسر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "هندسة مدنية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D9%85%D8%AF%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جسر قنطري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%82%D9%86%D8%B7%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جسر مشاة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D8%B4%D8%A7%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جسر قوسي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%82%D9%88%D8%B3%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جسر معلق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D8%B9%D9%84%D9%82",
+     "selected": true
+    },
+    {
+     "title": "جسر مدعوم بالكوابل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D8%AF%D8%B9%D9%88%D9%85_%D8%A8%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "جسر قابل للحركة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%82%D8%A7%D8%A8%D9%84_%D9%84%D9%84%D8%AD%D8%B1%D9%83%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جسر سكة حديد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D9%83%D8%A9_%D8%AD%D8%AF%D9%8A%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "جسر مغطى",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D8%BA%D8%B7%D9%89",
+     "selected": true
+    },
+    {
+     "title": "جسر خشبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AE%D8%B4%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "رنين (فيزياء)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%86%D9%8A%D9%86_%28%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1%29",
+     "selected": true
+    },
+    {
+     "title": "نفق رياح",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82_%D8%B1%D9%8A%D8%A7%D8%AD",
+     "selected": true
+    },
+    {
+     "title": "تآكل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A2%D9%83%D9%84",
+     "selected": true
+    },
+    {
+     "title": "خرسانة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D8%B3%D8%A7%D9%86%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "أسمنت",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%85%D9%86%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "خرسانة مسلحة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D8%B3%D8%A7%D9%86%D8%A9_%D9%85%D8%B3%D9%84%D8%AD%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "داعمة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B9%D9%85%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جائز (هندسة)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2_%28%D9%87%D9%86%D8%AF%D8%B3%D8%A9%29",
+     "selected": true
+    },
+    {
+     "title": "لبنة العقد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D9%86%D8%A9_%D8%A7%D9%84%D8%B9%D9%82%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "أرضية (جسر)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9_%28%D8%AC%D8%B3%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "طول البحر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%84_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "حبال الشد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%B4%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "سلك حديدي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "رصيف مشاة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D8%B5%D9%8A%D9%81_%D9%85%D8%B4%D8%A7%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جسر كابولي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%83%D8%A7%D8%A8%D9%88%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جسر جمالوني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AC%D9%85%D8%A7%D9%84%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جسر قوسي مقيد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%82%D9%88%D8%B3%D9%8A_%D9%85%D9%82%D9%8A%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "قناة ملاحية مرفوعة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D9%85%D9%84%D8%A7%D8%AD%D9%8A%D8%A9_%D9%85%D8%B1%D9%81%D9%88%D8%B9%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جسر نواس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%86%D9%88%D8%A7%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "جسر دوار",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AF%D9%88%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "جسر ناقل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%86%D8%A7%D9%82%D9%84",
+     "selected": true
+    },
+    {
+     "title": "جسر عائم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B9%D8%A7%D8%A6%D9%85",
+     "selected": true
+    },
+    {
+     "title": "معمار",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%85%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "لوي فيكا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D9%8A_%D9%81%D9%8A%D9%83%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "كلود-لوي نافييه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%88%D8%AF-%D9%84%D9%88%D9%8A_%D9%86%D8%A7%D9%81%D9%8A%D9%8A%D9%87",
+     "selected": true
+    },
+    {
+     "title": "توماس تيلفورد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%85%D8%A7%D8%B3_%D8%AA%D9%8A%D9%84%D9%81%D9%88%D8%B1%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "جون روبلينغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D9%86_%D8%B1%D9%88%D8%A8%D9%84%D9%8A%D9%86%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "أوثمار أمان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%AB%D9%85%D8%A7%D8%B1_%D8%A3%D9%85%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ميشال فيرلوجو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%B4%D8%A7%D9%84_%D9%81%D9%8A%D8%B1%D9%84%D9%88%D8%AC%D9%88",
+     "selected": true
+    },
+    {
+     "title": "بنية تحتية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%8A%D8%A9_%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "سقالة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D9%84%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "حركة المرور",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ورقة 5 يورو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D9%82%D8%A9_5_%D9%8A%D9%88%D8%B1%D9%88",
+     "selected": true
+    },
+    {
+     "title": "قناة مقنطرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D9%85%D9%82%D9%86%D8%B7%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جسر غار",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%BA%D8%A7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "جسر نف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%86%D9%81",
+     "selected": true
+    },
+    {
+     "title": "جسر ريالتو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B1%D9%8A%D8%A7%D9%84%D8%AA%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جسر مييو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D9%8A%D9%8A%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جسر فورث",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%81%D9%88%D8%B1%D8%AB",
+     "selected": true
+    },
+    {
+     "title": "جسر همبر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%87%D9%85%D8%A8%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "جسر ستوربيلت",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D8%AA%D9%88%D8%B1%D8%A8%D9%8A%D9%84%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "جسر ريو-أنتيريو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B1%D9%8A%D9%88-%D8%A3%D9%86%D8%AA%D9%8A%D8%B1%D9%8A%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جسر كيبيك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%83%D9%8A%D8%A8%D9%8A%D9%83",
+     "selected": true
+    },
+    {
+     "title": "جسر سان فرانسيسكو-أوكلاند",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D8%A7%D9%86_%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%8A%D8%B3%D9%83%D9%88-%D8%A3%D9%88%D9%83%D9%84%D8%A7%D9%86%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "جسر نيو رفر جورج",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%86%D9%8A%D9%88_%D8%B1%D9%81%D8%B1_%D8%AC%D9%88%D8%B1%D8%AC",
+     "selected": true
+    },
+    {
+     "title": "جسر جورج واشنطن",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AC%D9%88%D8%B1%D8%AC_%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جسر فيرازانو - ناروز",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%81%D9%8A%D8%B1%D8%A7%D8%B2%D8%A7%D9%86%D9%88_-_%D9%86%D8%A7%D8%B1%D9%88%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "جسر بالوارتي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A8%D8%A7%D9%84%D9%88%D8%A7%D8%B1%D8%AA%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جسر بروكلين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A8%D8%B1%D9%88%D9%83%D9%84%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جسر البوابة الذهبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مضيق جولدن جيت",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D9%88%D9%84%D8%AF%D9%86_%D8%AC%D9%8A%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "جسر هوراه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%87%D9%88%D8%B1%D8%A7%D9%87",
+     "selected": true
+    },
+    {
+     "title": "جسر أكاشي كايكو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A3%D9%83%D8%A7%D8%B4%D9%8A_%D9%83%D8%A7%D9%8A%D9%83%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جسر ميناتو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D9%8A%D9%86%D8%A7%D8%AA%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جسر السلطان سليم الأول",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%B3%D9%84%D9%8A%D9%85_%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+     "selected": true
+    },
+    {
+     "title": "جسر جنق قلعة 1915",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AC%D9%86%D9%82_%D9%82%D9%84%D8%B9%D8%A9_1915",
+     "selected": true
+    },
+    {
+     "title": "جسر روسكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B1%D9%88%D8%B3%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جسر تسينغ ما",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AA%D8%B3%D9%8A%D9%86%D8%BA_%D9%85%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "جسر لبو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%84%D8%A8%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جسر وانكسيان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%88%D8%A7%D9%86%D9%83%D8%B3%D9%8A%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جسر نهر جيجانك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%86%D9%87%D8%B1_%D8%AC%D9%8A%D8%AC%D8%A7%D9%86%D9%83",
+     "selected": true
+    },
+    {
+     "title": "جسر كاوتيانمن",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%83%D8%A7%D9%88%D8%AA%D9%8A%D8%A7%D9%86%D9%85%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جسر شنغوانغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B4%D9%86%D8%BA%D9%88%D8%A7%D9%86%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "جسر ووشان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%88%D9%88%D8%B4%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جسر خليج هانغزو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AE%D9%84%D9%8A%D8%AC_%D9%87%D8%A7%D9%86%D8%BA%D8%B2%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جسر دانيانغ-كونشان الكبير",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%AF%D8%A7%D9%86%D9%8A%D8%A7%D9%86%D8%BA-%D9%83%D9%88%D9%86%D8%B4%D8%A7%D9%86_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "ما الجسر؟",
+     "level": 1,
+     "article_keys": [
+      "ar:title:جسر",
+      "ar:title:هندسة مدنية",
+      "ar:title:جسر قنطري",
+      "ar:title:جسر مشاة",
+      "ar:title:جسر قوسي",
+      "ar:title:جسر معلق",
+      "ar:title:جسر مدعوم بالكوابل",
+      "ar:title:جسر قابل للحركة",
+      "ar:title:جسر سكة حديد",
+      "ar:title:جسر مغطى",
+      "ar:title:جسر خشبي"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "القوى والمواد",
+     "level": 1,
+     "article_keys": [
+      "ar:title:رنين (فيزياء)",
+      "ar:title:نفق رياح",
+      "ar:title:تآكل",
+      "ar:title:خرسانة",
+      "ar:title:أسمنت",
+      "ar:title:خرسانة مسلحة"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "أجزاء الجسر",
+     "level": 1,
+     "article_keys": [
+      "ar:title:داعمة",
+      "ar:title:جائز (هندسة)",
+      "ar:title:لبنة العقد",
+      "ar:title:أرضية (جسر)",
+      "ar:title:طول البحر",
+      "ar:title:حبال الشد",
+      "ar:title:سلك حديدي",
+      "ar:title:رصيف مشاة"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "الجوائز والجمالونات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:جسر كابولي",
+      "ar:title:جسر جمالوني",
+      "ar:title:جسر قوسي مقيد",
+      "ar:title:قناة ملاحية مرفوعة"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "جسور تتحرك وجسور تطفو",
+     "level": 1,
+     "article_keys": [
+      "ar:title:جسر نواس",
+      "ar:title:جسر دوار",
+      "ar:title:جسر ناقل",
+      "ar:title:جسر عائم"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "المهندسون والتشييد والمرور",
+     "level": 1,
+     "article_keys": [
+      "ar:title:معمار",
+      "ar:title:لوي فيكا",
+      "ar:title:كلود-لوي نافييه",
+      "ar:title:توماس تيلفورد",
+      "ar:title:جون روبلينغ",
+      "ar:title:أوثمار أمان",
+      "ar:title:ميشال فيرلوجو",
+      "ar:title:بنية تحتية",
+      "ar:title:سقالة",
+      "ar:title:حركة المرور",
+      "ar:title:ورقة 5 يورو"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "من روما إلى عصر النهضة",
+     "level": 1,
+     "article_keys": [
+      "ar:title:قناة مقنطرة",
+      "ar:title:جسر غار",
+      "ar:title:جسر نف",
+      "ar:title:جسر ريالتو"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "جسور أوروبا",
+     "level": 1,
+     "article_keys": [
+      "ar:title:جسر مييو",
+      "ar:title:جسر فورث",
+      "ar:title:جسر همبر",
+      "ar:title:جسر ستوربيلت",
+      "ar:title:جسر ريو-أنتيريو"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "جسور أمريكا الشمالية",
+     "level": 1,
+     "article_keys": [
+      "ar:title:جسر كيبيك",
+      "ar:title:جسر سان فرانسيسكو-أوكلاند",
+      "ar:title:جسر نيو رفر جورج",
+      "ar:title:جسر جورج واشنطن",
+      "ar:title:جسر فيرازانو - ناروز",
+      "ar:title:جسر بالوارتي",
+      "ar:title:جسر بروكلين",
+      "ar:title:جسر البوابة الذهبية",
+      "ar:title:مضيق جولدن جيت"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "جسور آسيا",
+     "level": 1,
+     "article_keys": [
+      "ar:title:جسر هوراه",
+      "ar:title:جسر أكاشي كايكو",
+      "ar:title:جسر ميناتو",
+      "ar:title:جسر السلطان سليم الأول",
+      "ar:title:جسر جنق قلعة 1915",
+      "ar:title:جسر روسكي",
+      "ar:title:جسر تسينغ ما",
+      "ar:title:جسر لبو",
+      "ar:title:جسر وانكسيان",
+      "ar:title:جسر نهر جيجانك",
+      "ar:title:جسر كاوتيانمن",
+      "ar:title:جسر شنغوانغ",
+      "ar:title:جسر ووشان",
+      "ar:title:جسر خليج هانغزو",
+      "ar:title:جسر دانيانغ-كونشان الكبير"
+     ]
+    }
+   ],
+   "article_order": [
+    "ar:title:جسر",
+    "ar:title:هندسة مدنية",
+    "ar:title:جسر قنطري",
+    "ar:title:جسر مشاة",
+    "ar:title:جسر قوسي",
+    "ar:title:جسر معلق",
+    "ar:title:جسر مدعوم بالكوابل",
+    "ar:title:جسر قابل للحركة",
+    "ar:title:جسر سكة حديد",
+    "ar:title:جسر مغطى",
+    "ar:title:جسر خشبي",
+    "ar:title:رنين (فيزياء)",
+    "ar:title:نفق رياح",
+    "ar:title:تآكل",
+    "ar:title:خرسانة",
+    "ar:title:أسمنت",
+    "ar:title:خرسانة مسلحة",
+    "ar:title:داعمة",
+    "ar:title:جائز (هندسة)",
+    "ar:title:لبنة العقد",
+    "ar:title:أرضية (جسر)",
+    "ar:title:طول البحر",
+    "ar:title:حبال الشد",
+    "ar:title:سلك حديدي",
+    "ar:title:رصيف مشاة",
+    "ar:title:جسر كابولي",
+    "ar:title:جسر جمالوني",
+    "ar:title:جسر قوسي مقيد",
+    "ar:title:قناة ملاحية مرفوعة",
+    "ar:title:جسر نواس",
+    "ar:title:جسر دوار",
+    "ar:title:جسر ناقل",
+    "ar:title:جسر عائم",
+    "ar:title:معمار",
+    "ar:title:لوي فيكا",
+    "ar:title:كلود-لوي نافييه",
+    "ar:title:توماس تيلفورد",
+    "ar:title:جون روبلينغ",
+    "ar:title:أوثمار أمان",
+    "ar:title:ميشال فيرلوجو",
+    "ar:title:بنية تحتية",
+    "ar:title:سقالة",
+    "ar:title:حركة المرور",
+    "ar:title:ورقة 5 يورو",
+    "ar:title:قناة مقنطرة",
+    "ar:title:جسر غار",
+    "ar:title:جسر نف",
+    "ar:title:جسر ريالتو",
+    "ar:title:جسر مييو",
+    "ar:title:جسر فورث",
+    "ar:title:جسر همبر",
+    "ar:title:جسر ستوربيلت",
+    "ar:title:جسر ريو-أنتيريو",
+    "ar:title:جسر كيبيك",
+    "ar:title:جسر سان فرانسيسكو-أوكلاند",
+    "ar:title:جسر نيو رفر جورج",
+    "ar:title:جسر جورج واشنطن",
+    "ar:title:جسر فيرازانو - ناروز",
+    "ar:title:جسر بالوارتي",
+    "ar:title:جسر بروكلين",
+    "ar:title:جسر البوابة الذهبية",
+    "ar:title:مضيق جولدن جيت",
+    "ar:title:جسر هوراه",
+    "ar:title:جسر أكاشي كايكو",
+    "ar:title:جسر ميناتو",
+    "ar:title:جسر السلطان سليم الأول",
+    "ar:title:جسر جنق قلعة 1915",
+    "ar:title:جسر روسكي",
+    "ar:title:جسر تسينغ ما",
+    "ar:title:جسر لبو",
+    "ar:title:جسر وانكسيان",
+    "ar:title:جسر نهر جيجانك",
+    "ar:title:جسر كاوتيانمن",
+    "ar:title:جسر شنغوانغ",
+    "ar:title:جسر ووشان",
+    "ar:title:جسر خليج هانغزو",
+    "ar:title:جسر دانيانغ-كونشان الكبير"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

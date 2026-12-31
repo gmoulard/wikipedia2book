@@ -16,7 +16,7 @@ title: 책
 문서 본문은 CC BY-SA 4.0으로 제공됩니다(출처를 밝히고 같은 라이선스를 유지해야 합니다). 사진의 라이선스는 각 파일 문서를 참고하십시오. 주제를 고르십시오.
 
 <div class="stats">
-<div markdown="span">**9 권** 자동 생성</div>
+<div markdown="span">**10 권** 자동 생성</div>
 <div markdown="span">**54 권** 사용자 제작</div>
 </div>
 
@@ -26,7 +26,7 @@ title: 책
 <div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>동물</h4></a><p>1 권</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>식물과 정원</h4></a><p>1 권</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>바다와 물</h4></a><p>0 권</p></div>
-<div class="card" style="display:none"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>지구와 환경</h4></a><p>0 권</p></div>
+<div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>지구와 환경</h4></a><p>1 권</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>우주</h4></a><p>1 권</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>과학</h4></a><p>10 권</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>건강과 몸</h4></a><p>1 권</p></div>

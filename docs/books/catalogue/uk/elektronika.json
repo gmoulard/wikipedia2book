@@ -1,0 +1,1976 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-uk-elektronika",
+   "name": "Електроніка",
+   "book_title": "Електроніка",
+   "book_subtitle": "Від електрона до мікросхеми",
+   "book_author": "Створено за допомогою Wikipedia2Book - MCP",
+   "description": "Електроніка керує потоком електронів, щоб підсилювати, рахувати й передавати. Від лампи й транзистора до мікросхеми — основа майже всіх приладів довкола нас.",
+   "introduction": "Як відібрано статті цієї книги\nКнига розповідає про електроніку. За основу взято французьку книгу тієї ж бібліотеки, укладену автоматично; тут статті дібрано наново: вилучено міста, інтернет-послуги та інші далекі теми, додано кілька приладів, Малу електронну обчислювальну машину та вчених: Івана Пулюя, Вадима Лашкарьова, Сергія Лебедєва, Віктора Глушкова, Соломона Погребинського.\n\nУ книзі дев’ять розділів. Перший дає поняття про електрику та сигнали, другий — про електрони й напівпровідники. Третій і четвертий описують кола та компоненти, від резистора до лампи, транзистора й тиристора. П’ятий присвячено підсиленню, перетворенню та вимірюванню, шостий — логіці й мікросхемам, сьомий — процесорам і пам’яті. Восьмий показує застосування. Останній знайомить із винахідниками, ученими та компаніями.\n\nЩо містить кожна стаття\nКожна стаття — це офіційний PDF Вікіпедії без змін, у тому вигляді, який вона має в день створення книги, тому два примірники з різними датами можуть відрізнятися. Зміст веде на першу сторінку кожної статті, сторінки пронумеровано.\n\nСвітлини та вірш\nНа обкладинці — транзистори, на останній сторінці — діоди. Вірша саме про електроніку у Вікіджерелах ми не знайшли, тому завершують книгу «Досвітні огні» Лесі Українки — вірш про світло, яке люди запалюють до сходу сонця.\n\nЩо слід мати на увазі\nДобірка неповна, і статті не було прочитано від початку до кінця. Вікіпедію пишуть добровольці: перевіряйте важливі для вас відомості за вказаними джерелами. Техніка швидко змінюється, і відомості про процесори та компанії можуть застаріти. Робота з мережевою напругою небезпечна.\n\nЯк змінити цю книгу\nВідкрийте її у Wikipedia2Book, щоб вилучити, додати або перемістити статті, потім створіть PDF і експортуйте файл JSON, щоб її зберегти. Тексти статей поширюються за ліцензією CC BY-SA 4.0; кожна світлина має власну ліцензію, зазначену на сторінці файлу.",
+   "conclusion": "Досвітні огні — Леся Українка\n\nНіч те́мна людей всіх пото́млених скрила\nПід чорні, широкії крила.\nПогасли вечірні огні,\nУсі спочивають у сні.\nВсіх вла́дарка ніч покорила.\n\nХто спить, хто не спить, — покорись темній силі!\nЩасливий, хто сни має милі!\nВід мене сон милий тіка....\nНавколо темно́та тяжка,\nНавколо все спить, як в могилі.\n\nРоскинула те́мная ніч своі чари.\nНали́нули сни, мов ті хмари,\nМов чорниї хмари страшні.\nІ сняться мені все дивні́\nПриви́ддя, непевниі чвари.\n\nПриви́ддя лихі мені душу гнітили,\nПовстати ж не ма́ла я сили…\nЗненацька проміння ясне́\nОд сну пробудило мене́. —\nДосві́тні огні засвітили!\n\nДосві́тні огні переможні, урочі\nПрорізали темряву ночі,\nЩе соняшні про́міні сплять, —\nДосвітні огні вже горять,\nТо світять їх люде робочі.\n\nВставай, хто живий, в кого думка повстала!\nГодина для праці настала!\nНе бійся досвітньої мгли, —\nДосвітній огонь запали,\nКоли ще зоря не заграла.\n\nЗ віконечок ллється стяга́ та просвітла, —\nОдрадість у серці розквітла.\nОгні золотиї мигтять,\nОдважним промі́нням зорять,\nМов кличуть: до праці! до світла!\n\nДжерело: Wikisource, https://uk.wikisource.org/wiki/%D0%9D%D0%B0_%D0%BA%D1%80%D0%B8%D0%BB%D0%B0%D1%85_%D0%BF%D1%96%D1%81%D0%B5%D0%BD%D1%8C/%D0%94%D0%BE%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%96_%D0%BE%D0%B3%D0%BD%D1%96",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Електроніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Електротехніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Електронна інженерія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0_%D1%96%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Аналогова електроніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Цифрова електроніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мікроелектроніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BA%D1%80%D0%BE%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Силова електроніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Оптоелектроніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%82%D0%BE%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Побутова електроніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B1%D1%83%D1%82%D0%BE%D0%B2%D0%B0_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Вбудована система",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B1%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Теорія автоматичного керування",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D1%96%D1%8F_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BA%D0%B5%D1%80%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Аналоговий сигнал",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%B8%D0%B9_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Цифровий сигнал",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B8%D0%B9_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Електрика",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Історія електромагнетизму",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%B0%D0%B3%D0%BD%D0%B5%D1%82%D0%B8%D0%B7%D0%BC%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Електричний струм",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Електрична напруга",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BD%D0%B0%D0%BF%D1%80%D1%83%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Електричне поле",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B5_%D0%BF%D0%BE%D0%BB%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Двополюсник",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D0%BF%D0%BE%D0%BB%D1%8E%D1%81%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Електромагнетизм",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%B0%D0%B3%D0%BD%D0%B5%D1%82%D0%B8%D0%B7%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Змінний струм",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%BC%D1%96%D0%BD%D0%BD%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Постійний струм",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D1%82%D1%96%D0%B9%D0%BD%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Частота",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Електричний опір",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D0%BE%D0%BF%D1%96%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Електропровідність",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D1%96%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Електричний опір та електропровідність",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D0%BE%D0%BF%D1%96%D1%80_%D1%82%D0%B0_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D1%96%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Провідник",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Електроізоляція",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%96%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Ємність (електрика)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%84%D0%BC%D0%BD%D1%96%D1%81%D1%82%D1%8C_%28%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Електричний імпеданс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D1%96%D0%BC%D0%BF%D0%B5%D0%B4%D0%B0%D0%BD%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Реактивний опір",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BE%D0%BF%D1%96%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Адміттанс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%B4%D0%BC%D1%96%D1%82%D1%82%D0%B0%D0%BD%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Індуктивність",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BD%D0%B4%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%96%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Вольт",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8C%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Герц",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Коротке замикання",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%B5_%D0%B7%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Електрон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Дірка (квазічастинка)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D1%80%D0%BA%D0%B0_%28%D0%BA%D0%B2%D0%B0%D0%B7%D1%96%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Тунелювання",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%B5%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Електрод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Анод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Катод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Напівпровідник",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Власний напівпровідник",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%B9_%D0%BD%D0%B0%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Легування (електроніка)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B3%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%28%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "P-n-перехід",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/P-n-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D1%96%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Область збіднення",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_%D0%B7%D0%B1%D1%96%D0%B4%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Кремній",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D0%BC%D0%BD%D1%96%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Германій",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%96%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Діоксид кремнію",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%BE%D0%BA%D1%81%D0%B8%D0%B4_%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D1%96%D1%8E",
+     "selected": true
+    },
+    {
+     "title": "Органічні напівпровідники",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D1%87%D0%BD%D1%96_%D0%BD%D0%B0%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Арсенід галію",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D1%81%D0%B5%D0%BD%D1%96%D0%B4_%D0%B3%D0%B0%D0%BB%D1%96%D1%8E",
+     "selected": true
+    },
+    {
+     "title": "Нітрид галію",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D1%96%D1%82%D1%80%D0%B8%D0%B4_%D0%B3%D0%B0%D0%BB%D1%96%D1%8E",
+     "selected": true
+    },
+    {
+     "title": "Карбід кремнію",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B1%D1%96%D0%B4_%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D1%96%D1%8E",
+     "selected": true
+    },
+    {
+     "title": "Мідь",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%B4%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Електричне коло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B5_%D0%BA%D0%BE%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Електронна схема",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0_%D1%81%D1%85%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Асинхронна логіка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D0%B0_%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "RC-коло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/RC-%D0%BA%D0%BE%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "LC-коло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/LC-%D0%BA%D0%BE%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "RLC-коло",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/RLC-%D0%BA%D0%BE%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Електронний компонент",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Напівпровідникові прилади",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%96_%D0%BF%D1%80%D0%B8%D0%BB%D0%B0%D0%B4%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Перемикач",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D0%B8%D0%BA%D0%B0%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Резистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Толерантність",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BB%D0%B5%D1%80%D0%B0%D0%BD%D1%82%D0%BD%D1%96%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Ряди номіналів радіоелементів",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B4%D0%B8_%D0%BD%D0%BE%D0%BC%D1%96%D0%BD%D0%B0%D0%BB%D1%96%D0%B2_%D1%80%D0%B0%D0%B4%D1%96%D0%BE%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Підтягуючий резистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B4%D1%82%D1%8F%D0%B3%D1%83%D1%8E%D1%87%D0%B8%D0%B9_%D1%80%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Розряджувальний резистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D1%80%D1%8F%D0%B4%D0%B6%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D1%80%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Шунт (електротехніка)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A8%D1%83%D0%BD%D1%82_%28%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D1%96%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Потенціометр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D1%96%D0%BE%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Реостат",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BE%D1%81%D1%82%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Терморезистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%80%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Термічний опір",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BE%D0%BF%D1%96%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Електричний конденсатор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B4%D0%B5%D0%BD%D1%81%D0%B0%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Іоністор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BE%D0%BD%D1%96%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Котушка індуктивності",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D1%83%D1%88%D0%BA%D0%B0_%D1%96%D0%BD%D0%B4%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Електричний з'єднувач",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D0%B7%27%D1%94%D0%B4%D0%BD%D1%83%D0%B2%D0%B0%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Друкована плата",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Паяння",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%8F%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Поверхневий монтаж",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B2%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Електровакуумна лампа",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B2%D0%B0%D0%BA%D1%83%D1%83%D0%BC%D0%BD%D0%B0_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Електровакуумний діод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B2%D0%B0%D0%BA%D1%83%D1%83%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Тріод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Ртутний випрямляч",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%82%D1%83%D1%82%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B8%D0%BF%D1%80%D1%8F%D0%BC%D0%BB%D1%8F%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Діод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Діодний міст",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Діод Шотткі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%BE%D0%B4_%D0%A8%D0%BE%D1%82%D1%82%D0%BA%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Діод Зенера",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%BE%D0%B4_%D0%97%D0%B5%D0%BD%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Варикап",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B8%D0%BA%D0%B0%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Лавинний діод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B2%D0%B8%D0%BD%D0%BD%D0%B8%D0%B9_%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Тунельний діод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Діод Ганна",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%BE%D0%B4_%D0%93%D0%B0%D0%BD%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "PIN-діод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/PIN-%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Транзистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Біполярний транзистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Польовий транзистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8C%D0%BE%D0%B2%D0%B8%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "JFET",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/JFET",
+     "selected": true
+    },
+    {
+     "title": "Транзистор метал-діелектрик-напівпровідник",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB-%D0%B4%D1%96%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA-%D0%BD%D0%B0%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Складений транзистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Одноперехідний транзистор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BD%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "IGBT",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/IGBT",
+     "selected": true
+    },
+    {
+     "title": "Вільям Бредфорд Шоклі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BB%D1%8C%D1%8F%D0%BC_%D0%91%D1%80%D0%B5%D0%B4%D1%84%D0%BE%D1%80%D0%B4_%D0%A8%D0%BE%D0%BA%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Тиристор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B8%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Симістор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D1%96%D1%81%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Блок живлення",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BB%D0%BE%D0%BA_%D0%B6%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Електричний акумулятор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Батарея (електрика)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%82%D0%B0%D1%80%D0%B5%D1%8F_%28%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Електронний підсилювач",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BF%D1%96%D0%B4%D1%81%D0%B8%D0%BB%D1%8E%D0%B2%D0%B0%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Операційний підсилювач",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D0%B8%D0%B9_%D0%BF%D1%96%D0%B4%D1%81%D0%B8%D0%BB%D1%8E%D0%B2%D0%B0%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Інструментальний підсилювач",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BF%D1%96%D0%B4%D1%81%D0%B8%D0%BB%D1%8E%D0%B2%D0%B0%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Електронний генератор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9_%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Електронний фільтр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9_%D1%84%D1%96%D0%BB%D1%8C%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Сигнал",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Обробка сигналів",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%BE%D0%B1%D0%BA%D0%B0_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Білий шум",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D0%BB%D0%B8%D0%B9_%D1%88%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Аналого-цифровий перетворювач",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE-%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%B2%D0%BE%D1%80%D1%8E%D0%B2%D0%B0%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Цифро-аналоговий перетворювач",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B8%D1%84%D1%80%D0%BE-%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%B2%D0%BE%D1%80%D1%8E%D0%B2%D0%B0%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Датчик",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B0%D1%82%D1%87%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Амперметр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BC%D0%BF%D0%B5%D1%80%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Вольтметр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8C%D1%82%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Омметр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BC%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мультиметр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Кліщі вимірювальні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D1%96%D1%89%D1%96_%D0%B2%D0%B8%D0%BC%D1%96%D1%80%D1%8E%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Ватметр",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D1%82%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Осцилограф",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%81%D1%86%D0%B8%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D1%84",
+     "selected": true
+    },
+    {
+     "title": "Логічний вентиль",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B3%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D0%BD%D1%82%D0%B8%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Діодно-транзисторна логіка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%BE%D0%B4%D0%BD%D0%BE-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%B0_%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "КМОН",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%9C%D0%9E%D0%9D",
+     "selected": true
+    },
+    {
+     "title": "Транзисторно-транзисторна логіка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%BE-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%B0_%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Тригер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%B3%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мікросхема",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BA%D1%80%D0%BE%D1%81%D1%85%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Закон Мура",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%9C%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "MMIC",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/MMIC",
+     "selected": true
+    },
+    {
+     "title": "ПЛІС",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%9B%D0%86%D0%A1",
+     "selected": true
+    },
+    {
+     "title": "Мікроелектромеханічні системи",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BA%D1%80%D0%BE%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D1%96%D1%87%D0%BD%D1%96_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Програми проєктування електронних систем",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8_%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D1%85_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "In-Circuit Emulator",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/In-Circuit_Emulator",
+     "selected": true
+    },
+    {
+     "title": "ASIC",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/ASIC",
+     "selected": true
+    },
+    {
+     "title": "Технологія виробництва напівпровідників",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F_%D0%B2%D0%B8%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D1%86%D1%82%D0%B2%D0%B0_%D0%BD%D0%B0%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Напівпровідникова пластина",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Епітаксія (технологія)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BF%D1%96%D1%82%D0%B0%D0%BA%D1%81%D1%96%D1%8F_%28%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Фотолітографія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D0%BB%D1%96%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "DIP",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/DIP",
+     "selected": true
+    },
+    {
+     "title": "Мікропроцесор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BA%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мікроконтролер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Архітектура системи команд",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D1%96%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8_%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Арифметико-логічний пристрій",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D0%B8%D1%84%D0%BC%D0%B5%D1%82%D0%B8%D0%BA%D0%BE-%D0%BB%D0%BE%D0%B3%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D1%96%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Багатоядерний процесор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D0%B0%D1%82%D0%BE%D1%8F%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Процесор цифрових сигналів",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D0%BE%D1%80_%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B8%D1%85_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Графічний процесор",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D1%84%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel 80486",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Intel_80486",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Intel Core 2",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Intel_Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "POWER4",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/POWER4",
+     "selected": true
+    },
+    {
+     "title": "Комп'ютерна пам'ять",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%B0_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Пам'ять з довільним доступом",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C_%D0%B7_%D0%B4%D0%BE%D0%B2%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BC_%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Флешпам'ять",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BB%D0%B5%D1%88%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Комп'ютер",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мала електронна обчислювальна машина",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B0_%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0_%D0%BE%D0%B1%D1%87%D0%B8%D1%81%D0%BB%D1%8E%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ноутбук",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Світлодіод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B2%D1%96%D1%82%D0%BB%D0%BE%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Світлодіодна лампа",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B2%D1%96%D1%82%D0%BB%D0%BE%D0%B4%D1%96%D0%BE%D0%B4%D0%BD%D0%B0_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Органічний світлодіод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%81%D0%B2%D1%96%D1%82%D0%BB%D0%BE%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Лазерний діод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B5%D1%80%D0%BD%D0%B8%D0%B9_%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Оптрон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%82%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Фотодіод",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D0%B4%D1%96%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Фотоелемент",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Електронно-променева трубка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B5%D0%B2%D0%B0_%D1%82%D1%80%D1%83%D0%B1%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Рідкокристалічний дисплей",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B4%D0%BA%D0%BE%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%B4%D0%B8%D1%81%D0%BF%D0%BB%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Телекомунікації",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%97",
+     "selected": true
+    },
+    {
+     "title": "Радіо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D1%96%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Антена",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B5%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Смартфон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Електронна музика",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0_%D0%BC%D1%83%D0%B7%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Робототехніка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D1%96%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Радіоелектронна боротьба",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D1%96%D0%BE%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0_%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D1%8C%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Електронний мікроскоп",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D0%BA%D1%80%D0%BE%D1%81%D0%BA%D0%BE%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Пулюй Іван Павлович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%83%D0%BB%D1%8E%D0%B9_%D0%86%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Джон Амброз Флемінг",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD_%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D0%B7_%D0%A4%D0%BB%D0%B5%D0%BC%D1%96%D0%BD%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Лі де Форест",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96_%D0%B4%D0%B5_%D0%A4%D0%BE%D1%80%D0%B5%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Лашкарьов Вадим Євгенович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D1%88%D0%BA%D0%B0%D1%80%D1%8C%D0%BE%D0%B2_%D0%92%D0%B0%D0%B4%D0%B8%D0%BC_%D0%84%D0%B2%D0%B3%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Юліус Лілієнфельд",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%AE%D0%BB%D1%96%D1%83%D1%81_%D0%9B%D1%96%D0%BB%D1%96%D1%94%D0%BD%D1%84%D0%B5%D0%BB%D1%8C%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Джон Бардін",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD_%D0%91%D0%B0%D1%80%D0%B4%D1%96%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Волтер Гаузер Браттейн",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%82%D0%B5%D1%80_%D0%93%D0%B0%D1%83%D0%B7%D0%B5%D1%80_%D0%91%D1%80%D0%B0%D1%82%D1%82%D0%B5%D0%B9%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Джек Кілбі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BA_%D0%9A%D1%96%D0%BB%D0%B1%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Роберт Нойс",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82_%D0%9D%D0%BE%D0%B9%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Гордон Мур",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%B4%D0%BE%D0%BD_%D0%9C%D1%83%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Лебедєв Сергій Олексійович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D1%94%D0%B2_%D0%A1%D0%B5%D1%80%D0%B3%D1%96%D0%B9_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Глушков Віктор Михайлович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%88%D0%BA%D0%BE%D0%B2_%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Погребинський Соломон Беніамінович",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B3%D1%80%D0%B5%D0%B1%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD_%D0%91%D0%B5%D0%BD%D1%96%D0%B0%D0%BC%D1%96%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Лабораторії Белла",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%96%D1%97_%D0%91%D0%B5%D0%BB%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Fairchild Semiconductor",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Fairchild_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "Advanced Micro Devices",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Advanced_Micro_Devices",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Motorola",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Motorola",
+     "selected": true
+    },
+    {
+     "title": "Nvidia",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Nvidia",
+     "selected": true
+    },
+    {
+     "title": "Philips",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Philips",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Samsung Electronics",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Samsung_Electronics",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Електроніка та основи електрики",
+     "level": 1,
+     "article_keys": [
+      "uk:title:електроніка",
+      "uk:title:електротехніка",
+      "uk:title:електронна інженерія",
+      "uk:title:аналогова електроніка",
+      "uk:title:цифрова електроніка",
+      "uk:title:мікроелектроніка",
+      "uk:title:силова електроніка",
+      "uk:title:оптоелектроніка",
+      "uk:title:побутова електроніка",
+      "uk:title:вбудована система",
+      "uk:title:теорія автоматичного керування",
+      "uk:title:аналоговий сигнал",
+      "uk:title:цифровий сигнал",
+      "uk:title:електрика",
+      "uk:title:історія електромагнетизму",
+      "uk:title:електричний струм",
+      "uk:title:електрична напруга",
+      "uk:title:електричне поле",
+      "uk:title:двополюсник",
+      "uk:title:електромагнетизм",
+      "uk:title:змінний струм",
+      "uk:title:постійний струм",
+      "uk:title:частота",
+      "uk:title:електричний опір",
+      "uk:title:електропровідність",
+      "uk:title:електричний опір та електропровідність",
+      "uk:title:провідник",
+      "uk:title:електроізоляція",
+      "uk:title:ємність (електрика)",
+      "uk:title:електричний імпеданс",
+      "uk:title:реактивний опір",
+      "uk:title:адміттанс",
+      "uk:title:індуктивність",
+      "uk:title:вольт",
+      "uk:title:герц",
+      "uk:title:коротке замикання"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Електрони й напівпровідники",
+     "level": 1,
+     "article_keys": [
+      "uk:title:електрон",
+      "uk:title:дірка (квазічастинка)",
+      "uk:title:тунелювання",
+      "uk:title:електрод",
+      "uk:title:анод",
+      "uk:title:катод",
+      "uk:title:напівпровідник",
+      "uk:title:власний напівпровідник",
+      "uk:title:легування (електроніка)",
+      "uk:title:p-n-перехід",
+      "uk:title:область збіднення",
+      "uk:title:кремній",
+      "uk:title:германій",
+      "uk:title:діоксид кремнію",
+      "uk:title:органічні напівпровідники",
+      "uk:title:арсенід галію",
+      "uk:title:нітрид галію",
+      "uk:title:карбід кремнію",
+      "uk:title:мідь"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Кола, компоненти та плати",
+     "level": 1,
+     "article_keys": [
+      "uk:title:електричне коло",
+      "uk:title:електронна схема",
+      "uk:title:асинхронна логіка",
+      "uk:title:rc-коло",
+      "uk:title:lc-коло",
+      "uk:title:rlc-коло",
+      "uk:title:електронний компонент",
+      "uk:title:напівпровідникові прилади",
+      "uk:title:перемикач",
+      "uk:title:резистор",
+      "uk:title:толерантність",
+      "uk:title:ряди номіналів радіоелементів",
+      "uk:title:підтягуючий резистор",
+      "uk:title:розряджувальний резистор",
+      "uk:title:шунт (електротехніка)",
+      "uk:title:потенціометр",
+      "uk:title:реостат",
+      "uk:title:терморезистор",
+      "uk:title:термічний опір",
+      "uk:title:електричний конденсатор",
+      "uk:title:іоністор",
+      "uk:title:котушка індуктивності",
+      "uk:title:електричний з'єднувач",
+      "uk:title:друкована плата",
+      "uk:title:паяння",
+      "uk:title:поверхневий монтаж"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Лампи, діоди, транзистори й тиристори",
+     "level": 1,
+     "article_keys": [
+      "uk:title:електровакуумна лампа",
+      "uk:title:електровакуумний діод",
+      "uk:title:тріод",
+      "uk:title:ртутний випрямляч",
+      "uk:title:діод",
+      "uk:title:діодний міст",
+      "uk:title:діод шотткі",
+      "uk:title:діод зенера",
+      "uk:title:варикап",
+      "uk:title:лавинний діод",
+      "uk:title:тунельний діод",
+      "uk:title:діод ганна",
+      "uk:title:pin-діод",
+      "uk:title:транзистор",
+      "uk:title:біполярний транзистор",
+      "uk:title:польовий транзистор",
+      "uk:title:jfet",
+      "uk:title:транзистор метал-діелектрик-напівпровідник",
+      "uk:title:складений транзистор",
+      "uk:title:одноперехідний транзистор",
+      "uk:title:igbt",
+      "uk:title:вільям бредфорд шоклі",
+      "uk:title:тиристор",
+      "uk:title:симістор",
+      "uk:title:блок живлення",
+      "uk:title:електричний акумулятор",
+      "uk:title:батарея (електрика)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Підсилювачі, перетворювачі та вимірювання",
+     "level": 1,
+     "article_keys": [
+      "uk:title:електронний підсилювач",
+      "uk:title:операційний підсилювач",
+      "uk:title:інструментальний підсилювач",
+      "uk:title:електронний генератор",
+      "uk:title:електронний фільтр",
+      "uk:title:сигнал",
+      "uk:title:обробка сигналів",
+      "uk:title:білий шум",
+      "uk:title:аналого-цифровий перетворювач",
+      "uk:title:цифро-аналоговий перетворювач",
+      "uk:title:датчик",
+      "uk:title:амперметр",
+      "uk:title:вольтметр",
+      "uk:title:омметр",
+      "uk:title:мультиметр",
+      "uk:title:кліщі вимірювальні",
+      "uk:title:ватметр",
+      "uk:title:осцилограф"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Логіка та мікросхеми",
+     "level": 1,
+     "article_keys": [
+      "uk:title:логічний вентиль",
+      "uk:title:діодно-транзисторна логіка",
+      "uk:title:кмон",
+      "uk:title:транзисторно-транзисторна логіка",
+      "uk:title:тригер",
+      "uk:title:мікросхема",
+      "uk:title:закон мура",
+      "uk:title:mmic",
+      "uk:title:пліс",
+      "uk:title:мікроелектромеханічні системи",
+      "uk:title:програми проєктування електронних систем",
+      "uk:title:in-circuit emulator",
+      "uk:title:asic",
+      "uk:title:технологія виробництва напівпровідників",
+      "uk:title:напівпровідникова пластина",
+      "uk:title:епітаксія (технологія)",
+      "uk:title:фотолітографія",
+      "uk:title:dip"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Процесори, пам'ять і комп'ютери",
+     "level": 1,
+     "article_keys": [
+      "uk:title:мікропроцесор",
+      "uk:title:мікроконтролер",
+      "uk:title:архітектура системи команд",
+      "uk:title:арифметико-логічний пристрій",
+      "uk:title:багатоядерний процесор",
+      "uk:title:процесор цифрових сигналів",
+      "uk:title:графічний процесор",
+      "uk:title:intel 4004",
+      "uk:title:intel 80386",
+      "uk:title:intel 80486",
+      "uk:title:pentium 4",
+      "uk:title:intel core 2",
+      "uk:title:athlon",
+      "uk:title:sparc",
+      "uk:title:power4",
+      "uk:title:комп'ютерна пам'ять",
+      "uk:title:пам'ять з довільним доступом",
+      "uk:title:флешпам'ять",
+      "uk:title:комп'ютер",
+      "uk:title:мала електронна обчислювальна машина",
+      "uk:title:ноутбук"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Світло, зв’язок і застосування",
+     "level": 1,
+     "article_keys": [
+      "uk:title:світлодіод",
+      "uk:title:світлодіодна лампа",
+      "uk:title:органічний світлодіод",
+      "uk:title:лазерний діод",
+      "uk:title:оптрон",
+      "uk:title:фотодіод",
+      "uk:title:фотоелемент",
+      "uk:title:електронно-променева трубка",
+      "uk:title:рідкокристалічний дисплей",
+      "uk:title:телекомунікації",
+      "uk:title:радіо",
+      "uk:title:антена",
+      "uk:title:смартфон",
+      "uk:title:електронна музика",
+      "uk:title:робототехніка",
+      "uk:title:радіоелектронна боротьба",
+      "uk:title:електронний мікроскоп"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Винахідники, учені та компанії",
+     "level": 1,
+     "article_keys": [
+      "uk:title:пулюй іван павлович",
+      "uk:title:джон амброз флемінг",
+      "uk:title:лі де форест",
+      "uk:title:лашкарьов вадим євгенович",
+      "uk:title:юліус лілієнфельд",
+      "uk:title:джон бардін",
+      "uk:title:волтер гаузер браттейн",
+      "uk:title:джек кілбі",
+      "uk:title:роберт нойс",
+      "uk:title:гордон мур",
+      "uk:title:лебедєв сергій олексійович",
+      "uk:title:глушков віктор михайлович",
+      "uk:title:погребинський соломон беніамінович",
+      "uk:title:лабораторії белла",
+      "uk:title:fairchild semiconductor",
+      "uk:title:ibm",
+      "uk:title:intel",
+      "uk:title:advanced micro devices",
+      "uk:title:texas instruments",
+      "uk:title:motorola",
+      "uk:title:nvidia",
+      "uk:title:philips",
+      "uk:title:qualcomm",
+      "uk:title:samsung electronics",
+      "uk:title:sony",
+      "uk:title:stmicroelectronics",
+      "uk:title:toshiba"
+     ]
+    }
+   ],
+   "article_order": [
+    "uk:title:електроніка",
+    "uk:title:електротехніка",
+    "uk:title:електронна інженерія",
+    "uk:title:аналогова електроніка",
+    "uk:title:цифрова електроніка",
+    "uk:title:мікроелектроніка",
+    "uk:title:силова електроніка",
+    "uk:title:оптоелектроніка",
+    "uk:title:побутова електроніка",
+    "uk:title:вбудована система",
+    "uk:title:теорія автоматичного керування",
+    "uk:title:аналоговий сигнал",
+    "uk:title:цифровий сигнал",
+    "uk:title:електрика",
+    "uk:title:історія електромагнетизму",
+    "uk:title:електричний струм",
+    "uk:title:електрична напруга",
+    "uk:title:електричне поле",
+    "uk:title:двополюсник",
+    "uk:title:електромагнетизм",
+    "uk:title:змінний струм",
+    "uk:title:постійний струм",
+    "uk:title:частота",
+    "uk:title:електричний опір",
+    "uk:title:електропровідність",
+    "uk:title:електричний опір та електропровідність",
+    "uk:title:провідник",
+    "uk:title:електроізоляція",
+    "uk:title:ємність (електрика)",
+    "uk:title:електричний імпеданс",
+    "uk:title:реактивний опір",
+    "uk:title:адміттанс",
+    "uk:title:індуктивність",
+    "uk:title:вольт",
+    "uk:title:герц",
+    "uk:title:коротке замикання",
+    "uk:title:електрон",
+    "uk:title:дірка (квазічастинка)",
+    "uk:title:тунелювання",
+    "uk:title:електрод",
+    "uk:title:анод",
+    "uk:title:катод",
+    "uk:title:напівпровідник",
+    "uk:title:власний напівпровідник",
+    "uk:title:легування (електроніка)",
+    "uk:title:p-n-перехід",
+    "uk:title:область збіднення",
+    "uk:title:кремній",
+    "uk:title:германій",
+    "uk:title:діоксид кремнію",
+    "uk:title:органічні напівпровідники",
+    "uk:title:арсенід галію",
+    "uk:title:нітрид галію",
+    "uk:title:карбід кремнію",
+    "uk:title:мідь",
+    "uk:title:електричне коло",
+    "uk:title:електронна схема",
+    "uk:title:асинхронна логіка",
+    "uk:title:rc-коло",
+    "uk:title:lc-коло",
+    "uk:title:rlc-коло",
+    "uk:title:електронний компонент",
+    "uk:title:напівпровідникові прилади",
+    "uk:title:перемикач",
+    "uk:title:резистор",
+    "uk:title:толерантність",
+    "uk:title:ряди номіналів радіоелементів",
+    "uk:title:підтягуючий резистор",
+    "uk:title:розряджувальний резистор",
+    "uk:title:шунт (електротехніка)",
+    "uk:title:потенціометр",
+    "uk:title:реостат",
+    "uk:title:терморезистор",
+    "uk:title:термічний опір",
+    "uk:title:електричний конденсатор",
+    "uk:title:іоністор",
+    "uk:title:котушка індуктивності",
+    "uk:title:електричний з'єднувач",
+    "uk:title:друкована плата",
+    "uk:title:паяння",
+    "uk:title:поверхневий монтаж",
+    "uk:title:електровакуумна лампа",
+    "uk:title:електровакуумний діод",
+    "uk:title:тріод",
+    "uk:title:ртутний випрямляч",
+    "uk:title:діод",
+    "uk:title:діодний міст",
+    "uk:title:діод шотткі",
+    "uk:title:діод зенера",
+    "uk:title:варикап",
+    "uk:title:лавинний діод",
+    "uk:title:тунельний діод",
+    "uk:title:діод ганна",
+    "uk:title:pin-діод",
+    "uk:title:транзистор",
+    "uk:title:біполярний транзистор",
+    "uk:title:польовий транзистор",
+    "uk:title:jfet",
+    "uk:title:транзистор метал-діелектрик-напівпровідник",
+    "uk:title:складений транзистор",
+    "uk:title:одноперехідний транзистор",
+    "uk:title:igbt",
+    "uk:title:вільям бредфорд шоклі",
+    "uk:title:тиристор",
+    "uk:title:симістор",
+    "uk:title:блок живлення",
+    "uk:title:електричний акумулятор",
+    "uk:title:батарея (електрика)",
+    "uk:title:електронний підсилювач",
+    "uk:title:операційний підсилювач",
+    "uk:title:інструментальний підсилювач",
+    "uk:title:електронний генератор",
+    "uk:title:електронний фільтр",
+    "uk:title:сигнал",
+    "uk:title:обробка сигналів",
+    "uk:title:білий шум",
+    "uk:title:аналого-цифровий перетворювач",
+    "uk:title:цифро-аналоговий перетворювач",
+    "uk:title:датчик",
+    "uk:title:амперметр",
+    "uk:title:вольтметр",
+    "uk:title:омметр",
+    "uk:title:мультиметр",
+    "uk:title:кліщі вимірювальні",
+    "uk:title:ватметр",
+    "uk:title:осцилограф",
+    "uk:title:логічний вентиль",
+    "uk:title:діодно-транзисторна логіка",
+    "uk:title:кмон",
+    "uk:title:транзисторно-транзисторна логіка",
+    "uk:title:тригер",
+    "uk:title:мікросхема",
+    "uk:title:закон мура",
+    "uk:title:mmic",
+    "uk:title:пліс",
+    "uk:title:мікроелектромеханічні системи",
+    "uk:title:програми проєктування електронних систем",
+    "uk:title:in-circuit emulator",
+    "uk:title:asic",
+    "uk:title:технологія виробництва напівпровідників",
+    "uk:title:напівпровідникова пластина",
+    "uk:title:епітаксія (технологія)",
+    "uk:title:фотолітографія",
+    "uk:title:dip",
+    "uk:title:мікропроцесор",
+    "uk:title:мікроконтролер",
+    "uk:title:архітектура системи команд",
+    "uk:title:арифметико-логічний пристрій",
+    "uk:title:багатоядерний процесор",
+    "uk:title:процесор цифрових сигналів",
+    "uk:title:графічний процесор",
+    "uk:title:intel 4004",
+    "uk:title:intel 80386",
+    "uk:title:intel 80486",
+    "uk:title:pentium 4",
+    "uk:title:intel core 2",
+    "uk:title:athlon",
+    "uk:title:sparc",
+    "uk:title:power4",
+    "uk:title:комп'ютерна пам'ять",
+    "uk:title:пам'ять з довільним доступом",
+    "uk:title:флешпам'ять",
+    "uk:title:комп'ютер",
+    "uk:title:мала електронна обчислювальна машина",
+    "uk:title:ноутбук",
+    "uk:title:світлодіод",
+    "uk:title:світлодіодна лампа",
+    "uk:title:органічний світлодіод",
+    "uk:title:лазерний діод",
+    "uk:title:оптрон",
+    "uk:title:фотодіод",
+    "uk:title:фотоелемент",
+    "uk:title:електронно-променева трубка",
+    "uk:title:рідкокристалічний дисплей",
+    "uk:title:телекомунікації",
+    "uk:title:радіо",
+    "uk:title:антена",
+    "uk:title:смартфон",
+    "uk:title:електронна музика",
+    "uk:title:робототехніка",
+    "uk:title:радіоелектронна боротьба",
+    "uk:title:електронний мікроскоп",
+    "uk:title:пулюй іван павлович",
+    "uk:title:джон амброз флемінг",
+    "uk:title:лі де форест",
+    "uk:title:лашкарьов вадим євгенович",
+    "uk:title:юліус лілієнфельд",
+    "uk:title:джон бардін",
+    "uk:title:волтер гаузер браттейн",
+    "uk:title:джек кілбі",
+    "uk:title:роберт нойс",
+    "uk:title:гордон мур",
+    "uk:title:лебедєв сергій олексійович",
+    "uk:title:глушков віктор михайлович",
+    "uk:title:погребинський соломон беніамінович",
+    "uk:title:лабораторії белла",
+    "uk:title:fairchild semiconductor",
+    "uk:title:ibm",
+    "uk:title:intel",
+    "uk:title:advanced micro devices",
+    "uk:title:texas instruments",
+    "uk:title:motorola",
+    "uk:title:nvidia",
+    "uk:title:philips",
+    "uk:title:qualcomm",
+    "uk:title:samsung electronics",
+    "uk:title:sony",
+    "uk:title:stmicroelectronics",
+    "uk:title:toshiba"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}
