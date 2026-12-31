@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">→ همهٔ موضوع‌ها</a></p>
 
-کتاب‌ها به‌زودی می‌رسند.
+<!-- contributeurs -->
+## کتاب‌های کاربران
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25DA%25A9%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25A2%25D8%25B4%25D9%25BE%25D8%25B2%25DB%258C"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ویکی‌کتاب</span><h4>کتاب آشپزی</h4><p class="sub">دستورهای آشپزی</p><p class="note">مجموعهٔ بزرگی از دستورهای پخت غذا.</p><p class="note count">500 صفحه</p><p class="note"><a href="https://fa.wikibooks.org/wiki/%DA%A9%D8%AA%D8%A7%D8%A8_%D8%A2%D8%B4%D9%BE%D8%B2%DB%8C">صفحهٔ اصلی و نویسندگان ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25DA%25A9%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25A2%25D8%25B4%25D9%25BE%25D8%25B2%25DB%258C">گشودن</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 عکس‌ها: ویکی‌انبار و ویکی‌پدیا؛ نام پدیدآور و پروانه در صفحهٔ هر فایل آمده است. متن مقاله‌ها: CC BY-SA 4.0.
