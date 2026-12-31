@@ -147,6 +147,7 @@ Les endpoints GET peuvent être ouverts directement dans la barre d'adresse :
 * Générer directement le PDF d'un livre construit depuis une ou plusieurs sources : `http://localhost:8000/api/pdf/from-source?source=https%3A%2F%2Ffr.wikibooks.org%2Fwiki%2FCosmologie`, par exemple `https://wikipedia2book.toolforge.org/api/pdf/from-source?source=b:Cosmologie`. Paramètres : `source` (répétable, 50 au plus, même lecture que le champ Sources, `main.parse_source_line`, à garder alignée sur `parseSourceLine` de `app.js`), `language` (langue des titres ajoutés au PDF, `fr` par défaut), `wiki` (langue des titres sans préfixe, par défaut `language`) et `summary=1` pour ajouter aussi la page de sommaire d'un livre de Wikilivres ou d'une œuvre de Wikisource, qui sinon donne ses sous-pages sans le sommaire, sans question. Une page de livre Wikipédia donne ses articles et ses chapitres ; plusieurs sources se suivent dans l'ordre, sans doublon, les articles sans chapitre en tête quand le livre en a ; le titre du livre est celui de l'unique page de livre ou sommaire, sinon le premier article. Erreurs : 404 (aucune page exacte pour une source, nommée dans le message), 422 (paramètre manquant ou source invalide), 502 (Wikipédia injoignable). Un livre de Wikilivres avec une version PDF (section 3.1 de la spécification fonctionnelle) y devient ce fichier (`UploadedDocument` avec `pdf_version`), et un livre fait seulement de versions PDF les donne telles quelles. Tests : `tests/test_resolve_source.py`.
 
 * Donner un livre par un lien : `POST http://localhost:8000/api/pdf/link` (corps : un livre, comme `POST /api/pdf` ; `language` et `volume` facultatifs) rend `{"url": …}`. Ouvrir cette adresse (`GET /api/pdf/from-link`) génère le PDF. Le lien contient tout le livre, rien n'est gardé sur le serveur ; détail et limites en section 1.14.
+* Suivre une génération demandée par un lien : ouverte dans un navigateur (`Accept` contenant `text/html`), l'une des adresses `GET` qui génèrent un PDF (`/api/pdf/from-source`, `/api/pdf/from-json`, `/api/pdf/from-link`, `/api/books/generate-from-wikipedia-book`) rend la page d'avancement `generation.html` (`main.show_progress_page`, `request_limits.asks_for_progress_page`), qui ne compte pas comme une génération. Cette page rappelle la même adresse avec `progress=1`, qui rend le flux de `POST /api/pdf/stream` (étapes, puis PDF ; l'événement `done` porte aussi `name`, le nom du fichier). Tout autre client (`curl`, script) reçoit le PDF directement, comme avant. Dans le journal d'accès, l'appel de la page est écrit `/api/pdf/from-link?progress=1` et n'est pas compté comme une ouverture de lien. Code partagé avec l'application : `pdf-progress.js`. Tests : `tests/test_pdf_stream.py`.
 
 * Vérifier que le service répond : `http://localhost:8000/health`.
 
@@ -1162,6 +1163,8 @@ Wikipedia2Book/
 │       ├── manifest.webmanifest, sw.js, icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png   (application installable ; sw.js servi à /sw.js, sans cache)
 │       ├── styles.css
 │       ├── app.js
+│       ├── pdf-progress.js   (avancement de la génération, partagé par l'application et la page d'avancement)
+│       ├── generation.html, generation.js   (page d'avancement d'un lien vers un PDF)
 │       ├── i18n.js
 │       ├── admin.html, admin.js, admin.css
 │       ├── Wikipedia2bookLogo.png
