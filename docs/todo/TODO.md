@@ -62,7 +62,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [ ] |
 | LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [ ] |
 | LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [?] |
-| LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [ ] |
+| LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot54 · claude/zealous-fermi-gzczyj · 2026-12-31 06:04 |
 | LOT-55 | Livres générés (MCP) en arabe : 10 livres (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [ ] |
 | LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [ ] |
 | LOT-57 | Livres générés (MCP) en russe : 10 livres (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [ ] |
