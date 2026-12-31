@@ -19,3 +19,4 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 - [?] **[TODO-30dec26-16:50-624](item/TODO-30dec26-16h50-624.md)**: Livres générés (MCP) en russe : 10 livres (ru) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-479.
 - [?] **[TODO-30dec26-09:54-479](item/TODO-30dec26-09h54-479.md)**: Bibliothèque en russe : les livres existants des contributeurs (ru) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [?] **[TODO-30dec26-16:50-810](item/TODO-30dec26-16h50-810.md)**: Livres générés (MCP) en coréen : 10 livres (ko) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-592.
+- [?] **[TODO-30dec26-16:50-44](item/TODO-30dec26-16h50-44.md)**: Livres générés (MCP) en ukrainien : 10 livres (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-482.

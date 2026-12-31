@@ -29,5 +29,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FGriekse_mythologie"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Griekse mythologie</h4><p class="sub">Goden en titanen</p><p class="note">Stamboom, oergoden, titanen en Olympiërs.</p><p class="note count">22 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Griekse_mythologie">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FGriekse_mythologie">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fmesopotamie.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>Mesopotamië</h4><p class="sub">Sumer, Akkad, Babylonië en Assyrië</p><p class="note">Tussen de Tigris en de Eufraat ontstonden steden, het schrift, wetboeken en rijken. Van Sumer tot Babylon: drieduizend jaar geschiedenis, vastgelegd in klei.</p><p class="note count">162 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fmesopotamie.json">Openen</a><a class="yaml" href="catalogue/nl/mesopotamie.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.

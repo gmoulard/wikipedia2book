@@ -1,0 +1,1123 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-nl-de-italiaanse-keuken",
+   "name": "De Italiaanse keuken",
+   "book_title": "De Italiaanse keuken",
+   "book_subtitle": "Pasta, pizza, kaas en wijn",
+   "book_author": "Gemaakt door Wikipedia2Book - MCP",
+   "description": "Van de recepten van Apicius tot de tafels van nu: pasta en sauzen, pizza en brood, risotto en polenta, kazen en vleeswaren, desserts, koffie en wijnen uit Italië.",
+   "introduction": "Hoe de artikelen van dit boek zijn gekozen\nDit boek gaat over de keuken van Italië, van de oudheid tot de tafels van nu. Het vertrekpunt is een Frans boek uit dezelfde bibliotheek, waarvan de artikelen een voor een zijn gekozen; hier staan de artikelen die ook op de Nederlandstalige Wikipedia bestaan. Enkele artikelen, zoals tomaat, truffel en provolone, zijn toegevoegd.\n\nHet boek telt acht hoofdstukken. Het eerste vertelt de geschiedenis, van het kookboek van Apicius tot dat van Pellegrino Artusi en een beroemd restaurant in Modena. De twee volgende gaan over pasta, eerst naar vorm, daarna gevuld en met sauzen. Het vierde behandelt pizza en brood, het vijfde rijst, polenta, vlees, groenten en smaakmakers. Het zesde brengt kazen en vleeswaren samen. Het zevende is voor zoete gerechten en ijs, het laatste voor koffie, wijn en likeur.\n\nWat elk artikel bevat\nElk artikel is de officiële pdf van Wikipedia, ongewijzigd zoals die is op de dag waarop u het boek maakt. Twee exemplaren van verschillende datums kunnen dus verschillen. De inhoudsopgave verwijst naar de eerste pagina van elk artikel en de pagina's zijn genummerd.\n\nDe foto's en het gedicht\nOp het omslag staat een pizza margherita, op de laatste pagina zelfgemaakte pasta. Het slot is «Ons dagelijksch brood» van Guido Gezelle, van Wikisource: een dankgebed voor het eten van elke dag.\n\nBeperkingen van de selectie\nDe selectie is niet volledig en de artikelen zijn niet van begin tot eind gelezen. Wikipedia wordt door vrijwilligers geschreven: controleer belangrijke informatie aan de hand van de vermelde bronnen. Veel streekkeukens hebben nog geen artikel in het Nederlands. Dit is geen kookboek.\n\nDit boek aanpassen\nOpen het in Wikipedia2Book om artikelen te verwijderen, toe te voegen of te verplaatsen, maak daarna uw pdf en exporteer het JSON-bestand om het te bewaren. De teksten vallen onder de licentie CC BY-SA 4.0; elke foto heeft een eigen licentie, vermeld op de bestandspagina.",
+   "conclusion": "Ons dagelijksch brood, van Guido Gezelle\n\no Goedheid, zonder einde of grond,\no Godlijke ontfermhertigheden,\ngedoogt dat ik mijn' dankgebeden\nU bieden durve, en bidde, u heden,\nom 't dagelijksch brood, dat hert en mond,\nmij laven zal; mij recht en reden\nbeseffen doen, mij 't lijf gezond\nbewaren, tend de strijd voor goed is uitgestreden !\n\nBron: Wikisource, https://nl.wikisource.org/wiki/Gezelle/Ons_dagelijksch_brood",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Italiaanse keuken",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Italiaanse_keuken",
+     "selected": true
+    },
+    {
+     "title": "Oud-Romeinse keuken",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oud-Romeinse_keuken",
+     "selected": true
+    },
+    {
+     "title": "Kookboek van Apicius",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kookboek_van_Apicius",
+     "selected": true
+    },
+    {
+     "title": "Pellegrino Artusi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pellegrino_Artusi",
+     "selected": true
+    },
+    {
+     "title": "De wetenschap in de keuken en de kunst om goed te eten",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/De_wetenschap_in_de_keuken_en_de_kunst_om_goed_te_eten",
+     "selected": true
+    },
+    {
+     "title": "Mediterrane keuken",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mediterrane_keuken",
+     "selected": true
+    },
+    {
+     "title": "Slow Food",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Slow_Food",
+     "selected": true
+    },
+    {
+     "title": "Osteria Francescana",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Osteria_Francescana",
+     "selected": true
+    },
+    {
+     "title": "Antipasto",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Antipasto",
+     "selected": true
+    },
+    {
+     "title": "Gragnano",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gragnano",
+     "selected": true
+    },
+    {
+     "title": "Pasta (deegwaar)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pasta_%28deegwaar%29",
+     "selected": true
+    },
+    {
+     "title": "Barilla",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Barilla",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spaghetti",
+     "selected": true
+    },
+    {
+     "title": "Linguine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Linguine",
+     "selected": true
+    },
+    {
+     "title": "Tagliatelle",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tagliatelle",
+     "selected": true
+    },
+    {
+     "title": "Vermicelli",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vermicelli",
+     "selected": true
+    },
+    {
+     "title": "Penne (pasta)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Penne_%28pasta%29",
+     "selected": true
+    },
+    {
+     "title": "Macaroni",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Macaroni",
+     "selected": true
+    },
+    {
+     "title": "Farfalle",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Farfalle",
+     "selected": true
+    },
+    {
+     "title": "Orecchiette",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Orecchiette",
+     "selected": true
+    },
+    {
+     "title": "Orzo",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Orzo",
+     "selected": true
+    },
+    {
+     "title": "Pizzoccheri",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pizzoccheri",
+     "selected": true
+    },
+    {
+     "title": "Ravioli",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ravioli",
+     "selected": true
+    },
+    {
+     "title": "Tortellini",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tortellini",
+     "selected": true
+    },
+    {
+     "title": "Cannelloni",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cannelloni",
+     "selected": true
+    },
+    {
+     "title": "Lasagne",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lasagne",
+     "selected": true
+    },
+    {
+     "title": "Gnocchi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gnocchi",
+     "selected": true
+    },
+    {
+     "title": "Carbonara",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Carbonara",
+     "selected": true
+    },
+    {
+     "title": "Pasta cacio e pepe",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pasta_cacio_e_pepe",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti alla puttanesca",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spaghetti_alla_puttanesca",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti vongole",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spaghetti_vongole",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti aglio e olio",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spaghetti_aglio_e_olio",
+     "selected": true
+    },
+    {
+     "title": "Arrabbiatasaus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Arrabbiatasaus",
+     "selected": true
+    },
+    {
+     "title": "Pasta con le sarde",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pasta_con_le_sarde",
+     "selected": true
+    },
+    {
+     "title": "Bolognesesaus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bolognesesaus",
+     "selected": true
+    },
+    {
+     "title": "Ragù",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rag%C3%B9",
+     "selected": true
+    },
+    {
+     "title": "Tomatensaus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tomatensaus",
+     "selected": true
+    },
+    {
+     "title": "Salsa alla Napoletana",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Salsa_alla_Napoletana",
+     "selected": true
+    },
+    {
+     "title": "Pesto",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pesto",
+     "selected": true
+    },
+    {
+     "title": "Pizza",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pizza",
+     "selected": true
+    },
+    {
+     "title": "Pizza margherita",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pizza_margherita",
+     "selected": true
+    },
+    {
+     "title": "Calzone",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Calzone",
+     "selected": true
+    },
+    {
+     "title": "Pizzeria",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pizzeria",
+     "selected": true
+    },
+    {
+     "title": "Focaccia",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Focaccia",
+     "selected": true
+    },
+    {
+     "title": "Ciabatta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ciabatta",
+     "selected": true
+    },
+    {
+     "title": "Bruschetta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bruschetta",
+     "selected": true
+    },
+    {
+     "title": "Crostini",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Crostini",
+     "selected": true
+    },
+    {
+     "title": "Pane carasau",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pane_carasau",
+     "selected": true
+    },
+    {
+     "title": "Risotto",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Risotto",
+     "selected": true
+    },
+    {
+     "title": "Arancini",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Arancini",
+     "selected": true
+    },
+    {
+     "title": "Polenta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Polenta",
+     "selected": true
+    },
+    {
+     "title": "Ribollita",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ribollita",
+     "selected": true
+    },
+    {
+     "title": "Insalata caprese",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Insalata_caprese",
+     "selected": true
+    },
+    {
+     "title": "Carpaccio (gerecht)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Carpaccio_%28gerecht%29",
+     "selected": true
+    },
+    {
+     "title": "Vitello tonnato",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vitello_tonnato",
+     "selected": true
+    },
+    {
+     "title": "Kalfsvlees Milanese",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kalfsvlees_Milanese",
+     "selected": true
+    },
+    {
+     "title": "Bistecca alla fiorentina",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bistecca_alla_fiorentina",
+     "selected": true
+    },
+    {
+     "title": "Scaloppine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Scaloppine",
+     "selected": true
+    },
+    {
+     "title": "Porchetta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Porchetta",
+     "selected": true
+    },
+    {
+     "title": "Tomaat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tomaat",
+     "selected": true
+    },
+    {
+     "title": "Roodlof",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Roodlof",
+     "selected": true
+    },
+    {
+     "title": "Basilicum (soort)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Basilicum_%28soort%29",
+     "selected": true
+    },
+    {
+     "title": "Truffel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Truffel",
+     "selected": true
+    },
+    {
+     "title": "Olijfolie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Olijfolie",
+     "selected": true
+    },
+    {
+     "title": "Balsamicoazijn",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Balsamicoazijn",
+     "selected": true
+    },
+    {
+     "title": "Parmezaanse kaas",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Parmezaanse_kaas",
+     "selected": true
+    },
+    {
+     "title": "Grana Padano",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Grana_Padano",
+     "selected": true
+    },
+    {
+     "title": "Gorgonzola (kaas)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gorgonzola_%28kaas%29",
+     "selected": true
+    },
+    {
+     "title": "Provolone",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Provolone",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mozzarella",
+     "selected": true
+    },
+    {
+     "title": "Burrata",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Burrata",
+     "selected": true
+    },
+    {
+     "title": "Ricotta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ricotta",
+     "selected": true
+    },
+    {
+     "title": "Mascarpone",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mascarpone",
+     "selected": true
+    },
+    {
+     "title": "Asiago (kaas)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Asiago_%28kaas%29",
+     "selected": true
+    },
+    {
+     "title": "Caciocavallo",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Caciocavallo",
+     "selected": true
+    },
+    {
+     "title": "Montasio",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Montasio",
+     "selected": true
+    },
+    {
+     "title": "Bitto",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bitto",
+     "selected": true
+    },
+    {
+     "title": "Castelmagno",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Castelmagno",
+     "selected": true
+    },
+    {
+     "title": "Casu marzu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Casu_marzu",
+     "selected": true
+    },
+    {
+     "title": "Parmaham",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Parmaham",
+     "selected": true
+    },
+    {
+     "title": "Guanciale",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Guanciale",
+     "selected": true
+    },
+    {
+     "title": "Mortadella",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mortadella",
+     "selected": true
+    },
+    {
+     "title": "Salami",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Salami",
+     "selected": true
+    },
+    {
+     "title": "Finocchiona",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Finocchiona",
+     "selected": true
+    },
+    {
+     "title": "Bottarga",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bottarga",
+     "selected": true
+    },
+    {
+     "title": "Gelato",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gelato",
+     "selected": true
+    },
+    {
+     "title": "Granita",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Granita",
+     "selected": true
+    },
+    {
+     "title": "Affogato",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Affogato",
+     "selected": true
+    },
+    {
+     "title": "Tiramisu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tiramisu",
+     "selected": true
+    },
+    {
+     "title": "Panna cotta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Panna_cotta",
+     "selected": true
+    },
+    {
+     "title": "Cannoli",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cannoli",
+     "selected": true
+    },
+    {
+     "title": "Panettone",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Panettone",
+     "selected": true
+    },
+    {
+     "title": "Pandoro",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pandoro",
+     "selected": true
+    },
+    {
+     "title": "Panforte",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Panforte",
+     "selected": true
+    },
+    {
+     "title": "Zuppa inglese",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zuppa_inglese",
+     "selected": true
+    },
+    {
+     "title": "Nutella",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nutella",
+     "selected": true
+    },
+    {
+     "title": "Ferrero",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ferrero",
+     "selected": true
+    },
+    {
+     "title": "Espresso",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Espresso",
+     "selected": true
+    },
+    {
+     "title": "Cappuccino",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cappuccino",
+     "selected": true
+    },
+    {
+     "title": "Mokkapot",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mokkapot",
+     "selected": true
+    },
+    {
+     "title": "Napoletana",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Napoletana",
+     "selected": true
+    },
+    {
+     "title": "Sanpellegrino",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sanpellegrino",
+     "selected": true
+    },
+    {
+     "title": "Wijnbouw in Italië",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wijnbouw_in_Itali%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Barolo (wijn)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Barolo_%28wijn%29",
+     "selected": true
+    },
+    {
+     "title": "Chianti (wijn)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Chianti_%28wijn%29",
+     "selected": true
+    },
+    {
+     "title": "Lambrusco",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lambrusco",
+     "selected": true
+    },
+    {
+     "title": "Prosecco",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Prosecco",
+     "selected": true
+    },
+    {
+     "title": "Marsala (wijn)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Marsala_%28wijn%29",
+     "selected": true
+    },
+    {
+     "title": "Vermout",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vermout",
+     "selected": true
+    },
+    {
+     "title": "Aperol",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Aperol",
+     "selected": true
+    },
+    {
+     "title": "Negroni",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Negroni",
+     "selected": true
+    },
+    {
+     "title": "Davide Campari-Milano",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Davide_Campari-Milano",
+     "selected": true
+    },
+    {
+     "title": "Amaretto",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Amaretto",
+     "selected": true
+    },
+    {
+     "title": "Limoncello",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Limoncello",
+     "selected": true
+    },
+    {
+     "title": "Grappa (drank)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Grappa_%28drank%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Geschiedenis, boeken en koks",
+     "level": 1,
+     "article_keys": [
+      "nl:title:italiaanse keuken",
+      "nl:title:oud-romeinse keuken",
+      "nl:title:kookboek van apicius",
+      "nl:title:pellegrino artusi",
+      "nl:title:de wetenschap in de keuken en de kunst om goed te eten",
+      "nl:title:mediterrane keuken",
+      "nl:title:slow food",
+      "nl:title:osteria francescana",
+      "nl:title:antipasto",
+      "nl:title:gragnano"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Pasta in alle vormen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:pasta (deegwaar)",
+      "nl:title:barilla",
+      "nl:title:spaghetti",
+      "nl:title:linguine",
+      "nl:title:tagliatelle",
+      "nl:title:vermicelli",
+      "nl:title:penne (pasta)",
+      "nl:title:macaroni",
+      "nl:title:farfalle",
+      "nl:title:orecchiette",
+      "nl:title:orzo",
+      "nl:title:pizzoccheri"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Gevulde pasta, sauzen en gerechten",
+     "level": 1,
+     "article_keys": [
+      "nl:title:ravioli",
+      "nl:title:tortellini",
+      "nl:title:cannelloni",
+      "nl:title:lasagne",
+      "nl:title:gnocchi",
+      "nl:title:carbonara",
+      "nl:title:pasta cacio e pepe",
+      "nl:title:spaghetti alla puttanesca",
+      "nl:title:spaghetti vongole",
+      "nl:title:spaghetti aglio e olio",
+      "nl:title:arrabbiatasaus",
+      "nl:title:pasta con le sarde",
+      "nl:title:bolognesesaus",
+      "nl:title:ragù",
+      "nl:title:tomatensaus",
+      "nl:title:salsa alla napoletana",
+      "nl:title:pesto"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Pizza, focaccia en brood",
+     "level": 1,
+     "article_keys": [
+      "nl:title:pizza",
+      "nl:title:pizza margherita",
+      "nl:title:calzone",
+      "nl:title:pizzeria",
+      "nl:title:focaccia",
+      "nl:title:ciabatta",
+      "nl:title:bruschetta",
+      "nl:title:crostini",
+      "nl:title:pane carasau"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Rijst, polenta, vlees en groenten",
+     "level": 1,
+     "article_keys": [
+      "nl:title:risotto",
+      "nl:title:arancini",
+      "nl:title:polenta",
+      "nl:title:ribollita",
+      "nl:title:insalata caprese",
+      "nl:title:carpaccio (gerecht)",
+      "nl:title:vitello tonnato",
+      "nl:title:kalfsvlees milanese",
+      "nl:title:bistecca alla fiorentina",
+      "nl:title:scaloppine",
+      "nl:title:porchetta",
+      "nl:title:tomaat",
+      "nl:title:roodlof",
+      "nl:title:basilicum (soort)",
+      "nl:title:truffel",
+      "nl:title:olijfolie",
+      "nl:title:balsamicoazijn"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Kazen en vleeswaren",
+     "level": 1,
+     "article_keys": [
+      "nl:title:parmezaanse kaas",
+      "nl:title:grana padano",
+      "nl:title:gorgonzola (kaas)",
+      "nl:title:provolone",
+      "nl:title:mozzarella",
+      "nl:title:burrata",
+      "nl:title:ricotta",
+      "nl:title:mascarpone",
+      "nl:title:asiago (kaas)",
+      "nl:title:caciocavallo",
+      "nl:title:montasio",
+      "nl:title:bitto",
+      "nl:title:castelmagno",
+      "nl:title:casu marzu",
+      "nl:title:parmaham",
+      "nl:title:guanciale",
+      "nl:title:mortadella",
+      "nl:title:salami",
+      "nl:title:finocchiona",
+      "nl:title:bottarga"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Zoete gerechten en ijs",
+     "level": 1,
+     "article_keys": [
+      "nl:title:gelato",
+      "nl:title:granita",
+      "nl:title:affogato",
+      "nl:title:tiramisu",
+      "nl:title:panna cotta",
+      "nl:title:cannoli",
+      "nl:title:panettone",
+      "nl:title:pandoro",
+      "nl:title:panforte",
+      "nl:title:zuppa inglese",
+      "nl:title:nutella",
+      "nl:title:ferrero"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Koffie, wijn en likeur",
+     "level": 1,
+     "article_keys": [
+      "nl:title:espresso",
+      "nl:title:cappuccino",
+      "nl:title:mokkapot",
+      "nl:title:napoletana",
+      "nl:title:sanpellegrino",
+      "nl:title:wijnbouw in italië",
+      "nl:title:barolo (wijn)",
+      "nl:title:chianti (wijn)",
+      "nl:title:lambrusco",
+      "nl:title:prosecco",
+      "nl:title:marsala (wijn)",
+      "nl:title:vermout",
+      "nl:title:aperol",
+      "nl:title:negroni",
+      "nl:title:davide campari-milano",
+      "nl:title:amaretto",
+      "nl:title:limoncello",
+      "nl:title:grappa (drank)"
+     ]
+    }
+   ],
+   "article_order": [
+    "nl:title:italiaanse keuken",
+    "nl:title:oud-romeinse keuken",
+    "nl:title:kookboek van apicius",
+    "nl:title:pellegrino artusi",
+    "nl:title:de wetenschap in de keuken en de kunst om goed te eten",
+    "nl:title:mediterrane keuken",
+    "nl:title:slow food",
+    "nl:title:osteria francescana",
+    "nl:title:antipasto",
+    "nl:title:gragnano",
+    "nl:title:pasta (deegwaar)",
+    "nl:title:barilla",
+    "nl:title:spaghetti",
+    "nl:title:linguine",
+    "nl:title:tagliatelle",
+    "nl:title:vermicelli",
+    "nl:title:penne (pasta)",
+    "nl:title:macaroni",
+    "nl:title:farfalle",
+    "nl:title:orecchiette",
+    "nl:title:orzo",
+    "nl:title:pizzoccheri",
+    "nl:title:ravioli",
+    "nl:title:tortellini",
+    "nl:title:cannelloni",
+    "nl:title:lasagne",
+    "nl:title:gnocchi",
+    "nl:title:carbonara",
+    "nl:title:pasta cacio e pepe",
+    "nl:title:spaghetti alla puttanesca",
+    "nl:title:spaghetti vongole",
+    "nl:title:spaghetti aglio e olio",
+    "nl:title:arrabbiatasaus",
+    "nl:title:pasta con le sarde",
+    "nl:title:bolognesesaus",
+    "nl:title:ragù",
+    "nl:title:tomatensaus",
+    "nl:title:salsa alla napoletana",
+    "nl:title:pesto",
+    "nl:title:pizza",
+    "nl:title:pizza margherita",
+    "nl:title:calzone",
+    "nl:title:pizzeria",
+    "nl:title:focaccia",
+    "nl:title:ciabatta",
+    "nl:title:bruschetta",
+    "nl:title:crostini",
+    "nl:title:pane carasau",
+    "nl:title:risotto",
+    "nl:title:arancini",
+    "nl:title:polenta",
+    "nl:title:ribollita",
+    "nl:title:insalata caprese",
+    "nl:title:carpaccio (gerecht)",
+    "nl:title:vitello tonnato",
+    "nl:title:kalfsvlees milanese",
+    "nl:title:bistecca alla fiorentina",
+    "nl:title:scaloppine",
+    "nl:title:porchetta",
+    "nl:title:tomaat",
+    "nl:title:roodlof",
+    "nl:title:basilicum (soort)",
+    "nl:title:truffel",
+    "nl:title:olijfolie",
+    "nl:title:balsamicoazijn",
+    "nl:title:parmezaanse kaas",
+    "nl:title:grana padano",
+    "nl:title:gorgonzola (kaas)",
+    "nl:title:provolone",
+    "nl:title:mozzarella",
+    "nl:title:burrata",
+    "nl:title:ricotta",
+    "nl:title:mascarpone",
+    "nl:title:asiago (kaas)",
+    "nl:title:caciocavallo",
+    "nl:title:montasio",
+    "nl:title:bitto",
+    "nl:title:castelmagno",
+    "nl:title:casu marzu",
+    "nl:title:parmaham",
+    "nl:title:guanciale",
+    "nl:title:mortadella",
+    "nl:title:salami",
+    "nl:title:finocchiona",
+    "nl:title:bottarga",
+    "nl:title:gelato",
+    "nl:title:granita",
+    "nl:title:affogato",
+    "nl:title:tiramisu",
+    "nl:title:panna cotta",
+    "nl:title:cannoli",
+    "nl:title:panettone",
+    "nl:title:pandoro",
+    "nl:title:panforte",
+    "nl:title:zuppa inglese",
+    "nl:title:nutella",
+    "nl:title:ferrero",
+    "nl:title:espresso",
+    "nl:title:cappuccino",
+    "nl:title:mokkapot",
+    "nl:title:napoletana",
+    "nl:title:sanpellegrino",
+    "nl:title:wijnbouw in italië",
+    "nl:title:barolo (wijn)",
+    "nl:title:chianti (wijn)",
+    "nl:title:lambrusco",
+    "nl:title:prosecco",
+    "nl:title:marsala (wijn)",
+    "nl:title:vermout",
+    "nl:title:aperol",
+    "nl:title:negroni",
+    "nl:title:davide campari-milano",
+    "nl:title:amaretto",
+    "nl:title:limoncello",
+    "nl:title:grappa (drank)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}

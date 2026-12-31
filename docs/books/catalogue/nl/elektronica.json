@@ -1,0 +1,1767 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-nl-elektronica",
+   "name": "Elektronica",
+   "book_title": "Elektronica",
+   "book_subtitle": "Van elektron tot chip",
+   "book_author": "Gemaakt door Wikipedia2Book - MCP",
+   "description": "Elektronica stuurt de stroom van elektronen om te versterken, te rekenen en te communiceren. Van transistor tot microprocessor zit zij in bijna alle dingen om ons heen.",
+   "introduction": "Hoe de artikelen van dit boek zijn gekozen\nDit boek gaat over elektronica. Het vertrekpunt is een automatisch samengesteld Frans boek uit dezelfde bibliotheek; de artikelen zijn voor deze uitgave opnieuw een voor een gekozen en herschikt, en wat alleen zijdelings met het onderwerp te maken had, is weggelaten.\n\nHet boek telt tien hoofdstukken. De eerste drie stellen het vak voor, de basis van de elektriciteit en de halfgeleiders. Daarna komen de onderdelen: weerstanden, condensatoren en spoelen, en vervolgens diodes, transistors en elektronenbuizen. Het zesde hoofdstuk laat zien hoe een signaal wordt versterkt, gefilterd en gemeten. Het zevende gaat over geïntegreerde schakelingen en hoe ze worden gemaakt, het achtste over processors, geheugens en computers. Het negende behandelt licht, radio en robots. Het laatste brengt de uitvinders van de transistor en bedrijven zoals Philips samen.\n\nWat elk artikel bevat\nElk artikel is de officiële pdf van Wikipedia, ongewijzigd zoals die is op de dag waarop u het boek maakt. Twee exemplaren van verschillende datums kunnen dus verschillen. De inhoudsopgave verwijst naar de eerste pagina van elk artikel en de pagina's zijn genummerd.\n\nDe foto's en het gedicht\nOp het omslag staan transistors, op de laatste pagina diodes. Het slot is «De donderroe» van Guido Gezelle, van Wikisource: een bliksemafleider tijdens een onweer, elektriciteit zonder enige elektronica.\n\nBeperkingen van de selectie\nDe selectie is niet volledig en de artikelen zijn niet van begin tot eind gelezen. Wikipedia wordt door vrijwilligers geschreven: controleer belangrijke informatie aan de hand van de vermelde bronnen. Elektronica verandert snel: let op de datum van elk artikel.\n\nDit boek aanpassen\nOpen het in Wikipedia2Book om artikelen te verwijderen, toe te voegen of te verplaatsen, maak daarna uw pdf en exporteer het JSON-bestand om het te bewaren. De teksten vallen onder de licentie CC BY-SA 4.0; elke foto heeft een eigen licentie, vermeld op de bestandspagina.",
+   "conclusion": "De donderroe, van Guido Gezelle\n\nDE scherpe donderroe verdreegt, of waar 't.\nhet wolkenschip, daarin de donder vaart,\nte booren door den boeg. Het zwerk alom\nis zwangergaande; zwaar, de zwarte hemelkom.\n\nGezwegen wordt er heind en verre. 't Is\nbenauwelijk, als in een vangenis,\ndaar, angstig, iedereen 't gerucht verwacht\ndes grendels, en den roep des doods, te middernacht.\n\nEen kruise, schielijk, elk een kruise haalt,\nte borste van den hoofde... neder straalt\nde bliksem:bulderend de donder dan\nbebast de bevende eerde, al dat hij bassen kan.\n\nWel honderd bommen, al medeens gelost,\nherhalen 't bassen: 't huilt, en 't hossebost,\nen 't ratelt, overal, in 't wolkenschip,\ndaarin de donderroe duwt heuren glavietip.\nHij vlamt! het vier daaruit omhoogevonkt;\nde wolken breken los, de regen ronkt,\nen 't giet, en 't golpt, en 't geult, 't is zonder eind.\n« God zegent, » zegt het volk, « de dondervlage. » 't Reint.\n\nBron: Wikisource, https://nl.wikisource.org/wiki/Gezelle/De_donderroe",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Elektronica",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronica",
+     "selected": true
+    },
+    {
+     "title": "Elektrotechniek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrotechniek",
+     "selected": true
+    },
+    {
+     "title": "Analoge techniek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Analoge_techniek",
+     "selected": true
+    },
+    {
+     "title": "Digitale techniek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Digitale_techniek",
+     "selected": true
+    },
+    {
+     "title": "Micro-elektronica",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Micro-elektronica",
+     "selected": true
+    },
+    {
+     "title": "Vermogenselektronica",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vermogenselektronica",
+     "selected": true
+    },
+    {
+     "title": "Embedded system",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Embedded_system",
+     "selected": true
+    },
+    {
+     "title": "Analoog signaal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Analoog_signaal",
+     "selected": true
+    },
+    {
+     "title": "Signaal (algemeen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Signaal_%28algemeen%29",
+     "selected": true
+    },
+    {
+     "title": "Signaalverwerking",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Signaalverwerking",
+     "selected": true
+    },
+    {
+     "title": "Elektriciteit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektriciteit",
+     "selected": true
+    },
+    {
+     "title": "Geschiedenis van de elektriciteit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Geschiedenis_van_de_elektriciteit",
+     "selected": true
+    },
+    {
+     "title": "Elektrische stroom",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrische_stroom",
+     "selected": true
+    },
+    {
+     "title": "Elektrische spanning",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrische_spanning",
+     "selected": true
+    },
+    {
+     "title": "Elektrisch veld",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrisch_veld",
+     "selected": true
+    },
+    {
+     "title": "Elektromagnetisme",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektromagnetisme",
+     "selected": true
+    },
+    {
+     "title": "Wisselstroom",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wisselstroom",
+     "selected": true
+    },
+    {
+     "title": "Gelijkstroom",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gelijkstroom",
+     "selected": true
+    },
+    {
+     "title": "Frequentie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Frequentie",
+     "selected": true
+    },
+    {
+     "title": "Elektrische weerstand (eigenschap)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrische_weerstand_%28eigenschap%29",
+     "selected": true
+    },
+    {
+     "title": "Elektrische geleidbaarheid",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrische_geleidbaarheid",
+     "selected": true
+    },
+    {
+     "title": "Soortelijke geleidbaarheid",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Soortelijke_geleidbaarheid",
+     "selected": true
+    },
+    {
+     "title": "Geleider",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Geleider",
+     "selected": true
+    },
+    {
+     "title": "Wet van Joule",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wet_van_Joule",
+     "selected": true
+    },
+    {
+     "title": "Elektrische capaciteit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrische_capaciteit",
+     "selected": true
+    },
+    {
+     "title": "Impedantie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Impedantie",
+     "selected": true
+    },
+    {
+     "title": "Reactantie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Reactantie",
+     "selected": true
+    },
+    {
+     "title": "Zelfinductie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zelfinductie",
+     "selected": true
+    },
+    {
+     "title": "Volt (eenheid)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Volt_%28eenheid%29",
+     "selected": true
+    },
+    {
+     "title": "Hertz (eenheid)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hertz_%28eenheid%29",
+     "selected": true
+    },
+    {
+     "title": "Kortsluiting",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kortsluiting",
+     "selected": true
+    },
+    {
+     "title": "Elektron",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektron",
+     "selected": true
+    },
+    {
+     "title": "Elektronenschil",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronenschil",
+     "selected": true
+    },
+    {
+     "title": "Elektronenconfiguratie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronenconfiguratie",
+     "selected": true
+    },
+    {
+     "title": "Elektronengat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronengat",
+     "selected": true
+    },
+    {
+     "title": "Tunneleffect",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tunneleffect",
+     "selected": true
+    },
+    {
+     "title": "Elektrode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrode",
+     "selected": true
+    },
+    {
+     "title": "Anode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Anode",
+     "selected": true
+    },
+    {
+     "title": "Kathode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kathode",
+     "selected": true
+    },
+    {
+     "title": "Halfgeleider (vastestoffysica)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Halfgeleider_%28vastestoffysica%29",
+     "selected": true
+    },
+    {
+     "title": "Doteren",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Doteren",
+     "selected": true
+    },
+    {
+     "title": "Pn-overgang",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pn-overgang",
+     "selected": true
+    },
+    {
+     "title": "Uitputtingszone",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Uitputtingszone",
+     "selected": true
+    },
+    {
+     "title": "Silicium",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Silicium",
+     "selected": true
+    },
+    {
+     "title": "Germanium",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Germanium",
+     "selected": true
+    },
+    {
+     "title": "Siliciumdioxide",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Siliciumdioxide",
+     "selected": true
+    },
+    {
+     "title": "Organische halfgeleider",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Organische_halfgeleider",
+     "selected": true
+    },
+    {
+     "title": "Galliumarsenide",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Galliumarsenide",
+     "selected": true
+    },
+    {
+     "title": "Galliumnitride",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Galliumnitride",
+     "selected": true
+    },
+    {
+     "title": "Siliciumcarbide",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Siliciumcarbide",
+     "selected": true
+    },
+    {
+     "title": "Galeniet",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Galeniet",
+     "selected": true
+    },
+    {
+     "title": "Elektrisch netwerk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrisch_netwerk",
+     "selected": true
+    },
+    {
+     "title": "Schakeling",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Schakeling",
+     "selected": true
+    },
+    {
+     "title": "Parallelschakeling",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Parallelschakeling",
+     "selected": true
+    },
+    {
+     "title": "Serieschakeling",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Serieschakeling",
+     "selected": true
+    },
+    {
+     "title": "RC-kring",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/RC-kring",
+     "selected": true
+    },
+    {
+     "title": "LC-kring",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/LC-kring",
+     "selected": true
+    },
+    {
+     "title": "RLC-kring",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/RLC-kring",
+     "selected": true
+    },
+    {
+     "title": "Elektronische component",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronische_component",
+     "selected": true
+    },
+    {
+     "title": "Schakelaar",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Schakelaar",
+     "selected": true
+    },
+    {
+     "title": "Weerstand (component)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Weerstand_%28component%29",
+     "selected": true
+    },
+    {
+     "title": "Kleurcodering voor elektronica",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kleurcodering_voor_elektronica",
+     "selected": true
+    },
+    {
+     "title": "E-reeks",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/E-reeks",
+     "selected": true
+    },
+    {
+     "title": "R2R-laddernetwerk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/R2R-laddernetwerk",
+     "selected": true
+    },
+    {
+     "title": "Shuntweerstand",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Shuntweerstand",
+     "selected": true
+    },
+    {
+     "title": "Potentiometer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Potentiometer",
+     "selected": true
+    },
+    {
+     "title": "Thermistor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Thermistor",
+     "selected": true
+    },
+    {
+     "title": "Thermische weerstand",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Thermische_weerstand",
+     "selected": true
+    },
+    {
+     "title": "Condensator",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Condensator",
+     "selected": true
+    },
+    {
+     "title": "Supercondensator",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Supercondensator",
+     "selected": true
+    },
+    {
+     "title": "Spoel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spoel",
+     "selected": true
+    },
+    {
+     "title": "Halfgeleider (elektronica)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Halfgeleider_%28elektronica%29",
+     "selected": true
+    },
+    {
+     "title": "Diode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Diode",
+     "selected": true
+    },
+    {
+     "title": "Puntcontactdiode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Puntcontactdiode",
+     "selected": true
+    },
+    {
+     "title": "Bruggelijkrichter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bruggelijkrichter",
+     "selected": true
+    },
+    {
+     "title": "Schottkydiode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Schottkydiode",
+     "selected": true
+    },
+    {
+     "title": "Zenerdiode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zenerdiode",
+     "selected": true
+    },
+    {
+     "title": "Lawinediode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lawinediode",
+     "selected": true
+    },
+    {
+     "title": "Tunneldiode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tunneldiode",
+     "selected": true
+    },
+    {
+     "title": "Gunn-diode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gunn-diode",
+     "selected": true
+    },
+    {
+     "title": "PIN-diode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/PIN-diode",
+     "selected": true
+    },
+    {
+     "title": "Transistor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Transistor",
+     "selected": true
+    },
+    {
+     "title": "Bipolaire transistor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bipolaire_transistor",
+     "selected": true
+    },
+    {
+     "title": "Veldeffecttransistor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Veldeffecttransistor",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "Darlingtontransistor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Darlingtontransistor",
+     "selected": true
+    },
+    {
+     "title": "Unijunctiontransistor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Unijunctiontransistor",
+     "selected": true
+    },
+    {
+     "title": "Insulated-gate bipolar transistor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Insulated-gate_bipolar_transistor",
+     "selected": true
+    },
+    {
+     "title": "Thyristor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Thyristor",
+     "selected": true
+    },
+    {
+     "title": "Triac",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Triac",
+     "selected": true
+    },
+    {
+     "title": "Elektronenbuis",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronenbuis",
+     "selected": true
+    },
+    {
+     "title": "Vacuümdiode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vacu%C3%BCmdiode",
+     "selected": true
+    },
+    {
+     "title": "Kwikdampgelijkrichter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kwikdampgelijkrichter",
+     "selected": true
+    },
+    {
+     "title": "Versterker (elektronica)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Versterker_%28elektronica%29",
+     "selected": true
+    },
+    {
+     "title": "Operationele versterker",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Operationele_versterker",
+     "selected": true
+    },
+    {
+     "title": "Oscillator (elektronica)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oscillator_%28elektronica%29",
+     "selected": true
+    },
+    {
+     "title": "Filter (elektronica)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Filter_%28elektronica%29",
+     "selected": true
+    },
+    {
+     "title": "Analoog-digitaalomzetter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Analoog-digitaalomzetter",
+     "selected": true
+    },
+    {
+     "title": "Digitaal-analoogomzetter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Digitaal-analoogomzetter",
+     "selected": true
+    },
+    {
+     "title": "Sensor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sensor",
+     "selected": true
+    },
+    {
+     "title": "Stroommeter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stroommeter",
+     "selected": true
+    },
+    {
+     "title": "Voltmeter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Voltmeter",
+     "selected": true
+    },
+    {
+     "title": "Ohmmeter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ohmmeter",
+     "selected": true
+    },
+    {
+     "title": "Multimeter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Multimeter",
+     "selected": true
+    },
+    {
+     "title": "Stroomtang",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stroomtang",
+     "selected": true
+    },
+    {
+     "title": "Wattmeter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wattmeter",
+     "selected": true
+    },
+    {
+     "title": "Voeding (elektronica)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Voeding_%28elektronica%29",
+     "selected": true
+    },
+    {
+     "title": "Batterij (elektrisch)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Batterij_%28elektrisch%29",
+     "selected": true
+    },
+    {
+     "title": "Oplaadbare batterij",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oplaadbare_batterij",
+     "selected": true
+    },
+    {
+     "title": "Accupack",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Accupack",
+     "selected": true
+    },
+    {
+     "title": "Logische poort",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Logische_poort",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Geïntegreerde schakeling",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ge%C3%AFntegreerde_schakeling",
+     "selected": true
+    },
+    {
+     "title": "ASIC",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/ASIC",
+     "selected": true
+    },
+    {
+     "title": "Wet van Moore",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wet_van_Moore",
+     "selected": true
+    },
+    {
+     "title": "Micro-elektromechanisch systeem",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Micro-elektromechanisch_systeem",
+     "selected": true
+    },
+    {
+     "title": "Fabricageproces halfgeleider",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Fabricageproces_halfgeleider",
+     "selected": true
+    },
+    {
+     "title": "Wafer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wafer",
+     "selected": true
+    },
+    {
+     "title": "Epitaxie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Epitaxie",
+     "selected": true
+    },
+    {
+     "title": "Dual in-line",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dual_in-line",
+     "selected": true
+    },
+    {
+     "title": "Surface-mounted device",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Surface-mounted_device",
+     "selected": true
+    },
+    {
+     "title": "Printplaat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Printplaat",
+     "selected": true
+    },
+    {
+     "title": "Connector (elektrotechniek)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Connector_%28elektrotechniek%29",
+     "selected": true
+    },
+    {
+     "title": "Microprocessor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Microprocessor",
+     "selected": true
+    },
+    {
+     "title": "Microcontroller",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Microcontroller",
+     "selected": true
+    },
+    {
+     "title": "Hardware",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hardware",
+     "selected": true
+    },
+    {
+     "title": "Arithmetic logic unit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Arithmetic_logic_unit",
+     "selected": true
+    },
+    {
+     "title": "Parallelle computer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Parallelle_computer",
+     "selected": true
+    },
+    {
+     "title": "Multikernprocessor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Multikernprocessor",
+     "selected": true
+    },
+    {
+     "title": "Digitale signaalprocessor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Digitale_signaalprocessor",
+     "selected": true
+    },
+    {
+     "title": "Graphics processing unit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Graphics_processing_unit",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel 80486",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Intel_80486",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Intel Core 2",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Intel_Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "Computergeheugen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Computergeheugen",
+     "selected": true
+    },
+    {
+     "title": "Random-access memory",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Random-access_memory",
+     "selected": true
+    },
+    {
+     "title": "Computer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Computer",
+     "selected": true
+    },
+    {
+     "title": "Laptop",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Laptop",
+     "selected": true
+    },
+    {
+     "title": "Randapparatuur (informatica)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Randapparatuur_%28informatica%29",
+     "selected": true
+    },
+    {
+     "title": "Led",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Led",
+     "selected": true
+    },
+    {
+     "title": "Ledlamp",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ledlamp",
+     "selected": true
+    },
+    {
+     "title": "Oled",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oled",
+     "selected": true
+    },
+    {
+     "title": "Diodelaser",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Diodelaser",
+     "selected": true
+    },
+    {
+     "title": "Optocoupler",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Optocoupler",
+     "selected": true
+    },
+    {
+     "title": "Fotocel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Fotocel",
+     "selected": true
+    },
+    {
+     "title": "Fotodiode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Fotodiode",
+     "selected": true
+    },
+    {
+     "title": "Zonnecel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zonnecel",
+     "selected": true
+    },
+    {
+     "title": "Telecommunicatie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Telecommunicatie",
+     "selected": true
+    },
+    {
+     "title": "Radio",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Radio",
+     "selected": true
+    },
+    {
+     "title": "Antenne (straling)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Antenne_%28straling%29",
+     "selected": true
+    },
+    {
+     "title": "Smartphone",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Smartphone",
+     "selected": true
+    },
+    {
+     "title": "Elektronische muziek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronische_muziek",
+     "selected": true
+    },
+    {
+     "title": "Robotica",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Robotica",
+     "selected": true
+    },
+    {
+     "title": "Elektronische oorlogvoering",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronische_oorlogvoering",
+     "selected": true
+    },
+    {
+     "title": "Elektronenmicroscopie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektronenmicroscopie",
+     "selected": true
+    },
+    {
+     "title": "Julius Edgar Lilienfeld",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Julius_Edgar_Lilienfeld",
+     "selected": true
+    },
+    {
+     "title": "William Shockley",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/William_Shockley",
+     "selected": true
+    },
+    {
+     "title": "John Bardeen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/John_Bardeen",
+     "selected": true
+    },
+    {
+     "title": "Walter Brattain",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Walter_Brattain",
+     "selected": true
+    },
+    {
+     "title": "Jack Kilby",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Jack_Kilby",
+     "selected": true
+    },
+    {
+     "title": "Bell Labs",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bell_Labs",
+     "selected": true
+    },
+    {
+     "title": "Fairchild Semiconductor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Fairchild_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "Advanced Micro Devices",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Advanced_Micro_Devices",
+     "selected": true
+    },
+    {
+     "title": "Atmel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Atmel",
+     "selected": true
+    },
+    {
+     "title": "Freescale Semiconductor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Freescale_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Infineon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Infineon",
+     "selected": true
+    },
+    {
+     "title": "Motorola",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Motorola",
+     "selected": true
+    },
+    {
+     "title": "National Semiconductor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/National_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "NVIDIA",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NVIDIA",
+     "selected": true
+    },
+    {
+     "title": "Koninklijke Philips",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Koninklijke_Philips",
+     "selected": true
+    },
+    {
+     "title": "NXP Semiconductors",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NXP_Semiconductors",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Samsung Electronics",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Samsung_Electronics",
+     "selected": true
+    },
+    {
+     "title": "SK Hynix",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/SK_Hynix",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    },
+    {
+     "title": "International Electrotechnical Commission",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/International_Electrotechnical_Commission",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Kennismaken met elektronica",
+     "level": 1,
+     "article_keys": [
+      "nl:title:elektronica",
+      "nl:title:elektrotechniek",
+      "nl:title:analoge techniek",
+      "nl:title:digitale techniek",
+      "nl:title:micro-elektronica",
+      "nl:title:vermogenselektronica",
+      "nl:title:embedded system",
+      "nl:title:analoog signaal",
+      "nl:title:signaal (algemeen)",
+      "nl:title:signaalverwerking"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "De basis van de elektriciteit",
+     "level": 1,
+     "article_keys": [
+      "nl:title:elektriciteit",
+      "nl:title:geschiedenis van de elektriciteit",
+      "nl:title:elektrische stroom",
+      "nl:title:elektrische spanning",
+      "nl:title:elektrisch veld",
+      "nl:title:elektromagnetisme",
+      "nl:title:wisselstroom",
+      "nl:title:gelijkstroom",
+      "nl:title:frequentie",
+      "nl:title:elektrische weerstand (eigenschap)",
+      "nl:title:elektrische geleidbaarheid",
+      "nl:title:soortelijke geleidbaarheid",
+      "nl:title:geleider",
+      "nl:title:wet van joule",
+      "nl:title:elektrische capaciteit",
+      "nl:title:impedantie",
+      "nl:title:reactantie",
+      "nl:title:zelfinductie",
+      "nl:title:volt (eenheid)",
+      "nl:title:hertz (eenheid)",
+      "nl:title:kortsluiting"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Elektronen en halfgeleiders",
+     "level": 1,
+     "article_keys": [
+      "nl:title:elektron",
+      "nl:title:elektronenschil",
+      "nl:title:elektronenconfiguratie",
+      "nl:title:elektronengat",
+      "nl:title:tunneleffect",
+      "nl:title:elektrode",
+      "nl:title:anode",
+      "nl:title:kathode",
+      "nl:title:halfgeleider (vastestoffysica)",
+      "nl:title:doteren",
+      "nl:title:pn-overgang",
+      "nl:title:uitputtingszone",
+      "nl:title:silicium",
+      "nl:title:germanium",
+      "nl:title:siliciumdioxide",
+      "nl:title:organische halfgeleider",
+      "nl:title:galliumarsenide",
+      "nl:title:galliumnitride",
+      "nl:title:siliciumcarbide",
+      "nl:title:galeniet"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Schakelingen, weerstanden en condensatoren",
+     "level": 1,
+     "article_keys": [
+      "nl:title:elektrisch netwerk",
+      "nl:title:schakeling",
+      "nl:title:parallelschakeling",
+      "nl:title:serieschakeling",
+      "nl:title:rc-kring",
+      "nl:title:lc-kring",
+      "nl:title:rlc-kring",
+      "nl:title:elektronische component",
+      "nl:title:schakelaar",
+      "nl:title:weerstand (component)",
+      "nl:title:kleurcodering voor elektronica",
+      "nl:title:e-reeks",
+      "nl:title:r2r-laddernetwerk",
+      "nl:title:shuntweerstand",
+      "nl:title:potentiometer",
+      "nl:title:thermistor",
+      "nl:title:thermische weerstand",
+      "nl:title:condensator",
+      "nl:title:supercondensator",
+      "nl:title:spoel"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Diodes, transistors en buizen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:halfgeleider (elektronica)",
+      "nl:title:diode",
+      "nl:title:puntcontactdiode",
+      "nl:title:bruggelijkrichter",
+      "nl:title:schottkydiode",
+      "nl:title:zenerdiode",
+      "nl:title:lawinediode",
+      "nl:title:tunneldiode",
+      "nl:title:gunn-diode",
+      "nl:title:pin-diode",
+      "nl:title:transistor",
+      "nl:title:bipolaire transistor",
+      "nl:title:veldeffecttransistor",
+      "nl:title:mosfet",
+      "nl:title:darlingtontransistor",
+      "nl:title:unijunctiontransistor",
+      "nl:title:insulated-gate bipolar transistor",
+      "nl:title:thyristor",
+      "nl:title:triac",
+      "nl:title:elektronenbuis",
+      "nl:title:vacuümdiode",
+      "nl:title:kwikdampgelijkrichter"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Versterken, filteren en meten",
+     "level": 1,
+     "article_keys": [
+      "nl:title:versterker (elektronica)",
+      "nl:title:operationele versterker",
+      "nl:title:oscillator (elektronica)",
+      "nl:title:filter (elektronica)",
+      "nl:title:analoog-digitaalomzetter",
+      "nl:title:digitaal-analoogomzetter",
+      "nl:title:sensor",
+      "nl:title:stroommeter",
+      "nl:title:voltmeter",
+      "nl:title:ohmmeter",
+      "nl:title:multimeter",
+      "nl:title:stroomtang",
+      "nl:title:wattmeter",
+      "nl:title:voeding (elektronica)",
+      "nl:title:batterij (elektrisch)",
+      "nl:title:oplaadbare batterij",
+      "nl:title:accupack"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Geïntegreerde schakelingen en hun productie",
+     "level": 1,
+     "article_keys": [
+      "nl:title:logische poort",
+      "nl:title:cmos",
+      "nl:title:geïntegreerde schakeling",
+      "nl:title:asic",
+      "nl:title:wet van moore",
+      "nl:title:micro-elektromechanisch systeem",
+      "nl:title:fabricageproces halfgeleider",
+      "nl:title:wafer",
+      "nl:title:epitaxie",
+      "nl:title:dual in-line",
+      "nl:title:surface-mounted device",
+      "nl:title:printplaat",
+      "nl:title:connector (elektrotechniek)"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Processors, geheugens en computers",
+     "level": 1,
+     "article_keys": [
+      "nl:title:microprocessor",
+      "nl:title:microcontroller",
+      "nl:title:hardware",
+      "nl:title:arithmetic logic unit",
+      "nl:title:parallelle computer",
+      "nl:title:multikernprocessor",
+      "nl:title:digitale signaalprocessor",
+      "nl:title:graphics processing unit",
+      "nl:title:intel 4004",
+      "nl:title:intel 80386",
+      "nl:title:intel 80486",
+      "nl:title:pentium 4",
+      "nl:title:intel core 2",
+      "nl:title:athlon",
+      "nl:title:sparc",
+      "nl:title:computergeheugen",
+      "nl:title:random-access memory",
+      "nl:title:computer",
+      "nl:title:laptop",
+      "nl:title:randapparatuur (informatica)"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Licht, radio en robots",
+     "level": 1,
+     "article_keys": [
+      "nl:title:led",
+      "nl:title:ledlamp",
+      "nl:title:oled",
+      "nl:title:diodelaser",
+      "nl:title:optocoupler",
+      "nl:title:fotocel",
+      "nl:title:fotodiode",
+      "nl:title:zonnecel",
+      "nl:title:telecommunicatie",
+      "nl:title:radio",
+      "nl:title:antenne (straling)",
+      "nl:title:smartphone",
+      "nl:title:elektronische muziek",
+      "nl:title:robotica",
+      "nl:title:elektronische oorlogvoering",
+      "nl:title:elektronenmicroscopie"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Uitvinders en bedrijven",
+     "level": 1,
+     "article_keys": [
+      "nl:title:julius edgar lilienfeld",
+      "nl:title:william shockley",
+      "nl:title:john bardeen",
+      "nl:title:walter brattain",
+      "nl:title:jack kilby",
+      "nl:title:bell labs",
+      "nl:title:fairchild semiconductor",
+      "nl:title:ibm",
+      "nl:title:intel",
+      "nl:title:advanced micro devices",
+      "nl:title:atmel",
+      "nl:title:freescale semiconductor",
+      "nl:title:infineon",
+      "nl:title:motorola",
+      "nl:title:national semiconductor",
+      "nl:title:nvidia",
+      "nl:title:koninklijke philips",
+      "nl:title:nxp semiconductors",
+      "nl:title:qualcomm",
+      "nl:title:samsung electronics",
+      "nl:title:sk hynix",
+      "nl:title:sony",
+      "nl:title:stmicroelectronics",
+      "nl:title:texas instruments",
+      "nl:title:toshiba",
+      "nl:title:international electrotechnical commission"
+     ]
+    }
+   ],
+   "article_order": [
+    "nl:title:elektronica",
+    "nl:title:elektrotechniek",
+    "nl:title:analoge techniek",
+    "nl:title:digitale techniek",
+    "nl:title:micro-elektronica",
+    "nl:title:vermogenselektronica",
+    "nl:title:embedded system",
+    "nl:title:analoog signaal",
+    "nl:title:signaal (algemeen)",
+    "nl:title:signaalverwerking",
+    "nl:title:elektriciteit",
+    "nl:title:geschiedenis van de elektriciteit",
+    "nl:title:elektrische stroom",
+    "nl:title:elektrische spanning",
+    "nl:title:elektrisch veld",
+    "nl:title:elektromagnetisme",
+    "nl:title:wisselstroom",
+    "nl:title:gelijkstroom",
+    "nl:title:frequentie",
+    "nl:title:elektrische weerstand (eigenschap)",
+    "nl:title:elektrische geleidbaarheid",
+    "nl:title:soortelijke geleidbaarheid",
+    "nl:title:geleider",
+    "nl:title:wet van joule",
+    "nl:title:elektrische capaciteit",
+    "nl:title:impedantie",
+    "nl:title:reactantie",
+    "nl:title:zelfinductie",
+    "nl:title:volt (eenheid)",
+    "nl:title:hertz (eenheid)",
+    "nl:title:kortsluiting",
+    "nl:title:elektron",
+    "nl:title:elektronenschil",
+    "nl:title:elektronenconfiguratie",
+    "nl:title:elektronengat",
+    "nl:title:tunneleffect",
+    "nl:title:elektrode",
+    "nl:title:anode",
+    "nl:title:kathode",
+    "nl:title:halfgeleider (vastestoffysica)",
+    "nl:title:doteren",
+    "nl:title:pn-overgang",
+    "nl:title:uitputtingszone",
+    "nl:title:silicium",
+    "nl:title:germanium",
+    "nl:title:siliciumdioxide",
+    "nl:title:organische halfgeleider",
+    "nl:title:galliumarsenide",
+    "nl:title:galliumnitride",
+    "nl:title:siliciumcarbide",
+    "nl:title:galeniet",
+    "nl:title:elektrisch netwerk",
+    "nl:title:schakeling",
+    "nl:title:parallelschakeling",
+    "nl:title:serieschakeling",
+    "nl:title:rc-kring",
+    "nl:title:lc-kring",
+    "nl:title:rlc-kring",
+    "nl:title:elektronische component",
+    "nl:title:schakelaar",
+    "nl:title:weerstand (component)",
+    "nl:title:kleurcodering voor elektronica",
+    "nl:title:e-reeks",
+    "nl:title:r2r-laddernetwerk",
+    "nl:title:shuntweerstand",
+    "nl:title:potentiometer",
+    "nl:title:thermistor",
+    "nl:title:thermische weerstand",
+    "nl:title:condensator",
+    "nl:title:supercondensator",
+    "nl:title:spoel",
+    "nl:title:halfgeleider (elektronica)",
+    "nl:title:diode",
+    "nl:title:puntcontactdiode",
+    "nl:title:bruggelijkrichter",
+    "nl:title:schottkydiode",
+    "nl:title:zenerdiode",
+    "nl:title:lawinediode",
+    "nl:title:tunneldiode",
+    "nl:title:gunn-diode",
+    "nl:title:pin-diode",
+    "nl:title:transistor",
+    "nl:title:bipolaire transistor",
+    "nl:title:veldeffecttransistor",
+    "nl:title:mosfet",
+    "nl:title:darlingtontransistor",
+    "nl:title:unijunctiontransistor",
+    "nl:title:insulated-gate bipolar transistor",
+    "nl:title:thyristor",
+    "nl:title:triac",
+    "nl:title:elektronenbuis",
+    "nl:title:vacuümdiode",
+    "nl:title:kwikdampgelijkrichter",
+    "nl:title:versterker (elektronica)",
+    "nl:title:operationele versterker",
+    "nl:title:oscillator (elektronica)",
+    "nl:title:filter (elektronica)",
+    "nl:title:analoog-digitaalomzetter",
+    "nl:title:digitaal-analoogomzetter",
+    "nl:title:sensor",
+    "nl:title:stroommeter",
+    "nl:title:voltmeter",
+    "nl:title:ohmmeter",
+    "nl:title:multimeter",
+    "nl:title:stroomtang",
+    "nl:title:wattmeter",
+    "nl:title:voeding (elektronica)",
+    "nl:title:batterij (elektrisch)",
+    "nl:title:oplaadbare batterij",
+    "nl:title:accupack",
+    "nl:title:logische poort",
+    "nl:title:cmos",
+    "nl:title:geïntegreerde schakeling",
+    "nl:title:asic",
+    "nl:title:wet van moore",
+    "nl:title:micro-elektromechanisch systeem",
+    "nl:title:fabricageproces halfgeleider",
+    "nl:title:wafer",
+    "nl:title:epitaxie",
+    "nl:title:dual in-line",
+    "nl:title:surface-mounted device",
+    "nl:title:printplaat",
+    "nl:title:connector (elektrotechniek)",
+    "nl:title:microprocessor",
+    "nl:title:microcontroller",
+    "nl:title:hardware",
+    "nl:title:arithmetic logic unit",
+    "nl:title:parallelle computer",
+    "nl:title:multikernprocessor",
+    "nl:title:digitale signaalprocessor",
+    "nl:title:graphics processing unit",
+    "nl:title:intel 4004",
+    "nl:title:intel 80386",
+    "nl:title:intel 80486",
+    "nl:title:pentium 4",
+    "nl:title:intel core 2",
+    "nl:title:athlon",
+    "nl:title:sparc",
+    "nl:title:computergeheugen",
+    "nl:title:random-access memory",
+    "nl:title:computer",
+    "nl:title:laptop",
+    "nl:title:randapparatuur (informatica)",
+    "nl:title:led",
+    "nl:title:ledlamp",
+    "nl:title:oled",
+    "nl:title:diodelaser",
+    "nl:title:optocoupler",
+    "nl:title:fotocel",
+    "nl:title:fotodiode",
+    "nl:title:zonnecel",
+    "nl:title:telecommunicatie",
+    "nl:title:radio",
+    "nl:title:antenne (straling)",
+    "nl:title:smartphone",
+    "nl:title:elektronische muziek",
+    "nl:title:robotica",
+    "nl:title:elektronische oorlogvoering",
+    "nl:title:elektronenmicroscopie",
+    "nl:title:julius edgar lilienfeld",
+    "nl:title:william shockley",
+    "nl:title:john bardeen",
+    "nl:title:walter brattain",
+    "nl:title:jack kilby",
+    "nl:title:bell labs",
+    "nl:title:fairchild semiconductor",
+    "nl:title:ibm",
+    "nl:title:intel",
+    "nl:title:advanced micro devices",
+    "nl:title:atmel",
+    "nl:title:freescale semiconductor",
+    "nl:title:infineon",
+    "nl:title:motorola",
+    "nl:title:national semiconductor",
+    "nl:title:nvidia",
+    "nl:title:koninklijke philips",
+    "nl:title:nxp semiconductors",
+    "nl:title:qualcomm",
+    "nl:title:samsung electronics",
+    "nl:title:sk hynix",
+    "nl:title:sony",
+    "nl:title:stmicroelectronics",
+    "nl:title:texas instruments",
+    "nl:title:toshiba",
+    "nl:title:international electrotechnical commission"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}

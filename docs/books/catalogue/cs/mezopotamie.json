@@ -1,0 +1,1447 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-mezopotamie",
+   "name": "Mezopotámie",
+   "book_title": "Mezopotámie",
+   "book_subtitle": "Sumer, Babylonie a Asýrie",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Mezi Eufratem a Tigridem vznikla města, klínové písmo, zákoníky i říše. Dějiny, bohové a příběhy zapsané do hlíny.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha sleduje dějiny starověké Mezopotámie na 151 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat.\n\nZačíná krajinou obou řek a nejstaršími kulturami. Čtyři následující kapitoly postupují v čase: sumerská města a Akkadská říše, Babylonie a její sousedé, Asýrie a nakonec doba od Nebukadnesara po Alexandra Velikého a Parthy. Potom se kniha obrací k bohům a eposům, k písmu, počítání a stavbám. Závěr patří badatelům, kteří klínové písmo rozluštili a města vykopali, a muzeím.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce je Ištařina brána v berlínském Pergamonském muzeu, na poslední straně zikkurat v Uru. Knihu uzavírá báseň Heinricha Heina Belsazar o poslední noci babylonského vládce, v překladu Karla Dostála-Lutinova.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Data vlád se v různých chronologiích liší a jména se přepisují různě.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "Belsazar — Heinrich Heine, přeložil Karel Dostál-Lutinov\n\nUž k půlnoci měl večer sklon.\nSpal v němém tichu Babylon.\n\nJen na hoře, kde sídlí král,\nzář kmitá a hlučí plný sál.\n\nTam nahoře, v síni královské,\nBelsazar slavil hody své.\n\nTu dvořanů řady zářily v stín,\ntu prázdnily poháry jískrných vín,\ntu poháry řinčely v dvořanů ples,\nto chmurnému králi jde do noty dnes.\n\nLíc králova se nítí v žár,\nzpit vínem drze hledá svár,\nunášen slepou odvahou\nrouhá se božstvu hříšnou přísahou,\nchvástá se drze, spílá jak ďas,\ndav otroků hlučí na souhlas.\n\nKrál kynul pyšným pohledem,\na otrok spěl — a vrací se sem:\nNa hlavě koš zlatého náčiní,\njež zloupeno v Jahvově svatyni.\n\nA tu bezbožnou rukou král\nčíš posvátnou, nalitou vínem, vzal\na do dna ji vyprázdnil v jeden ráz\na z pěnivých úst zní chraplavý hlas:\n„Jehovo! já pliji na tvůj trón!\nJá král, jenž v moci má Babylon!“\n\nLeč sotva dozněl hrůzný hlas,\ntu krále tajný pojímá třas,\nsmích ječivý zmlkl docela,\nv sále jak by mrtvola ležela.\nA hle! A viz! Na bílou zeď\ncos jako ruka vstává teď.\n\nA psala, psala do běla\npísmena z ohně — a zmizela.\nKrál seděl, vypoulený hled.\nkolena chvějí se. Jak mrtvý zbled.\n\nDav dvořanů seděl — v zádech mráz —\ntak seděl tich, neb umlk v ráz.\nI přišli magové. Leč zmateně\nhádali v plamenech na stěně.\nA Belsazar, než svitnul den,\nbyl od svých sluhů zavražděn.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/Duch_N%C4%9Bmecka/Belsazar",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mezopotámie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mezopot%C3%A1mie",
+     "selected": true
+    },
+    {
+     "title": "Tigris",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tigris",
+     "selected": true
+    },
+    {
+     "title": "Eufrat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Eufrat",
+     "selected": true
+    },
+    {
+     "title": "Říční systém Eufrat–Tigris",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%98%C3%AD%C4%8Dn%C3%AD_syst%C3%A9m_Eufrat%E2%80%93Tigris",
+     "selected": true
+    },
+    {
+     "title": "Úrodný půlměsíc",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C3%9Arodn%C3%BD_p%C5%AFlm%C4%9Bs%C3%ADc",
+     "selected": true
+    },
+    {
+     "title": "Mezopotamská nížina",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mezopotamsk%C3%A1_n%C3%AD%C5%BEina",
+     "selected": true
+    },
+    {
+     "title": "Starověký Orient",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Starov%C4%9Bk%C3%BD_Orient",
+     "selected": true
+    },
+    {
+     "title": "Zavlažování",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zavla%C5%BEov%C3%A1n%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Tell",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tell",
+     "selected": true
+    },
+    {
+     "title": "Dějiny Mezopotámie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/D%C4%9Bjiny_Mezopot%C3%A1mie",
+     "selected": true
+    },
+    {
+     "title": "Chassunská kultura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chassunsk%C3%A1_kultura",
+     "selected": true
+    },
+    {
+     "title": "Samarrská kultura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Samarrsk%C3%A1_kultura",
+     "selected": true
+    },
+    {
+     "title": "Chaláfská kultura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chal%C3%A1fsk%C3%A1_kultura",
+     "selected": true
+    },
+    {
+     "title": "Obeidská kultura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Obeidsk%C3%A1_kultura",
+     "selected": true
+    },
+    {
+     "title": "Džemdet-nasrská kultura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/D%C5%BEemdet-nasrsk%C3%A1_kultura",
+     "selected": true
+    },
+    {
+     "title": "Sumer",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sumer",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Eridu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Eridu",
+     "selected": true
+    },
+    {
+     "title": "Ur (město)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ur_%28m%C4%9Bsto%29",
+     "selected": true
+    },
+    {
+     "title": "Lagaš",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Laga%C5%A1",
+     "selected": true
+    },
+    {
+     "title": "Girsu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Girsu",
+     "selected": true
+    },
+    {
+     "title": "Nippur",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nippur",
+     "selected": true
+    },
+    {
+     "title": "Kiš",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ki%C5%A1",
+     "selected": true
+    },
+    {
+     "title": "Šuruppak",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0uruppak",
+     "selected": true
+    },
+    {
+     "title": "Sippar",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sippar",
+     "selected": true
+    },
+    {
+     "title": "Sumerský královský seznam",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sumersk%C3%BD_kr%C3%A1lovsk%C3%BD_seznam",
+     "selected": true
+    },
+    {
+     "title": "Puabi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Puabi",
+     "selected": true
+    },
+    {
+     "title": "Urská standarta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ursk%C3%A1_standarta",
+     "selected": true
+    },
+    {
+     "title": "Akkadská říše",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Akkadsk%C3%A1_%C5%99%C3%AD%C5%A1e",
+     "selected": true
+    },
+    {
+     "title": "Akkad",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Akkad",
+     "selected": true
+    },
+    {
+     "title": "Sargon Akkadský",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sargon_Akkadsk%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Enheduanna",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Enheduanna",
+     "selected": true
+    },
+    {
+     "title": "Narám-Sín (Akkad)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nar%C3%A1m-S%C3%ADn_%28Akkad%29",
+     "selected": true
+    },
+    {
+     "title": "Gutejci",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gutejci",
+     "selected": true
+    },
+    {
+     "title": "Gudea",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gudea",
+     "selected": true
+    },
+    {
+     "title": "Stát 3. dynastie urské",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/St%C3%A1t_3._dynastie_ursk%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Urnammu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Urnammu",
+     "selected": true
+    },
+    {
+     "title": "Urský zikkurat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ursk%C3%BD_zikkurat",
+     "selected": true
+    },
+    {
+     "title": "Babylonie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Babylonie",
+     "selected": true
+    },
+    {
+     "title": "Babylón",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Babyl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Amorité",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Amorit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Isin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Isin",
+     "selected": true
+    },
+    {
+     "title": "Larsa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Larsa",
+     "selected": true
+    },
+    {
+     "title": "Mari",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mari",
+     "selected": true
+    },
+    {
+     "title": "Starobabylonské období",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Starobabylonsk%C3%A9_obdob%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Chammurapi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chammurapi",
+     "selected": true
+    },
+    {
+     "title": "Chammurapiho zákoník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chammurapiho_z%C3%A1kon%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Samsu-Iluna",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Samsu-Iluna",
+     "selected": true
+    },
+    {
+     "title": "Chetité",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chetit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Kassité",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kassit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Dur-Kurigalzu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dur-Kurigalzu",
+     "selected": true
+    },
+    {
+     "title": "Mitanni",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mitanni",
+     "selected": true
+    },
+    {
+     "title": "Churrité",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Churrit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Elam",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elam",
+     "selected": true
+    },
+    {
+     "title": "Súsy",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/S%C3%BAsy",
+     "selected": true
+    },
+    {
+     "title": "Nebukadnesar I.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nebukadnesar_I.",
+     "selected": true
+    },
+    {
+     "title": "Aramejci",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Aramejci",
+     "selected": true
+    },
+    {
+     "title": "Chaldea",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chaldea",
+     "selected": true
+    },
+    {
+     "title": "Ebla",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ebla",
+     "selected": true
+    },
+    {
+     "title": "El-amarnské dopisy",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/El-amarnsk%C3%A9_dopisy",
+     "selected": true
+    },
+    {
+     "title": "Asýrie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/As%C3%BDrie",
+     "selected": true
+    },
+    {
+     "title": "Aššúr",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/A%C5%A1%C5%A1%C3%BAr",
+     "selected": true
+    },
+    {
+     "title": "Šamši-Adad I.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0am%C5%A1i-Adad_I.",
+     "selected": true
+    },
+    {
+     "title": "Tukulti-Ninurta I.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tukulti-Ninurta_I.",
+     "selected": true
+    },
+    {
+     "title": "Tiglatpilesar I.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tiglatpilesar_I.",
+     "selected": true
+    },
+    {
+     "title": "Novoasyrská říše",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Novoasyrsk%C3%A1_%C5%99%C3%AD%C5%A1e",
+     "selected": true
+    },
+    {
+     "title": "Aššurnasirpal II.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/A%C5%A1%C5%A1urnasirpal_II.",
+     "selected": true
+    },
+    {
+     "title": "Nimrud",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nimrud",
+     "selected": true
+    },
+    {
+     "title": "Salmanassar III.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Salmanassar_III.",
+     "selected": true
+    },
+    {
+     "title": "Semiramis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Semiramis",
+     "selected": true
+    },
+    {
+     "title": "Tiglatpilesar III.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tiglatpilesar_III.",
+     "selected": true
+    },
+    {
+     "title": "Sargon II.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sargon_II.",
+     "selected": true
+    },
+    {
+     "title": "Chorsábád",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chors%C3%A1b%C3%A1d",
+     "selected": true
+    },
+    {
+     "title": "Aladlammú",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Aladlamm%C3%BA",
+     "selected": true
+    },
+    {
+     "title": "Sinacherib",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sinacherib",
+     "selected": true
+    },
+    {
+     "title": "Ninive",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ninive",
+     "selected": true
+    },
+    {
+     "title": "Asarhaddon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Asarhaddon",
+     "selected": true
+    },
+    {
+     "title": "Aššurbanipal",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/A%C5%A1%C5%A1urbanipal",
+     "selected": true
+    },
+    {
+     "title": "Aššurbanipalova knihovna",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/A%C5%A1%C5%A1urbanipalova_knihovna",
+     "selected": true
+    },
+    {
+     "title": "Urartu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Urartu",
+     "selected": true
+    },
+    {
+     "title": "Médové",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/M%C3%A9dov%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Novobabylonská říše",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Novobabylonsk%C3%A1_%C5%99%C3%AD%C5%A1e",
+     "selected": true
+    },
+    {
+     "title": "Nabopolasar",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nabopolasar",
+     "selected": true
+    },
+    {
+     "title": "Nebukadnesar II.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nebukadnesar_II.",
+     "selected": true
+    },
+    {
+     "title": "Ištařina brána",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/I%C5%A1ta%C5%99ina_br%C3%A1na",
+     "selected": true
+    },
+    {
+     "title": "Etemenanki",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Etemenanki",
+     "selected": true
+    },
+    {
+     "title": "Esagila",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Esagila",
+     "selected": true
+    },
+    {
+     "title": "Babylonská věž",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Babylonsk%C3%A1_v%C4%9B%C5%BE",
+     "selected": true
+    },
+    {
+     "title": "Visuté zahrady Semiramidiny",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Visut%C3%A9_zahrady_Semiramidiny",
+     "selected": true
+    },
+    {
+     "title": "Babylonské zajetí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Babylonsk%C3%A9_zajet%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Nabonid",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nabonid",
+     "selected": true
+    },
+    {
+     "title": "Bél-šar-usur",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/B%C3%A9l-%C5%A1ar-usur",
+     "selected": true
+    },
+    {
+     "title": "Kýros II.",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/K%C3%BDros_II.",
+     "selected": true
+    },
+    {
+     "title": "Kýrův válec",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/K%C3%BDr%C5%AFv_v%C3%A1lec",
+     "selected": true
+    },
+    {
+     "title": "Achaimenovská říše",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Achaimenovsk%C3%A1_%C5%99%C3%AD%C5%A1e",
+     "selected": true
+    },
+    {
+     "title": "Alexandr Veliký",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Alexandr_Velik%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Seleukovská říše",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Seleukovsk%C3%A1_%C5%99%C3%AD%C5%A1e",
+     "selected": true
+    },
+    {
+     "title": "Seleukia",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Seleukia",
+     "selected": true
+    },
+    {
+     "title": "Béróssos",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/B%C3%A9r%C3%B3ssos",
+     "selected": true
+    },
+    {
+     "title": "Parthská říše",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Parthsk%C3%A1_%C5%99%C3%AD%C5%A1e",
+     "selected": true
+    },
+    {
+     "title": "Ktésifón",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kt%C3%A9sif%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Hatra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hatra",
+     "selected": true
+    },
+    {
+     "title": "Mezopotámské náboženství",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mezopot%C3%A1msk%C3%A9_n%C3%A1bo%C5%BEenstv%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "An (božstvo)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/An_%28bo%C5%BEstvo%29",
+     "selected": true
+    },
+    {
+     "title": "Enlil",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Enlil",
+     "selected": true
+    },
+    {
+     "title": "Enki",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Enki",
+     "selected": true
+    },
+    {
+     "title": "Dumuzi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dumuzi",
+     "selected": true
+    },
+    {
+     "title": "Ninchursag",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ninchursag",
+     "selected": true
+    },
+    {
+     "title": "Nanna (sumerská mytologie)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nanna_%28sumersk%C3%A1_mytologie%29",
+     "selected": true
+    },
+    {
+     "title": "Marduk",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Marduk",
+     "selected": true
+    },
+    {
+     "title": "Nabu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nabu",
+     "selected": true
+    },
+    {
+     "title": "Ninurta",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ninurta",
+     "selected": true
+    },
+    {
+     "title": "Nergal",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nergal",
+     "selected": true
+    },
+    {
+     "title": "Tiamat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tiamat",
+     "selected": true
+    },
+    {
+     "title": "Pazúzu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Paz%C3%BAzu",
+     "selected": true
+    },
+    {
+     "title": "Anunnaki",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Anunnaki",
+     "selected": true
+    },
+    {
+     "title": "Zikkurat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zikkurat",
+     "selected": true
+    },
+    {
+     "title": "Enúma eliš",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/En%C3%BAma_eli%C5%A1",
+     "selected": true
+    },
+    {
+     "title": "Mýtus o Atrachasísovi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/M%C3%BDtus_o_Atrachas%C3%ADsovi",
+     "selected": true
+    },
+    {
+     "title": "Gilgameš",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gilgame%C5%A1",
+     "selected": true
+    },
+    {
+     "title": "Epos o Gilgamešovi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Epos_o_Gilgame%C5%A1ovi",
+     "selected": true
+    },
+    {
+     "title": "Enkidu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Enkidu",
+     "selected": true
+    },
+    {
+     "title": "Chuvava",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Chuvava",
+     "selected": true
+    },
+    {
+     "title": "Utnapištim",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Utnapi%C5%A1tim",
+     "selected": true
+    },
+    {
+     "title": "Klínové písmo",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kl%C3%ADnov%C3%A9_p%C3%ADsmo",
+     "selected": true
+    },
+    {
+     "title": "Hliněná tabulka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hlin%C4%9Bn%C3%A1_tabulka",
+     "selected": true
+    },
+    {
+     "title": "Pečetní váleček",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pe%C4%8Detn%C3%AD_v%C3%A1le%C4%8Dek",
+     "selected": true
+    },
+    {
+     "title": "Písař",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/P%C3%ADsa%C5%99",
+     "selected": true
+    },
+    {
+     "title": "Sumerština",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sumer%C5%A1tina",
+     "selected": true
+    },
+    {
+     "title": "Akkadština",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Akkad%C5%A1tina",
+     "selected": true
+    },
+    {
+     "title": "Sumersko-akkadská literatura",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sumersko-akkadsk%C3%A1_literatura",
+     "selected": true
+    },
+    {
+     "title": "Šedesátková soustava",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0edes%C3%A1tkov%C3%A1_soustava",
+     "selected": true
+    },
+    {
+     "title": "Tabulka stížností Ea-nāṣirovi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tabulka_st%C3%AD%C5%BEnost%C3%AD_Ea-n%C4%81%E1%B9%A3irovi",
+     "selected": true
+    },
+    {
+     "title": "Vepřovice",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vep%C5%99ovice",
+     "selected": true
+    },
+    {
+     "title": "Královská hra z Uru",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kr%C3%A1lovsk%C3%A1_hra_z_Uru",
+     "selected": true
+    },
+    {
+     "title": "Ninkasi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ninkasi",
+     "selected": true
+    },
+    {
+     "title": "Behistunský nápis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Behistunsk%C3%BD_n%C3%A1pis",
+     "selected": true
+    },
+    {
+     "title": "Georg Friedrich Grotefend",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Georg_Friedrich_Grotefend",
+     "selected": true
+    },
+    {
+     "title": "Henry Rawlinson",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Henry_Rawlinson",
+     "selected": true
+    },
+    {
+     "title": "Edward Hincks",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Edward_Hincks",
+     "selected": true
+    },
+    {
+     "title": "Jules Oppert",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jules_Oppert",
+     "selected": true
+    },
+    {
+     "title": "Austen Henry Layard",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Austen_Henry_Layard",
+     "selected": true
+    },
+    {
+     "title": "Robert Koldewey",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Robert_Koldewey",
+     "selected": true
+    },
+    {
+     "title": "Walter Andrae",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Walter_Andrae",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Bellová",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gertrude_Bellov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Leonard Woolley",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Leonard_Woolley",
+     "selected": true
+    },
+    {
+     "title": "André Parrot",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Andr%C3%A9_Parrot",
+     "selected": true
+    },
+    {
+     "title": "Jean Bottéro",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jean_Bott%C3%A9ro",
+     "selected": true
+    },
+    {
+     "title": "Pergamonské muzeum",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pergamonsk%C3%A9_muzeum",
+     "selected": true
+    },
+    {
+     "title": "Irácké muzeum",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ir%C3%A1ck%C3%A9_muzeum",
+     "selected": true
+    },
+    {
+     "title": "Ničení kulturního dědictví Islámským státem",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ni%C4%8Den%C3%AD_kulturn%C3%ADho_d%C4%9Bdictv%C3%AD_Isl%C3%A1msk%C3%BDm_st%C3%A1tem",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Země mezi dvěma řekami",
+     "level": 1,
+     "article_keys": [
+      "cs:title:mezopotámie",
+      "cs:title:tigris",
+      "cs:title:eufrat",
+      "cs:title:říční systém eufrat–tigris",
+      "cs:title:úrodný půlměsíc",
+      "cs:title:mezopotamská nížina",
+      "cs:title:starověký orient",
+      "cs:title:zavlažování",
+      "cs:title:tell",
+      "cs:title:dějiny mezopotámie",
+      "cs:title:chassunská kultura",
+      "cs:title:samarrská kultura",
+      "cs:title:chaláfská kultura",
+      "cs:title:obeidská kultura",
+      "cs:title:džemdet-nasrská kultura"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sumer a Akkad",
+     "level": 1,
+     "article_keys": [
+      "cs:title:sumer",
+      "cs:title:uruk",
+      "cs:title:eridu",
+      "cs:title:ur (město)",
+      "cs:title:lagaš",
+      "cs:title:girsu",
+      "cs:title:nippur",
+      "cs:title:kiš",
+      "cs:title:šuruppak",
+      "cs:title:sippar",
+      "cs:title:sumerský královský seznam",
+      "cs:title:puabi",
+      "cs:title:urská standarta",
+      "cs:title:akkadská říše",
+      "cs:title:akkad",
+      "cs:title:sargon akkadský",
+      "cs:title:enheduanna",
+      "cs:title:narám-sín (akkad)",
+      "cs:title:gutejci",
+      "cs:title:gudea",
+      "cs:title:stát 3. dynastie urské",
+      "cs:title:urnammu",
+      "cs:title:urský zikkurat"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Babylonie a její sousedé",
+     "level": 1,
+     "article_keys": [
+      "cs:title:babylonie",
+      "cs:title:babylón",
+      "cs:title:amorité",
+      "cs:title:isin",
+      "cs:title:larsa",
+      "cs:title:mari",
+      "cs:title:starobabylonské období",
+      "cs:title:chammurapi",
+      "cs:title:chammurapiho zákoník",
+      "cs:title:samsu-iluna",
+      "cs:title:chetité",
+      "cs:title:kassité",
+      "cs:title:dur-kurigalzu",
+      "cs:title:mitanni",
+      "cs:title:churrité",
+      "cs:title:elam",
+      "cs:title:súsy",
+      "cs:title:nebukadnesar i.",
+      "cs:title:aramejci",
+      "cs:title:chaldea",
+      "cs:title:ebla",
+      "cs:title:el-amarnské dopisy"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Asýrie",
+     "level": 1,
+     "article_keys": [
+      "cs:title:asýrie",
+      "cs:title:aššúr",
+      "cs:title:šamši-adad i.",
+      "cs:title:tukulti-ninurta i.",
+      "cs:title:tiglatpilesar i.",
+      "cs:title:novoasyrská říše",
+      "cs:title:aššurnasirpal ii.",
+      "cs:title:nimrud",
+      "cs:title:salmanassar iii.",
+      "cs:title:semiramis",
+      "cs:title:tiglatpilesar iii.",
+      "cs:title:sargon ii.",
+      "cs:title:chorsábád",
+      "cs:title:aladlammú",
+      "cs:title:sinacherib",
+      "cs:title:ninive",
+      "cs:title:asarhaddon",
+      "cs:title:aššurbanipal",
+      "cs:title:aššurbanipalova knihovna",
+      "cs:title:urartu",
+      "cs:title:médové"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Od Nebukadnesara k Alexandrovi",
+     "level": 1,
+     "article_keys": [
+      "cs:title:novobabylonská říše",
+      "cs:title:nabopolasar",
+      "cs:title:nebukadnesar ii.",
+      "cs:title:ištařina brána",
+      "cs:title:etemenanki",
+      "cs:title:esagila",
+      "cs:title:babylonská věž",
+      "cs:title:visuté zahrady semiramidiny",
+      "cs:title:babylonské zajetí",
+      "cs:title:nabonid",
+      "cs:title:bél-šar-usur",
+      "cs:title:kýros ii.",
+      "cs:title:kýrův válec",
+      "cs:title:achaimenovská říše",
+      "cs:title:alexandr veliký",
+      "cs:title:seleukovská říše",
+      "cs:title:seleukia",
+      "cs:title:béróssos",
+      "cs:title:parthská říše",
+      "cs:title:ktésifón",
+      "cs:title:hatra"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Bohové a příběhy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:mezopotámské náboženství",
+      "cs:title:an (božstvo)",
+      "cs:title:enlil",
+      "cs:title:enki",
+      "cs:title:dumuzi",
+      "cs:title:ninchursag",
+      "cs:title:nanna (sumerská mytologie)",
+      "cs:title:marduk",
+      "cs:title:nabu",
+      "cs:title:ninurta",
+      "cs:title:nergal",
+      "cs:title:tiamat",
+      "cs:title:pazúzu",
+      "cs:title:anunnaki",
+      "cs:title:zikkurat",
+      "cs:title:enúma eliš",
+      "cs:title:mýtus o atrachasísovi",
+      "cs:title:gilgameš",
+      "cs:title:epos o gilgamešovi",
+      "cs:title:enkidu",
+      "cs:title:chuvava",
+      "cs:title:utnapištim"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Psát, počítat a stavět",
+     "level": 1,
+     "article_keys": [
+      "cs:title:klínové písmo",
+      "cs:title:hliněná tabulka",
+      "cs:title:pečetní váleček",
+      "cs:title:písař",
+      "cs:title:sumerština",
+      "cs:title:akkadština",
+      "cs:title:sumersko-akkadská literatura",
+      "cs:title:šedesátková soustava",
+      "cs:title:tabulka stížností ea-nāṣirovi",
+      "cs:title:vepřovice",
+      "cs:title:královská hra z uru",
+      "cs:title:ninkasi"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Znovuobjevení",
+     "level": 1,
+     "article_keys": [
+      "cs:title:behistunský nápis",
+      "cs:title:georg friedrich grotefend",
+      "cs:title:henry rawlinson",
+      "cs:title:edward hincks",
+      "cs:title:jules oppert",
+      "cs:title:austen henry layard",
+      "cs:title:robert koldewey",
+      "cs:title:walter andrae",
+      "cs:title:gertrude bellová",
+      "cs:title:leonard woolley",
+      "cs:title:andré parrot",
+      "cs:title:jean bottéro",
+      "cs:title:pergamonské muzeum",
+      "cs:title:irácké muzeum",
+      "cs:title:ničení kulturního dědictví islámským státem"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:mezopotámie",
+    "cs:title:tigris",
+    "cs:title:eufrat",
+    "cs:title:říční systém eufrat–tigris",
+    "cs:title:úrodný půlměsíc",
+    "cs:title:mezopotamská nížina",
+    "cs:title:starověký orient",
+    "cs:title:zavlažování",
+    "cs:title:tell",
+    "cs:title:dějiny mezopotámie",
+    "cs:title:chassunská kultura",
+    "cs:title:samarrská kultura",
+    "cs:title:chaláfská kultura",
+    "cs:title:obeidská kultura",
+    "cs:title:džemdet-nasrská kultura",
+    "cs:title:sumer",
+    "cs:title:uruk",
+    "cs:title:eridu",
+    "cs:title:ur (město)",
+    "cs:title:lagaš",
+    "cs:title:girsu",
+    "cs:title:nippur",
+    "cs:title:kiš",
+    "cs:title:šuruppak",
+    "cs:title:sippar",
+    "cs:title:sumerský královský seznam",
+    "cs:title:puabi",
+    "cs:title:urská standarta",
+    "cs:title:akkadská říše",
+    "cs:title:akkad",
+    "cs:title:sargon akkadský",
+    "cs:title:enheduanna",
+    "cs:title:narám-sín (akkad)",
+    "cs:title:gutejci",
+    "cs:title:gudea",
+    "cs:title:stát 3. dynastie urské",
+    "cs:title:urnammu",
+    "cs:title:urský zikkurat",
+    "cs:title:babylonie",
+    "cs:title:babylón",
+    "cs:title:amorité",
+    "cs:title:isin",
+    "cs:title:larsa",
+    "cs:title:mari",
+    "cs:title:starobabylonské období",
+    "cs:title:chammurapi",
+    "cs:title:chammurapiho zákoník",
+    "cs:title:samsu-iluna",
+    "cs:title:chetité",
+    "cs:title:kassité",
+    "cs:title:dur-kurigalzu",
+    "cs:title:mitanni",
+    "cs:title:churrité",
+    "cs:title:elam",
+    "cs:title:súsy",
+    "cs:title:nebukadnesar i.",
+    "cs:title:aramejci",
+    "cs:title:chaldea",
+    "cs:title:ebla",
+    "cs:title:el-amarnské dopisy",
+    "cs:title:asýrie",
+    "cs:title:aššúr",
+    "cs:title:šamši-adad i.",
+    "cs:title:tukulti-ninurta i.",
+    "cs:title:tiglatpilesar i.",
+    "cs:title:novoasyrská říše",
+    "cs:title:aššurnasirpal ii.",
+    "cs:title:nimrud",
+    "cs:title:salmanassar iii.",
+    "cs:title:semiramis",
+    "cs:title:tiglatpilesar iii.",
+    "cs:title:sargon ii.",
+    "cs:title:chorsábád",
+    "cs:title:aladlammú",
+    "cs:title:sinacherib",
+    "cs:title:ninive",
+    "cs:title:asarhaddon",
+    "cs:title:aššurbanipal",
+    "cs:title:aššurbanipalova knihovna",
+    "cs:title:urartu",
+    "cs:title:médové",
+    "cs:title:novobabylonská říše",
+    "cs:title:nabopolasar",
+    "cs:title:nebukadnesar ii.",
+    "cs:title:ištařina brána",
+    "cs:title:etemenanki",
+    "cs:title:esagila",
+    "cs:title:babylonská věž",
+    "cs:title:visuté zahrady semiramidiny",
+    "cs:title:babylonské zajetí",
+    "cs:title:nabonid",
+    "cs:title:bél-šar-usur",
+    "cs:title:kýros ii.",
+    "cs:title:kýrův válec",
+    "cs:title:achaimenovská říše",
+    "cs:title:alexandr veliký",
+    "cs:title:seleukovská říše",
+    "cs:title:seleukia",
+    "cs:title:béróssos",
+    "cs:title:parthská říše",
+    "cs:title:ktésifón",
+    "cs:title:hatra",
+    "cs:title:mezopotámské náboženství",
+    "cs:title:an (božstvo)",
+    "cs:title:enlil",
+    "cs:title:enki",
+    "cs:title:dumuzi",
+    "cs:title:ninchursag",
+    "cs:title:nanna (sumerská mytologie)",
+    "cs:title:marduk",
+    "cs:title:nabu",
+    "cs:title:ninurta",
+    "cs:title:nergal",
+    "cs:title:tiamat",
+    "cs:title:pazúzu",
+    "cs:title:anunnaki",
+    "cs:title:zikkurat",
+    "cs:title:enúma eliš",
+    "cs:title:mýtus o atrachasísovi",
+    "cs:title:gilgameš",
+    "cs:title:epos o gilgamešovi",
+    "cs:title:enkidu",
+    "cs:title:chuvava",
+    "cs:title:utnapištim",
+    "cs:title:klínové písmo",
+    "cs:title:hliněná tabulka",
+    "cs:title:pečetní váleček",
+    "cs:title:písař",
+    "cs:title:sumerština",
+    "cs:title:akkadština",
+    "cs:title:sumersko-akkadská literatura",
+    "cs:title:šedesátková soustava",
+    "cs:title:tabulka stížností ea-nāṣirovi",
+    "cs:title:vepřovice",
+    "cs:title:královská hra z uru",
+    "cs:title:ninkasi",
+    "cs:title:behistunský nápis",
+    "cs:title:georg friedrich grotefend",
+    "cs:title:henry rawlinson",
+    "cs:title:edward hincks",
+    "cs:title:jules oppert",
+    "cs:title:austen henry layard",
+    "cs:title:robert koldewey",
+    "cs:title:walter andrae",
+    "cs:title:gertrude bellová",
+    "cs:title:leonard woolley",
+    "cs:title:andré parrot",
+    "cs:title:jean bottéro",
+    "cs:title:pergamonské muzeum",
+    "cs:title:irácké muzeum",
+    "cs:title:ničení kulturního dědictví islámským státem"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}

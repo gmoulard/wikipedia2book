@@ -22,5 +22,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FPraktick%25C3%25A1_elektronika"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>Praktická elektronika</h4><p class="sub">Obvody a součástky</p><p class="note">Elektronika pro praxi.</p><p class="note count">39 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/Praktick%C3%A1_elektronika">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FPraktick%25C3%25A1_elektronika">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmosty.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Mosty</h4><p class="sub">Oblouky, lana a velká přemostění</p><p class="note">Jak se mosty stavějí, z čeho jsou a které patří k nejslavnějším, od římských akvaduktů po dnešní visuté mosty, s kapitolou o českých mostech.</p><p class="note count">88 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmosty.json">Otevřít</a><a class="yaml" href="catalogue/cs/mosty.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

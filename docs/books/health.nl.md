@@ -31,5 +31,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FWelzijn_en_veiligheid"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Welzijn en veiligheid</h4><p class="sub">Gezond en veilig werken</p><p class="note">Een leerboek in delen.</p><p class="note count">17 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Welzijn_en_veiligheid">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FWelzijn_en_veiligheid">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-hersenen-en-de-neurowetenschap.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>De hersenen en de neurowetenschap</h4><p class="sub">Zenuwcellen, geheugen, ziekten en ontdekkingen</p><p class="note">De bouw van de hersenen, zenuwcellen en synapsen, geheugen en bewustzijn, beeldvorming, hersenziekten, geleerden en beroemde patiënten: hoe de hersenen in elkaar zitten en hoe men ze leerde begrijpen.</p><p class="note count">244 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fde-hersenen-en-de-neurowetenschap.json">Openen</a><a class="yaml" href="catalogue/nl/de-hersenen-en-de-neurowetenschap.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.
