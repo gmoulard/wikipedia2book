@@ -16,7 +16,7 @@ title: الكتب
 نصوص المقالات متاحة برخصة CC BY-SA 4.0 (مع نسبة العمل والمشاركة بالمثل). ولترخيص الصور راجع صفحة كل ملف. اختر موضوعاً.
 
 <div class="stats">
-<div markdown="span">**9 كتب** من توليد MCP</div>
+<div markdown="span">**10 كتب** من توليد MCP</div>
 <div markdown="span">**84 كتابًا** من المساهمين</div>
 </div>
 
@@ -46,7 +46,7 @@ title: الكتب
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>الفنون</h4></a><p>2 كتاب</p></div>
 <div class="card" style="display:none"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>الموسيقى والعروض</h4></a><p>0 كتاب</p></div>
 <div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>الأطعمة والمشروبات</h4></a><p>2 كتاب</p></div>
-<div class="card" style="display:none"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>الرياضة والألعاب</h4></a><p>0 كتاب</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>الرياضة والألعاب</h4></a><p>1 كتاب</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>الترفيه والهوايات</h4></a><p>1 كتاب</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>الاختراعات والحرف والمهن</h4></a><p>0 كتاب</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>للبالغين (18+): الجنس والأدب الإيروتيكي</h4></a><p>0 كتاب</p></div>
