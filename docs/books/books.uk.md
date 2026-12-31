@@ -16,7 +16,7 @@ title: Книги
 Тексти статей поширюються за ліцензією CC BY-SA 4.0 (вказуйте джерело та зберігайте ту саму ліцензію); кожна фотографія має ліцензію, зазначену на сторінці її файлу. Оберіть тему.
 
 <div class="stats">
-<div markdown="span">**9 книг** створено за допомогою MCP</div>
+<div markdown="span">**10 книг** створено за допомогою MCP</div>
 <div markdown="span">**139 книг** від учасників</div>
 </div>
 
@@ -46,7 +46,7 @@ title: Книги
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Мистецтво</h4></a><p>7 книг</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Музика та сцена</h4></a><p>5 книг</p></div>
 <div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Їжа та напої</h4></a><p>2 книги</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Спорт та ігри</h4></a><p>4 книги</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Спорт та ігри</h4></a><p>5 книг</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Дозвілля та колекції</h4></a><p>8 книг</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Винаходи, ремесла й професії</h4></a><p>0 книг</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Для дорослих (18+): сексуальність та еротична література</h4></a><p>0 книг</p></div>
