@@ -1,0 +1,1411 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-bolshie-koshki",
+   "name": "Большие кошки",
+   "book_title": "Большие кошки",
+   "book_subtitle": "Львы, тигры, леопарды и другие хищники",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Лев, тигр, леопард, ягуар, гепард и пума: виды, саблезубые предки, охрана и место в искусстве и рассказах.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает о больших кошках: львах, тиграх, леопардах, ягуарах, гепардах и пумах. Это подборка французской книги той же библиотеки, составленной автоматически; русские статьи найдены по ссылкам Викиданных. Каждая статья посвящена виду, подвиду, заповеднику, человеку, мифу или произведению.\n\nВ книге восемь глав. Первая описывает семейство кошачьих, вымерших предков и гибриды. Четыре следующие посвящены льву, тигру, леопардам и ягуару, затем гепарду, пуме и рысям. Шестая говорит о браконьерстве, охране и дрессировщиках. Две последние собирают символы, мифы и произведения искусства, а затем книги, сказки и фильмы.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — дикий лев в национальном парке Серенгети в Танзании, на последней странице — суматранский тигр в Национальном зоопарке в Вашингтоне. Книгу завершает «Тигр» Уильяма Блейка в переводе Константина Бальмонта, взятый из Викитеки; самому стихотворению посвящена статья последней главы.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Численность и охранный статус животных меняются: сверяйте дату данных.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "Тигр — Уильям Блейк, перевод Константина Бальмонта\n\nТигр, Тигр, жгучий страх,\nТы горишь в ночных лесах.\nЧей бессмертный взор, любя,\nСоздал страшного тебя?\n\nВ небесах иль средь зыбей\nВспыхнул блеск твоих очей?\nКак дерзал он так парить?\nКто посмел огонь схватить?\n\nКто скрутил и для чего\nНервы сердца твоего?\nЧьею страшною рукой\nТы был выкован — такой?\n\nЧей был молот, цепи чьи,\nЧтоб скрепить мечты твои?\nКто взметнул твой быстрый взмах,\nУхватил смертельный страх?\n\nВ тот великий час, когда\nВоззвала к звезде звезда,\nВ час, как небо всё зажглось\nВлажным блеском звёздных слёз, —\n\nОн, создание любя,\nУлыбнулся ль на тебя?\nТот же ль Он тебя создал,\nКто рожденье агнцу дал?\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80_(%D0%91%D0%BB%D0%B5%D0%B9%D0%BA%3B_%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Кошачьи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%88%D0%B0%D1%87%D1%8C%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Большие кошки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5_%D0%BA%D0%BE%D1%88%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Пантеры",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%82%D0%B5%D1%80%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Малые кошки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8B%D0%B5_%D0%BA%D0%BE%D1%88%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Кошкообразные",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%88%D0%BA%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Вибриссы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B1%D1%80%D0%B8%D1%81%D1%81%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Рёв",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%91%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Мурлыканье",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%80%D0%BB%D1%8B%D0%BA%D0%B0%D0%BD%D1%8C%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Меланизм",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Чёрная пантера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BD%D1%82%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Лейкизм",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B9%D0%BA%D0%B8%D0%B7%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Проаилурус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B0%D0%B8%D0%BB%D1%83%D1%80%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Псевдаилурус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%81%D0%B5%D0%B2%D0%B4%D0%B0%D0%B8%D0%BB%D1%83%D1%80%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Саблезубые кошки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B1%D0%BB%D0%B5%D0%B7%D1%83%D0%B1%D1%8B%D0%B5_%D0%BA%D0%BE%D1%88%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Смилодоны",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B8%D0%BB%D0%BE%D0%B4%D0%BE%D0%BD%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Гомотерии",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BC%D0%BE%D1%82%D0%B5%D1%80%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Махайроды",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%85%D0%B0%D0%B9%D1%80%D0%BE%D0%B4%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Мегантереон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B3%D0%B0%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Динофелисы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BD%D0%BE%D1%84%D0%B5%D0%BB%D0%B8%D1%81%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Xenosmilus",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Xenosmilus",
+     "selected": true
+    },
+    {
+     "title": "Пещерный лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Американский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Европейский ягуар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%8F%D0%B3%D1%83%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Panthera palaeosinensis",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Panthera_palaeosinensis",
+     "selected": true
+    },
+    {
+     "title": "Panthera blytheae",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Panthera_blytheae",
+     "selected": true
+    },
+    {
+     "title": "Panthera zdanskyi",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Panthera_zdanskyi",
+     "selected": true
+    },
+    {
+     "title": "Мирациноникс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%B0%D1%86%D0%B8%D0%BD%D0%BE%D0%BD%D0%B8%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Европейский гепард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%B5%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Лигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Тигролев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80%D0%BE%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Леопон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BE%D0%BF%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Пумапард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%BC%D0%B0%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Берберийский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%B1%D0%B5%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Азиатский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B7%D0%B8%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Капский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Животные-людоеды",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D0%B5-%D0%BB%D1%8E%D0%B4%D0%BE%D0%B5%D0%B4%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Сесил (лев)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D0%B8%D0%BB_%28%D0%BB%D0%B5%D0%B2%29",
+     "selected": true
+    },
+    {
+     "title": "Эльса (львица)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%8C%D1%81%D0%B0_%28%D0%BB%D1%8C%D0%B2%D0%B8%D1%86%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Адамсон, Джой",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B0%D0%BC%D1%81%D0%BE%D0%BD%2C_%D0%94%D0%B6%D0%BE%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Адамсон, Джордж",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B0%D0%BC%D1%81%D0%BE%D0%BD%2C_%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Гирский лес",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Серенгети (национальный парк)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B5%D0%BD%D0%B3%D0%B5%D1%82%D0%B8_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Национальный парк Крюгера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_%D0%9A%D1%80%D1%8E%D0%B3%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Масаи-Мара",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%B0%D0%B8-%D0%9C%D0%B0%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Бенгальский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BD%D0%B3%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Амурский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D1%83%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Суматранский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BC%D0%B0%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Индокитайский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%BE%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Малайский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Китайский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Яванский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Балийский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Туранский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Тринильский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BD%D0%B8%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Белый тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%8B%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Золотой тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мальтийский тигр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8C%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B8%D0%B3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Нападения тигров на людей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D1%82%D0%B8%D0%B3%D1%80%D0%BE%D0%B2_%D0%BD%D0%B0_%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Чампаватская тигрица",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D0%BC%D0%BF%D0%B0%D0%B2%D0%B0%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D1%82%D0%B8%D0%B3%D1%80%D0%B8%D1%86%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Корбетт, Джим",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B1%D0%B5%D1%82%D1%82%2C_%D0%94%D0%B6%D0%B8%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Сундарбан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BD%D0%B4%D0%B0%D1%80%D0%B1%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Сундарбан (национальный парк)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BD%D0%B4%D0%B0%D1%80%D0%B1%D0%B0%D0%BD_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Рантхамбор (национальный парк)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BD%D1%82%D1%85%D0%B0%D0%BC%D0%B1%D0%BE%D1%80_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Канха (национальный парк)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D1%85%D0%B0_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Бандхавгарх (национальный парк)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%B4%D1%85%D0%B0%D0%B2%D0%B3%D0%B0%D1%80%D1%85_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Корбетт (национальный парк)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B1%D0%B5%D1%82%D1%82_%28%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Тигриный монастырь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80%D0%B8%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Африканский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%84%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Дальневосточный леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Северо-китайский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE-%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Яванский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Иранский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Южноаравийский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B6%D0%BD%D0%BE%D0%B0%D1%80%D0%B0%D0%B2%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Индийский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Цейлонский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%B9%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Занзибарский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BD%D0%B7%D0%B8%D0%B1%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Берберийский леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%B1%D0%B5%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Ирбис",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%B1%D0%B8%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Шаллер, Джордж",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BB%D0%BB%D0%B5%D1%80%2C_%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Дымчатый леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8B%D0%BC%D1%87%D0%B0%D1%82%D1%8B%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Дымчатые леопарды",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8B%D0%BC%D1%87%D0%B0%D1%82%D1%8B%D0%B5_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Борнейский дымчатый леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%BD%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D1%8B%D0%BC%D1%87%D0%B0%D1%82%D1%8B%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Тайваньский дымчатый леопард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B9%D0%B2%D0%B0%D0%BD%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D1%8B%D0%BC%D1%87%D0%B0%D1%82%D1%8B%D0%B9_%D0%BB%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Ягуар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%B3%D1%83%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Пантанал",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%82%D0%B0%D0%BD%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Гепард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Азиатский гепард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B7%D0%B8%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%B5%D0%BF%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Пума",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пумы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%BC%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Флоридская пума",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D0%BE%D1%80%D0%B8%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%83%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Восточная пума",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D1%83%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Рыси",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8B%D1%81%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Обыкновенная рысь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%80%D1%8B%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Пиренейская рысь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%B5%D0%BD%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D1%8B%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Канадская рысь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D1%8B%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Рыжая рысь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8B%D0%B6%D0%B0%D1%8F_%D1%80%D1%8B%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Конвенция о международной торговле видами дикой фауны и флоры, находящимися под угрозой исчезновения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%BD%D1%86%D0%B8%D1%8F_%D0%BE_%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%BB%D0%B5_%D0%B2%D0%B8%D0%B4%D0%B0%D0%BC%D0%B8_%D0%B4%D0%B8%D0%BA%D0%BE%D0%B9_%D1%84%D0%B0%D1%83%D0%BD%D1%8B_%D0%B8_%D1%84%D0%BB%D0%BE%D1%80%D1%8B%2C_%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B8%D0%BC%D0%B8%D1%81%D1%8F_%D0%BF%D0%BE%D0%B4_%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BE%D0%B9_%D0%B8%D1%81%D1%87%D0%B5%D0%B7%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Браконьерство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BA%D0%BE%D0%BD%D1%8C%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Трофейная охота",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D1%84%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F_%D0%BE%D1%85%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Дрессировка животных",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B5%D1%81%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Ван Амбург, Исаак",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BD_%D0%90%D0%BC%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%98%D1%81%D0%B0%D0%B0%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Зигфрид и Рой",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%B3%D1%84%D1%80%D0%B8%D0%B4_%D0%B8_%D0%A0%D0%BE%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Damnatio ad bestias",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Damnatio_ad_bestias",
+     "selected": true
+    },
+    {
+     "title": "Травля зверей на арене",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%B2%D0%BB%D1%8F_%D0%B7%D0%B2%D0%B5%D1%80%D0%B5%D0%B9_%D0%BD%D0%B0_%D0%B0%D1%80%D0%B5%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Дегре, Типпи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B3%D1%80%D0%B5%2C_%D0%A2%D0%B8%D0%BF%D0%BF%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Лев в геральдике",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2_%D0%B2_%D0%B3%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%B4%D0%B8%D0%BA%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Лев Святого Марка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%9C%D0%B0%D1%80%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Бельфорский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%8C%D1%84%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Немейский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Сехмет",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%85%D0%BC%D0%B5%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Нарасимха",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%B0%D1%81%D0%B8%D0%BC%D1%85%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Дурга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D1%80%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Лев (созвездие)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2_%28%D1%81%D0%BE%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D0%B5%29",
+     "selected": true
+    },
+    {
+     "title": "Танец льва",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%BB%D1%8C%D0%B2%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Китайский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Сиса",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Человеколев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Белый тигр (китайское созвездие)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%8B%D0%B9_%D1%82%D0%B8%D0%B3%D1%80_%28%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D1%81%D0%BE%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D0%B5%29",
+     "selected": true
+    },
+    {
+     "title": "Общество Леопарда",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%9B%D0%B5%D0%BE%D0%BF%D0%B0%D1%80%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Элурантроп",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%83%D1%80%D0%B0%D0%BD%D1%82%D1%80%D0%BE%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Андрокл (раб)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%BA%D0%BB_%28%D1%80%D0%B0%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Лев Иуды",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2_%D0%98%D1%83%D0%B4%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Умирающий лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BC%D0%B8%D1%80%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Пирейский лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Львиные ворота",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%8C%D0%B2%D0%B8%D0%BD%D1%8B%D0%B5_%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Бари, Антуан Луи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%B8%2C_%D0%90%D0%BD%D1%82%D1%83%D0%B0%D0%BD_%D0%9B%D1%83%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Молодой тигр, играющий со своей матерью",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D0%B9_%D1%82%D0%B8%D0%B3%D1%80%2C_%D0%B8%D0%B3%D1%80%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D1%81%D0%BE_%D1%81%D0%B2%D0%BE%D0%B5%D0%B9_%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D1%8C%D1%8E",
+     "selected": true
+    },
+    {
+     "title": "Тигр Типу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80_%D0%A2%D0%B8%D0%BF%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Нападение в джунглях",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%B4%D0%B6%D1%83%D0%BD%D0%B3%D0%BB%D1%8F%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Спящая цыганка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D1%8F%D1%89%D0%B0%D1%8F_%D1%86%D1%8B%D0%B3%D0%B0%D0%BD%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пещера Шове",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A8%D0%BE%D0%B2%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Книга джунглей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%B6%D1%83%D0%BD%D0%B3%D0%BB%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Шер-Хан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80-%D0%A5%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Багира",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D0%B8%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Король Лев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C_%D0%9B%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Жизнь Пи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B7%D0%BD%D1%8C_%D0%9F%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Жизнь Пи (фильм)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B7%D0%BD%D1%8C_%D0%9F%D0%B8_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29",
+     "selected": true
+    },
+    {
+     "title": "Тигр (стихотворение)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80_%28%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B5%29",
+     "selected": true
+    },
+    {
+     "title": "В поисках снежного барса",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92_%D0%BF%D0%BE%D0%B8%D1%81%D0%BA%D0%B0%D1%85_%D1%81%D0%BD%D0%B5%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%B0%D1%80%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Тартарен из Тараскона",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%80%D1%82%D0%B0%D1%80%D0%B5%D0%BD_%D0%B8%D0%B7_%D0%A2%D0%B0%D1%80%D0%B0%D1%81%D0%BA%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Тигра",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Призрак и Тьма",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D0%BA_%D0%B8_%D0%A2%D1%8C%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Kimba the White Lion",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Kimba_the_White_Lion",
+     "selected": true
+    },
+    {
+     "title": "Воспитание крошки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BA%D1%80%D0%BE%D1%88%D0%BA%D0%B8",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Семейство и его происхождение",
+     "level": 1,
+     "article_keys": [
+      "ru:title:кошачьи",
+      "ru:title:большие кошки",
+      "ru:title:пантеры",
+      "ru:title:малые кошки",
+      "ru:title:кошкообразные",
+      "ru:title:вибриссы",
+      "ru:title:рёв",
+      "ru:title:мурлыканье",
+      "ru:title:меланизм",
+      "ru:title:чёрная пантера",
+      "ru:title:лейкизм",
+      "ru:title:проаилурус",
+      "ru:title:псевдаилурус",
+      "ru:title:саблезубые кошки",
+      "ru:title:смилодоны",
+      "ru:title:гомотерии",
+      "ru:title:махайроды",
+      "ru:title:мегантереон",
+      "ru:title:динофелисы",
+      "ru:title:xenosmilus",
+      "ru:title:пещерный лев",
+      "ru:title:американский лев",
+      "ru:title:европейский ягуар",
+      "ru:title:panthera palaeosinensis",
+      "ru:title:panthera blytheae",
+      "ru:title:panthera zdanskyi",
+      "ru:title:мирациноникс",
+      "ru:title:европейский гепард",
+      "ru:title:лигр",
+      "ru:title:тигролев",
+      "ru:title:леопон",
+      "ru:title:пумапард"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Лев",
+     "level": 1,
+     "article_keys": [
+      "ru:title:лев",
+      "ru:title:берберийский лев",
+      "ru:title:азиатский лев",
+      "ru:title:капский лев",
+      "ru:title:животные-людоеды",
+      "ru:title:сесил (лев)",
+      "ru:title:эльса (львица)",
+      "ru:title:адамсон, джой",
+      "ru:title:адамсон, джордж",
+      "ru:title:гирский лес",
+      "ru:title:серенгети (национальный парк)",
+      "ru:title:национальный парк крюгера",
+      "ru:title:масаи-мара"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Тигр",
+     "level": 1,
+     "article_keys": [
+      "ru:title:тигр",
+      "ru:title:бенгальский тигр",
+      "ru:title:амурский тигр",
+      "ru:title:суматранский тигр",
+      "ru:title:индокитайский тигр",
+      "ru:title:малайский тигр",
+      "ru:title:китайский тигр",
+      "ru:title:яванский тигр",
+      "ru:title:балийский тигр",
+      "ru:title:туранский тигр",
+      "ru:title:тринильский тигр",
+      "ru:title:белый тигр",
+      "ru:title:золотой тигр",
+      "ru:title:мальтийский тигр",
+      "ru:title:нападения тигров на людей",
+      "ru:title:чампаватская тигрица",
+      "ru:title:корбетт, джим",
+      "ru:title:сундарбан",
+      "ru:title:сундарбан (национальный парк)",
+      "ru:title:рантхамбор (национальный парк)",
+      "ru:title:канха (национальный парк)",
+      "ru:title:бандхавгарх (национальный парк)",
+      "ru:title:корбетт (национальный парк)",
+      "ru:title:тигриный монастырь"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Леопарды, ирбис и ягуар",
+     "level": 1,
+     "article_keys": [
+      "ru:title:леопард",
+      "ru:title:африканский леопард",
+      "ru:title:дальневосточный леопард",
+      "ru:title:северо-китайский леопард",
+      "ru:title:яванский леопард",
+      "ru:title:иранский леопард",
+      "ru:title:южноаравийский леопард",
+      "ru:title:индийский леопард",
+      "ru:title:цейлонский леопард",
+      "ru:title:занзибарский леопард",
+      "ru:title:берберийский леопард",
+      "ru:title:ирбис",
+      "ru:title:шаллер, джордж",
+      "ru:title:дымчатый леопард",
+      "ru:title:дымчатые леопарды",
+      "ru:title:борнейский дымчатый леопард",
+      "ru:title:тайваньский дымчатый леопард",
+      "ru:title:ягуар",
+      "ru:title:пантанал"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Гепард, пума и рыси",
+     "level": 1,
+     "article_keys": [
+      "ru:title:гепард",
+      "ru:title:азиатский гепард",
+      "ru:title:пума",
+      "ru:title:пумы",
+      "ru:title:флоридская пума",
+      "ru:title:восточная пума",
+      "ru:title:рыси",
+      "ru:title:обыкновенная рысь",
+      "ru:title:пиренейская рысь",
+      "ru:title:канадская рысь",
+      "ru:title:рыжая рысь"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Охрана, охота и дрессировка",
+     "level": 1,
+     "article_keys": [
+      "ru:title:конвенция о международной торговле видами дикой фауны и флоры, находящимися под угрозой исчезновения",
+      "ru:title:браконьерство",
+      "ru:title:трофейная охота",
+      "ru:title:дрессировка животных",
+      "ru:title:ван амбург, исаак",
+      "ru:title:зигфрид и рой",
+      "ru:title:damnatio ad bestias",
+      "ru:title:травля зверей на арене",
+      "ru:title:дегре, типпи"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Символы, мифы и произведения искусства",
+     "level": 1,
+     "article_keys": [
+      "ru:title:лев в геральдике",
+      "ru:title:лев святого марка",
+      "ru:title:бельфорский лев",
+      "ru:title:немейский лев",
+      "ru:title:сехмет",
+      "ru:title:нарасимха",
+      "ru:title:дурга",
+      "ru:title:лев (созвездие)",
+      "ru:title:танец льва",
+      "ru:title:китайский лев",
+      "ru:title:сиса",
+      "ru:title:человеколев",
+      "ru:title:белый тигр (китайское созвездие)",
+      "ru:title:общество леопарда",
+      "ru:title:элурантроп",
+      "ru:title:андрокл (раб)",
+      "ru:title:лев иуды",
+      "ru:title:умирающий лев",
+      "ru:title:пирейский лев",
+      "ru:title:львиные ворота",
+      "ru:title:бари, антуан луи",
+      "ru:title:молодой тигр, играющий со своей матерью",
+      "ru:title:тигр типу",
+      "ru:title:нападение в джунглях",
+      "ru:title:спящая цыганка",
+      "ru:title:пещера шове"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Книги, сказки и фильмы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:книга джунглей",
+      "ru:title:шер-хан",
+      "ru:title:багира",
+      "ru:title:король лев",
+      "ru:title:жизнь пи",
+      "ru:title:жизнь пи (фильм)",
+      "ru:title:тигр (стихотворение)",
+      "ru:title:в поисках снежного барса",
+      "ru:title:тартарен из тараскона",
+      "ru:title:тигра",
+      "ru:title:призрак и тьма",
+      "ru:title:kimba the white lion",
+      "ru:title:воспитание крошки"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:кошачьи",
+    "ru:title:большие кошки",
+    "ru:title:пантеры",
+    "ru:title:малые кошки",
+    "ru:title:кошкообразные",
+    "ru:title:вибриссы",
+    "ru:title:рёв",
+    "ru:title:мурлыканье",
+    "ru:title:меланизм",
+    "ru:title:чёрная пантера",
+    "ru:title:лейкизм",
+    "ru:title:проаилурус",
+    "ru:title:псевдаилурус",
+    "ru:title:саблезубые кошки",
+    "ru:title:смилодоны",
+    "ru:title:гомотерии",
+    "ru:title:махайроды",
+    "ru:title:мегантереон",
+    "ru:title:динофелисы",
+    "ru:title:xenosmilus",
+    "ru:title:пещерный лев",
+    "ru:title:американский лев",
+    "ru:title:европейский ягуар",
+    "ru:title:panthera palaeosinensis",
+    "ru:title:panthera blytheae",
+    "ru:title:panthera zdanskyi",
+    "ru:title:мирациноникс",
+    "ru:title:европейский гепард",
+    "ru:title:лигр",
+    "ru:title:тигролев",
+    "ru:title:леопон",
+    "ru:title:пумапард",
+    "ru:title:лев",
+    "ru:title:берберийский лев",
+    "ru:title:азиатский лев",
+    "ru:title:капский лев",
+    "ru:title:животные-людоеды",
+    "ru:title:сесил (лев)",
+    "ru:title:эльса (львица)",
+    "ru:title:адамсон, джой",
+    "ru:title:адамсон, джордж",
+    "ru:title:гирский лес",
+    "ru:title:серенгети (национальный парк)",
+    "ru:title:национальный парк крюгера",
+    "ru:title:масаи-мара",
+    "ru:title:тигр",
+    "ru:title:бенгальский тигр",
+    "ru:title:амурский тигр",
+    "ru:title:суматранский тигр",
+    "ru:title:индокитайский тигр",
+    "ru:title:малайский тигр",
+    "ru:title:китайский тигр",
+    "ru:title:яванский тигр",
+    "ru:title:балийский тигр",
+    "ru:title:туранский тигр",
+    "ru:title:тринильский тигр",
+    "ru:title:белый тигр",
+    "ru:title:золотой тигр",
+    "ru:title:мальтийский тигр",
+    "ru:title:нападения тигров на людей",
+    "ru:title:чампаватская тигрица",
+    "ru:title:корбетт, джим",
+    "ru:title:сундарбан",
+    "ru:title:сундарбан (национальный парк)",
+    "ru:title:рантхамбор (национальный парк)",
+    "ru:title:канха (национальный парк)",
+    "ru:title:бандхавгарх (национальный парк)",
+    "ru:title:корбетт (национальный парк)",
+    "ru:title:тигриный монастырь",
+    "ru:title:леопард",
+    "ru:title:африканский леопард",
+    "ru:title:дальневосточный леопард",
+    "ru:title:северо-китайский леопард",
+    "ru:title:яванский леопард",
+    "ru:title:иранский леопард",
+    "ru:title:южноаравийский леопард",
+    "ru:title:индийский леопард",
+    "ru:title:цейлонский леопард",
+    "ru:title:занзибарский леопард",
+    "ru:title:берберийский леопард",
+    "ru:title:ирбис",
+    "ru:title:шаллер, джордж",
+    "ru:title:дымчатый леопард",
+    "ru:title:дымчатые леопарды",
+    "ru:title:борнейский дымчатый леопард",
+    "ru:title:тайваньский дымчатый леопард",
+    "ru:title:ягуар",
+    "ru:title:пантанал",
+    "ru:title:гепард",
+    "ru:title:азиатский гепард",
+    "ru:title:пума",
+    "ru:title:пумы",
+    "ru:title:флоридская пума",
+    "ru:title:восточная пума",
+    "ru:title:рыси",
+    "ru:title:обыкновенная рысь",
+    "ru:title:пиренейская рысь",
+    "ru:title:канадская рысь",
+    "ru:title:рыжая рысь",
+    "ru:title:конвенция о международной торговле видами дикой фауны и флоры, находящимися под угрозой исчезновения",
+    "ru:title:браконьерство",
+    "ru:title:трофейная охота",
+    "ru:title:дрессировка животных",
+    "ru:title:ван амбург, исаак",
+    "ru:title:зигфрид и рой",
+    "ru:title:damnatio ad bestias",
+    "ru:title:травля зверей на арене",
+    "ru:title:дегре, типпи",
+    "ru:title:лев в геральдике",
+    "ru:title:лев святого марка",
+    "ru:title:бельфорский лев",
+    "ru:title:немейский лев",
+    "ru:title:сехмет",
+    "ru:title:нарасимха",
+    "ru:title:дурга",
+    "ru:title:лев (созвездие)",
+    "ru:title:танец льва",
+    "ru:title:китайский лев",
+    "ru:title:сиса",
+    "ru:title:человеколев",
+    "ru:title:белый тигр (китайское созвездие)",
+    "ru:title:общество леопарда",
+    "ru:title:элурантроп",
+    "ru:title:андрокл (раб)",
+    "ru:title:лев иуды",
+    "ru:title:умирающий лев",
+    "ru:title:пирейский лев",
+    "ru:title:львиные ворота",
+    "ru:title:бари, антуан луи",
+    "ru:title:молодой тигр, играющий со своей матерью",
+    "ru:title:тигр типу",
+    "ru:title:нападение в джунглях",
+    "ru:title:спящая цыганка",
+    "ru:title:пещера шове",
+    "ru:title:книга джунглей",
+    "ru:title:шер-хан",
+    "ru:title:багира",
+    "ru:title:король лев",
+    "ru:title:жизнь пи",
+    "ru:title:жизнь пи (фильм)",
+    "ru:title:тигр (стихотворение)",
+    "ru:title:в поисках снежного барса",
+    "ru:title:тартарен из тараскона",
+    "ru:title:тигра",
+    "ru:title:призрак и тьма",
+    "ru:title:kimba the white lion",
+    "ru:title:воспитание крошки"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "title": "011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sumatran_Tiger_at_Smithsonian%27s_National_Zoo.jpg",
+    "title": "Sumatran_Tiger_at_Smithsonian's_National_Zoo.jpg"
+   }
+  }
+ ]
+}
