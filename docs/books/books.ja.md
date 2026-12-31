@@ -17,7 +17,7 @@ title: 本
 記事の本文は CC BY-SA 4.0 で提供されています（出典を明記し、同じライセンスを継承してください）。写真のライセンスは各ファイルのページを参照してください。テーマを選んでください。
 
 <div class="stats">
-<div markdown="span">**8 冊** 自動生成</div>
+<div markdown="span">**9 冊** 自動生成</div>
 <div markdown="span">**64 冊** 投稿者による本</div>
 </div>
 
@@ -36,7 +36,7 @@ title: 本
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>交通</h4></a><p>8 冊</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>海軍</h4></a><p>0 冊</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>古代と神話</h4></a><p>2 冊</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>歴史</h4></a><p>6 冊</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>歴史</h4></a><p>7 冊</p></div>
 <div class="card" style="display:none"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>人物</h4></a><p>0 冊</p></div>
 <div class="card" style="display:none"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>フランスの地域</h4></a><p>0 冊</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>世界と民族</h4></a><p>4 冊</p></div>

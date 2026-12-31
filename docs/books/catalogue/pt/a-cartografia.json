@@ -1,0 +1,729 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pt-a-cartografia",
+   "name": "A cartografia",
+   "book_title": "A cartografia",
+   "book_subtitle": "Das tabuletas de argila aos satélites",
+   "book_author": "Gerado por Wikipedia2Book - MCP",
+   "description": "Desenhar a Terra para a compreender: os primeiros mapas, os portulanos e os cartógrafos portugueses, a longitude, as projeções, as cartas do relevo e do mar e a navegação por satélite.",
+   "introduction": "Como foram escolhidos os artigos deste livro\nEste livro apresenta a cartografia, a arte e a ciência de fazer mapas. Parte de um livro em francês da mesma biblioteca; aqui ficaram os artigos que existem na Wikipédia em português, arrumados em capítulos novos, e juntaram-se cartógrafos portugueses, instrumentos de navegação e mapas célebres.\n\nO livro tem sete capítulos. O primeiro explica o que é um mapa, um atlas ou um globo. O segundo vai dos geógrafos gregos aos portulanos. O terceiro segue os Descobrimentos, com o Planisfério de Cantino, os Reinel e Lopo Homem, e chega a Mercator, a Ortelius e à carta de Cassini. O quarto trata da latitude, da longitude e dos instrumentos dos navegadores. O quinto compara as projeções, que passam a esfera para o papel. O sexto reúne os mapas do relevo, do mar e os mapas temáticos. O último mostra como se mede e se cartografa hoje, da fotogrametria aos satélites.\n\nO que contém cada artigo\nCada artigo é o PDF oficial da Wikipédia, tal como está no dia em que o livro é gerado; duas cópias de datas diferentes podem, portanto, ser diferentes. O sumário leva à primeira página de cada artigo e as páginas são numeradas.\n\nAs fotografias e o poema\nA capa mostra a tabuleta de Ga-Sur, um mapa antigo gravado em argila, e a última página o mundo na projeção de Mercator. A conclusão é «Mar Português», de Fernando Pessoa, tirado do Wikisource.\n\nLimites a conhecer\nA seleção não é completa e os artigos não foram lidos do princípio ao fim. A Wikipédia é escrita por voluntários: confira nas referências citadas as informações importantes. Vários mapas e cartógrafos célebres ainda não têm artigo em português.\n\nAdaptar este livro\nAbra-o no Wikipedia2Book para retirar, acrescentar ou mover artigos, depois gere o PDF e exporte o ficheiro JSON para o conservar. Os textos estão sob a licença CC BY-SA 4.0; cada fotografia tem a sua própria licença, indicada na página do seu ficheiro.",
+   "conclusion": "Mar Portuguez, de Fernando Pessoa\n\nO' mar salgado, quanto do teu sal\nSão lagrimas de Portugal!\nPor te cruzarmos, quantas mães choraram,\nQuantos filhos em vão resaram!\nQuantas noivas ficaram por casar\nPara que fosses nosso, ó mar!\n\nValeu a pena? Tudo vale a pena\nSe a alma não é pequena.\nQuem quer passar além do Bojador\nTem que passar além da dor.\nDeus ao mar o perigo e o abysmo deu,\nMas nelle é que espelhou o céu.\n\nFonte: Wikisource, https://pt.wikisource.org/wiki/Mar_Portuguez",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cartografia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cartografia",
+     "selected": true
+    },
+    {
+     "title": "Mapa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mapa",
+     "selected": true
+    },
+    {
+     "title": "Atlas (cartografia)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Atlas_%28cartografia%29",
+     "selected": true
+    },
+    {
+     "title": "Globo terrestre",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Globo_terrestre",
+     "selected": true
+    },
+    {
+     "title": "Mapa-múndi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mapa-m%C3%BAndi",
+     "selected": true
+    },
+    {
+     "title": "Rosa dos ventos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Rosa_dos_ventos",
+     "selected": true
+    },
+    {
+     "title": "Norte",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Norte",
+     "selected": true
+    },
+    {
+     "title": "Hemisfério ocidental",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hemisf%C3%A9rio_ocidental",
+     "selected": true
+    },
+    {
+     "title": "Geografia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Geografia",
+     "selected": true
+    },
+    {
+     "title": "Dicearco",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dicearco",
+     "selected": true
+    },
+    {
+     "title": "Eudoxo de Cnido",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eudoxo_de_Cnido",
+     "selected": true
+    },
+    {
+     "title": "Marino de Tiro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Marino_de_Tiro",
+     "selected": true
+    },
+    {
+     "title": "Ptolemeu",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ptolemeu",
+     "selected": true
+    },
+    {
+     "title": "Terra plana",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Terra_plana",
+     "selected": true
+    },
+    {
+     "title": "Mapa T e O",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mapa_T_e_O",
+     "selected": true
+    },
+    {
+     "title": "Dreses",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dreses",
+     "selected": true
+    },
+    {
+     "title": "Portulano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Portulano",
+     "selected": true
+    },
+    {
+     "title": "Escola de Maiorca",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Escola_de_Maiorca",
+     "selected": true
+    },
+    {
+     "title": "Gerardo Mercator",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Gerardo_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Carta de Cassini",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Carta_de_Cassini",
+     "selected": true
+    },
+    {
+     "title": "Coordenadas geográficas",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Coordenadas_geogr%C3%A1ficas",
+     "selected": true
+    },
+    {
+     "title": "Latitude",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Latitude",
+     "selected": true
+    },
+    {
+     "title": "Paralelo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Paralelo",
+     "selected": true
+    },
+    {
+     "title": "Círculo polar",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%ADrculo_polar",
+     "selected": true
+    },
+    {
+     "title": "Polo geográfico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Polo_geogr%C3%A1fico",
+     "selected": true
+    },
+    {
+     "title": "Polo Sul",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Polo_Sul",
+     "selected": true
+    },
+    {
+     "title": "Longitude",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Longitude",
+     "selected": true
+    },
+    {
+     "title": "Meridiano (geografia)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Meridiano_%28geografia%29",
+     "selected": true
+    },
+    {
+     "title": "Meridiano de Greenwich",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Meridiano_de_Greenwich",
+     "selected": true
+    },
+    {
+     "title": "Círculo máximo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%ADrculo_m%C3%A1ximo",
+     "selected": true
+    },
+    {
+     "title": "Loxodromia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Loxodromia",
+     "selected": true
+    },
+    {
+     "title": "História da longitude",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_longitude",
+     "selected": true
+    },
+    {
+     "title": "Longitude prize",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Longitude_prize",
+     "selected": true
+    },
+    {
+     "title": "Projeção cartográfica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_cartogr%C3%A1fica",
+     "selected": true
+    },
+    {
+     "title": "Projeção ortográfica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_ortogr%C3%A1fica",
+     "selected": true
+    },
+    {
+     "title": "Anamorfose",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Anamorfose",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Mercator",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Universal Transversa de Mercator",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Universal_Transversa_de_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Projeção cilíndrica de Lambert",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_cil%C3%ADndrica_de_Lambert",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Gall-Peters",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Gall-Peters",
+     "selected": true
+    },
+    {
+     "title": "Projeção cilíndrica equidistante",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_cil%C3%ADndrica_equidistante",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Albers",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Albers",
+     "selected": true
+    },
+    {
+     "title": "Projeção cônica conforme de Lambert",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_c%C3%B4nica_conforme_de_Lambert",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Bonne",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Bonne",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Werner",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Werner",
+     "selected": true
+    },
+    {
+     "title": "Projeção estereográfica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_estereogr%C3%A1fica",
+     "selected": true
+    },
+    {
+     "title": "Projeção azimutal equidistante",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_azimutal_equidistante",
+     "selected": true
+    },
+    {
+     "title": "Projeção gnomônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_gnom%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Robinson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Robinson",
+     "selected": true
+    },
+    {
+     "title": "Projeção Winke tripel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_Winke_tripel",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Mollweide",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Mollweide",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Eckert IV",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Eckert_IV",
+     "selected": true
+    },
+    {
+     "title": "Projeção de Bottomley",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Bottomley",
+     "selected": true
+    },
+    {
+     "title": "Projeção da Terra Igual",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_da_Terra_Igual",
+     "selected": true
+    },
+    {
+     "title": "Mapa Dymaxion",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mapa_Dymaxion",
+     "selected": true
+    },
+    {
+     "title": "Authagraph",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Authagraph",
+     "selected": true
+    },
+    {
+     "title": "Carta topográfica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Carta_topogr%C3%A1fica",
+     "selected": true
+    },
+    {
+     "title": "Mapa em alto relevo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mapa_em_alto_relevo",
+     "selected": true
+    },
+    {
+     "title": "Carta geológica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Carta_geol%C3%B3gica",
+     "selected": true
+    },
+    {
+     "title": "Carta náutica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Carta_n%C3%A1utica",
+     "selected": true
+    },
+    {
+     "title": "Mapa temático",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mapa_tem%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Cartograma",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cartograma",
+     "selected": true
+    },
+    {
+     "title": "Mapa meteorológico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mapa_meteorol%C3%B3gico",
+     "selected": true
+    },
+    {
+     "title": "Landsat",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Landsat",
+     "selected": true
+    },
+    {
+     "title": "Geoposicionamento",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Geoposicionamento",
+     "selected": true
+    },
+    {
+     "title": "Sistema de posicionamento global",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_de_posicionamento_global",
+     "selected": true
+    },
+    {
+     "title": "Localização e mapeamento simultâneos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Localiza%C3%A7%C3%A3o_e_mapeamento_simult%C3%A2neos",
+     "selected": true
+    },
+    {
+     "title": "Sistema de informação geográfica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_de_informa%C3%A7%C3%A3o_geogr%C3%A1fica",
+     "selected": true
+    },
+    {
+     "title": "Geomática",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Geom%C3%A1tica",
+     "selected": true
+    },
+    {
+     "title": "Bing Maps",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bing_Maps",
+     "selected": true
+    },
+    {
+     "title": "Google Earth",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Google_Earth",
+     "selected": true
+    },
+    {
+     "title": "Agência Nacional de Inteligência Geoespacial",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ag%C3%AAncia_Nacional_de_Intelig%C3%AAncia_Geoespacial",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "O que é um mapa?",
+     "level": 1,
+     "article_keys": [
+      "pt:title:cartografia",
+      "pt:title:mapa",
+      "pt:title:atlas (cartografia)",
+      "pt:title:globo terrestre",
+      "pt:title:mapa-múndi",
+      "pt:title:rosa dos ventos",
+      "pt:title:norte",
+      "pt:title:hemisfério ocidental",
+      "pt:title:geografia"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Dos primeiros mapas à Idade Média",
+     "level": 1,
+     "article_keys": [
+      "pt:title:dicearco",
+      "pt:title:eudoxo de cnido",
+      "pt:title:marino de tiro",
+      "pt:title:ptolemeu",
+      "pt:title:terra plana",
+      "pt:title:mapa t e o",
+      "pt:title:dreses",
+      "pt:title:portulano",
+      "pt:title:escola de maiorca"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Descobrimentos, globos e grandes atlas",
+     "level": 1,
+     "article_keys": [
+      "pt:title:gerardo mercator",
+      "pt:title:carta de cassini"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Latitude, longitude e navegação",
+     "level": 1,
+     "article_keys": [
+      "pt:title:coordenadas geográficas",
+      "pt:title:latitude",
+      "pt:title:paralelo",
+      "pt:title:círculo polar",
+      "pt:title:polo geográfico",
+      "pt:title:polo sul",
+      "pt:title:longitude",
+      "pt:title:meridiano (geografia)",
+      "pt:title:meridiano de greenwich",
+      "pt:title:círculo máximo",
+      "pt:title:loxodromia",
+      "pt:title:história da longitude",
+      "pt:title:longitude prize"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "As projeções cartográficas",
+     "level": 1,
+     "article_keys": [
+      "pt:title:projeção cartográfica",
+      "pt:title:projeção ortográfica",
+      "pt:title:anamorfose",
+      "pt:title:projeção de mercator",
+      "pt:title:universal transversa de mercator",
+      "pt:title:projeção cilíndrica de lambert",
+      "pt:title:projeção de gall-peters",
+      "pt:title:projeção cilíndrica equidistante",
+      "pt:title:projeção de albers",
+      "pt:title:projeção cônica conforme de lambert",
+      "pt:title:projeção de bonne",
+      "pt:title:projeção de werner",
+      "pt:title:projeção estereográfica",
+      "pt:title:projeção azimutal equidistante",
+      "pt:title:projeção gnomônica",
+      "pt:title:projeção de robinson",
+      "pt:title:projeção winke tripel",
+      "pt:title:projeção de mollweide",
+      "pt:title:projeção de eckert iv",
+      "pt:title:projeção de bottomley",
+      "pt:title:projeção da terra igual",
+      "pt:title:mapa dymaxion",
+      "pt:title:authagraph"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Mapas do relevo, do mar e mapas temáticos",
+     "level": 1,
+     "article_keys": [
+      "pt:title:carta topográfica",
+      "pt:title:mapa em alto relevo",
+      "pt:title:carta geológica",
+      "pt:title:carta náutica",
+      "pt:title:mapa temático",
+      "pt:title:cartograma",
+      "pt:title:mapa meteorológico"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Medir a Terra e cartografar hoje",
+     "level": 1,
+     "article_keys": [
+      "pt:title:landsat",
+      "pt:title:geoposicionamento",
+      "pt:title:sistema de posicionamento global",
+      "pt:title:localização e mapeamento simultâneos",
+      "pt:title:sistema de informação geográfica",
+      "pt:title:geomática",
+      "pt:title:bing maps",
+      "pt:title:google earth",
+      "pt:title:agência nacional de inteligência geoespacial"
+     ]
+    }
+   ],
+   "article_order": [
+    "pt:title:cartografia",
+    "pt:title:mapa",
+    "pt:title:atlas (cartografia)",
+    "pt:title:globo terrestre",
+    "pt:title:mapa-múndi",
+    "pt:title:rosa dos ventos",
+    "pt:title:norte",
+    "pt:title:hemisfério ocidental",
+    "pt:title:geografia",
+    "pt:title:dicearco",
+    "pt:title:eudoxo de cnido",
+    "pt:title:marino de tiro",
+    "pt:title:ptolemeu",
+    "pt:title:terra plana",
+    "pt:title:mapa t e o",
+    "pt:title:dreses",
+    "pt:title:portulano",
+    "pt:title:escola de maiorca",
+    "pt:title:gerardo mercator",
+    "pt:title:carta de cassini",
+    "pt:title:coordenadas geográficas",
+    "pt:title:latitude",
+    "pt:title:paralelo",
+    "pt:title:círculo polar",
+    "pt:title:polo geográfico",
+    "pt:title:polo sul",
+    "pt:title:longitude",
+    "pt:title:meridiano (geografia)",
+    "pt:title:meridiano de greenwich",
+    "pt:title:círculo máximo",
+    "pt:title:loxodromia",
+    "pt:title:história da longitude",
+    "pt:title:longitude prize",
+    "pt:title:projeção cartográfica",
+    "pt:title:projeção ortográfica",
+    "pt:title:anamorfose",
+    "pt:title:projeção de mercator",
+    "pt:title:universal transversa de mercator",
+    "pt:title:projeção cilíndrica de lambert",
+    "pt:title:projeção de gall-peters",
+    "pt:title:projeção cilíndrica equidistante",
+    "pt:title:projeção de albers",
+    "pt:title:projeção cônica conforme de lambert",
+    "pt:title:projeção de bonne",
+    "pt:title:projeção de werner",
+    "pt:title:projeção estereográfica",
+    "pt:title:projeção azimutal equidistante",
+    "pt:title:projeção gnomônica",
+    "pt:title:projeção de robinson",
+    "pt:title:projeção winke tripel",
+    "pt:title:projeção de mollweide",
+    "pt:title:projeção de eckert iv",
+    "pt:title:projeção de bottomley",
+    "pt:title:projeção da terra igual",
+    "pt:title:mapa dymaxion",
+    "pt:title:authagraph",
+    "pt:title:carta topográfica",
+    "pt:title:mapa em alto relevo",
+    "pt:title:carta geológica",
+    "pt:title:carta náutica",
+    "pt:title:mapa temático",
+    "pt:title:cartograma",
+    "pt:title:mapa meteorológico",
+    "pt:title:landsat",
+    "pt:title:geoposicionamento",
+    "pt:title:sistema de posicionamento global",
+    "pt:title:localização e mapeamento simultâneos",
+    "pt:title:sistema de informação geográfica",
+    "pt:title:geomática",
+    "pt:title:bing maps",
+    "pt:title:google earth",
+    "pt:title:agência nacional de inteligência geoespacial"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}
