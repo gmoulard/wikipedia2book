@@ -1,0 +1,772 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-kopruler",
+   "name": "Köprüler",
+   "book_title": "Köprüler",
+   "book_subtitle": "Kemerler, kablolar ve büyük geçişler",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Bir köprü nasıl ayakta durur, onu kim tasarlar? Roma kemerlerinden Malabadi’ye, Boğaz’daki asma köprülerden bugünün rekorlarına.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap köprüleri anlatır. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; maddeler burada yeniden seçildi: konuyla uzaktan ilgili olanlar çıkarıldı, Anadolu’nun tarihî köprüleri, İstanbul’un köprüleri, Mimar Sinan ve Mimar Hayreddin eklendi.\n\nKitap sekiz bölümden oluşur. Birinci bölüm köprü türlerini ayırt eder: kemer, asma, konsol, makaslı ve baskül köprüler, viyadükler, su kemerleri. İkincisi betonu, çeliği, kirişi, kemeri ve köprüye etki eden kuvvetleri açıklar. Üçüncüsü mimarları ve mühendisleri tanıtır. Dördüncü bölüm Cendere’den Malabadi’ye, Mostar’dan Varda’ya uzanır; beşincisi İstanbul’daki köprüleri ve Türkiye’nin yeni büyük geçişlerini toplar. Son üç bölüm Avrupa’nın, Amerika ile Avustralya’nın ve Asya’nın ünlü köprülerini gezdirir.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta Hollanda’daki bir metro viyadüğü, son sayfada Fransa’daki Pont du Gard görülür. Kitap, Orhan Veli Kanık’ın Vikikaynak’ta yer alan “Galata Köprüsü” şiiriyle biter: şair köprünün üzerinde durup gelip geçenleri, balıkları ve vapurları seyreder.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Uzunluk ve yükseklik rekorları çabuk eskir.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Galata Köprüsü — Orhan Veli Kanık\n\nDikilir Köprü üzerine,\nKeyifle seyrederim hepinizi.\nKiminiz kürek çeker, sıya sıya;\nKiminiz midye çıkarır dubalardan;\nKiminiz dümen tutar mavnalarda;\nKiminiz çımacıdır halat başında;\nKiminiz kuştur, uçar, şairâne;\nKiminiz balıktır, pırıl pırıl;\nKiminiz vapur, kiminiz şamandıra;\nKiminiz bulut, havalarda;\nKiminiz çatanadır, kırdığı gibi bacayı,\nŞıp diye geçer Köprü'nün altından;\nKiminiz düdüktür, öter;\nKiminiz dumandır, tüter;\nAma hepiniz, hepiniz...\nHepiniz geçim derdinde.\nBir ben miyim keyif ehli, içinizde?\nBakmayın, gün olur, ben de\nBir şiir söylerim belki sizlere dair;\nElime üç beş kuruş geçer;\nKarnım doyar benim de.\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Galata_K%C3%B6pr%C3%BCs%C3%BC",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Köprü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Kemer köprü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kemer_k%C3%B6pr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Asma köprü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asma_k%C3%B6pr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Konsol köprü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Konsol_k%C3%B6pr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Makaslı köprü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Makasl%C4%B1_k%C3%B6pr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Baskül köprü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bask%C3%BCl_k%C3%B6pr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "İnka halat köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0nka_halat_k%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Viyadük",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Viyad%C3%BCk",
+     "selected": true
+    },
+    {
+     "title": "Su kemeri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Su_kemeri",
+     "selected": true
+    },
+    {
+     "title": "Sivil mühendislik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sivil_m%C3%BChendislik",
+     "selected": true
+    },
+    {
+     "title": "Beton",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beton",
+     "selected": true
+    },
+    {
+     "title": "Çimento",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87imento",
+     "selected": true
+    },
+    {
+     "title": "Betonarme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Betonarme",
+     "selected": true
+    },
+    {
+     "title": "Çelik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87elik",
+     "selected": true
+    },
+    {
+     "title": "Kiriş (mimarlık)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kiri%C5%9F_%28mimarl%C4%B1k%29",
+     "selected": true
+    },
+    {
+     "title": "Kemer (mimarlık)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kemer_%28mimarl%C4%B1k%29",
+     "selected": true
+    },
+    {
+     "title": "Korozyon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Korozyon",
+     "selected": true
+    },
+    {
+     "title": "Rezonans (fizik)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Rezonans_%28fizik%29",
+     "selected": true
+    },
+    {
+     "title": "Rüzgâr tüneli",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCneli",
+     "selected": true
+    },
+    {
+     "title": "Mimar Hayreddin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mimar_Hayreddin",
+     "selected": true
+    },
+    {
+     "title": "Mimar Sinan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mimar_Sinan",
+     "selected": true
+    },
+    {
+     "title": "Claude-Louis Navier",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Claude-Louis_Navier",
+     "selected": true
+    },
+    {
+     "title": "Thomas Telford",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Thomas_Telford",
+     "selected": true
+    },
+    {
+     "title": "Gustave Eiffel",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gustave_Eiffel",
+     "selected": true
+    },
+    {
+     "title": "Santiago Calatrava",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Santiago_Calatrava",
+     "selected": true
+    },
+    {
+     "title": "Cendere Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cendere_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Bozdoğan Kemeri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bozdo%C4%9Fan_Kemeri",
+     "selected": true
+    },
+    {
+     "title": "Taşköprü (Adana)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ta%C5%9Fk%C3%B6pr%C3%BC_%28Adana%29",
+     "selected": true
+    },
+    {
+     "title": "Malabadi Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Malabadi_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Dicle Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dicle_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Irgandı Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Irgand%C4%B1_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Mağlova Kemeri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ma%C4%9Flova_Kemeri",
+     "selected": true
+    },
+    {
+     "title": "Kanunî Sultan Süleyman Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kanun%C3%AE_Sultan_S%C3%BCleyman_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Mostar Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mostar_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Meriç Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Meri%C3%A7_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Varda Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Varda_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Galata Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Galata_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Atatürk Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Atat%C3%BCrk_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Haliç Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hali%C3%A7_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Haliç Metro Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hali%C3%A7_Metro_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "15 Temmuz Şehitler Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/15_Temmuz_%C5%9Eehitler_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Fatih Sultan Mehmet Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fatih_Sultan_Mehmet_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Yavuz Sultan Selim Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yavuz_Sultan_Selim_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Osmangazi Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Osmangazi_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "1915 Çanakkale Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/1915_%C3%87anakkale_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Nissibi Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nissibi_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Kömürhan Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C3%B6m%C3%BCrhan_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Pont du Gard",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pont_du_Gard",
+     "selected": true
+    },
+    {
+     "title": "Karl Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Karl_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Ponte Vecchio",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ponte_Vecchio",
+     "selected": true
+    },
+    {
+     "title": "Rialto Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Rialto_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Ahlar Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ahlar_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Pont Neuf",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pont_Neuf",
+     "selected": true
+    },
+    {
+     "title": "Londra Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Londra_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Forth Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Forth_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Humber Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Humber_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Normandiya Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Normandiya_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Büyük Kemer Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Kemer_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Rion-Antirion Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Rion-Antirion_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Millau Viyadüğü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Millau_Viyad%C3%BC%C4%9F%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Üç Ülke Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_%C3%9Clke_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Brooklyn Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Brooklyn_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "San Francisco-Oakland Körfez Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/San_Francisco-Oakland_K%C3%B6rfez_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "George Washington Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/George_Washington_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Golden_Gate_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Sidney Liman Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sidney_Liman_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Akashi Kaikyō Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akashi_Kaiky%C5%8D_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Tatara Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tatara_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Tokyo Gate Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tokyo_Gate_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Yi Sun-sin Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yi_Sun-sin_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Incheon Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Incheon_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Russki Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Russki_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Tsing Ma Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tsing_Ma_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Sidu Nehri Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sidu_Nehri_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Hangzhou Körfezi Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hangzhou_K%C3%B6rfezi_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Danyang-Kunshan Köprüsü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Danyang-Kunshan_K%C3%B6pr%C3%BCs%C3%BC",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Köprü türleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:köprü",
+      "tr:title:kemer köprü",
+      "tr:title:asma köprü",
+      "tr:title:konsol köprü",
+      "tr:title:makaslı köprü",
+      "tr:title:baskül köprü",
+      "tr:title:i̇nka halat köprüsü",
+      "tr:title:viyadük",
+      "tr:title:su kemeri"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Malzemeler, parçalar ve kuvvetler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:sivil mühendislik",
+      "tr:title:beton",
+      "tr:title:çimento",
+      "tr:title:betonarme",
+      "tr:title:çelik",
+      "tr:title:kiriş (mimarlık)",
+      "tr:title:kemer (mimarlık)",
+      "tr:title:korozyon",
+      "tr:title:rezonans (fizik)",
+      "tr:title:rüzgâr tüneli"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Mimarlar ve mühendisler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:mimar hayreddin",
+      "tr:title:mimar sinan",
+      "tr:title:claude-louis navier",
+      "tr:title:thomas telford",
+      "tr:title:gustave eiffel",
+      "tr:title:santiago calatrava"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Anadolu’nun ve Osmanlı’nın köprüleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:cendere köprüsü",
+      "tr:title:bozdoğan kemeri",
+      "tr:title:taşköprü (adana)",
+      "tr:title:malabadi köprüsü",
+      "tr:title:dicle köprüsü",
+      "tr:title:irgandı köprüsü",
+      "tr:title:mağlova kemeri",
+      "tr:title:kanunî sultan süleyman köprüsü",
+      "tr:title:mostar köprüsü",
+      "tr:title:meriç köprüsü",
+      "tr:title:varda köprüsü"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "İstanbul’un ve bugünün Türkiye’sinin köprüleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:galata köprüsü",
+      "tr:title:atatürk köprüsü",
+      "tr:title:haliç köprüsü",
+      "tr:title:haliç metro köprüsü",
+      "tr:title:15 temmuz şehitler köprüsü",
+      "tr:title:fatih sultan mehmet köprüsü",
+      "tr:title:yavuz sultan selim köprüsü",
+      "tr:title:osmangazi köprüsü",
+      "tr:title:1915 çanakkale köprüsü",
+      "tr:title:nissibi köprüsü",
+      "tr:title:kömürhan köprüsü"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Avrupa’nın köprüleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:pont du gard",
+      "tr:title:karl köprüsü",
+      "tr:title:ponte vecchio",
+      "tr:title:rialto köprüsü",
+      "tr:title:ahlar köprüsü",
+      "tr:title:pont neuf",
+      "tr:title:londra köprüsü",
+      "tr:title:forth köprüsü",
+      "tr:title:humber köprüsü",
+      "tr:title:normandiya köprüsü",
+      "tr:title:büyük kemer köprüsü",
+      "tr:title:rion-antirion köprüsü",
+      "tr:title:millau viyadüğü",
+      "tr:title:üç ülke köprüsü"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Amerika ve Avustralya",
+     "level": 1,
+     "article_keys": [
+      "tr:title:brooklyn köprüsü",
+      "tr:title:san francisco-oakland körfez köprüsü",
+      "tr:title:george washington köprüsü",
+      "tr:title:golden gate köprüsü",
+      "tr:title:sidney liman köprüsü"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Asya’nın büyük köprüleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:akashi kaikyō köprüsü",
+      "tr:title:tatara köprüsü",
+      "tr:title:tokyo gate köprüsü",
+      "tr:title:yi sun-sin köprüsü",
+      "tr:title:incheon köprüsü",
+      "tr:title:russki köprüsü",
+      "tr:title:tsing ma köprüsü",
+      "tr:title:sidu nehri köprüsü",
+      "tr:title:hangzhou körfezi köprüsü",
+      "tr:title:danyang-kunshan köprüsü"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:köprü",
+    "tr:title:kemer köprü",
+    "tr:title:asma köprü",
+    "tr:title:konsol köprü",
+    "tr:title:makaslı köprü",
+    "tr:title:baskül köprü",
+    "tr:title:i̇nka halat köprüsü",
+    "tr:title:viyadük",
+    "tr:title:su kemeri",
+    "tr:title:sivil mühendislik",
+    "tr:title:beton",
+    "tr:title:çimento",
+    "tr:title:betonarme",
+    "tr:title:çelik",
+    "tr:title:kiriş (mimarlık)",
+    "tr:title:kemer (mimarlık)",
+    "tr:title:korozyon",
+    "tr:title:rezonans (fizik)",
+    "tr:title:rüzgâr tüneli",
+    "tr:title:mimar hayreddin",
+    "tr:title:mimar sinan",
+    "tr:title:claude-louis navier",
+    "tr:title:thomas telford",
+    "tr:title:gustave eiffel",
+    "tr:title:santiago calatrava",
+    "tr:title:cendere köprüsü",
+    "tr:title:bozdoğan kemeri",
+    "tr:title:taşköprü (adana)",
+    "tr:title:malabadi köprüsü",
+    "tr:title:dicle köprüsü",
+    "tr:title:irgandı köprüsü",
+    "tr:title:mağlova kemeri",
+    "tr:title:kanunî sultan süleyman köprüsü",
+    "tr:title:mostar köprüsü",
+    "tr:title:meriç köprüsü",
+    "tr:title:varda köprüsü",
+    "tr:title:galata köprüsü",
+    "tr:title:atatürk köprüsü",
+    "tr:title:haliç köprüsü",
+    "tr:title:haliç metro köprüsü",
+    "tr:title:15 temmuz şehitler köprüsü",
+    "tr:title:fatih sultan mehmet köprüsü",
+    "tr:title:yavuz sultan selim köprüsü",
+    "tr:title:osmangazi köprüsü",
+    "tr:title:1915 çanakkale köprüsü",
+    "tr:title:nissibi köprüsü",
+    "tr:title:kömürhan köprüsü",
+    "tr:title:pont du gard",
+    "tr:title:karl köprüsü",
+    "tr:title:ponte vecchio",
+    "tr:title:rialto köprüsü",
+    "tr:title:ahlar köprüsü",
+    "tr:title:pont neuf",
+    "tr:title:londra köprüsü",
+    "tr:title:forth köprüsü",
+    "tr:title:humber köprüsü",
+    "tr:title:normandiya köprüsü",
+    "tr:title:büyük kemer köprüsü",
+    "tr:title:rion-antirion köprüsü",
+    "tr:title:millau viyadüğü",
+    "tr:title:üç ülke köprüsü",
+    "tr:title:brooklyn köprüsü",
+    "tr:title:san francisco-oakland körfez köprüsü",
+    "tr:title:george washington köprüsü",
+    "tr:title:golden gate köprüsü",
+    "tr:title:sidney liman köprüsü",
+    "tr:title:akashi kaikyō köprüsü",
+    "tr:title:tatara köprüsü",
+    "tr:title:tokyo gate köprüsü",
+    "tr:title:yi sun-sin köprüsü",
+    "tr:title:incheon köprüsü",
+    "tr:title:russki köprüsü",
+    "tr:title:tsing ma köprüsü",
+    "tr:title:sidu nehri köprüsü",
+    "tr:title:hangzhou körfezi köprüsü",
+    "tr:title:danyang-kunshan köprüsü"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

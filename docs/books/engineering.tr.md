@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FVikipedi%3AKitaplar%2Fsilah_%25C3%25A7e%25C5%259Fitleri"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/AK-47_assault_rifle.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Silah Çeşitleri</h4><p class="sub">Tüfekler ve makineli tüfekler</p><p class="note">AK-47’den Vickers’e ateşli silahlar.</p><p class="note count">30 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Vikipedi:Kitaplar/silah_%C3%A7e%C5%9Fitleri">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FVikipedi%3AKitaplar%2Fsilah_%25C3%25A7e%25C5%259Fitleri">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fkopruler.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Köprüler</h4><p class="sub">Kemerler, kablolar ve büyük geçişler</p><p class="note">Bir köprü nasıl ayakta durur, onu kim tasarlar? Roma kemerlerinden Malabadi’ye, Boğaz’daki asma köprülerden bugünün rekorlarına.</p><p class="note count">76 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fkopruler.json">Aç</a><a class="yaml" href="catalogue/tr/kopruler.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.
