@@ -399,6 +399,30 @@ class PdfStreamTest(unittest.TestCase):
             self.assertEqual(response.headers["cache-control"], "no-cache")
         self.assertNotIn("cache-control", self.client.get("/api/version").headers)
 
+    def test_a_browser_that_opens_a_pdf_link_gets_the_progress_page(self):
+        browser = {"accept": "text/html,application/xhtml+xml,*/*;q=0.8"}
+        links = ("/api/pdf/from-source?source=Chat", "/api/pdf/from-link?book=abc", "/api/pdf/from-json?url=https://example.org/x.json", "/api/books/generate-from-wikipedia-book?url=x")
+        with patch.object(main.GENERATION_LIMITS, "admit", side_effect=AssertionError("la page ne doit pas compter comme une génération")):
+            for link in links:
+                with self.subTest(link=link):
+                    response = self.client.get(link, headers=browser)
+                    self.assertEqual(response.status_code, 200)
+                    self.assertIn('src="/static/generation.js"', response.text)
+                    self.assertEqual((response.headers["cache-control"], response.headers["vary"]), ("no-store", "Accept"))
+        self.assertEqual(self.client.get("/api/version", headers=browser).headers["content-type"], "application/json")
+
+    def test_a_pdf_link_sends_its_steps_then_the_pdf(self):
+        book = main.encode_book(main.Project.model_validate(_project()))
+        response = self.client.get("/api/pdf/from-link", params={"book": book, "progress": "1"}, headers={"accept": "text/html"})
+        self.assertEqual(response.headers["content-type"], "application/x-ndjson")
+        lines, _, pdf = response.content.partition(b"%PDF-")
+        events = [json.loads(line) for line in lines.splitlines()]
+        self.assertEqual({event["type"] for event in events}, {"progress", "done"})
+        self.assertTrue(events[-1]["name"].endswith(".pdf"))
+        self.assertEqual(events[-1]["size"], len(pdf) + 5)
+        direct = self.client.get("/api/pdf/from-link", params={"book": book})
+        self.assertEqual(direct.headers["content-type"], "application/pdf")
+
     def test_home_page_app_and_faq_are_separate_pages(self):
         pages = {path: self.client.get(path).text for path in ("/", "/app", "/faq")}
         self.assertIn('href="/app"', pages["/"])

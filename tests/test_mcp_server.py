@@ -173,9 +173,9 @@ class McpEndpointTest(unittest.TestCase):
 
     def test_a_link_is_not_written_in_the_access_log(self):
         with self.assertLogs("uvicorn.access", "INFO") as logs:
-            for path in ("/api/pdf/from-link?language=fr&book=secret", "/api/search?query=chat"):
+            for path in ("/api/pdf/from-link?language=fr&book=secret", "/api/pdf/from-link?language=fr&book=secret&progress=1", "/api/search?query=chat"):
                 logging.getLogger("uvicorn.access").info('%s - "%s %s HTTP/%s" %d', "1.2.3.4:5", "GET", path, "1.1", 200)
-        self.assertEqual([record.args[2] for record in logs.records], ["/api/pdf/from-link", "/api/search?query=chat"])
+        self.assertEqual([record.args[2] for record in logs.records], ["/api/pdf/from-link", "/api/pdf/from-link?progress=1", "/api/search?query=chat"])
 
     def test_bad_links_are_refused(self):
         good = encode_book(Project.model_validate(BOOK))
