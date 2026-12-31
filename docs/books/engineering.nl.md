@@ -32,5 +32,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FTransmissielijnen"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Transmissielijnen</h4><p class="sub">Signalen over kabels</p><p class="note">Telegraafvergelijkingen, Smith-chart en impedantie.</p><p class="note count">18 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Transmissielijnen">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FTransmissielijnen">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fbruggen.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>Bruggen</h4><p class="sub">Bogen, kabels en grote overspanningen</p><p class="note">Hoe een brug in elkaar zit, wie ze ontwierp en welke de beroemdste zijn, van Romeinse bogen tot hangbruggen over zee, met een hoofdstuk over Nederland en België.</p><p class="note count">125 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Fbruggen.json">Openen</a><a class="yaml" href="catalogue/nl/bruggen.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.
