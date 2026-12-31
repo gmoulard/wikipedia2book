@@ -10,6 +10,8 @@ nav_exclude: true
 
 <p><a href="./">← Semua tema</a></p>
 
-Buku akan segera hadir.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fbola-basket.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Bola Basket</h4><p class="sub">Dari James Naismith sampai NBA dan Indonesia</p><p class="note">Aturan dan posisi pemain, klub NBA, para legenda, turnamen besar, bola basket di Indonesia dan Prancis, serta bentuk permainan lainnya.</p><p class="note count">74 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fbola-basket.json">Buka</a><a class="yaml" href="catalogue/id/bola-basket.yaml">YAML</a></p></div>
+</div>
 
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.
