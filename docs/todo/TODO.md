@@ -19,7 +19,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot30 · claude/zealous-fermi-gzczyj · 2026-12-30 16:40 |
 | LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [~] agent-lot32-de-b71 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
-| LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot33 · claude/zealous-fermi-gzczyj · 2026-12-30 16:38 |
+| LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
 | LOT-34 | Bibliothèque des livres existants : néerlandais (nl) | TODO-30dec26-09:54-230 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [~] agent-lot35-tr-7k3 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
 | LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
@@ -62,14 +62,14 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [ ] |
 | LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [ ] |
 | LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [?] |
-| LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot54 · claude/zealous-fermi-gzczyj · 2026-12-31 06:04 |
+| LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [?] |
 | LOT-55 | Livres générés (MCP) en arabe : 10 livres (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [ ] |
 | LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [ ] |
 | LOT-57 | Livres générés (MCP) en russe : 10 livres (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [ ] |
 | LOT-58 | Livres générés (MCP) en polonais : 10 livres (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [ ] |
 | LOT-59 | Livres générés (MCP) en indonésien : 10 livres (id) | TODO-30dec26-16:50-773 | LOT-49, LOT-42 | [ ] |
 | LOT-60 | Livres générés (MCP) en tchèque : 10 livres (cs) | TODO-30dec26-16:50-633 | LOT-49, LOT-43 | [ ] |
-| LOT-61 | Livres générés (MCP) en coréen : 10 livres (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [ ] |
+| LOT-61 | Livres générés (MCP) en coréen : 10 livres (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot61 · claude/zealous-fermi-gzczyj · 2026-12-31 06:21 |
 | LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [ ] |
 | LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [ ] |
 | LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [ ] |
@@ -115,7 +115,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-463](item/TODO-30dec26-00h25-463.md)**: Livre « Les roses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-931](item/TODO-30dec26-00h25-931.md)**: Livre « Les orchidées » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-621](item/TODO-30dec26-00h25-621.md)**: Livre « Les bonsaïs » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
-- [~] **[TODO-30dec26-00:25-101](item/TODO-30dec26-00h25-101.md)**: Livre « Les plantes carnivores » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-101](item/TODO-30dec26-00h25-101.md)**: Livre « Les plantes carnivores » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-158](item/TODO-30dec26-00h25-158.md)**: Livre « Les fougères et les mousses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-7](item/TODO-30dec26-00h25-7.md)**: Livre « Les plantes toxiques » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-265](item/TODO-30dec26-00h25-265.md)**: Livre « La permaculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
@@ -137,17 +137,17 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-133](item/TODO-30dec26-00h25-133.md)**: Livre « Le sommeil » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-114](item/TODO-30dec26-00h25-114.md)**: Livre « Les vaccins » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-906](item/TODO-30dec26-00h25-906.md)**: Livre « Les épidémies » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
-- [ ] **[TODO-30dec26-00:25-484](item/TODO-30dec26-00h25-484.md)**: Livre « Wikipédia et les communs » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-85](item/TODO-30dec26-00h25-85.md)**: Livre « L'art moderne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-135](item/TODO-30dec26-00h25-135.md)**: Livre « La sculpture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-246](item/TODO-30dec26-00h25-246.md)**: Livre « Les contes et légendes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-379](item/TODO-30dec26-00h25-379.md)**: Livre « Les migrations humaines » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-807](item/TODO-30dec26-00h25-807.md)**: Livre « Les jeux de cartes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-949](item/TODO-30dec26-00h25-949.md)**: Livre « Les femmes scientifiques » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-484](item/TODO-30dec26-00h25-484.md)**: Livre « Wikipédia et les communs » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
+- [~] **[TODO-30dec26-00:25-85](item/TODO-30dec26-00h25-85.md)**: Livre « L'art moderne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
+- [~] **[TODO-30dec26-00:25-135](item/TODO-30dec26-00h25-135.md)**: Livre « La sculpture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
+- [~] **[TODO-30dec26-00:25-246](item/TODO-30dec26-00h25-246.md)**: Livre « Les contes et légendes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
+- [~] **[TODO-30dec26-00:25-379](item/TODO-30dec26-00h25-379.md)**: Livre « Les migrations humaines » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
+- [~] **[TODO-30dec26-00:25-807](item/TODO-30dec26-00h25-807.md)**: Livre « Les jeux de cartes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
+- [~] **[TODO-30dec26-00:25-949](item/TODO-30dec26-00h25-949.md)**: Livre « Les femmes scientifiques » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:26-562](item/TODO-30dec26-00h26-562.md)**: Livre « La sexualité » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
-- [ ] **[TODO-30dec26-00:26-316](item/TODO-30dec26-00h26-316.md)**: Livre « Le BDSM » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:26-21](item/TODO-30dec26-00h26-21.md)**: Livre « La littérature érotique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-09:40-200](item/TODO-30dec26-09h40-200.md)**: Livre « Le libertinage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:26-316](item/TODO-30dec26-00h26-316.md)**: Livre « Le BDSM » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:26-21](item/TODO-30dec26-00h26-21.md)**: Livre « La littérature érotique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-09:40-200](item/TODO-30dec26-09h40-200.md)**: Livre « Le libertinage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-09:54-961](item/TODO-30dec26-09h54-961.md)**: Bibliothèque en anglais : les livres existants des contributeurs (en) (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-09:54-253](item/TODO-30dec26-09h54-253.md)**: Bibliothèque en espagnol : les livres existants des contributeurs (es) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [~] **[TODO-30dec26-09:54-283](item/TODO-30dec26-09h54-283.md)**: Bibliothèque en italien : les livres existants des contributeurs (it) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
@@ -168,7 +168,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-16:50-170](item/TODO-30dec26-16h50-170.md)**: Livres générés (MCP) en portugais : 10 livres (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-994.
 - [ ] **[TODO-30dec26-16:50-583](item/TODO-30dec26-16h50-583.md)**: Livres générés (MCP) en néerlandais : 10 livres (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-230.
 - [ ] **[TODO-30dec26-16:50-607](item/TODO-30dec26-16h50-607.md)**: Livres générés (MCP) en turc : 10 livres (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-38.
-- [ ] **[TODO-30dec26-16:50-350](item/TODO-30dec26-16h50-350.md)**: Livres générés (MCP) en japonais : 10 livres (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-417.
 - [ ] **[TODO-30dec26-16:50-178](item/TODO-30dec26-16h50-178.md)**: Livres générés (MCP) en arabe : 10 livres (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-928.
 - [ ] **[TODO-30dec26-16:50-646](item/TODO-30dec26-16h50-646.md)**: Livres générés (MCP) en persan : 10 livres (fa) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-344.
 - [ ] **[TODO-30dec26-16:50-624](item/TODO-30dec26-16h50-624.md)**: Livres générés (MCP) en russe : 10 livres (ru) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-479.

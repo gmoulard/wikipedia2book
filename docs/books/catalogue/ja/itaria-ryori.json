@@ -1,0 +1,1969 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-itaria-ryori",
+   "name": "イタリア料理",
+   "book_title": "イタリア料理",
+   "book_subtitle": "食べ物と飲み物：パスタ、ピザ、チーズ、ティラミス……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "古代ローマの食卓から今日のピッツェリアまで。パスタとソース、パン、チーズ、地方の味、菓子、コーヒーとワインを集めました。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。残った記事は209本です。\n\n第1章は歴史の章で、古代ローマの料理、料理書を残した人びと、スローフードなどを紹介します。そのあとは料理の種類ごとに進みます。さまざまな形のパスタ、詰め物パスタとソース、ピザとパン、リゾットやスープや肉料理、チーズとハムの順です。第7章ではナポリやシチリアなど地方の料理に触れ、最後の章では菓子、コーヒー、酒を取り上げます。順に読むほか、料理の前にパスタやソースの名前を調べたり、レストランで見かけた一皿を探したりするのにも使えます。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙はナポリのピッツァ・マルゲリータ、最後のページは家庭で作った生パスタです。結びには、萩原朔太郎の詩「閑雅な食慾」を選びました。松林の中のカフェで、ゆったりと食事を楽しむ詩です。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 レシピ集ではないため、正確な分量や手順はほとんど書かれていません。料理の名前の表記は一つではなく、各記事の題名をそのまま使っています。最後の章には酒の記事も含まれます。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "閑雅な食慾 — 萩原朔太郎\n\n松林の中を歩いて\nあかるい氣分の珈琲店（かふえ）をみた。\n遠く市街を離れたところで\nだれも訪づれてくるひとさへなく\n林間の　かくされた　追憶の夢の中の珈琲店（かふえ）である。\nをとめは戀戀の羞をふくんで\nあけぼののやうに爽快な　別製の皿を運んでくる仕組\n私はゆつたりとふほふくを取つて\nおむれつ　ふらいの類を喰べた。\n空には白い雲が浮んで\nたいそう閑雅な食慾である。\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E9%9D%92%E7%8C%AB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "イタリア料理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E6%96%99%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "古代ローマの料理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BB%A3%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AE%E6%96%99%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "アピキウス (書物)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%94%E3%82%AD%E3%82%A6%E3%82%B9_%28%E6%9B%B8%E7%89%A9%29",
+     "selected": true
+    },
+    {
+     "title": "バルトロメオ・スカッピ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%88%E3%83%AD%E3%83%A1%E3%82%AA%E3%83%BB%E3%82%B9%E3%82%AB%E3%83%83%E3%83%94",
+     "selected": true
+    },
+    {
+     "title": "ペッレグリーノ・アルトゥージ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%83%E3%83%AC%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%8E%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%88%E3%82%A5%E3%83%BC%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "イタリア系アメリカ料理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E7%B3%BB%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%96%99%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "地中海食",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%AD%E6%B5%B7%E9%A3%9F",
+     "selected": true
+    },
+    {
+     "title": "スローフード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%95%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "デノミナツィオーネ・ディ・オリージネ・プロテッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%8E%E3%83%9F%E3%83%8A%E3%83%84%E3%82%A3%E3%82%AA%E3%83%BC%E3%83%8D%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%82%AA%E3%83%AA%E3%83%BC%E3%82%B8%E3%83%8D%E3%83%BB%E3%83%97%E3%83%AD%E3%83%86%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "トラットリア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%83%E3%83%88%E3%83%AA%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "オステリア・フランチェスカーナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%B9%E3%83%86%E3%83%AA%E3%82%A2%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%82%A7%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "マッシモ・ボットゥーラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A2%E3%83%BB%E3%83%9C%E3%83%83%E3%83%88%E3%82%A5%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "アンティパスト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%91%E3%82%B9%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "Eataly",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Eataly",
+     "selected": true
+    },
+    {
+     "title": "マルクス・ガビウス・アピシウス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%AC%E3%83%93%E3%82%A6%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%94%E3%82%B7%E3%82%A6%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "パスタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B9%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "アルデンテ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%87%E3%83%B3%E3%83%86",
+     "selected": true
+    },
+    {
+     "title": "バリラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AA%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "ディ・チェコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A3%E3%83%BB%E3%83%81%E3%82%A7%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "スパゲッティ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%91%E3%82%B2%E3%83%83%E3%83%86%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "リングイネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%A4%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "ブカティーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%82%AB%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "タリアテッレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%86%E3%83%83%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "フェットゥチーネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%83%E3%83%88%E3%82%A5%E3%83%81%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "パッパルデッレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%83%91%E3%83%AB%E3%83%87%E3%83%83%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "ピチ (パスタ)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%81_%28%E3%83%91%E3%82%B9%E3%82%BF%29",
+     "selected": true
+    },
+    {
+     "title": "ペンネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%B3%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "リガトーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AC%E3%83%88%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "マカロニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "パッケリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "フジッリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%83%83%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "ファルファッレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%AB%E3%83%95%E3%82%A1%E3%83%83%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "オレッキエッテ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AC%E3%83%83%E3%82%AD%E3%82%A8%E3%83%83%E3%83%86",
+     "selected": true
+    },
+    {
+     "title": "カヴァタッピ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B4%E3%82%A1%E3%82%BF%E3%83%83%E3%83%94",
+     "selected": true
+    },
+    {
+     "title": "リゾーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "ピッツォッケリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%83%E3%83%84%E3%82%A9%E3%83%83%E3%82%B1%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "テスタローリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%B9%E3%82%BF%E3%83%AD%E3%83%BC%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "パッサテッリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%82%B5%E3%83%86%E3%83%83%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "ラビオリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%93%E3%82%AA%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "トルテリーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%83%86%E3%83%AA%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "トルテッローニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%83%86%E3%83%83%E3%83%AD%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "アニョロッティ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8B%E3%83%A7%E3%83%AD%E3%83%83%E3%83%86%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "カソンチェッリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BD%E3%83%B3%E3%83%81%E3%82%A7%E3%83%83%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "カネロニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8D%E3%83%AD%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "ラザニア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B6%E3%83%8B%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "ニョッキ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A7%E3%83%83%E3%82%AD",
+     "selected": true
+    },
+    {
+     "title": "カルボナーラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%9C%E3%83%8A%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "カチョエペペ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%81%E3%83%A7%E3%82%A8%E3%83%9A%E3%83%9A",
+     "selected": true
+    },
+    {
+     "title": "アマトリチャーナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%88%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "プッタネスカ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%83%E3%82%BF%E3%83%8D%E3%82%B9%E3%82%AB",
+     "selected": true
+    },
+    {
+     "title": "ヴォンゴレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A9%E3%83%B3%E3%82%B4%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "アーリオ・オーリオ・エ・ペペロンチーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%AA%E3%82%AA%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%AA%E3%82%AA%E3%83%BB%E3%82%A8%E3%83%BB%E3%83%9A%E3%83%9A%E3%83%AD%E3%83%B3%E3%83%81%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "アラビアータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%83%93%E3%82%A2%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "パスタ・アッラ・ノルマ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B9%E3%82%BF%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%83%8E%E3%83%AB%E3%83%9E",
+     "selected": true
+    },
+    {
+     "title": "フェットゥチーネ・アルフレード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%83%E3%83%88%E3%82%A5%E3%83%81%E3%83%BC%E3%83%8D%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%95%E3%83%AC%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "ボロネーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%AD%E3%83%8D%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "ラグーソース",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%BC%E3%82%BD%E3%83%BC%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "パスタ・エ・ファジョーリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B9%E3%82%BF%E3%83%BB%E3%82%A8%E3%83%BB%E3%83%95%E3%82%A1%E3%82%B8%E3%83%A7%E3%83%BC%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "パスタ・アル・ポモドーロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B9%E3%82%BF%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%BB%E3%83%9D%E3%83%A2%E3%83%89%E3%83%BC%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "トマトソース",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%9E%E3%83%88%E3%82%BD%E3%83%BC%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "マリナーラソース",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%8A%E3%83%BC%E3%83%A9%E3%82%BD%E3%83%BC%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ペスト・アッラ・ジェノヴェーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%B9%E3%83%88%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%8E%E3%83%B4%E3%82%A7%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "ペスト・アッラ・トラパネーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%B9%E3%83%88%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%83%88%E3%83%A9%E3%83%91%E3%83%8D%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "バーニャ・カウダ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%83%8B%E3%83%A3%E3%83%BB%E3%82%AB%E3%82%A6%E3%83%80",
+     "selected": true
+    },
+    {
+     "title": "ラグー・ナポレターノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%BC%E3%83%BB%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%BF%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "リガトーニ・コン・ラ・パヤータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AC%E3%83%88%E3%83%BC%E3%83%8B%E3%83%BB%E3%82%B3%E3%83%B3%E3%83%BB%E3%83%A9%E3%83%BB%E3%83%91%E3%83%A4%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "スーゴ・アッラ・ジェノヴェーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%82%B4%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%8E%E3%83%B4%E3%82%A7%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "ピザ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%B6",
+     "selected": true
+    },
+    {
+     "title": "ナポリピッツァ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AA%E3%83%94%E3%83%83%E3%83%84%E3%82%A1",
+     "selected": true
+    },
+    {
+     "title": "ピザの歴史",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%B6%E3%81%AE%E6%AD%B4%E5%8F%B2",
+     "selected": true
+    },
+    {
+     "title": "マルゲリータ (ピッツァ)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B2%E3%83%AA%E3%83%BC%E3%82%BF_%28%E3%83%94%E3%83%83%E3%83%84%E3%82%A1%29",
+     "selected": true
+    },
+    {
+     "title": "ピッツァ・クワトロ・スタジオーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%83%E3%83%84%E3%82%A1%E3%83%BB%E3%82%AF%E3%83%AF%E3%83%88%E3%83%AD%E3%83%BB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "クワトロフォルマッジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AF%E3%83%88%E3%83%AD%E3%83%95%E3%82%A9%E3%83%AB%E3%83%9E%E3%83%83%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "カルツォーネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%84%E3%82%A9%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "ピッツェリア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%83%E3%83%84%E3%82%A7%E3%83%AA%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "ニューヨーク風ピッツァ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E9%A2%A8%E3%83%94%E3%83%83%E3%83%84%E3%82%A1",
+     "selected": true
+    },
+    {
+     "title": "シカゴ風ピザ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%AB%E3%82%B4%E9%A2%A8%E3%83%94%E3%82%B6",
+     "selected": true
+    },
+    {
+     "title": "フォカッチャ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%82%AB%E3%83%83%E3%83%81%E3%83%A3",
+     "selected": true
+    },
+    {
+     "title": "ピアーダ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A2%E3%83%BC%E3%83%80",
+     "selected": true
+    },
+    {
+     "title": "ニョッコ・フリット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A7%E3%83%83%E3%82%B3%E3%83%BB%E3%83%95%E3%83%AA%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ティジェッレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "グリッシーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%83%E3%82%B7%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "ブルスケッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%82%B9%E3%82%B1%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "クロスティーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "パニーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%8B%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "パーネ・カラザウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%83%8D%E3%83%BB%E3%82%AB%E3%83%A9%E3%82%B6%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "タラーリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%A9%E3%83%BC%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "フォカッチャ・ディ・レッコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%82%AB%E3%83%83%E3%83%81%E3%83%A3%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%83%AC%E3%83%83%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "リゾット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%BE%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "リゾット・アッラ・ミラネーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%BE%E3%83%83%E3%83%88%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%83%9F%E3%83%A9%E3%83%8D%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "カルナローリ米",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%8A%E3%83%AD%E3%83%BC%E3%83%AA%E7%B1%B3",
+     "selected": true
+    },
+    {
+     "title": "アランチーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%83%B3%E3%83%81%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "ポレンタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AC%E3%83%B3%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "ファッロ (穀物)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%83%E3%83%AD_%28%E7%A9%80%E7%89%A9%29",
+     "selected": true
+    },
+    {
+     "title": "ミネストローネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8D%E3%82%B9%E3%83%88%E3%83%AD%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "リボリータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%9C%E3%83%AA%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "パッパ・アル・ポモドーロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%83%91%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%BB%E3%83%9D%E3%83%A2%E3%83%89%E3%83%BC%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "アクアコッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%B3%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "パンツァネッラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%83%84%E3%82%A1%E3%83%8D%E3%83%83%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "カポナータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%9D%E3%83%8A%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "パルミジャーナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AB%E3%83%9F%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "ローマ風アーティチョーク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%9E%E9%A2%A8%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%83%81%E3%83%A7%E3%83%BC%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "インサラータ・カプレーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%A9%E3%83%BC%E3%82%BF%E3%83%BB%E3%82%AB%E3%83%97%E3%83%AC%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "カルパッチョ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%91%E3%83%83%E3%83%81%E3%83%A7",
+     "selected": true
+    },
+    {
+     "title": "ヴィテッロ・トンナート",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%86%E3%83%83%E3%83%AD%E3%83%BB%E3%83%88%E3%83%B3%E3%83%8A%E3%83%BC%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "サルティンボッカ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%83%9C%E3%83%83%E3%82%AB",
+     "selected": true
+    },
+    {
+     "title": "オッソ・ブーコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%82%BD%E3%83%BB%E3%83%96%E3%83%BC%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "コトレッタ・アッラ・ミラネーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%88%E3%83%AC%E3%83%83%E3%82%BF%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%83%9F%E3%83%A9%E3%83%8D%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "ビステッカ・アッラ・フィオレンティーナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%82%B9%E3%83%86%E3%83%83%E3%82%AB%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%83%95%E3%82%A3%E3%82%AA%E3%83%AC%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "ボリートミスト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%AA%E3%83%BC%E3%83%88%E3%83%9F%E3%82%B9%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "スカロピーネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AB%E3%83%AD%E3%83%94%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "カチャトーラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%81%E3%83%A3%E3%83%88%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "コーダ・アッラ・ヴァッチナーラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BB%E3%82%A2%E3%83%83%E3%83%A9%E3%83%BB%E3%83%B4%E3%82%A1%E3%83%83%E3%83%81%E3%83%8A%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "ランプレドット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AC%E3%83%89%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ポルケッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AB%E3%82%B1%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "カッポン・マーグロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%83%9D%E3%83%B3%E3%83%BB%E3%83%9E%E3%83%BC%E3%82%B0%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "ラディッキオ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%87%E3%82%A3%E3%83%83%E3%82%AD%E3%82%AA",
+     "selected": true
+    },
+    {
+     "title": "ボッタルガ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%83%E3%82%BF%E3%83%AB%E3%82%AC",
+     "selected": true
+    },
+    {
+     "title": "ストラッチャテッラ (スープ)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%81%E3%83%A3%E3%83%86%E3%83%83%E3%83%A9_%28%E3%82%B9%E3%83%BC%E3%83%97%29",
+     "selected": true
+    },
+    {
+     "title": "ペポーゾ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%9D%E3%83%BC%E3%82%BE",
+     "selected": true
+    },
+    {
+     "title": "バジル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%B8%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "パルミジャーノ・レッジャーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AB%E3%83%9F%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8E%E3%83%BB%E3%83%AC%E3%83%83%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "グラナ・パダーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%8A%E3%83%BB%E3%83%91%E3%83%80%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "モッツァレッラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%83%E3%83%84%E3%82%A1%E3%83%AC%E3%83%83%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "モッツァレッラ・ディ・ブーファラ・カンパーナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%83%E3%83%84%E3%82%A1%E3%83%AC%E3%83%83%E3%83%A9%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%83%96%E3%83%BC%E3%83%95%E3%82%A1%E3%83%A9%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "ブッラータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%83%E3%83%A9%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "リコッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B3%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "マスカルポーネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%AB%E3%83%9D%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "ペコリーノ・ロマーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%B3%E3%83%AA%E3%83%BC%E3%83%8E%E3%83%BB%E3%83%AD%E3%83%9E%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "ペコリーノ・サルド",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%B3%E3%83%AA%E3%83%BC%E3%83%8E%E3%83%BB%E3%82%B5%E3%83%AB%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "タレッジョ (イタリア)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%AC%E3%83%83%E3%82%B8%E3%83%A7_%28%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%29",
+     "selected": true
+    },
+    {
+     "title": "アジアーゴ・チーズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%BC%E3%82%B4%E3%83%BB%E3%83%81%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "フォンティーナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "カチョカヴァッロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%81%E3%83%A7%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%83%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "スカモルツァ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AB%E3%83%A2%E3%83%AB%E3%83%84%E3%82%A1",
+     "selected": true
+    },
+    {
+     "title": "モンターズィオ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%BA%E3%82%A3%E3%82%AA",
+     "selected": true
+    },
+    {
+     "title": "ビット (チーズ)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%83%E3%83%88_%28%E3%83%81%E3%83%BC%E3%82%BA%29",
+     "selected": true
+    },
+    {
+     "title": "カステルマーニョ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B9%E3%83%86%E3%83%AB%E3%83%9E%E3%83%BC%E3%83%8B%E3%83%A7",
+     "selected": true
+    },
+    {
+     "title": "カース・マルツゥ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%82%B9%E3%83%BB%E3%83%9E%E3%83%AB%E3%83%84%E3%82%A5",
+     "selected": true
+    },
+    {
+     "title": "ストラッチャテッラ (チーズ)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%81%E3%83%A3%E3%83%86%E3%83%83%E3%83%A9_%28%E3%83%81%E3%83%BC%E3%82%BA%29",
+     "selected": true
+    },
+    {
+     "title": "プロシュット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%82%B7%E3%83%A5%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "プロシュット・ディ・パルマ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%82%B7%E3%83%A5%E3%83%83%E3%83%88%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%83%91%E3%83%AB%E3%83%9E",
+     "selected": true
+    },
+    {
+     "title": "ブレザオラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B6%E3%82%AA%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "パンチェッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%83%81%E3%82%A7%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "グアンチャーレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%82%A2%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "モルタデッラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%AB%E3%82%BF%E3%83%87%E3%83%83%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "サラミ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%A9%E3%83%9F",
+     "selected": true
+    },
+    {
+     "title": "ンドゥイヤ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B3%E3%83%89%E3%82%A5%E3%82%A4%E3%83%A4",
+     "selected": true
+    },
+    {
+     "title": "コッパ (ハム)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%91_%28%E3%83%8F%E3%83%A0%29",
+     "selected": true
+    },
+    {
+     "title": "コテキーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%86%E3%82%AD%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "ラルド・ディ・コロンナータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%AB%E3%83%89%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%8A%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "フィノッキオーナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%8E%E3%83%83%E3%82%AD%E3%82%AA%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "バルサミコ酢",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%82%B5%E3%83%9F%E3%82%B3%E9%85%A2",
+     "selected": true
+    },
+    {
+     "title": "オリーブ・オイル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%83%BB%E3%82%AA%E3%82%A4%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ゴルゴンゾーラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%AB%E3%82%B4%E3%83%B3%E3%82%BE%E3%83%BC%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "ストラッキーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "クラテッロ・ディ・ジベッロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%83%86%E3%83%83%E3%83%AD%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%82%B8%E3%83%99%E3%83%83%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "ナポリ料理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AA%E6%96%99%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "シチリア料理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%81%E3%83%AA%E3%82%A2%E6%96%99%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "トスカーナ料理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%8A%E6%96%99%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "グラニャーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%8B%E3%83%A3%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "リグーリア料理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B0%E3%83%BC%E3%83%AA%E3%82%A2%E6%96%99%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "ジェラート",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "グラニテ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%8B%E3%83%86",
+     "selected": true
+    },
+    {
+     "title": "ティラミス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A9%E3%83%9F%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "パンナ・コッタ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%83%8A%E3%83%BB%E3%82%B3%E3%83%83%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "カンノーロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%83%8E%E3%83%BC%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "カッサータ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%82%B5%E3%83%BC%E3%82%BF",
+     "selected": true
+    },
+    {
+     "title": "パネットーネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%8D%E3%83%83%E3%83%88%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "パンドーロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%83%89%E3%83%BC%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "アマレッティ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%AC%E3%83%83%E3%83%86%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "カントゥチーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%83%88%E3%82%A5%E3%83%81%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "ザバイオーネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%90%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "ズッパ・イングレーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BA%E3%83%83%E3%83%91%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "スフォリアテッレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2%E3%83%86%E3%83%83%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "ストゥルッフォリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%82%A5%E3%83%AB%E3%83%83%E3%83%95%E3%82%A9%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "ボンボローネ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%B3%E3%83%9C%E3%83%AD%E3%83%BC%E3%83%8D",
+     "selected": true
+    },
+    {
+     "title": "トゥロン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A5%E3%83%AD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ジャンドゥーヤ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A4",
+     "selected": true
+    },
+    {
+     "title": "ヌテラ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8C%E3%83%86%E3%83%A9",
+     "selected": true
+    },
+    {
+     "title": "フェレロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AC%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "トルタ・カプレーゼ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%82%BF%E3%83%BB%E3%82%AB%E3%83%97%E3%83%AC%E3%83%BC%E3%82%BC",
+     "selected": true
+    },
+    {
+     "title": "ゼッポレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%83%E3%83%9D%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "モカエキスプレス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%AB%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "リモンチェッロ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%A2%E3%83%B3%E3%83%81%E3%82%A7%E3%83%83%E3%83%AD",
+     "selected": true
+    },
+    {
+     "title": "グラッパ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%83%E3%83%91",
+     "selected": true
+    },
+    {
+     "title": "アマレット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%AC%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "カンパリグループ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%83%91%E3%83%AA%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "アペロール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9A%E3%83%AD%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "スプリッツ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%97%E3%83%AA%E3%83%83%E3%83%84",
+     "selected": true
+    },
+    {
+     "title": "ベリーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AA%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "ベルモット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%A2%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "サンブーカ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%96%E3%83%BC%E3%82%AB",
+     "selected": true
+    },
+    {
+     "title": "プロセッコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%82%BB%E3%83%83%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "ランブルスコ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E3%82%B9%E3%82%B3",
+     "selected": true
+    },
+    {
+     "title": "酒精強化ワイン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E7%B2%BE%E5%BC%B7%E5%8C%96%E3%83%AF%E3%82%A4%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "イタリアワイン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%AF%E3%82%A4%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "コロンバ・パスクアーレ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%90%E3%83%BB%E3%83%91%E3%82%B9%E3%82%AF%E3%82%A2%E3%83%BC%E3%83%AC",
+     "selected": true
+    },
+    {
+     "title": "バーチ・ディ・ダーマ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%83%81%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%83%80%E3%83%BC%E3%83%9E",
+     "selected": true
+    },
+    {
+     "title": "マリトッツォ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%88%E3%83%83%E3%83%84%E3%82%A9",
+     "selected": true
+    },
+    {
+     "title": "セアダス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A2%E3%83%80%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ズコット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BA%E3%82%B3%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "モディカ・チョコレート",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%87%E3%82%A3%E3%82%AB%E3%83%BB%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ナポレターナ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%BF%E3%83%BC%E3%83%8A",
+     "selected": true
+    },
+    {
+     "title": "エスプレッソ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%82%BD",
+     "selected": true
+    },
+    {
+     "title": "カプチーノ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%97%E3%83%81%E3%83%BC%E3%83%8E",
+     "selected": true
+    },
+    {
+     "title": "バローロ (ワイン)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AD%E3%83%BC%E3%83%AD_%28%E3%83%AF%E3%82%A4%E3%83%B3%29",
+     "selected": true
+    },
+    {
+     "title": "キャンティ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%86%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "アスティ (ワイン)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3_%28%E3%83%AF%E3%82%A4%E3%83%B3%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "歴史、本、料理人",
+     "level": 1,
+     "article_keys": [
+      "ja:title:イタリア料理",
+      "ja:title:古代ローマの料理",
+      "ja:title:アピキウス (書物)",
+      "ja:title:バルトロメオ・スカッピ",
+      "ja:title:ペッレグリーノ・アルトゥージ",
+      "ja:title:イタリア系アメリカ料理",
+      "ja:title:地中海食",
+      "ja:title:スローフード",
+      "ja:title:デノミナツィオーネ・ディ・オリージネ・プロテッタ",
+      "ja:title:トラットリア",
+      "ja:title:オステリア・フランチェスカーナ",
+      "ja:title:マッシモ・ボットゥーラ",
+      "ja:title:アンティパスト",
+      "ja:title:eataly",
+      "ja:title:マルクス・ガビウス・アピシウス"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "パスタの形",
+     "level": 1,
+     "article_keys": [
+      "ja:title:パスタ",
+      "ja:title:アルデンテ",
+      "ja:title:バリラ",
+      "ja:title:ディ・チェコ",
+      "ja:title:スパゲッティ",
+      "ja:title:リングイネ",
+      "ja:title:ブカティーニ",
+      "ja:title:タリアテッレ",
+      "ja:title:フェットゥチーネ",
+      "ja:title:パッパルデッレ",
+      "ja:title:ピチ (パスタ)",
+      "ja:title:ペンネ",
+      "ja:title:リガトーニ",
+      "ja:title:マカロニ",
+      "ja:title:パッケリ",
+      "ja:title:フジッリ",
+      "ja:title:ファルファッレ",
+      "ja:title:オレッキエッテ",
+      "ja:title:カヴァタッピ",
+      "ja:title:リゾーニ",
+      "ja:title:ピッツォッケリ",
+      "ja:title:テスタローリ",
+      "ja:title:パッサテッリ"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "詰め物パスタ、ソース、料理",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ラビオリ",
+      "ja:title:トルテリーニ",
+      "ja:title:トルテッローニ",
+      "ja:title:アニョロッティ",
+      "ja:title:カソンチェッリ",
+      "ja:title:カネロニ",
+      "ja:title:ラザニア",
+      "ja:title:ニョッキ",
+      "ja:title:カルボナーラ",
+      "ja:title:カチョエペペ",
+      "ja:title:アマトリチャーナ",
+      "ja:title:プッタネスカ",
+      "ja:title:ヴォンゴレ",
+      "ja:title:アーリオ・オーリオ・エ・ペペロンチーノ",
+      "ja:title:アラビアータ",
+      "ja:title:パスタ・アッラ・ノルマ",
+      "ja:title:フェットゥチーネ・アルフレード",
+      "ja:title:ボロネーゼ",
+      "ja:title:ラグーソース",
+      "ja:title:パスタ・エ・ファジョーリ",
+      "ja:title:パスタ・アル・ポモドーロ",
+      "ja:title:トマトソース",
+      "ja:title:マリナーラソース",
+      "ja:title:ペスト・アッラ・ジェノヴェーゼ",
+      "ja:title:ペスト・アッラ・トラパネーゼ",
+      "ja:title:バーニャ・カウダ",
+      "ja:title:ラグー・ナポレターノ",
+      "ja:title:リガトーニ・コン・ラ・パヤータ",
+      "ja:title:スーゴ・アッラ・ジェノヴェーゼ"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "ピザ、フォカッチャ、パン",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ピザ",
+      "ja:title:ナポリピッツァ",
+      "ja:title:ピザの歴史",
+      "ja:title:マルゲリータ (ピッツァ)",
+      "ja:title:ピッツァ・クワトロ・スタジオーニ",
+      "ja:title:クワトロフォルマッジ",
+      "ja:title:カルツォーネ",
+      "ja:title:ピッツェリア",
+      "ja:title:ニューヨーク風ピッツァ",
+      "ja:title:シカゴ風ピザ",
+      "ja:title:フォカッチャ",
+      "ja:title:ピアーダ",
+      "ja:title:ニョッコ・フリット",
+      "ja:title:ティジェッレ",
+      "ja:title:グリッシーニ",
+      "ja:title:ブルスケッタ",
+      "ja:title:クロスティーニ",
+      "ja:title:パニーノ",
+      "ja:title:パーネ・カラザウ",
+      "ja:title:タラーリ",
+      "ja:title:フォカッチャ・ディ・レッコ"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "米、スープ、肉、野菜",
+     "level": 1,
+     "article_keys": [
+      "ja:title:リゾット",
+      "ja:title:リゾット・アッラ・ミラネーゼ",
+      "ja:title:カルナローリ米",
+      "ja:title:アランチーニ",
+      "ja:title:ポレンタ",
+      "ja:title:ファッロ (穀物)",
+      "ja:title:ミネストローネ",
+      "ja:title:リボリータ",
+      "ja:title:パッパ・アル・ポモドーロ",
+      "ja:title:アクアコッタ",
+      "ja:title:パンツァネッラ",
+      "ja:title:カポナータ",
+      "ja:title:パルミジャーナ",
+      "ja:title:ローマ風アーティチョーク",
+      "ja:title:インサラータ・カプレーゼ",
+      "ja:title:カルパッチョ",
+      "ja:title:ヴィテッロ・トンナート",
+      "ja:title:サルティンボッカ",
+      "ja:title:オッソ・ブーコ",
+      "ja:title:コトレッタ・アッラ・ミラネーゼ",
+      "ja:title:ビステッカ・アッラ・フィオレンティーナ",
+      "ja:title:ボリートミスト",
+      "ja:title:スカロピーネ",
+      "ja:title:カチャトーラ",
+      "ja:title:コーダ・アッラ・ヴァッチナーラ",
+      "ja:title:ランプレドット",
+      "ja:title:ポルケッタ",
+      "ja:title:カッポン・マーグロ",
+      "ja:title:ラディッキオ",
+      "ja:title:ボッタルガ",
+      "ja:title:ストラッチャテッラ (スープ)",
+      "ja:title:ペポーゾ",
+      "ja:title:バジル"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "チーズ、ハム、調味料",
+     "level": 1,
+     "article_keys": [
+      "ja:title:パルミジャーノ・レッジャーノ",
+      "ja:title:グラナ・パダーノ",
+      "ja:title:モッツァレッラ",
+      "ja:title:モッツァレッラ・ディ・ブーファラ・カンパーナ",
+      "ja:title:ブッラータ",
+      "ja:title:リコッタ",
+      "ja:title:マスカルポーネ",
+      "ja:title:ペコリーノ・ロマーノ",
+      "ja:title:ペコリーノ・サルド",
+      "ja:title:タレッジョ (イタリア)",
+      "ja:title:アジアーゴ・チーズ",
+      "ja:title:フォンティーナ",
+      "ja:title:カチョカヴァッロ",
+      "ja:title:スカモルツァ",
+      "ja:title:モンターズィオ",
+      "ja:title:ビット (チーズ)",
+      "ja:title:カステルマーニョ",
+      "ja:title:カース・マルツゥ",
+      "ja:title:ストラッチャテッラ (チーズ)",
+      "ja:title:プロシュット",
+      "ja:title:プロシュット・ディ・パルマ",
+      "ja:title:ブレザオラ",
+      "ja:title:パンチェッタ",
+      "ja:title:グアンチャーレ",
+      "ja:title:モルタデッラ",
+      "ja:title:サラミ",
+      "ja:title:ンドゥイヤ",
+      "ja:title:コッパ (ハム)",
+      "ja:title:コテキーノ",
+      "ja:title:ラルド・ディ・コロンナータ",
+      "ja:title:フィノッキオーナ",
+      "ja:title:バルサミコ酢",
+      "ja:title:オリーブ・オイル",
+      "ja:title:ゴルゴンゾーラ",
+      "ja:title:ストラッキーノ",
+      "ja:title:クラテッロ・ディ・ジベッロ"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "地方の料理",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ナポリ料理",
+      "ja:title:シチリア料理",
+      "ja:title:トスカーナ料理",
+      "ja:title:グラニャーノ",
+      "ja:title:リグーリア料理"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "菓子、コーヒー、酒",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ジェラート",
+      "ja:title:グラニテ",
+      "ja:title:ティラミス",
+      "ja:title:パンナ・コッタ",
+      "ja:title:カンノーロ",
+      "ja:title:カッサータ",
+      "ja:title:パネットーネ",
+      "ja:title:パンドーロ",
+      "ja:title:アマレッティ",
+      "ja:title:カントゥチーニ",
+      "ja:title:ザバイオーネ",
+      "ja:title:ズッパ・イングレーゼ",
+      "ja:title:スフォリアテッレ",
+      "ja:title:ストゥルッフォリ",
+      "ja:title:ボンボローネ",
+      "ja:title:トゥロン",
+      "ja:title:ジャンドゥーヤ",
+      "ja:title:ヌテラ",
+      "ja:title:フェレロ",
+      "ja:title:トルタ・カプレーゼ",
+      "ja:title:ゼッポレ",
+      "ja:title:モカエキスプレス",
+      "ja:title:リモンチェッロ",
+      "ja:title:グラッパ",
+      "ja:title:アマレット",
+      "ja:title:カンパリグループ",
+      "ja:title:アペロール",
+      "ja:title:スプリッツ",
+      "ja:title:ベリーニ",
+      "ja:title:ベルモット",
+      "ja:title:サンブーカ",
+      "ja:title:プロセッコ",
+      "ja:title:ランブルスコ",
+      "ja:title:酒精強化ワイン",
+      "ja:title:イタリアワイン",
+      "ja:title:コロンバ・パスクアーレ",
+      "ja:title:バーチ・ディ・ダーマ",
+      "ja:title:マリトッツォ",
+      "ja:title:セアダス",
+      "ja:title:ズコット",
+      "ja:title:モディカ・チョコレート",
+      "ja:title:ナポレターナ",
+      "ja:title:エスプレッソ",
+      "ja:title:カプチーノ",
+      "ja:title:バローロ (ワイン)",
+      "ja:title:キャンティ",
+      "ja:title:アスティ (ワイン)"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:イタリア料理",
+    "ja:title:古代ローマの料理",
+    "ja:title:アピキウス (書物)",
+    "ja:title:バルトロメオ・スカッピ",
+    "ja:title:ペッレグリーノ・アルトゥージ",
+    "ja:title:イタリア系アメリカ料理",
+    "ja:title:地中海食",
+    "ja:title:スローフード",
+    "ja:title:デノミナツィオーネ・ディ・オリージネ・プロテッタ",
+    "ja:title:トラットリア",
+    "ja:title:オステリア・フランチェスカーナ",
+    "ja:title:マッシモ・ボットゥーラ",
+    "ja:title:アンティパスト",
+    "ja:title:eataly",
+    "ja:title:マルクス・ガビウス・アピシウス",
+    "ja:title:パスタ",
+    "ja:title:アルデンテ",
+    "ja:title:バリラ",
+    "ja:title:ディ・チェコ",
+    "ja:title:スパゲッティ",
+    "ja:title:リングイネ",
+    "ja:title:ブカティーニ",
+    "ja:title:タリアテッレ",
+    "ja:title:フェットゥチーネ",
+    "ja:title:パッパルデッレ",
+    "ja:title:ピチ (パスタ)",
+    "ja:title:ペンネ",
+    "ja:title:リガトーニ",
+    "ja:title:マカロニ",
+    "ja:title:パッケリ",
+    "ja:title:フジッリ",
+    "ja:title:ファルファッレ",
+    "ja:title:オレッキエッテ",
+    "ja:title:カヴァタッピ",
+    "ja:title:リゾーニ",
+    "ja:title:ピッツォッケリ",
+    "ja:title:テスタローリ",
+    "ja:title:パッサテッリ",
+    "ja:title:ラビオリ",
+    "ja:title:トルテリーニ",
+    "ja:title:トルテッローニ",
+    "ja:title:アニョロッティ",
+    "ja:title:カソンチェッリ",
+    "ja:title:カネロニ",
+    "ja:title:ラザニア",
+    "ja:title:ニョッキ",
+    "ja:title:カルボナーラ",
+    "ja:title:カチョエペペ",
+    "ja:title:アマトリチャーナ",
+    "ja:title:プッタネスカ",
+    "ja:title:ヴォンゴレ",
+    "ja:title:アーリオ・オーリオ・エ・ペペロンチーノ",
+    "ja:title:アラビアータ",
+    "ja:title:パスタ・アッラ・ノルマ",
+    "ja:title:フェットゥチーネ・アルフレード",
+    "ja:title:ボロネーゼ",
+    "ja:title:ラグーソース",
+    "ja:title:パスタ・エ・ファジョーリ",
+    "ja:title:パスタ・アル・ポモドーロ",
+    "ja:title:トマトソース",
+    "ja:title:マリナーラソース",
+    "ja:title:ペスト・アッラ・ジェノヴェーゼ",
+    "ja:title:ペスト・アッラ・トラパネーゼ",
+    "ja:title:バーニャ・カウダ",
+    "ja:title:ラグー・ナポレターノ",
+    "ja:title:リガトーニ・コン・ラ・パヤータ",
+    "ja:title:スーゴ・アッラ・ジェノヴェーゼ",
+    "ja:title:ピザ",
+    "ja:title:ナポリピッツァ",
+    "ja:title:ピザの歴史",
+    "ja:title:マルゲリータ (ピッツァ)",
+    "ja:title:ピッツァ・クワトロ・スタジオーニ",
+    "ja:title:クワトロフォルマッジ",
+    "ja:title:カルツォーネ",
+    "ja:title:ピッツェリア",
+    "ja:title:ニューヨーク風ピッツァ",
+    "ja:title:シカゴ風ピザ",
+    "ja:title:フォカッチャ",
+    "ja:title:ピアーダ",
+    "ja:title:ニョッコ・フリット",
+    "ja:title:ティジェッレ",
+    "ja:title:グリッシーニ",
+    "ja:title:ブルスケッタ",
+    "ja:title:クロスティーニ",
+    "ja:title:パニーノ",
+    "ja:title:パーネ・カラザウ",
+    "ja:title:タラーリ",
+    "ja:title:フォカッチャ・ディ・レッコ",
+    "ja:title:リゾット",
+    "ja:title:リゾット・アッラ・ミラネーゼ",
+    "ja:title:カルナローリ米",
+    "ja:title:アランチーニ",
+    "ja:title:ポレンタ",
+    "ja:title:ファッロ (穀物)",
+    "ja:title:ミネストローネ",
+    "ja:title:リボリータ",
+    "ja:title:パッパ・アル・ポモドーロ",
+    "ja:title:アクアコッタ",
+    "ja:title:パンツァネッラ",
+    "ja:title:カポナータ",
+    "ja:title:パルミジャーナ",
+    "ja:title:ローマ風アーティチョーク",
+    "ja:title:インサラータ・カプレーゼ",
+    "ja:title:カルパッチョ",
+    "ja:title:ヴィテッロ・トンナート",
+    "ja:title:サルティンボッカ",
+    "ja:title:オッソ・ブーコ",
+    "ja:title:コトレッタ・アッラ・ミラネーゼ",
+    "ja:title:ビステッカ・アッラ・フィオレンティーナ",
+    "ja:title:ボリートミスト",
+    "ja:title:スカロピーネ",
+    "ja:title:カチャトーラ",
+    "ja:title:コーダ・アッラ・ヴァッチナーラ",
+    "ja:title:ランプレドット",
+    "ja:title:ポルケッタ",
+    "ja:title:カッポン・マーグロ",
+    "ja:title:ラディッキオ",
+    "ja:title:ボッタルガ",
+    "ja:title:ストラッチャテッラ (スープ)",
+    "ja:title:ペポーゾ",
+    "ja:title:バジル",
+    "ja:title:パルミジャーノ・レッジャーノ",
+    "ja:title:グラナ・パダーノ",
+    "ja:title:モッツァレッラ",
+    "ja:title:モッツァレッラ・ディ・ブーファラ・カンパーナ",
+    "ja:title:ブッラータ",
+    "ja:title:リコッタ",
+    "ja:title:マスカルポーネ",
+    "ja:title:ペコリーノ・ロマーノ",
+    "ja:title:ペコリーノ・サルド",
+    "ja:title:タレッジョ (イタリア)",
+    "ja:title:アジアーゴ・チーズ",
+    "ja:title:フォンティーナ",
+    "ja:title:カチョカヴァッロ",
+    "ja:title:スカモルツァ",
+    "ja:title:モンターズィオ",
+    "ja:title:ビット (チーズ)",
+    "ja:title:カステルマーニョ",
+    "ja:title:カース・マルツゥ",
+    "ja:title:ストラッチャテッラ (チーズ)",
+    "ja:title:プロシュット",
+    "ja:title:プロシュット・ディ・パルマ",
+    "ja:title:ブレザオラ",
+    "ja:title:パンチェッタ",
+    "ja:title:グアンチャーレ",
+    "ja:title:モルタデッラ",
+    "ja:title:サラミ",
+    "ja:title:ンドゥイヤ",
+    "ja:title:コッパ (ハム)",
+    "ja:title:コテキーノ",
+    "ja:title:ラルド・ディ・コロンナータ",
+    "ja:title:フィノッキオーナ",
+    "ja:title:バルサミコ酢",
+    "ja:title:オリーブ・オイル",
+    "ja:title:ゴルゴンゾーラ",
+    "ja:title:ストラッキーノ",
+    "ja:title:クラテッロ・ディ・ジベッロ",
+    "ja:title:ナポリ料理",
+    "ja:title:シチリア料理",
+    "ja:title:トスカーナ料理",
+    "ja:title:グラニャーノ",
+    "ja:title:リグーリア料理",
+    "ja:title:ジェラート",
+    "ja:title:グラニテ",
+    "ja:title:ティラミス",
+    "ja:title:パンナ・コッタ",
+    "ja:title:カンノーロ",
+    "ja:title:カッサータ",
+    "ja:title:パネットーネ",
+    "ja:title:パンドーロ",
+    "ja:title:アマレッティ",
+    "ja:title:カントゥチーニ",
+    "ja:title:ザバイオーネ",
+    "ja:title:ズッパ・イングレーゼ",
+    "ja:title:スフォリアテッレ",
+    "ja:title:ストゥルッフォリ",
+    "ja:title:ボンボローネ",
+    "ja:title:トゥロン",
+    "ja:title:ジャンドゥーヤ",
+    "ja:title:ヌテラ",
+    "ja:title:フェレロ",
+    "ja:title:トルタ・カプレーゼ",
+    "ja:title:ゼッポレ",
+    "ja:title:モカエキスプレス",
+    "ja:title:リモンチェッロ",
+    "ja:title:グラッパ",
+    "ja:title:アマレット",
+    "ja:title:カンパリグループ",
+    "ja:title:アペロール",
+    "ja:title:スプリッツ",
+    "ja:title:ベリーニ",
+    "ja:title:ベルモット",
+    "ja:title:サンブーカ",
+    "ja:title:プロセッコ",
+    "ja:title:ランブルスコ",
+    "ja:title:酒精強化ワイン",
+    "ja:title:イタリアワイン",
+    "ja:title:コロンバ・パスクアーレ",
+    "ja:title:バーチ・ディ・ダーマ",
+    "ja:title:マリトッツォ",
+    "ja:title:セアダス",
+    "ja:title:ズコット",
+    "ja:title:モディカ・チョコレート",
+    "ja:title:ナポレターナ",
+    "ja:title:エスプレッソ",
+    "ja:title:カプチーノ",
+    "ja:title:バローロ (ワイン)",
+    "ja:title:キャンティ",
+    "ja:title:アスティ (ワイン)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}
