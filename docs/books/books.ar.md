@@ -16,14 +16,14 @@ title: الكتب
 نصوص المقالات متاحة برخصة CC BY-SA 4.0 (مع نسبة العمل والمشاركة بالمثل). ولترخيص الصور راجع صفحة كل ملف. اختر موضوعاً.
 
 <div class="stats">
-<div markdown="span">**2 كتاب** من توليد MCP</div>
+<div markdown="span">**3 كتب** من توليد MCP</div>
 <div markdown="span">**84 كتابًا** من المساهمين</div>
 </div>
 
 ## كل الموضوعات
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>الحيوانات</h4></a><p>2 كتاب</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>الحيوانات</h4></a><p>3 كتب</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>النباتات والحدائق</h4></a><p>2 كتاب</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>البحر والمياه</h4></a><p>0 كتاب</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>الأرض والبيئة</h4></a><p>1 كتاب</p></div>
