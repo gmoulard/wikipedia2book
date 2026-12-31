@@ -1,0 +1,425 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-imprimerie-et-la-reliure",
+   "name": "L'imprimerie et la reliure",
+   "book_title": "L'imprimerie et la reliure",
+   "book_subtitle": "Fabriquer des livres",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Du plomb de Gutenberg à la couture des cahiers, un livre passe entre beaucoup de mains : le typographe compose, le pressier imprime, le relieur assemble et protège.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte comment un livre se fabrique, des premiers caractères mobiles à la reliure. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier remonte à la gravure sur bois et à Gutenberg. Le deuxième entre dans la casse du typographe. Le troisième compare les procédés d'impression, de la presse à bras au numérique. Le quatrième s'intéresse au papier, aux formats et aux cahiers. Le cinquième suit le relieur, de la couture à la dorure. Le dernier visite des ateliers, des musées et les métiers de la conservation.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une imprimerie gravée par Chodowiecki et la dernière page une reliure ornée. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « Vélin doré » de José-Maria de Heredia, adressé à un vieux relieur, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. L'édition électronique et l'histoire de l'imprimerie hors d'Europe restent au second plan.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Vélin doré — José-Maria de Heredia\n\nVieux maître relieur, l’or que tu ciselas\nAu dos du livre et dans l’épaisseur de la tranche,\nN’a plus, malgré les fers poussés d’une main franche,\nLa rutilante ardeur de ses premiers éclats.\n\nLes chiffres enlacés que liait l’entrelacs\nS’effacent chaque jour de la peau fine et blanche ;\nÀ peine si mes yeux peuvent suivre la branche\nDe lierre que tu fis serpenter sur les plats.\n\nMais cet ivoire souple et presque diaphane,\nMarguerite, Marie, ou peut-être Diane,\nDe leurs doigts amoureux l’ont jadis caressé ;\n\nEt ce vélin pâli que dora Clovis Ève\nÉvoque, je ne sais par quel charme passé,\nL’âme de leur parfum et l’ombre de leur rêve.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/V%C3%A9lin_dor%C3%A9",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Histoire de l'imprimerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27imprimerie",
+     "selected": true
+    },
+    {
+     "title": "Imprimerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imprimerie",
+     "selected": true
+    },
+    {
+     "title": "Xylographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xylographie",
+     "selected": true
+    },
+    {
+     "title": "Johannes Gutenberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg",
+     "selected": true
+    },
+    {
+     "title": "Bible de Gutenberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bible_de_Gutenberg",
+     "selected": true
+    },
+    {
+     "title": "Incunable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incunable",
+     "selected": true
+    },
+    {
+     "title": "Alde Manuce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alde_Manuce",
+     "selected": true
+    },
+    {
+     "title": "Christophe Plantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christophe_Plantin",
+     "selected": true
+    },
+    {
+     "title": "Typographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Typographie",
+     "selected": true
+    },
+    {
+     "title": "Caractère (typographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caract%C3%A8re_%28typographie%29",
+     "selected": true
+    },
+    {
+     "title": "Fonderie typographique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonderie_typographique",
+     "selected": true
+    },
+    {
+     "title": "Casse (typographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casse_%28typographie%29",
+     "selected": true
+    },
+    {
+     "title": "Composteur (imprimerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Composteur_%28imprimerie%29",
+     "selected": true
+    },
+    {
+     "title": "Police de caractères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Police_de_caract%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Linotype",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linotype",
+     "selected": true
+    },
+    {
+     "title": "Presse typographique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Presse_typographique",
+     "selected": true
+    },
+    {
+     "title": "Lithographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithographie",
+     "selected": true
+    },
+    {
+     "title": "Offset (imprimerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Offset_%28imprimerie%29",
+     "selected": true
+    },
+    {
+     "title": "Sérigraphie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9rigraphie",
+     "selected": true
+    },
+    {
+     "title": "Héliogravure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9liogravure",
+     "selected": true
+    },
+    {
+     "title": "Rotative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotative",
+     "selected": true
+    },
+    {
+     "title": "Impression numérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impression_num%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Encre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encre",
+     "selected": true
+    },
+    {
+     "title": "Papier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papier",
+     "selected": true
+    },
+    {
+     "title": "Moulin à papier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_%C3%A0_papier",
+     "selected": true
+    },
+    {
+     "title": "Parchemin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parchemin",
+     "selected": true
+    },
+    {
+     "title": "Filigrane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filigrane",
+     "selected": true
+    },
+    {
+     "title": "Format de papier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Format_de_papier",
+     "selected": true
+    },
+    {
+     "title": "In-folio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/In-folio",
+     "selected": true
+    },
+    {
+     "title": "Cahier (reliure)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cahier_%28reliure%29",
+     "selected": true
+    },
+    {
+     "title": "Reliure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reliure",
+     "selected": true
+    },
+    {
+     "title": "Tranchefile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tranchefile",
+     "selected": true
+    },
+    {
+     "title": "Fer à dorer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fer_%C3%A0_dorer",
+     "selected": true
+    },
+    {
+     "title": "Papier marbré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papier_marbr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ex-libris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ex-libris",
+     "selected": true
+    },
+    {
+     "title": "Imprimeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imprimeur",
+     "selected": true
+    },
+    {
+     "title": "Éditeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89diteur",
+     "selected": true
+    },
+    {
+     "title": "Imprimerie nationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imprimerie_nationale",
+     "selected": true
+    },
+    {
+     "title": "Musée Plantin-Moretus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Plantin-Moretus",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Avant et avec Gutenberg",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de l'imprimerie",
+      "fr:title:imprimerie",
+      "fr:title:xylographie",
+      "fr:title:johannes gutenberg",
+      "fr:title:bible de gutenberg",
+      "fr:title:incunable",
+      "fr:title:alde manuce",
+      "fr:title:christophe plantin"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La typographie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:typographie",
+      "fr:title:caractère (typographie)",
+      "fr:title:fonderie typographique",
+      "fr:title:casse (typographie)",
+      "fr:title:composteur (imprimerie)",
+      "fr:title:police de caractères",
+      "fr:title:linotype"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Imprimer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:presse typographique",
+      "fr:title:lithographie",
+      "fr:title:offset (imprimerie)",
+      "fr:title:sérigraphie",
+      "fr:title:héliogravure",
+      "fr:title:rotative",
+      "fr:title:impression numérique",
+      "fr:title:encre"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le papier et le format",
+     "level": 1,
+     "article_keys": [
+      "fr:title:papier",
+      "fr:title:moulin à papier",
+      "fr:title:parchemin",
+      "fr:title:filigrane",
+      "fr:title:format de papier",
+      "fr:title:in-folio",
+      "fr:title:cahier (reliure)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La reliure",
+     "level": 1,
+     "article_keys": [
+      "fr:title:reliure",
+      "fr:title:tranchefile",
+      "fr:title:fer à dorer",
+      "fr:title:papier marbré",
+      "fr:title:ex-libris"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les métiers et les lieux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:imprimeur",
+      "fr:title:éditeur",
+      "fr:title:imprimerie nationale",
+      "fr:title:musée plantin-moretus"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:histoire de l'imprimerie",
+    "fr:title:imprimerie",
+    "fr:title:xylographie",
+    "fr:title:johannes gutenberg",
+    "fr:title:bible de gutenberg",
+    "fr:title:incunable",
+    "fr:title:alde manuce",
+    "fr:title:christophe plantin",
+    "fr:title:typographie",
+    "fr:title:caractère (typographie)",
+    "fr:title:fonderie typographique",
+    "fr:title:casse (typographie)",
+    "fr:title:composteur (imprimerie)",
+    "fr:title:police de caractères",
+    "fr:title:linotype",
+    "fr:title:presse typographique",
+    "fr:title:lithographie",
+    "fr:title:offset (imprimerie)",
+    "fr:title:sérigraphie",
+    "fr:title:héliogravure",
+    "fr:title:rotative",
+    "fr:title:impression numérique",
+    "fr:title:encre",
+    "fr:title:papier",
+    "fr:title:moulin à papier",
+    "fr:title:parchemin",
+    "fr:title:filigrane",
+    "fr:title:format de papier",
+    "fr:title:in-folio",
+    "fr:title:cahier (reliure)",
+    "fr:title:reliure",
+    "fr:title:tranchefile",
+    "fr:title:fer à dorer",
+    "fr:title:papier marbré",
+    "fr:title:ex-libris",
+    "fr:title:imprimeur",
+    "fr:title:éditeur",
+    "fr:title:imprimerie nationale",
+    "fr:title:musée plantin-moretus"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Die_Buchdruckerei_by_Daniel_Chodowiecki_(150289207).jpg",
+    "title": "Die_Buchdruckerei_by_Daniel_Chodowiecki_(150289207).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Duseuil.jpg",
+    "title": "Duseuil.jpg"
+   }
+  }
+ ]
+}

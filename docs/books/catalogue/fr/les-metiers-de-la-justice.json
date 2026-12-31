@@ -1,0 +1,434 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-metiers-de-la-justice",
+   "name": "Les métiers de la justice",
+   "book_title": "Les métiers de la justice",
+   "book_subtitle": "Juges, avocats et greffiers",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Au tribunal, chacun a son rôle : juger, accuser, défendre, consigner, signifier. Ce livre présente les métiers qui font fonctionner la justice.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les professions de la justice, principalement en France, et les lieux où elles s'exercent. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier s'intéresse à ceux qui jugent, magistrats de métier ou citoyens tirés au sort. Le deuxième oppose l'accusation et la défense. Le troisième fait connaître les auxiliaires, du greffier à l'expert. Le quatrième suit l'enquête puis l'exécution des peines. Le cinquième situe les juridictions. Le dernier parle de la formation, des usages et de quelques figures marquantes.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un avocat dessiné par Daumier et la dernière page le palais de justice de Brive. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez la fable « L'Huître et les Plaideurs » de La Fontaine, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le droit change souvent, les autres systèmes judiciaires sont absents et ce livre ne remplace pas un conseil juridique.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Huître et les Plaideurs — Jean de La Fontaine\n\nUn jour deux pèlerins sur le sable rencontrent\nUne huître, que le flot y venait d’apporter :\nIls l’avalent des yeux, du doigt ils se la montrent ;\nÀ l’égard de la dent il fallut contester.\nL’un se baissait déjà pour amasser la proie ;\nL’autre le pousse, et dit : Il est bon de savoir\nQui de nous en aura la joie.\nCelui qui le premier a pu l’apercevoir\nEn sera le gobeur ; l’autre le verra faire.\nSi par là l’on juge l’affaire,\nReprit son compagnon, j’ai l’œil bon, Dieu merci.\nJe ne l’ai pas mauvais aussi,\nDit l’autre ; et je l’ai vue avant vous, sur ma vie.\nHé bien ! vous l’avez vue ; et moi je l’ai sentie.\nPendant tout ce bel incident,\nPerrin Dandin arrive : ils le prennent pour juge.\nPerrin, fort gravement, ouvre l’huître, et la gruge,\nNos deux messieurs le regardant.\nCe repas fait, il dit, d’un ton de président :\nTenez, la cour vous donne à chacun une écaille\nSans dépens ; et qu’en paix chacun chez soi s’en aille.\nMettez ce qu’il en coûte à plaider aujourd’hui ;\nComptez ce qu’il en reste à beaucoup de familles :\nVous verrez que Perrin tire l’argent à lui,\nEt ne laisse aux plaideurs que le sac et les quilles.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/L%E2%80%99Hu%C3%AEtre_et_les_Plaideurs",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Juge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juge",
+     "selected": true
+    },
+    {
+     "title": "Magistrat (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magistrat_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Juge d'instruction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juge_d%27instruction",
+     "selected": true
+    },
+    {
+     "title": "Juge des enfants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juge_des_enfants",
+     "selected": true
+    },
+    {
+     "title": "Juge des libertés et de la détention",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juge_des_libert%C3%A9s_et_de_la_d%C3%A9tention",
+     "selected": true
+    },
+    {
+     "title": "Juge aux affaires familiales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juge_aux_affaires_familiales",
+     "selected": true
+    },
+    {
+     "title": "Conseil de prud'hommes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conseil_de_prud%27hommes",
+     "selected": true
+    },
+    {
+     "title": "Ministère public",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minist%C3%A8re_public",
+     "selected": true
+    },
+    {
+     "title": "Procureur de la République",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Procureur_de_la_R%C3%A9publique",
+     "selected": true
+    },
+    {
+     "title": "Avocat général",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avocat_g%C3%A9n%C3%A9ral",
+     "selected": true
+    },
+    {
+     "title": "Avocat (métier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avocat_%28m%C3%A9tier%29",
+     "selected": true
+    },
+    {
+     "title": "Barreau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barreau",
+     "selected": true
+    },
+    {
+     "title": "Bâtonnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2tonnier",
+     "selected": true
+    },
+    {
+     "title": "Plaidoirie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaidoirie",
+     "selected": true
+    },
+    {
+     "title": "Aide juridique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aide_juridique",
+     "selected": true
+    },
+    {
+     "title": "Greffier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffier",
+     "selected": true
+    },
+    {
+     "title": "Commissaire de justice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commissaire_de_justice",
+     "selected": true
+    },
+    {
+     "title": "Huissier de justice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huissier_de_justice",
+     "selected": true
+    },
+    {
+     "title": "Notaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Notaire",
+     "selected": true
+    },
+    {
+     "title": "Expert judiciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expert_judiciaire",
+     "selected": true
+    },
+    {
+     "title": "Médecin légiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decin_l%C3%A9giste",
+     "selected": true
+    },
+    {
+     "title": "Police judiciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Police_judiciaire",
+     "selected": true
+    },
+    {
+     "title": "Officier de police judiciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Officier_de_police_judiciaire",
+     "selected": true
+    },
+    {
+     "title": "Juge de l'application des peines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juge_de_l%27application_des_peines",
+     "selected": true
+    },
+    {
+     "title": "Administration pénitentiaire en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Administration_p%C3%A9nitentiaire_en_France",
+     "selected": true
+    },
+    {
+     "title": "Direction de la Protection judiciaire de la jeunesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Direction_de_la_Protection_judiciaire_de_la_jeunesse",
+     "selected": true
+    },
+    {
+     "title": "Conciliation en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conciliation_en_France",
+     "selected": true
+    },
+    {
+     "title": "Tribunal judiciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tribunal_judiciaire",
+     "selected": true
+    },
+    {
+     "title": "Cour d'assises",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cour_d%27assises",
+     "selected": true
+    },
+    {
+     "title": "Cour d'appel (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cour_d%27appel_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Cour de cassation (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cour_de_cassation_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Tribunal administratif (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tribunal_administratif_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Conseil d'État (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conseil_d%27%C3%89tat_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Palais de justice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_justice",
+     "selected": true
+    },
+    {
+     "title": "École nationale de la magistrature",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_de_la_magistrature",
+     "selected": true
+    },
+    {
+     "title": "Serment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serment",
+     "selected": true
+    },
+    {
+     "title": "Robe d'avocat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robe_d%27avocat",
+     "selected": true
+    },
+    {
+     "title": "Robert Badinter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Badinter",
+     "selected": true
+    },
+    {
+     "title": "Gisèle Halimi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gis%C3%A8le_Halimi",
+     "selected": true
+    },
+    {
+     "title": "Jacques Vergès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Verg%C3%A8s",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Juger",
+     "level": 1,
+     "article_keys": [
+      "fr:title:juge",
+      "fr:title:magistrat (france)",
+      "fr:title:juge d'instruction",
+      "fr:title:juge des enfants",
+      "fr:title:juge des libertés et de la détention",
+      "fr:title:juge aux affaires familiales",
+      "fr:title:conseil de prud'hommes"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Accuser et défendre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ministère public",
+      "fr:title:procureur de la république",
+      "fr:title:avocat général",
+      "fr:title:avocat (métier)",
+      "fr:title:barreau",
+      "fr:title:bâtonnier",
+      "fr:title:plaidoirie",
+      "fr:title:aide juridique"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les auxiliaires de justice",
+     "level": 1,
+     "article_keys": [
+      "fr:title:greffier",
+      "fr:title:commissaire de justice",
+      "fr:title:huissier de justice",
+      "fr:title:notaire",
+      "fr:title:expert judiciaire",
+      "fr:title:médecin légiste"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Enquête et peines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:police judiciaire",
+      "fr:title:officier de police judiciaire",
+      "fr:title:juge de l'application des peines",
+      "fr:title:administration pénitentiaire en france",
+      "fr:title:direction de la protection judiciaire de la jeunesse",
+      "fr:title:conciliation en france"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les juridictions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tribunal judiciaire",
+      "fr:title:cour d'assises",
+      "fr:title:cour d'appel (france)",
+      "fr:title:cour de cassation (france)",
+      "fr:title:tribunal administratif (france)",
+      "fr:title:conseil d'état (france)",
+      "fr:title:palais de justice"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Formation et grandes figures",
+     "level": 1,
+     "article_keys": [
+      "fr:title:école nationale de la magistrature",
+      "fr:title:serment",
+      "fr:title:robe d'avocat",
+      "fr:title:robert badinter",
+      "fr:title:gisèle halimi",
+      "fr:title:jacques vergès"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:juge",
+    "fr:title:magistrat (france)",
+    "fr:title:juge d'instruction",
+    "fr:title:juge des enfants",
+    "fr:title:juge des libertés et de la détention",
+    "fr:title:juge aux affaires familiales",
+    "fr:title:conseil de prud'hommes",
+    "fr:title:ministère public",
+    "fr:title:procureur de la république",
+    "fr:title:avocat général",
+    "fr:title:avocat (métier)",
+    "fr:title:barreau",
+    "fr:title:bâtonnier",
+    "fr:title:plaidoirie",
+    "fr:title:aide juridique",
+    "fr:title:greffier",
+    "fr:title:commissaire de justice",
+    "fr:title:huissier de justice",
+    "fr:title:notaire",
+    "fr:title:expert judiciaire",
+    "fr:title:médecin légiste",
+    "fr:title:police judiciaire",
+    "fr:title:officier de police judiciaire",
+    "fr:title:juge de l'application des peines",
+    "fr:title:administration pénitentiaire en france",
+    "fr:title:direction de la protection judiciaire de la jeunesse",
+    "fr:title:conciliation en france",
+    "fr:title:tribunal judiciaire",
+    "fr:title:cour d'assises",
+    "fr:title:cour d'appel (france)",
+    "fr:title:cour de cassation (france)",
+    "fr:title:tribunal administratif (france)",
+    "fr:title:conseil d'état (france)",
+    "fr:title:palais de justice",
+    "fr:title:école nationale de la magistrature",
+    "fr:title:serment",
+    "fr:title:robe d'avocat",
+    "fr:title:robert badinter",
+    "fr:title:gisèle halimi",
+    "fr:title:jacques vergès"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:DAUMIER_Avocat_au_placet.jpg",
+    "title": "DAUMIER_Avocat_au_placet.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Palais_de_justice_de_Brive-la-Gaillarde%2C_France.JPG",
+    "title": "Palais_de_justice_de_Brive-la-Gaillarde,_France.JPG"
+   }
+  }
+ ]
+}

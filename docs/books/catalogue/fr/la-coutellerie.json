@@ -1,0 +1,371 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-coutellerie",
+   "name": "La coutellerie",
+   "book_title": "La coutellerie",
+   "book_subtitle": "Lames et aciers",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Le couteau est l'un des plus vieux outils. Forger, tremper, émoudre, polir et monter un manche : la coutellerie unit la métallurgie au geste précis.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la coutellerie : l'objet, ses aciers, les gestes de fabrication, les villes qui en ont fait leur spécialité et quelques modèles connus. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier nomme le couteau, ses parties et celui qui le fabrique. Le deuxième explique les aciers et leur traitement thermique. Le troisième suit la forge, la meule et la pierre à aiguiser. Le quatrième visite Thiers, Nogent, Solingen et Sheffield. Le cinquième compare des couteaux de différents pays. Le dernier regarde les lames de tous les jours.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un émouleur de Thiers et la dernière page un couteau Opinel. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « L'Épée » de José-Maria de Heredia, hommage au forgeur de lames, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les armes blanches font l'objet d'un autre livre, et la réglementation du port du couteau n'est pas détaillée.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Épée — José-Maria de Heredia\n\nCrois-moi, pieux enfant, suis l’antique chemin.\nL’épée aux quillons droits d’où part la branche torse,\nAu poing d’un gentilhomme ardent et plein de force\nEst un faix plus léger qu’un rituel romain.\n\nPrends-la. L’Hercule d’or qui tiédit dans ta main,\nAux doigts de tes aïeux ayant poli son torse,\nGonfle plus fièrement, sous la splendide écorce,\nLes beaux muscles de fer de son corps surhumain.\n\nBrandis-la ! L’acier souple en bouquets d’étincelles\nPétille. Elle est solide, et sa lame est de celles\nQui font courir au cœur un orgueilleux frisson ;\n\nCar elle porte au creux de sa brillante gorge,\nComme une noble Dame un joyau, le poinçon\nDe Julian del Rey, le prince de la forge.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/L%E2%80%99%C3%89p%C3%A9e",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Couteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couteau",
+     "selected": true
+    },
+    {
+     "title": "Coutellerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coutellerie",
+     "selected": true
+    },
+    {
+     "title": "Canif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canif",
+     "selected": true
+    },
+    {
+     "title": "Acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier",
+     "selected": true
+    },
+    {
+     "title": "Acier inoxydable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_inoxydable",
+     "selected": true
+    },
+    {
+     "title": "Acier de Damas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_de_Damas",
+     "selected": true
+    },
+    {
+     "title": "Trempe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trempe",
+     "selected": true
+    },
+    {
+     "title": "Revenu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Revenu",
+     "selected": true
+    },
+    {
+     "title": "Dureté (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duret%C3%A9_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Forge (métallurgie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forge_%28m%C3%A9tallurgie%29",
+     "selected": true
+    },
+    {
+     "title": "Forgeron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forgeron",
+     "selected": true
+    },
+    {
+     "title": "Forgeage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forgeage",
+     "selected": true
+    },
+    {
+     "title": "Meule (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meule_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Aiguisage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aiguisage",
+     "selected": true
+    },
+    {
+     "title": "Pierre à aiguiser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_%C3%A0_aiguiser",
+     "selected": true
+    },
+    {
+     "title": "Polissage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polissage",
+     "selected": true
+    },
+    {
+     "title": "Corne (matière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corne_%28mati%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Thiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thiers",
+     "selected": true
+    },
+    {
+     "title": "Nogent (Haute-Marne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nogent_%28Haute-Marne%29",
+     "selected": true
+    },
+    {
+     "title": "Solingen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solingen",
+     "selected": true
+    },
+    {
+     "title": "Sheffield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sheffield",
+     "selected": true
+    },
+    {
+     "title": "Musée de la coutellerie de Thiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_coutellerie_de_Thiers",
+     "selected": true
+    },
+    {
+     "title": "Vallée des Rouets",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_des_Rouets",
+     "selected": true
+    },
+    {
+     "title": "Laguiole (couteau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laguiole_%28couteau%29",
+     "selected": true
+    },
+    {
+     "title": "Opinel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opinel",
+     "selected": true
+    },
+    {
+     "title": "Couteau suisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couteau_suisse",
+     "selected": true
+    },
+    {
+     "title": "Victorinox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victorinox",
+     "selected": true
+    },
+    {
+     "title": "Puukko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puukko",
+     "selected": true
+    },
+    {
+     "title": "Couvert de table",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couvert_de_table",
+     "selected": true
+    },
+    {
+     "title": "Rasoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rasoir",
+     "selected": true
+    },
+    {
+     "title": "Paire de ciseaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paire_de_ciseaux",
+     "selected": true
+    },
+    {
+     "title": "Bistouri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bistouri",
+     "selected": true
+    },
+    {
+     "title": "Serpette (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpette_%28outil%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le couteau et ses parties",
+     "level": 1,
+     "article_keys": [
+      "fr:title:couteau",
+      "fr:title:coutellerie",
+      "fr:title:canif"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les aciers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:acier",
+      "fr:title:acier inoxydable",
+      "fr:title:acier de damas",
+      "fr:title:trempe",
+      "fr:title:revenu",
+      "fr:title:dureté (matériau)",
+      "fr:title:forge (métallurgie)",
+      "fr:title:forgeron"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Façonner",
+     "level": 1,
+     "article_keys": [
+      "fr:title:forgeage",
+      "fr:title:meule (outil)",
+      "fr:title:aiguisage",
+      "fr:title:pierre à aiguiser",
+      "fr:title:polissage",
+      "fr:title:corne (matière)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les villes de la coutellerie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:thiers",
+      "fr:title:nogent (haute-marne)",
+      "fr:title:solingen",
+      "fr:title:sheffield",
+      "fr:title:musée de la coutellerie de thiers",
+      "fr:title:vallée des rouets"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Couteaux de France et d'ailleurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:laguiole (couteau)",
+      "fr:title:opinel",
+      "fr:title:couteau suisse",
+      "fr:title:victorinox",
+      "fr:title:puukko"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Au quotidien",
+     "level": 1,
+     "article_keys": [
+      "fr:title:couvert de table",
+      "fr:title:rasoir",
+      "fr:title:paire de ciseaux",
+      "fr:title:bistouri",
+      "fr:title:serpette (outil)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:couteau",
+    "fr:title:coutellerie",
+    "fr:title:canif",
+    "fr:title:acier",
+    "fr:title:acier inoxydable",
+    "fr:title:acier de damas",
+    "fr:title:trempe",
+    "fr:title:revenu",
+    "fr:title:dureté (matériau)",
+    "fr:title:forge (métallurgie)",
+    "fr:title:forgeron",
+    "fr:title:forgeage",
+    "fr:title:meule (outil)",
+    "fr:title:aiguisage",
+    "fr:title:pierre à aiguiser",
+    "fr:title:polissage",
+    "fr:title:corne (matière)",
+    "fr:title:thiers",
+    "fr:title:nogent (haute-marne)",
+    "fr:title:solingen",
+    "fr:title:sheffield",
+    "fr:title:musée de la coutellerie de thiers",
+    "fr:title:vallée des rouets",
+    "fr:title:laguiole (couteau)",
+    "fr:title:opinel",
+    "fr:title:couteau suisse",
+    "fr:title:victorinox",
+    "fr:title:puukko",
+    "fr:title:couvert de table",
+    "fr:title:rasoir",
+    "fr:title:paire de ciseaux",
+    "fr:title:bistouri",
+    "fr:title:serpette (outil)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2003_-_%27L%27%C3%89mouleur_de_Thiers%27_-_Marie-Claire_Lef%C3%A9bure.JPG",
+    "title": "2003_-_'L'Émouleur_de_Thiers'_-_Marie-Claire_Lefébure.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Opinel_12_7857.jpg",
+    "title": "Opinel_12_7857.jpg"
+   }
+  }
+ ]
+}
