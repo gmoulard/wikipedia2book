@@ -16,7 +16,7 @@ Perpustakaan ini memuat dua jenis buku.
 Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi yang sama); setiap foto memiliki lisensi yang tercantum di halaman berkasnya. Pilih tema.
 
 <div class="stats">
-<div markdown="span">**8 buku** dibuat dengan MCP</div>
+<div markdown="span">**9 buku** dibuat dengan MCP</div>
 <div markdown="span">**333 buku** dari kontributor</div>
 </div>
 
@@ -35,7 +35,7 @@ Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Transportasi</h4></a><p>10 buku</p></div>
 <div class="card"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Angkatan laut</h4></a><p>1 buku</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Zaman kuno dan mitologi</h4></a><p>9 buku</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Sejarah</h4></a><p>40 buku</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Sejarah</h4></a><p>41 buku</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Tokoh penting</h4></a><p>18 buku</p></div>
 <div class="card"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Wilayah Prancis</h4></a><p>21 buku</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>Dunia dan bangsa-bangsa</h4></a><p>13 buku</p></div>
