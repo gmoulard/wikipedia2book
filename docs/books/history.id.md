@@ -55,5 +55,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FSejarah_Sumatra_%2528Marsden%2529"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibuku</span><h4>Sejarah Sumatra (Marsden)</h4><p class="sub">Karya William Marsden</p><p class="note">Terjemahan sejarah Sumatra karya Marsden.</p><p class="note count">26 halaman</p><p class="note"><a href="https://id.wikibooks.org/wiki/Sejarah_Sumatra_%28Marsden%29">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FSejarah_Sumatra_%2528Marsden%2529">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fprasejarah.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Prasejarah</h4><p class="sub">Dari alat batu pertama sampai tulisan</p><p class="note">Masa panjang tanpa tulisan: leluhur manusia, pemburu, lukisan gua, desa pertama, megalit, dan logam, dengan satu bab tentang Indonesia.</p><p class="note count">138 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fprasejarah.json">Buka</a><a class="yaml" href="catalogue/id/prasejarah.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.
