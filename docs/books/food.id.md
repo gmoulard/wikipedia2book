@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FRingkasan_Kopi"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibuku</span><h4>Ringkasan Kopi</h4><p class="sub">Serba-serbi kopi</p><p class="note">Ringkasan tentang kopi.</p><p class="note count">12 halaman</p><p class="note"><a href="https://id.wikibooks.org/wiki/Ringkasan_Kopi">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FRingkasan_Kopi">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fmasakan-italia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Masakan Italia</h4><p class="sub">Pasta, piza, keju, dan hidangan penutup</p><p class="note">Dari pasta dan piza sampai keju, daging olahan, kue, kopi, dan anggur: hidangan terkenal Italia, bahannya, dan masakan daerahnya.</p><p class="note count">117 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Fmasakan-italia.json">Buka</a><a class="yaml" href="catalogue/id/masakan-italia.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.
