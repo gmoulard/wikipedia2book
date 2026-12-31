@@ -1,0 +1,1285 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-az-oskor",
+   "name": "Az őskor",
+   "book_title": "Az őskor",
+   "book_subtitle": "Az első szerszámoktól az írásig",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "Közel hárommillió éven át, egyetlen leírt szó nélkül az emberek követ pattintottak, megszelídítették a tüzet, barlangokat festettek és megalitokat állítottak.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv az emberiség őskoráról szól, az első kőszerszámoktól az első írásokig. A könyv ugyanennek a könyvtárnak az automatikusan összeállított francia kötetén alapul; a magyar szócikkeket a Wikidata hivatkozásai alapján kerestük meg, majd néhány magyarországi lelőhelyet, kultúrát és kutatót adtunk hozzá, például a vértesszőlősi Samut, a Szeleta-barlangot és Vértes Lászlót.\n\nA könyv nyolc fejezetből áll. Az első a módszereket és a tudomány úttörőit mutatja be. A második az ember családfáját követi. A harmadik és a negyedik az őskőkorszakról szól: szerszámokról, kultúrákról, állatokról, majd a művészetről. Az ötödik a földművelésről és az első falvakról, a hatodik a megalitokról, a hetedik a rézről, a bronzról és a vasról beszél. Az utolsó azt mutatja meg, hogyan született meg az írás.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón a spanyolországi Altamira-barlang egyik festett bölénye látható, az utolsó oldalon az angliai Stonehenge. A könyvet József Attila „Ősapám” című verse zárja a Wikiforrásból: a költő nem őskori embert ír le, hanem egy megálmodott ősével találkozik.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. A kormeghatározásokat és az ember családfáját az új leletek nyomán újra és újra módosítják.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "Ősapám — József Attila\n\nFakó köntösben, hószín ménlován,\nÁlomban, éjjel, itt jár Ősapám,\nRuhája egyszerű, díszt nem visel,\nDe nagy szemében őserő tüzel.\n\nDús hosszú fürtje barna mint a föld,\nVasmarka kérges, nagy tusákra tört,\nSüvegje mellett karvalyszárnya száll,\nElőtte messze száz vitéz halál.\n\nRézarca, mint a gondos est, nyugodt,\n- Kacagni tán soha nem is tudott -\nNyakán feszülnek holló-vérerek,\nTömbmelle vulkán tengerek felett.\n\nLeszáll lovárul - tán Hadúr maga! -\n\nBronzajka mozdul s nem hallik szava,\nRám néz, szemembe, kezet fog velem,\nBús apa bús fiával, csendesen.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/%C5%90sap%C3%A1m",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Őskor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C5%90skor",
+     "selected": true
+    },
+    {
+     "title": "Kőkorszak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C5%91korszak",
+     "selected": true
+    },
+    {
+     "title": "Régészet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%A9g%C3%A9szet",
+     "selected": true
+    },
+    {
+     "title": "Szénizotópos kormeghatározás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A9nizot%C3%B3pos_kormeghat%C3%A1roz%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Dendrokronológia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dendrokronol%C3%B3gia",
+     "selected": true
+    },
+    {
+     "title": "Christian Jürgensen Thomsen",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Christian_J%C3%BCrgensen_Thomsen",
+     "selected": true
+    },
+    {
+     "title": "Jacques Boucher de Crèvecœur de Perthes",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jacques_Boucher_de_Cr%C3%A8vec%C5%93ur_de_Perthes",
+     "selected": true
+    },
+    {
+     "title": "Henri Breuil",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Henri_Breuil",
+     "selected": true
+    },
+    {
+     "title": "Louis Leakey",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Louis_Leakey",
+     "selected": true
+    },
+    {
+     "title": "Mary Leakey",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mary_Leakey",
+     "selected": true
+    },
+    {
+     "title": "Marija Gimbutas",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Marija_Gimbutas",
+     "selected": true
+    },
+    {
+     "title": "Rétegtan",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%A9tegtan",
+     "selected": true
+    },
+    {
+     "title": "Vértes László",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/V%C3%A9rtes_L%C3%A1szl%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Kadić Ottokár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kadi%C4%87_Ottok%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Emberré válás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Emberr%C3%A9_v%C3%A1l%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Hominini",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hominini",
+     "selected": true
+    },
+    {
+     "title": "Kétlábúság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%A9tl%C3%A1b%C3%BAs%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Sahelanthropus tchadensis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sahelanthropus_tchadensis",
+     "selected": true
+    },
+    {
+     "title": "Ardipithecus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ardipithecus",
+     "selected": true
+    },
+    {
+     "title": "Australopithecus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Australopithecus",
+     "selected": true
+    },
+    {
+     "title": "Australopithecus afarensis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Australopithecus_afarensis",
+     "selected": true
+    },
+    {
+     "title": "AL 288-1 (Lucy)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/AL_288-1_%28Lucy%29",
+     "selected": true
+    },
+    {
+     "title": "Laetoli lábnyom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Laetoli_l%C3%A1bnyom",
+     "selected": true
+    },
+    {
+     "title": "Homo habilis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Homo_habilis",
+     "selected": true
+    },
+    {
+     "title": "Homo ergaster",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Homo_ergaster",
+     "selected": true
+    },
+    {
+     "title": "Homo erectus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Homo_erectus",
+     "selected": true
+    },
+    {
+     "title": "Heidelbergi ember",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Heidelbergi_ember",
+     "selected": true
+    },
+    {
+     "title": "Neandervölgyi ember",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neanderv%C3%B6lgyi_ember",
+     "selected": true
+    },
+    {
+     "title": "Gyenyiszovai ember",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gyenyiszovai_ember",
+     "selected": true
+    },
+    {
+     "title": "Floresi ember",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Floresi_ember",
+     "selected": true
+    },
+    {
+     "title": "Homo naledi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Homo_naledi",
+     "selected": true
+    },
+    {
+     "title": "Cro-magnoni ember",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cro-magnoni_ember",
+     "selected": true
+    },
+    {
+     "title": "A modern ember afrikai eredete",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/A_modern_ember_afrikai_eredete",
+     "selected": true
+    },
+    {
+     "title": "Samu (előember)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Samu_%28el%C5%91ember%29",
+     "selected": true
+    },
+    {
+     "title": "Őskőkorszak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C5%90sk%C5%91korszak",
+     "selected": true
+    },
+    {
+     "title": "Kovakő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kovak%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Szakóca",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szak%C3%B3ca",
+     "selected": true
+    },
+    {
+     "title": "Olduvai kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Olduvai_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Acheuli kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Acheuli_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Aurignaci kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Aurignaci_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Gravetti kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gravetti_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Solutréi kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Solutr%C3%A9i_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Magdaléni iskola",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magdal%C3%A9ni_iskola",
+     "selected": true
+    },
+    {
+     "title": "Vadászat és gyűjtögetés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vad%C3%A1szat_%C3%A9s_gy%C5%B1jt%C3%B6get%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Gyapjas mamut",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gyapjas_mamut",
+     "selected": true
+    },
+    {
+     "title": "Barlangi medve",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Barlangi_medve",
+     "selected": true
+    },
+    {
+     "title": "Olduvai-szurdok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Olduvai-szurdok",
+     "selected": true
+    },
+    {
+     "title": "Szeleta-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szeleta-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Szeleta-barlang",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szeleta-barlang",
+     "selected": true
+    },
+    {
+     "title": "Istállós-kői-barlang",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ist%C3%A1ll%C3%B3s-k%C5%91i-barlang",
+     "selected": true
+    },
+    {
+     "title": "Suba-lyuk",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Suba-lyuk",
+     "selected": true
+    },
+    {
+     "title": "Őskori művészet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C5%90skori_m%C5%B1v%C3%A9szet",
+     "selected": true
+    },
+    {
+     "title": "Barlangrajz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Barlangrajz",
+     "selected": true
+    },
+    {
+     "title": "Sziklarajz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sziklarajz",
+     "selected": true
+    },
+    {
+     "title": "Lascaux-i barlang",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lascaux-i_barlang",
+     "selected": true
+    },
+    {
+     "title": "Altamira-barlang",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Altamira-barlang",
+     "selected": true
+    },
+    {
+     "title": "Chauvet-barlang",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Chauvet-barlang",
+     "selected": true
+    },
+    {
+     "title": "Font de Gaume",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Font_de_Gaume",
+     "selected": true
+    },
+    {
+     "title": "Őskőkori vénuszszobrok listája",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C5%90sk%C5%91kori_v%C3%A9nuszszobrok_list%C3%A1ja",
+     "selected": true
+    },
+    {
+     "title": "Hohler Fels-i vénusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hohler_Fels-i_v%C3%A9nusz",
+     "selected": true
+    },
+    {
+     "title": "Willendorfi vénusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Willendorfi_v%C3%A9nusz",
+     "selected": true
+    },
+    {
+     "title": "Brassempouyi vénusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Brassempouyi_v%C3%A9nusz",
+     "selected": true
+    },
+    {
+     "title": "Lespugue-i vénusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lespugue-i_v%C3%A9nusz",
+     "selected": true
+    },
+    {
+     "title": "Lausseli vénusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lausseli_v%C3%A9nusz",
+     "selected": true
+    },
+    {
+     "title": "Taszilin-Ádzser",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Taszilin-%C3%81dzser",
+     "selected": true
+    },
+    {
+     "title": "Cueva de las Manos",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cueva_de_las_Manos",
+     "selected": true
+    },
+    {
+     "title": "Középső kőkorszak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%B6z%C3%A9ps%C5%91_k%C5%91korszak",
+     "selected": true
+    },
+    {
+     "title": "Natúf-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nat%C3%BAf-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Újkőkorszak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%9Ajk%C5%91korszak",
+     "selected": true
+    },
+    {
+     "title": "Neolitikus forradalom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neolitikus_forradalom",
+     "selected": true
+    },
+    {
+     "title": "Háziasítás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%A1zias%C3%ADt%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "A kutya háziasításának története",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/A_kutya_h%C3%A1zias%C3%ADt%C3%A1s%C3%A1nak_t%C3%B6rt%C3%A9nete",
+     "selected": true
+    },
+    {
+     "title": "Termékeny félhold",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Term%C3%A9keny_f%C3%A9lhold",
+     "selected": true
+    },
+    {
+     "title": "Göbekli Tepe",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+     "selected": true
+    },
+    {
+     "title": "Jerikó",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jerik%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Çatalhöyük",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+     "selected": true
+    },
+    {
+     "title": "Fazekasság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fazekass%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Szövés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%B6v%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Lepenski Vir",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lepenski_Vir",
+     "selected": true
+    },
+    {
+     "title": "Vinča–tordosi kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vin%C4%8Da%E2%80%93tordosi_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Cardium-kerámia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cardium-ker%C3%A1mia",
+     "selected": true
+    },
+    {
+     "title": "Vonaldíszes kerámia kultúrája",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vonald%C3%ADszes_ker%C3%A1mia_kult%C3%BAr%C3%A1ja",
+     "selected": true
+    },
+    {
+     "title": "Cucuteni kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cucuteni_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Dogger-föld",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dogger-f%C3%B6ld",
+     "selected": true
+    },
+    {
+     "title": "Történelem előtti cölöpházak az Alpok közelében",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C3%B6rt%C3%A9nelem_el%C5%91tti_c%C3%B6l%C3%B6ph%C3%A1zak_az_Alpok_k%C3%B6zel%C3%A9ben",
+     "selected": true
+    },
+    {
+     "title": "Skara Brae",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Skara_Brae",
+     "selected": true
+    },
+    {
+     "title": "Mehrgarh",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mehrgarh",
+     "selected": true
+    },
+    {
+     "title": "Dzsómon-kor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dzs%C3%B3mon-kor",
+     "selected": true
+    },
+    {
+     "title": "Jangsao-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jangsao-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Körös-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%B6r%C3%B6s-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Bükki kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/B%C3%BCkki_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Zselízi kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Zsel%C3%ADzi_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Lengyeli kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lengyeli_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Halomsír",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Haloms%C3%ADr",
+     "selected": true
+    },
+    {
+     "title": "Stonehenge",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Stonehenge",
+     "selected": true
+    },
+    {
+     "title": "Avebury",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Avebury",
+     "selected": true
+    },
+    {
+     "title": "Silbury Hill",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Silbury_Hill",
+     "selected": true
+    },
+    {
+     "title": "Carnaci kősorok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Carnaci_k%C5%91sorok",
+     "selected": true
+    },
+    {
+     "title": "Málta megalitikus templomai",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A1lta_megalitikus_templomai",
+     "selected": true
+    },
+    {
+     "title": "Ħal Saflieni-i hipogeum",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C4%A6al_Saflieni-i_hipogeum",
+     "selected": true
+    },
+    {
+     "title": "Megalitikus kultúrák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Megalitikus_kult%C3%BAr%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Kőrézkor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C5%91r%C3%A9zkor",
+     "selected": true
+    },
+    {
+     "title": "Bronzkor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bronzkor",
+     "selected": true
+    },
+    {
+     "title": "Vaskor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vaskor",
+     "selected": true
+    },
+    {
+     "title": "Réz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%A9z",
+     "selected": true
+    },
+    {
+     "title": "Bronz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bronz",
+     "selected": true
+    },
+    {
+     "title": "Ötzi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%96tzi",
+     "selected": true
+    },
+    {
+     "title": "Harangedényes kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Haranged%C3%A9nyes_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Zsinegdíszes kerámia kultúrája",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Zsinegd%C3%ADszes_ker%C3%A1mia_kult%C3%BAr%C3%A1ja",
+     "selected": true
+    },
+    {
+     "title": "Jamnaja kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jamnaja_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Kurgán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kurg%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "A ló háziasítása",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/A_l%C3%B3_h%C3%A1zias%C3%ADt%C3%A1sa",
+     "selected": true
+    },
+    {
+     "title": "Kerék",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ker%C3%A9k",
+     "selected": true
+    },
+    {
+     "title": "Úněticei kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%9An%C4%9Bticei_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Nebrai korong",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nebrai_korong",
+     "selected": true
+    },
+    {
+     "title": "Trundholmi napszekér",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Trundholmi_napszek%C3%A9r",
+     "selected": true
+    },
+    {
+     "title": "Halomsíros kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Haloms%C3%ADros_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Urnamezős kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Urnamez%C5%91s_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Hallstatti kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hallstatti_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Baden-péceli kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Baden-p%C3%A9celi_kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Vatya-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vatya-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Protoírás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Proto%C3%ADr%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Rovás (számvitel)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rov%C3%A1s_%28sz%C3%A1mvitel%29",
+     "selected": true
+    },
+    {
+     "title": "Tatárlakai lelet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tat%C3%A1rlakai_lelet",
+     "selected": true
+    },
+    {
+     "title": "Uruk-kultúra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Uruk-kult%C3%BAra",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Sumer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sumer",
+     "selected": true
+    },
+    {
+     "title": "Agyagtábla",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Agyagt%C3%A1bla",
+     "selected": true
+    },
+    {
+     "title": "Kisi archaikus szövegek",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kisi_archaikus_sz%C3%B6vegek",
+     "selected": true
+    },
+    {
+     "title": "Ékírás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89k%C3%ADr%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Narmer-paletta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Narmer-paletta",
+     "selected": true
+    },
+    {
+     "title": "Jóslócsont-írás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/J%C3%B3sl%C3%B3csont-%C3%ADr%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Lineáris A írás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Line%C3%A1ris_A_%C3%ADr%C3%A1s",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Olvasni a múltban írás nélkül",
+     "level": 1,
+     "article_keys": [
+      "hu:title:őskor",
+      "hu:title:kőkorszak",
+      "hu:title:régészet",
+      "hu:title:szénizotópos kormeghatározás",
+      "hu:title:dendrokronológia",
+      "hu:title:christian jürgensen thomsen",
+      "hu:title:jacques boucher de crèvecœur de perthes",
+      "hu:title:henri breuil",
+      "hu:title:louis leakey",
+      "hu:title:mary leakey",
+      "hu:title:marija gimbutas",
+      "hu:title:rétegtan",
+      "hu:title:vértes lászló",
+      "hu:title:kadić ottokár"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Az emberi nem",
+     "level": 1,
+     "article_keys": [
+      "hu:title:emberré válás",
+      "hu:title:hominini",
+      "hu:title:kétlábúság",
+      "hu:title:sahelanthropus tchadensis",
+      "hu:title:ardipithecus",
+      "hu:title:australopithecus",
+      "hu:title:australopithecus afarensis",
+      "hu:title:al 288-1 (lucy)",
+      "hu:title:laetoli lábnyom",
+      "hu:title:homo habilis",
+      "hu:title:homo ergaster",
+      "hu:title:homo erectus",
+      "hu:title:heidelbergi ember",
+      "hu:title:neandervölgyi ember",
+      "hu:title:gyenyiszovai ember",
+      "hu:title:floresi ember",
+      "hu:title:homo naledi",
+      "hu:title:cro-magnoni ember",
+      "hu:title:a modern ember afrikai eredete",
+      "hu:title:samu (előember)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Az őskőkorszak, a vadászok ideje",
+     "level": 1,
+     "article_keys": [
+      "hu:title:őskőkorszak",
+      "hu:title:kovakő",
+      "hu:title:szakóca",
+      "hu:title:olduvai kultúra",
+      "hu:title:acheuli kultúra",
+      "hu:title:aurignaci kultúra",
+      "hu:title:gravetti kultúra",
+      "hu:title:solutréi kultúra",
+      "hu:title:magdaléni iskola",
+      "hu:title:vadászat és gyűjtögetés",
+      "hu:title:gyapjas mamut",
+      "hu:title:barlangi medve",
+      "hu:title:olduvai-szurdok",
+      "hu:title:szeleta-kultúra",
+      "hu:title:szeleta-barlang",
+      "hu:title:istállós-kői-barlang",
+      "hu:title:suba-lyuk"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "A barlangok és sziklák művészete",
+     "level": 1,
+     "article_keys": [
+      "hu:title:őskori művészet",
+      "hu:title:barlangrajz",
+      "hu:title:sziklarajz",
+      "hu:title:lascaux-i barlang",
+      "hu:title:altamira-barlang",
+      "hu:title:chauvet-barlang",
+      "hu:title:font de gaume",
+      "hu:title:őskőkori vénuszszobrok listája",
+      "hu:title:hohler fels-i vénusz",
+      "hu:title:willendorfi vénusz",
+      "hu:title:brassempouyi vénusz",
+      "hu:title:lespugue-i vénusz",
+      "hu:title:lausseli vénusz",
+      "hu:title:taszilin-ádzser",
+      "hu:title:cueva de las manos"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Az első falvak",
+     "level": 1,
+     "article_keys": [
+      "hu:title:középső kőkorszak",
+      "hu:title:natúf-kultúra",
+      "hu:title:újkőkorszak",
+      "hu:title:neolitikus forradalom",
+      "hu:title:háziasítás",
+      "hu:title:a kutya háziasításának története",
+      "hu:title:termékeny félhold",
+      "hu:title:göbekli tepe",
+      "hu:title:jerikó",
+      "hu:title:çatalhöyük",
+      "hu:title:fazekasság",
+      "hu:title:szövés",
+      "hu:title:lepenski vir",
+      "hu:title:vinča–tordosi kultúra",
+      "hu:title:cardium-kerámia",
+      "hu:title:vonaldíszes kerámia kultúrája",
+      "hu:title:cucuteni kultúra",
+      "hu:title:dogger-föld",
+      "hu:title:történelem előtti cölöpházak az alpok közelében",
+      "hu:title:skara brae",
+      "hu:title:mehrgarh",
+      "hu:title:dzsómon-kor",
+      "hu:title:jangsao-kultúra",
+      "hu:title:körös-kultúra",
+      "hu:title:bükki kultúra",
+      "hu:title:zselízi kultúra",
+      "hu:title:lengyeli kultúra"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "A megalitok kora",
+     "level": 1,
+     "article_keys": [
+      "hu:title:halomsír",
+      "hu:title:stonehenge",
+      "hu:title:avebury",
+      "hu:title:silbury hill",
+      "hu:title:carnaci kősorok",
+      "hu:title:málta megalitikus templomai",
+      "hu:title:ħal saflieni-i hipogeum",
+      "hu:title:megalitikus kultúrák"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "A réztől a vasig",
+     "level": 1,
+     "article_keys": [
+      "hu:title:kőrézkor",
+      "hu:title:bronzkor",
+      "hu:title:vaskor",
+      "hu:title:réz",
+      "hu:title:bronz",
+      "hu:title:ötzi",
+      "hu:title:harangedényes kultúra",
+      "hu:title:zsinegdíszes kerámia kultúrája",
+      "hu:title:jamnaja kultúra",
+      "hu:title:kurgán",
+      "hu:title:a ló háziasítása",
+      "hu:title:kerék",
+      "hu:title:úněticei kultúra",
+      "hu:title:nebrai korong",
+      "hu:title:trundholmi napszekér",
+      "hu:title:halomsíros kultúra",
+      "hu:title:urnamezős kultúra",
+      "hu:title:hallstatti kultúra",
+      "hu:title:baden-péceli kultúra",
+      "hu:title:vatya-kultúra"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Az írás felé",
+     "level": 1,
+     "article_keys": [
+      "hu:title:protoírás",
+      "hu:title:rovás (számvitel)",
+      "hu:title:tatárlakai lelet",
+      "hu:title:uruk-kultúra",
+      "hu:title:uruk",
+      "hu:title:sumer",
+      "hu:title:agyagtábla",
+      "hu:title:kisi archaikus szövegek",
+      "hu:title:ékírás",
+      "hu:title:narmer-paletta",
+      "hu:title:jóslócsont-írás",
+      "hu:title:lineáris a írás"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:őskor",
+    "hu:title:kőkorszak",
+    "hu:title:régészet",
+    "hu:title:szénizotópos kormeghatározás",
+    "hu:title:dendrokronológia",
+    "hu:title:christian jürgensen thomsen",
+    "hu:title:jacques boucher de crèvecœur de perthes",
+    "hu:title:henri breuil",
+    "hu:title:louis leakey",
+    "hu:title:mary leakey",
+    "hu:title:marija gimbutas",
+    "hu:title:rétegtan",
+    "hu:title:vértes lászló",
+    "hu:title:kadić ottokár",
+    "hu:title:emberré válás",
+    "hu:title:hominini",
+    "hu:title:kétlábúság",
+    "hu:title:sahelanthropus tchadensis",
+    "hu:title:ardipithecus",
+    "hu:title:australopithecus",
+    "hu:title:australopithecus afarensis",
+    "hu:title:al 288-1 (lucy)",
+    "hu:title:laetoli lábnyom",
+    "hu:title:homo habilis",
+    "hu:title:homo ergaster",
+    "hu:title:homo erectus",
+    "hu:title:heidelbergi ember",
+    "hu:title:neandervölgyi ember",
+    "hu:title:gyenyiszovai ember",
+    "hu:title:floresi ember",
+    "hu:title:homo naledi",
+    "hu:title:cro-magnoni ember",
+    "hu:title:a modern ember afrikai eredete",
+    "hu:title:samu (előember)",
+    "hu:title:őskőkorszak",
+    "hu:title:kovakő",
+    "hu:title:szakóca",
+    "hu:title:olduvai kultúra",
+    "hu:title:acheuli kultúra",
+    "hu:title:aurignaci kultúra",
+    "hu:title:gravetti kultúra",
+    "hu:title:solutréi kultúra",
+    "hu:title:magdaléni iskola",
+    "hu:title:vadászat és gyűjtögetés",
+    "hu:title:gyapjas mamut",
+    "hu:title:barlangi medve",
+    "hu:title:olduvai-szurdok",
+    "hu:title:szeleta-kultúra",
+    "hu:title:szeleta-barlang",
+    "hu:title:istállós-kői-barlang",
+    "hu:title:suba-lyuk",
+    "hu:title:őskori művészet",
+    "hu:title:barlangrajz",
+    "hu:title:sziklarajz",
+    "hu:title:lascaux-i barlang",
+    "hu:title:altamira-barlang",
+    "hu:title:chauvet-barlang",
+    "hu:title:font de gaume",
+    "hu:title:őskőkori vénuszszobrok listája",
+    "hu:title:hohler fels-i vénusz",
+    "hu:title:willendorfi vénusz",
+    "hu:title:brassempouyi vénusz",
+    "hu:title:lespugue-i vénusz",
+    "hu:title:lausseli vénusz",
+    "hu:title:taszilin-ádzser",
+    "hu:title:cueva de las manos",
+    "hu:title:középső kőkorszak",
+    "hu:title:natúf-kultúra",
+    "hu:title:újkőkorszak",
+    "hu:title:neolitikus forradalom",
+    "hu:title:háziasítás",
+    "hu:title:a kutya háziasításának története",
+    "hu:title:termékeny félhold",
+    "hu:title:göbekli tepe",
+    "hu:title:jerikó",
+    "hu:title:çatalhöyük",
+    "hu:title:fazekasság",
+    "hu:title:szövés",
+    "hu:title:lepenski vir",
+    "hu:title:vinča–tordosi kultúra",
+    "hu:title:cardium-kerámia",
+    "hu:title:vonaldíszes kerámia kultúrája",
+    "hu:title:cucuteni kultúra",
+    "hu:title:dogger-föld",
+    "hu:title:történelem előtti cölöpházak az alpok közelében",
+    "hu:title:skara brae",
+    "hu:title:mehrgarh",
+    "hu:title:dzsómon-kor",
+    "hu:title:jangsao-kultúra",
+    "hu:title:körös-kultúra",
+    "hu:title:bükki kultúra",
+    "hu:title:zselízi kultúra",
+    "hu:title:lengyeli kultúra",
+    "hu:title:halomsír",
+    "hu:title:stonehenge",
+    "hu:title:avebury",
+    "hu:title:silbury hill",
+    "hu:title:carnaci kősorok",
+    "hu:title:málta megalitikus templomai",
+    "hu:title:ħal saflieni-i hipogeum",
+    "hu:title:megalitikus kultúrák",
+    "hu:title:kőrézkor",
+    "hu:title:bronzkor",
+    "hu:title:vaskor",
+    "hu:title:réz",
+    "hu:title:bronz",
+    "hu:title:ötzi",
+    "hu:title:harangedényes kultúra",
+    "hu:title:zsinegdíszes kerámia kultúrája",
+    "hu:title:jamnaja kultúra",
+    "hu:title:kurgán",
+    "hu:title:a ló háziasítása",
+    "hu:title:kerék",
+    "hu:title:úněticei kultúra",
+    "hu:title:nebrai korong",
+    "hu:title:trundholmi napszekér",
+    "hu:title:halomsíros kultúra",
+    "hu:title:urnamezős kultúra",
+    "hu:title:hallstatti kultúra",
+    "hu:title:baden-péceli kultúra",
+    "hu:title:vatya-kultúra",
+    "hu:title:protoírás",
+    "hu:title:rovás (számvitel)",
+    "hu:title:tatárlakai lelet",
+    "hu:title:uruk-kultúra",
+    "hu:title:uruk",
+    "hu:title:sumer",
+    "hu:title:agyagtábla",
+    "hu:title:kisi archaikus szövegek",
+    "hu:title:ékírás",
+    "hu:title:narmer-paletta",
+    "hu:title:jóslócsont-írás",
+    "hu:title:lineáris a írás"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+    "title": "9_Bisonte_Magdaleniense_polícromo.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Stonehenge2007_07_30.jpg",
+    "title": "Stonehenge2007_07_30.jpg"
+   }
+  }
+ ]
+}
