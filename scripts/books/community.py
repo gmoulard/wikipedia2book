@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl")))
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
@@ -89,6 +89,13 @@ TEXTS = {
         "photos": "Foto: ", "books": ("libro", "libri"), "stats_generated": "generati", "stats_contributors": "dei contributori",
         "total": " in totale",
     },
+    "nl": {
+        "portal": "books.nl.md", "suffix": ".nl", "title": "Boeken van gebruikers", "generated_title": "Gegenereerde boeken",
+        "generated": "Gegenereerd (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("artikel", "artikelen"),
+        "pages": ("pagina", "pagina’s"), "source": "Oorspronkelijke pagina en auteurs", "open": "Openen",
+        "soon": "Binnenkort komen hier boeken.", "photos": "Foto’s: ", "books": ("boek", "boeken"),
+        "stats_generated": "gegenereerd", "stats_contributors": "van gebruikers", "total": " in totaal",
+    },
 }
 PLURALS = {
     "pl": lambda count: 0 if count == 1 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
@@ -105,6 +112,7 @@ DONUT_LANGUAGES = (
     ("fr", "Français", "#2a78d6"), ("en", "Anglais", "#eb6834"), ("de", "Allemand", "#1baf7a"),
     ("it", "Italien", "#eda100"), ("es", "Espagnol", "#e87ba4"), ("ja", "Japonais", "#008300"),
     ("ko", "Coréen", "#4a3aa7"), ("zh", "Chinois", "#e34948"), ("pl", "Polonais", "#8a4b08"), ("tr", "Turc", "#6b7775"),
+    ("nl", "Néerlandais", "#0f7f8c"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
