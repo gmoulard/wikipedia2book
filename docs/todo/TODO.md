@@ -95,7 +95,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-841](item/TODO-30dec26-00h25-841.md)**: Livre « Les fourmis et les termites » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-708](item/TODO-30dec26-00h25-708.md)**: Livre « La vie des abysses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-287](item/TODO-30dec26-00h25-287.md)**: Livre « Les plantes médicinales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
-- [~] **[TODO-30dec26-00:25-571](item/TODO-30dec26-00h25-571.md)**: Livre « Le potager » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-571](item/TODO-30dec26-00h25-571.md)**: Livre « Le potager » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-793](item/TODO-30dec26-00h25-793.md)**: Livre « Les arbres fruitiers » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-463](item/TODO-30dec26-00h25-463.md)**: Livre « Les roses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-931](item/TODO-30dec26-00h25-931.md)**: Livre « Les orchidées » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
