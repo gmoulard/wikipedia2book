@@ -23,7 +23,7 @@ The **generated books (MCP)** are examples composed automatically: check them an
 Article texts are under CC BY-SA 4.0 (credit the source and keep the same licence); each photo has the licence shown on its file page. Choose a theme.
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Animals</h4></a><p>41 books</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Animals</h4></a><p>42 books</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Plants and gardens</h4></a><p>26 books</p></div>
 <div class="card"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Sea and water</h4></a><p>64 books</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Earth and environment</h4></a><p>18 books</p></div>
