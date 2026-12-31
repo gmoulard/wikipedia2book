@@ -10,6 +10,12 @@ nav_exclude: true
 
 <p><a href="./">← Semua tema</a></p>
 
-Buku akan segera hadir.
+<!-- contributeurs -->
+## Buku karya kontributor
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FSebuah_Perjalanan_ke_Lhasa_dan_Tibet_Tengah"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibuku</span><h4>Sebuah Perjalanan ke Lhasa dan Tibet Tengah</h4><p class="sub">Perjalanan ke Tibet</p><p class="note">Catatan perjalanan ke Lhasa dan Tibet Tengah.</p><p class="note count">11 halaman</p><p class="note"><a href="https://id.wikibooks.org/wiki/Sebuah_Perjalanan_ke_Lhasa_dan_Tibet_Tengah">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FSebuah_Perjalanan_ke_Lhasa_dan_Tibet_Tengah">Buka</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.
