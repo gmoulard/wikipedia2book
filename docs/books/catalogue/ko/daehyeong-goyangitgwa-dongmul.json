@@ -1,0 +1,952 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ko-daehyeong-goyangitgwa-dongmul",
+   "name": "대형 고양잇과 동물",
+   "book_title": "대형 고양잇과 동물",
+   "book_subtitle": "동물: 사자, 호랑이, 표범, 재규어, 치타…",
+   "book_author": "Wikipedia2Book - MCP로 생성",
+   "description": "사자, 호랑이, 표범, 재규어, 치타, 퓨마. 그 아종과 멸종한 검치 동물, 보호 활동, 미술과 이야기 속 모습을 함께 모았습니다.",
+   "introduction": "이 책의 문서를 고른 방법\n프랑스어 위키백과로 만든 책을 바탕으로 했습니다. 프랑스어 문서마다 위키데이터에서 같은 주제의 한국어 문서를 찾고, 한국어판이 없거나 너무 짧거나 겹치는 것은 뺐습니다. 이렇게 남은 문서는 96개입니다.\n\n첫 장에서는 고양잇과의 분류와 몸의 특징을 보고, 스밀로돈과 동굴사자 등 멸종한 동물을 만납니다. 둘째 장부터 다섯째 장까지는 사자, 호랑이, 표범과 재규어, 치타와 퓨마와 스라소니를 차례로 다룹니다. 시베리아호랑이와 아무르표범 같은 아종, 세렝게티 같은 서식지도 여기에 있습니다. 여섯째 장은 밀렵과 사냥, 국제 거래를 막는 협약의 이야기입니다. 마지막 두 장에서는 네메아의 사자와 백호 등의 상징, 그리고 책과 영화를 살펴봅니다. 좋아하는 동물의 장부터 읽어도 됩니다.\n\n각 문서의 내용\n각 문서는 책을 만든 날의 위키백과 공식 PDF를 그대로 담은 것입니다. 따라서 서로 다른 날짜에 만든 두 권은 내용이 다를 수 있습니다. 차례는 각 문서의 첫 쪽으로 연결되며, 쪽마다 번호가 매겨져 있습니다.\n\n사진과 시\n앞표지는 세렝게티 국립공원의 야생 수사자이고, 뒤표지는 동물원의 수마트라호랑이입니다. 맺음말로는 정지용의 시 「말」을 골랐습니다. 고양잇과는 아니지만, 슬퍼 보이는 짐승에게 말을 거는 다정한 시입니다.\n\n알아 둘 한계\n이 선집은 완전하지 않으며, 문서를 처음부터 끝까지 검토하지 않았습니다. 위키백과는 자원봉사자가 작성합니다. 중요한 정보는 문서에 제시된 출처에서 확인하십시오. 스라소니처럼 그다지 크지 않은 가까운 동물도 들어 있습니다. 아종을 나누는 방법에는 논쟁이 있어 옛 분류를 따르는 문서도 있습니다. 개체 수는 해마다 달라지므로 언제의 숫자인지 확인하십시오.\n\n이 책 고치기\nWikipedia2Book에서 책을 열어 문서를 빼거나 더하거나 옮긴 뒤 PDF를 만들고, 보관하려면 JSON 파일을 내보내십시오. 문서의 글은 CC BY-SA 4.0 라이선스를 따르며, 사진마다 파일 문서에 표시된 별도의 라이선스가 있습니다.",
+   "conclusion": "말 — 정지용\n\n말아, 다락 같은 말아,\n너는 즘잔도 하다 마는\n너는 웨그리 슬퍼 뵈니?\n말아, 사람편인 말아,\n검정 콩 푸렁 콩을 주마.\n\n＊\n\n이말은 누가 난줄도 모르고\n밤이면 먼데 달을 보며 잔다.\n\n출처: Wikisource, https://ko.wikisource.org/wiki/%ED%96%A5%EC%88%98/%EB%A7%90",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "고양이과",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B3%BC",
+     "selected": true
+    },
+    {
+     "title": "표범아과",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%91%9C%EB%B2%94%EC%95%84%EA%B3%BC",
+     "selected": true
+    },
+    {
+     "title": "표범속",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%91%9C%EB%B2%94%EC%86%8D",
+     "selected": true
+    },
+    {
+     "title": "고양이아과",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%96%91%EC%9D%B4%EC%95%84%EA%B3%BC",
+     "selected": true
+    },
+    {
+     "title": "동모",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%AA%A8",
+     "selected": true
+    },
+    {
+     "title": "가르랑",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EB%A5%B4%EB%9E%91",
+     "selected": true
+    },
+    {
+     "title": "흑색증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%91%EC%83%89%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "흑표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%91%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "백변증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%B1%EB%B3%80%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "프로아일루루스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%EC%95%84%EC%9D%BC%EB%A3%A8%EB%A3%A8%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "마카이로두스아과",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%B9%B4%EC%9D%B4%EB%A1%9C%EB%91%90%EC%8A%A4%EC%95%84%EA%B3%BC",
+     "selected": true
+    },
+    {
+     "title": "검치",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B2%80%EC%B9%98",
+     "selected": true
+    },
+    {
+     "title": "스밀로돈",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EB%B0%80%EB%A1%9C%EB%8F%88",
+     "selected": true
+    },
+    {
+     "title": "호모테리움",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%98%B8%EB%AA%A8%ED%85%8C%EB%A6%AC%EC%9B%80",
+     "selected": true
+    },
+    {
+     "title": "크세노스밀루스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EC%84%B8%EB%85%B8%EC%8A%A4%EB%B0%80%EB%A3%A8%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "동굴사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EA%B5%B4%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "아메리카사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "라이거",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%9D%B4%EA%B1%B0",
+     "selected": true
+    },
+    {
+     "title": "타이곤",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B4%EA%B3%A4",
+     "selected": true
+    },
+    {
+     "title": "레오폰",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EC%98%A4%ED%8F%B0",
+     "selected": true
+    },
+    {
+     "title": "사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "바르바리사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B4%EB%B0%94%EB%A6%AC%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "아시아사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8B%9C%EC%95%84%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "케이프사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BC%80%EC%9D%B4%ED%94%84%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "식인동물",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9D%EC%9D%B8%EB%8F%99%EB%AC%BC",
+     "selected": true
+    },
+    {
+     "title": "세렝게티 국립공원",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EB%A0%9D%EA%B2%8C%ED%8B%B0_%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+     "selected": true
+    },
+    {
+     "title": "크루거 국립공원",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A3%A8%EA%B1%B0_%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+     "selected": true
+    },
+    {
+     "title": "호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "벵골호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%B5%EA%B3%A8%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "시베리아호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%B2%A0%EB%A6%AC%EC%95%84%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "수마트라호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%A7%88%ED%8A%B8%EB%9D%BC%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "인도차이나호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%8F%84%EC%B0%A8%EC%9D%B4%EB%82%98%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "말레이호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%90%EB%A0%88%EC%9D%B4%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "남중국호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%A4%91%EA%B5%AD%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "자와호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%99%80%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "발리호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%9C%EB%A6%AC%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "카스피호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%8A%A4%ED%94%BC%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "흰호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%B0%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "참파와트 호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B0%B8%ED%8C%8C%EC%99%80%ED%8A%B8_%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "짐 코빗",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%90_%EC%BD%94%EB%B9%97",
+     "selected": true
+    },
+    {
+     "title": "순다르반스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%9C%EB%8B%A4%EB%A5%B4%EB%B0%98%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "아프리카표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "아무르표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%AC%B4%EB%A5%B4%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "북중국표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%A4%91%EA%B5%AD%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "자와표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%99%80%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "아라비아표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%84%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "인도표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%8F%84%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "스리랑카표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EB%A6%AC%EB%9E%91%EC%B9%B4%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "잔지바르표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%94%EC%A7%80%EB%B0%94%EB%A5%B4%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "눈표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%88%88%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "구름표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%A6%84%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "구름표범속",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%A6%84%ED%91%9C%EB%B2%94%EC%86%8D",
+     "selected": true
+    },
+    {
+     "title": "보르네오구름표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A5%B4%EB%84%A4%EC%98%A4%EA%B5%AC%EB%A6%84%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "타이완구름표범",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B4%EC%99%84%EA%B5%AC%EB%A6%84%ED%91%9C%EB%B2%94",
+     "selected": true
+    },
+    {
+     "title": "재규어",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%AC%EA%B7%9C%EC%96%B4",
+     "selected": true
+    },
+    {
+     "title": "판타나우",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%ED%83%80%EB%82%98%EC%9A%B0",
+     "selected": true
+    },
+    {
+     "title": "헤미스 국립공원",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%A4%EB%AF%B8%EC%8A%A4_%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+     "selected": true
+    },
+    {
+     "title": "치타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%98%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "아시아치타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8B%9C%EC%95%84%EC%B9%98%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "퓨마",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%93%A8%EB%A7%88",
+     "selected": true
+    },
+    {
+     "title": "퓨마속",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%93%A8%EB%A7%88%EC%86%8D",
+     "selected": true
+    },
+    {
+     "title": "플로리다퓨마",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A1%9C%EB%A6%AC%EB%8B%A4%ED%93%A8%EB%A7%88",
+     "selected": true
+    },
+    {
+     "title": "스라소니속",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EB%9D%BC%EC%86%8C%EB%8B%88%EC%86%8D",
+     "selected": true
+    },
+    {
+     "title": "스라소니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EB%9D%BC%EC%86%8C%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "이베리아스라소니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%B2%A0%EB%A6%AC%EC%95%84%EC%8A%A4%EB%9D%BC%EC%86%8C%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "캐나다스라소니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BA%90%EB%82%98%EB%8B%A4%EC%8A%A4%EB%9D%BC%EC%86%8C%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "붉은스라소니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%89%EC%9D%80%EC%8A%A4%EB%9D%BC%EC%86%8C%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "멸종위기에 처한 야생동·식물의 국제거래에 관한 협약",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A9%B8%EC%A2%85%EC%9C%84%EA%B8%B0%EC%97%90_%EC%B2%98%ED%95%9C_%EC%95%BC%EC%83%9D%EB%8F%99%C2%B7%EC%8B%9D%EB%AC%BC%EC%9D%98_%EA%B5%AD%EC%A0%9C%EA%B1%B0%EB%9E%98%EC%97%90_%EA%B4%80%ED%95%9C_%ED%98%91%EC%95%BD",
+     "selected": true
+    },
+    {
+     "title": "밀렵",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%80%EB%A0%B5",
+     "selected": true
+    },
+    {
+     "title": "트로피 사냥",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%A1%9C%ED%94%BC_%EC%82%AC%EB%83%A5",
+     "selected": true
+    },
+    {
+     "title": "조련사",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EB%A0%A8%EC%82%AC",
+     "selected": true
+    },
+    {
+     "title": "지그프리드 & 로이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EA%B7%B8%ED%94%84%EB%A6%AC%EB%93%9C_%26_%EB%A1%9C%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "메나주리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A9%94%EB%82%98%EC%A3%BC%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "네메아의 사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%A9%94%EC%95%84%EC%9D%98_%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "세크메트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%ED%81%AC%EB%A9%94%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "나라심하",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%9D%BC%EC%8B%AC%ED%95%98",
+     "selected": true
+    },
+    {
+     "title": "두르가",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%91%90%EB%A5%B4%EA%B0%80",
+     "selected": true
+    },
+    {
+     "title": "사자자리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9E%90%EC%9E%90%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "시사 (오키나와)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EC%82%AC_%28%EC%98%A4%ED%82%A4%EB%82%98%EC%99%80%29",
+     "selected": true
+    },
+    {
+     "title": "백호",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%B1%ED%98%B8",
+     "selected": true
+    },
+    {
+     "title": "인호",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%98%B8",
+     "selected": true
+    },
+    {
+     "title": "유다의 사자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%8B%A4%EC%9D%98_%EC%82%AC%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "빈사의 사자상",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%88%EC%82%AC%EC%9D%98_%EC%82%AC%EC%9E%90%EC%83%81",
+     "selected": true
+    },
+    {
+     "title": "사자문",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9E%90%EB%AC%B8",
+     "selected": true
+    },
+    {
+     "title": "앙투안루이 바리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%99%ED%88%AC%EC%95%88%EB%A3%A8%EC%9D%B4_%EB%B0%94%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "열대 폭풍 속의 호랑이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%B4%EB%8C%80_%ED%8F%AD%ED%92%8D_%EC%86%8D%EC%9D%98_%ED%98%B8%EB%9E%91%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "잠자는 집시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A0%EC%9E%90%EB%8A%94_%EC%A7%91%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "쇼베 동굴",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%87%BC%EB%B2%A0_%EB%8F%99%EA%B5%B4",
+     "selected": true
+    },
+    {
+     "title": "정글 북",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EA%B8%80_%EB%B6%81",
+     "selected": true
+    },
+    {
+     "title": "라이온 킹",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%9D%B4%EC%98%A8_%ED%82%B9",
+     "selected": true
+    },
+    {
+     "title": "파이 이야기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%9D%B4_%EC%9D%B4%EC%95%BC%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "라이프 오브 파이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%9D%B4%ED%94%84_%EC%98%A4%EB%B8%8C_%ED%8C%8C%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "고스트 앤 다크니스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%8A%A4%ED%8A%B8_%EC%95%A4_%EB%8B%A4%ED%81%AC%EB%8B%88%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "밀림의 왕자 레오",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%80%EB%A6%BC%EC%9D%98_%EC%99%95%EC%9E%90_%EB%A0%88%EC%98%A4",
+     "selected": true
+    },
+    {
+     "title": "베이비 길들이기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EC%9D%B4%EB%B9%84_%EA%B8%B8%EB%93%A4%EC%9D%B4%EA%B8%B0",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "고양잇과와 그 조상",
+     "level": 1,
+     "article_keys": [
+      "ko:title:고양이과",
+      "ko:title:표범아과",
+      "ko:title:표범속",
+      "ko:title:고양이아과",
+      "ko:title:동모",
+      "ko:title:가르랑",
+      "ko:title:흑색증",
+      "ko:title:흑표범",
+      "ko:title:백변증",
+      "ko:title:프로아일루루스",
+      "ko:title:마카이로두스아과",
+      "ko:title:검치",
+      "ko:title:스밀로돈",
+      "ko:title:호모테리움",
+      "ko:title:크세노스밀루스",
+      "ko:title:동굴사자",
+      "ko:title:아메리카사자",
+      "ko:title:라이거",
+      "ko:title:타이곤",
+      "ko:title:레오폰"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "사자",
+     "level": 1,
+     "article_keys": [
+      "ko:title:사자",
+      "ko:title:바르바리사자",
+      "ko:title:아시아사자",
+      "ko:title:케이프사자",
+      "ko:title:식인동물",
+      "ko:title:세렝게티 국립공원",
+      "ko:title:크루거 국립공원"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "호랑이",
+     "level": 1,
+     "article_keys": [
+      "ko:title:호랑이",
+      "ko:title:벵골호랑이",
+      "ko:title:시베리아호랑이",
+      "ko:title:수마트라호랑이",
+      "ko:title:인도차이나호랑이",
+      "ko:title:말레이호랑이",
+      "ko:title:남중국호랑이",
+      "ko:title:자와호랑이",
+      "ko:title:발리호랑이",
+      "ko:title:카스피호랑이",
+      "ko:title:흰호랑이",
+      "ko:title:참파와트 호랑이",
+      "ko:title:짐 코빗",
+      "ko:title:순다르반스"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "표범과 재규어",
+     "level": 1,
+     "article_keys": [
+      "ko:title:표범",
+      "ko:title:아프리카표범",
+      "ko:title:아무르표범",
+      "ko:title:북중국표범",
+      "ko:title:자와표범",
+      "ko:title:아라비아표범",
+      "ko:title:인도표범",
+      "ko:title:스리랑카표범",
+      "ko:title:잔지바르표범",
+      "ko:title:눈표범",
+      "ko:title:구름표범",
+      "ko:title:구름표범속",
+      "ko:title:보르네오구름표범",
+      "ko:title:타이완구름표범",
+      "ko:title:재규어",
+      "ko:title:판타나우",
+      "ko:title:헤미스 국립공원"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "치타, 퓨마, 스라소니",
+     "level": 1,
+     "article_keys": [
+      "ko:title:치타",
+      "ko:title:아시아치타",
+      "ko:title:퓨마",
+      "ko:title:퓨마속",
+      "ko:title:플로리다퓨마",
+      "ko:title:스라소니속",
+      "ko:title:스라소니",
+      "ko:title:이베리아스라소니",
+      "ko:title:캐나다스라소니",
+      "ko:title:붉은스라소니"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "보호와 인간",
+     "level": 1,
+     "article_keys": [
+      "ko:title:멸종위기에 처한 야생동·식물의 국제거래에 관한 협약",
+      "ko:title:밀렵",
+      "ko:title:트로피 사냥",
+      "ko:title:조련사",
+      "ko:title:지그프리드 & 로이",
+      "ko:title:메나주리"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "상징, 신화, 미술",
+     "level": 1,
+     "article_keys": [
+      "ko:title:네메아의 사자",
+      "ko:title:세크메트",
+      "ko:title:나라심하",
+      "ko:title:두르가",
+      "ko:title:사자자리",
+      "ko:title:시사 (오키나와)",
+      "ko:title:백호",
+      "ko:title:인호",
+      "ko:title:유다의 사자",
+      "ko:title:빈사의 사자상",
+      "ko:title:사자문",
+      "ko:title:앙투안루이 바리",
+      "ko:title:열대 폭풍 속의 호랑이",
+      "ko:title:잠자는 집시",
+      "ko:title:쇼베 동굴"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "책과 영화",
+     "level": 1,
+     "article_keys": [
+      "ko:title:정글 북",
+      "ko:title:라이온 킹",
+      "ko:title:파이 이야기",
+      "ko:title:라이프 오브 파이",
+      "ko:title:고스트 앤 다크니스",
+      "ko:title:밀림의 왕자 레오",
+      "ko:title:베이비 길들이기"
+     ]
+    }
+   ],
+   "article_order": [
+    "ko:title:고양이과",
+    "ko:title:표범아과",
+    "ko:title:표범속",
+    "ko:title:고양이아과",
+    "ko:title:동모",
+    "ko:title:가르랑",
+    "ko:title:흑색증",
+    "ko:title:흑표범",
+    "ko:title:백변증",
+    "ko:title:프로아일루루스",
+    "ko:title:마카이로두스아과",
+    "ko:title:검치",
+    "ko:title:스밀로돈",
+    "ko:title:호모테리움",
+    "ko:title:크세노스밀루스",
+    "ko:title:동굴사자",
+    "ko:title:아메리카사자",
+    "ko:title:라이거",
+    "ko:title:타이곤",
+    "ko:title:레오폰",
+    "ko:title:사자",
+    "ko:title:바르바리사자",
+    "ko:title:아시아사자",
+    "ko:title:케이프사자",
+    "ko:title:식인동물",
+    "ko:title:세렝게티 국립공원",
+    "ko:title:크루거 국립공원",
+    "ko:title:호랑이",
+    "ko:title:벵골호랑이",
+    "ko:title:시베리아호랑이",
+    "ko:title:수마트라호랑이",
+    "ko:title:인도차이나호랑이",
+    "ko:title:말레이호랑이",
+    "ko:title:남중국호랑이",
+    "ko:title:자와호랑이",
+    "ko:title:발리호랑이",
+    "ko:title:카스피호랑이",
+    "ko:title:흰호랑이",
+    "ko:title:참파와트 호랑이",
+    "ko:title:짐 코빗",
+    "ko:title:순다르반스",
+    "ko:title:표범",
+    "ko:title:아프리카표범",
+    "ko:title:아무르표범",
+    "ko:title:북중국표범",
+    "ko:title:자와표범",
+    "ko:title:아라비아표범",
+    "ko:title:인도표범",
+    "ko:title:스리랑카표범",
+    "ko:title:잔지바르표범",
+    "ko:title:눈표범",
+    "ko:title:구름표범",
+    "ko:title:구름표범속",
+    "ko:title:보르네오구름표범",
+    "ko:title:타이완구름표범",
+    "ko:title:재규어",
+    "ko:title:판타나우",
+    "ko:title:헤미스 국립공원",
+    "ko:title:치타",
+    "ko:title:아시아치타",
+    "ko:title:퓨마",
+    "ko:title:퓨마속",
+    "ko:title:플로리다퓨마",
+    "ko:title:스라소니속",
+    "ko:title:스라소니",
+    "ko:title:이베리아스라소니",
+    "ko:title:캐나다스라소니",
+    "ko:title:붉은스라소니",
+    "ko:title:멸종위기에 처한 야생동·식물의 국제거래에 관한 협약",
+    "ko:title:밀렵",
+    "ko:title:트로피 사냥",
+    "ko:title:조련사",
+    "ko:title:지그프리드 & 로이",
+    "ko:title:메나주리",
+    "ko:title:네메아의 사자",
+    "ko:title:세크메트",
+    "ko:title:나라심하",
+    "ko:title:두르가",
+    "ko:title:사자자리",
+    "ko:title:시사 (오키나와)",
+    "ko:title:백호",
+    "ko:title:인호",
+    "ko:title:유다의 사자",
+    "ko:title:빈사의 사자상",
+    "ko:title:사자문",
+    "ko:title:앙투안루이 바리",
+    "ko:title:열대 폭풍 속의 호랑이",
+    "ko:title:잠자는 집시",
+    "ko:title:쇼베 동굴",
+    "ko:title:정글 북",
+    "ko:title:라이온 킹",
+    "ko:title:파이 이야기",
+    "ko:title:라이프 오브 파이",
+    "ko:title:고스트 앤 다크니스",
+    "ko:title:밀림의 왕자 레오",
+    "ko:title:베이비 길들이기"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "title": "011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sumatran_Tiger_at_Smithsonian%27s_National_Zoo.jpg",
+    "title": "Sumatran_Tiger_at_Smithsonian's_National_Zoo.jpg"
+   }
+  }
+ ]
+}
