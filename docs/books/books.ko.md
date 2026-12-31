@@ -16,7 +16,7 @@ title: 책
 문서 본문은 CC BY-SA 4.0으로 제공됩니다(출처를 밝히고 같은 라이선스를 유지해야 합니다). 사진의 라이선스는 각 파일 문서를 참고하십시오. 주제를 고르십시오.
 
 <div class="stats">
-<div markdown="span">**8 권** 자동 생성</div>
+<div markdown="span">**9 권** 자동 생성</div>
 <div markdown="span">**54 권** 사용자 제작</div>
 </div>
 
@@ -46,7 +46,7 @@ title: 책
 <div class="card" style="display:none"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>예술</h4></a><p>0 권</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>음악과 공연</h4></a><p>1 권</p></div>
 <div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>음식과 음료</h4></a><p>1 권</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>스포츠와 게임</h4></a><p>1 권</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>스포츠와 게임</h4></a><p>2 권</p></div>
 <div class="card" style="display:none"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>여가와 수집</h4></a><p>0 권</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>발명, 공예, 직업</h4></a><p>0 권</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>성인(18세 이상): 성과 관능 문학</h4></a><p>0 권</p></div>
