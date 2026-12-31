@@ -17,7 +17,7 @@ title: 本
 記事の本文は CC BY-SA 4.0 で提供されています（出典を明記し、同じライセンスを継承してください）。写真のライセンスは各ファイルのページを参照してください。テーマを選んでください。
 
 <div class="stats">
-<div markdown="span">**7 冊** 自動生成</div>
+<div markdown="span">**8 冊** 自動生成</div>
 <div markdown="span">**64 冊** 投稿者による本</div>
 </div>
 
@@ -46,7 +46,7 @@ title: 本
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>文学と言語</h4></a><p>4 冊</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>芸術</h4></a><p>12 冊</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>音楽と舞台芸術</h4></a><p>4 冊</p></div>
-<div class="card" style="display:none"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>食べ物と飲み物</h4></a><p>0 冊</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>食べ物と飲み物</h4></a><p>1 冊</p></div>
 <div class="card" style="display:none"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>スポーツとゲーム</h4></a><p>0 冊</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>趣味と収集</h4></a><p>1 冊</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>発明・工芸・職業</h4></a><p>0 冊</p></div>
