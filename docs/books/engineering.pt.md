@@ -27,5 +27,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FMec%25C3%25A2nica_dos_fluidos"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/OsborneReynolds.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikilivros</span><h4>Mecânica dos fluidos</h4><p class="sub">Técnicas e engenharia: O que é fluido, Viscosidade, Tensão superficial, …</p><p class="note">Teorema do transporte de Reynolds, medidores, válvulas e exercícios resolvidos.</p><p class="note count">123 páginas</p><p class="note"><a href="https://pt.wikibooks.org/wiki/Mec%C3%A2nica_dos_fluidos">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikibooks.org%2Fwiki%2FMec%25C3%25A2nica_dos_fluidos">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fas-pontes.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>As pontes</h4><p class="sub">Arcos, cabos e grandes travessias</p><p class="note">Como se constrói uma ponte, quem as desenhou e quais são as mais célebres, das pontes romanas às travessias suspensas, com um capítulo sobre Portugal e o Brasil.</p><p class="note count">83 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fas-pontes.json">Abrir</a><a class="yaml" href="catalogue/pt/as-pontes.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.

@@ -1,0 +1,835 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pt-as-pontes",
+   "name": "As pontes",
+   "book_title": "As pontes",
+   "book_subtitle": "Arcos, cabos e grandes travessias",
+   "book_author": "Gerado por Wikipedia2Book - MCP",
+   "description": "Como se constrói uma ponte, quem as desenhou e quais são as mais célebres, das pontes romanas às travessias suspensas, com um capítulo sobre Portugal e o Brasil.",
+   "introduction": "Como foram escolhidos os artigos deste livro\nEste livro apresenta as pontes. Parte de um livro em francês da mesma biblioteca, composto automaticamente; aqui, os artigos foram escolhidos de novo, um a um: os que só tocavam o tema de longe foram retirados e juntaram-se pontes e engenheiros de Portugal e do Brasil.\n\nO livro tem oito capítulos. O primeiro distingue os tipos de pontes: em arco, em treliça, pênseis, estaiadas ou flutuantes. O segundo descreve os materiais, os elementos e as forças em jogo, da viga à ressonância. O terceiro reúne engenheiros e arquitetos. O quarto percorre pontes antigas da Europa. O quinto é dedicado a Portugal e ao Brasil. Os três últimos seguem as grandes travessias da Europa, da América do Norte e, por fim, da Ásia e da Oceânia.\n\nO que contém cada artigo\nCada artigo é o PDF oficial da Wikipédia, tal como está no dia em que o livro é gerado; duas cópias de datas diferentes podem, portanto, ser diferentes. O sumário leva à primeira página de cada artigo e as páginas são numeradas.\n\nAs fotografias e o poema\nA capa mostra uma ponte do metropolitano nos Países Baixos e a última página a Ponte do Gard, em França. A conclusão é o início de «As Cismas do Destino», de Augusto dos Anjos, tirado do Wikisource: o poeta atravessa de noite uma ponte do Recife.\n\nLimites a conhecer\nA seleção não é completa e os artigos não foram lidos do princípio ao fim. A Wikipédia é escrita por voluntários: confira nas referências citadas as informações importantes. Cada país tem muitas outras pontes; esta escolha fica-se por algumas das mais conhecidas.\n\nAdaptar este livro\nAbra-o no Wikipedia2Book para retirar, acrescentar ou mover artigos, depois gere o PDF e exporte o ficheiro JSON para o conservar. Os textos estão sob a licença CC BY-SA 4.0; cada fotografia tem a sua própria licença, indicada na página do seu ficheiro.",
+   "conclusion": "As Scismas do Destino, de Augusto dos Anjos (início)\n\nRecife. Ponte Buarque de Macedo.\nEu, indo em direcção á casa do Agra,\nAssombrado com a minha sombra magra,\nPensava no Destino, e tinha medo!\n\nNa austéra abóbada alta o phósphoro alvo\nDas estrellas luzia.  O calçamento\nSaxeo, de asphalto rijo, atro e vidrento,\nCopiava a polidez de um cráneo calvo.\n\nLembro-me bem. A ponte era comprida,\nE a minha sombra enorme enchia a ponte,\nComo uma pelle de rhinoceronte\nEstendida por toda a minha vida!\n\nFonte: Wikisource, https://pt.wikisource.org/wiki/Eu_(Augusto_dos_Anjos%2C_1912)/As_Scismas_do_Destino",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Ponte",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte",
+     "selected": true
+    },
+    {
+     "title": "Obra de arte (engenharia)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Obra_de_arte_%28engenharia%29",
+     "selected": true
+    },
+    {
+     "title": "Engenharia civil",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Engenharia_civil",
+     "selected": true
+    },
+    {
+     "title": "Viaduto",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Viaduto",
+     "selected": true
+    },
+    {
+     "title": "Aqueduto",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Aqueduto",
+     "selected": true
+    },
+    {
+     "title": "Ponte pedonal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_pedonal",
+     "selected": true
+    },
+    {
+     "title": "Ponte em arco",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_em_arco",
+     "selected": true
+    },
+    {
+     "title": "Ponte em treliça",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_em_treli%C3%A7a",
+     "selected": true
+    },
+    {
+     "title": "Ponte em balanço",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_em_balan%C3%A7o",
+     "selected": true
+    },
+    {
+     "title": "Ponte pênsil",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_p%C3%AAnsil",
+     "selected": true
+    },
+    {
+     "title": "Ponte estaiada",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_estaiada",
+     "selected": true
+    },
+    {
+     "title": "Ponte coberta",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_coberta",
+     "selected": true
+    },
+    {
+     "title": "Ponte flutuante",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_flutuante",
+     "selected": true
+    },
+    {
+     "title": "Ponte Bailey",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Bailey",
+     "selected": true
+    },
+    {
+     "title": "Concreto",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Concreto",
+     "selected": true
+    },
+    {
+     "title": "Concreto armado",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Concreto_armado",
+     "selected": true
+    },
+    {
+     "title": "Betão pré-esforçado",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bet%C3%A3o_pr%C3%A9-esfor%C3%A7ado",
+     "selected": true
+    },
+    {
+     "title": "Cimento",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cimento",
+     "selected": true
+    },
+    {
+     "title": "Corrosão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Corros%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Cabo de aço",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cabo_de_a%C3%A7o",
+     "selected": true
+    },
+    {
+     "title": "Viga",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Viga",
+     "selected": true
+    },
+    {
+     "title": "Aduela",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Aduela",
+     "selected": true
+    },
+    {
+     "title": "Tabuleiro (ponte)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tabuleiro_%28ponte%29",
+     "selected": true
+    },
+    {
+     "title": "Cimbre",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cimbre",
+     "selected": true
+    },
+    {
+     "title": "Andaime",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Andaime",
+     "selected": true
+    },
+    {
+     "title": "Ressonância",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Resson%C3%A2ncia",
+     "selected": true
+    },
+    {
+     "title": "Túnel de vento",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/T%C3%BAnel_de_vento",
+     "selected": true
+    },
+    {
+     "title": "Fausto Veranzio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fausto_Veranzio",
+     "selected": true
+    },
+    {
+     "title": "Louis Vicat",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Louis_Vicat",
+     "selected": true
+    },
+    {
+     "title": "Claude Louis Marie Henri Navier",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Claude_Louis_Marie_Henri_Navier",
+     "selected": true
+    },
+    {
+     "title": "Thomas Telford",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Thomas_Telford",
+     "selected": true
+    },
+    {
+     "title": "John Augustus Roebling",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/John_Augustus_Roebling",
+     "selected": true
+    },
+    {
+     "title": "Gustave Eiffel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Gustave_Eiffel",
+     "selected": true
+    },
+    {
+     "title": "Théophile Seyrig",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Th%C3%A9ophile_Seyrig",
+     "selected": true
+    },
+    {
+     "title": "Albert Caquot",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Albert_Caquot",
+     "selected": true
+    },
+    {
+     "title": "Othmar Ammann",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Othmar_Ammann",
+     "selected": true
+    },
+    {
+     "title": "Edgar Cardoso",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Edgar_Cardoso",
+     "selected": true
+    },
+    {
+     "title": "Michel Virlogeux",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Michel_Virlogeux",
+     "selected": true
+    },
+    {
+     "title": "Santiago Calatrava",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Santiago_Calatrava",
+     "selected": true
+    },
+    {
+     "title": "Ponte do Gard",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_do_Gard",
+     "selected": true
+    },
+    {
+     "title": "Ponte de Alcântara",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_de_Alc%C3%A2ntara",
+     "selected": true
+    },
+    {
+     "title": "Ponte Vecchio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Vecchio",
+     "selected": true
+    },
+    {
+     "title": "Ponte Carlos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Carlos",
+     "selected": true
+    },
+    {
+     "title": "Ponte de Rialto",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_de_Rialto",
+     "selected": true
+    },
+    {
+     "title": "Pont Neuf",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pont_Neuf",
+     "selected": true
+    },
+    {
+     "title": "Ponte dos Suspiros",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_dos_Suspiros",
+     "selected": true
+    },
+    {
+     "title": "Ponte da Arrábida",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_da_Arr%C3%A1bida",
+     "selected": true
+    },
+    {
+     "title": "Ponte 25 de Abril",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_25_de_Abril",
+     "selected": true
+    },
+    {
+     "title": "Ponte Vasco da Gama",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Vasco_da_Gama",
+     "selected": true
+    },
+    {
+     "title": "Ponte Infante Dom Henrique",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Infante_Dom_Henrique",
+     "selected": true
+    },
+    {
+     "title": "Ponte Hercílio Luz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Herc%C3%ADlio_Luz",
+     "selected": true
+    },
+    {
+     "title": "Ponte Rio-Niterói",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Rio-Niter%C3%B3i",
+     "selected": true
+    },
+    {
+     "title": "Ponte Octávio Frias de Oliveira",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Oct%C3%A1vio_Frias_de_Oliveira",
+     "selected": true
+    },
+    {
+     "title": "Ponte Juscelino Kubitschek",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Juscelino_Kubitschek",
+     "selected": true
+    },
+    {
+     "title": "Ponte Suspensa de Menai",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Suspensa_de_Menai",
+     "selected": true
+    },
+    {
+     "title": "Ponte do Forth",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_do_Forth",
+     "selected": true
+    },
+    {
+     "title": "Ponte da Torre",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_da_Torre",
+     "selected": true
+    },
+    {
+     "title": "Ponte Pegasus",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Pegasus",
+     "selected": true
+    },
+    {
+     "title": "Ponte do Humber",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_do_Humber",
+     "selected": true
+    },
+    {
+     "title": "Ponte da Normandia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_da_Normandia",
+     "selected": true
+    },
+    {
+     "title": "Ponte do Grande Belt",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_do_Grande_Belt",
+     "selected": true
+    },
+    {
+     "title": "Ponte do Øresund",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_do_%C3%98resund",
+     "selected": true
+    },
+    {
+     "title": "Ponte Rio-Antirio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Rio-Antirio",
+     "selected": true
+    },
+    {
+     "title": "Viaduto de Millau",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Viaduto_de_Millau",
+     "selected": true
+    },
+    {
+     "title": "Ponte dos Três Países",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_dos_Tr%C3%AAs_Pa%C3%ADses",
+     "selected": true
+    },
+    {
+     "title": "Ponte do Brooklyn",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_do_Brooklyn",
+     "selected": true
+    },
+    {
+     "title": "Ponte de Quebec",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_de_Quebec",
+     "selected": true
+    },
+    {
+     "title": "Ponte George Washington",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_George_Washington",
+     "selected": true
+    },
+    {
+     "title": "Ponte São Francisco–Oakland Bay",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_S%C3%A3o_Francisco%E2%80%93Oakland_Bay",
+     "selected": true
+    },
+    {
+     "title": "Ponte Golden Gate",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Golden_Gate",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Golden_Gate",
+     "selected": true
+    },
+    {
+     "title": "Ponte Verrazzano-Narrows",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Verrazzano-Narrows",
+     "selected": true
+    },
+    {
+     "title": "Ponte Baluarte",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Baluarte",
+     "selected": true
+    },
+    {
+     "title": "Ponte da Baía de Sydney",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_da_Ba%C3%ADa_de_Sydney",
+     "selected": true
+    },
+    {
+     "title": "Ponte do Estreito de Akashi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_do_Estreito_de_Akashi",
+     "selected": true
+    },
+    {
+     "title": "Ponte Tatara",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Tatara",
+     "selected": true
+    },
+    {
+     "title": "Ponte de Tsing Ma",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_de_Tsing_Ma",
+     "selected": true
+    },
+    {
+     "title": "Ponte Runyang Rio Yangtzé",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Runyang_Rio_Yangtz%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ponte da baía de Hancheu",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_da_ba%C3%ADa_de_Hancheu",
+     "selected": true
+    },
+    {
+     "title": "Ponte de Danyang-Kunshan",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_de_Danyang-Kunshan",
+     "selected": true
+    },
+    {
+     "title": "Ponte da ilha Russky",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_da_ilha_Russky",
+     "selected": true
+    },
+    {
+     "title": "Ponte Yavuz Sultan Selim",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_Yavuz_Sultan_Selim",
+     "selected": true
+    },
+    {
+     "title": "Ponte Çanakkale 1915",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_%C3%87anakkale_1915",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Os tipos de pontes",
+     "level": 1,
+     "article_keys": [
+      "pt:title:ponte",
+      "pt:title:obra de arte (engenharia)",
+      "pt:title:engenharia civil",
+      "pt:title:viaduto",
+      "pt:title:aqueduto",
+      "pt:title:ponte pedonal",
+      "pt:title:ponte em arco",
+      "pt:title:ponte em treliça",
+      "pt:title:ponte em balanço",
+      "pt:title:ponte pênsil",
+      "pt:title:ponte estaiada",
+      "pt:title:ponte coberta",
+      "pt:title:ponte flutuante",
+      "pt:title:ponte bailey"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Materiais, elementos e forças",
+     "level": 1,
+     "article_keys": [
+      "pt:title:concreto",
+      "pt:title:concreto armado",
+      "pt:title:betão pré-esforçado",
+      "pt:title:cimento",
+      "pt:title:corrosão",
+      "pt:title:cabo de aço",
+      "pt:title:viga",
+      "pt:title:aduela",
+      "pt:title:tabuleiro (ponte)",
+      "pt:title:cimbre",
+      "pt:title:andaime",
+      "pt:title:ressonância",
+      "pt:title:túnel de vento"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Engenheiros e arquitetos",
+     "level": 1,
+     "article_keys": [
+      "pt:title:fausto veranzio",
+      "pt:title:louis vicat",
+      "pt:title:claude louis marie henri navier",
+      "pt:title:thomas telford",
+      "pt:title:john augustus roebling",
+      "pt:title:gustave eiffel",
+      "pt:title:théophile seyrig",
+      "pt:title:albert caquot",
+      "pt:title:othmar ammann",
+      "pt:title:edgar cardoso",
+      "pt:title:michel virlogeux",
+      "pt:title:santiago calatrava"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Pontes antigas da Europa",
+     "level": 1,
+     "article_keys": [
+      "pt:title:ponte do gard",
+      "pt:title:ponte de alcântara",
+      "pt:title:ponte vecchio",
+      "pt:title:ponte carlos",
+      "pt:title:ponte de rialto",
+      "pt:title:pont neuf",
+      "pt:title:ponte dos suspiros"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Pontes de Portugal e do Brasil",
+     "level": 1,
+     "article_keys": [
+      "pt:title:ponte da arrábida",
+      "pt:title:ponte 25 de abril",
+      "pt:title:ponte vasco da gama",
+      "pt:title:ponte infante dom henrique",
+      "pt:title:ponte hercílio luz",
+      "pt:title:ponte rio-niterói",
+      "pt:title:ponte octávio frias de oliveira",
+      "pt:title:ponte juscelino kubitschek"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Grandes pontes da Europa",
+     "level": 1,
+     "article_keys": [
+      "pt:title:ponte suspensa de menai",
+      "pt:title:ponte do forth",
+      "pt:title:ponte da torre",
+      "pt:title:ponte pegasus",
+      "pt:title:ponte do humber",
+      "pt:title:ponte da normandia",
+      "pt:title:ponte do grande belt",
+      "pt:title:ponte do øresund",
+      "pt:title:ponte rio-antirio",
+      "pt:title:viaduto de millau",
+      "pt:title:ponte dos três países"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Grandes pontes da América do Norte",
+     "level": 1,
+     "article_keys": [
+      "pt:title:ponte do brooklyn",
+      "pt:title:ponte de quebec",
+      "pt:title:ponte george washington",
+      "pt:title:ponte são francisco–oakland bay",
+      "pt:title:ponte golden gate",
+      "pt:title:golden gate",
+      "pt:title:ponte verrazzano-narrows",
+      "pt:title:ponte baluarte"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Grandes pontes da Ásia e da Oceânia",
+     "level": 1,
+     "article_keys": [
+      "pt:title:ponte da baía de sydney",
+      "pt:title:ponte do estreito de akashi",
+      "pt:title:ponte tatara",
+      "pt:title:ponte de tsing ma",
+      "pt:title:ponte runyang rio yangtzé",
+      "pt:title:ponte da baía de hancheu",
+      "pt:title:ponte de danyang-kunshan",
+      "pt:title:ponte da ilha russky",
+      "pt:title:ponte yavuz sultan selim",
+      "pt:title:ponte çanakkale 1915"
+     ]
+    }
+   ],
+   "article_order": [
+    "pt:title:ponte",
+    "pt:title:obra de arte (engenharia)",
+    "pt:title:engenharia civil",
+    "pt:title:viaduto",
+    "pt:title:aqueduto",
+    "pt:title:ponte pedonal",
+    "pt:title:ponte em arco",
+    "pt:title:ponte em treliça",
+    "pt:title:ponte em balanço",
+    "pt:title:ponte pênsil",
+    "pt:title:ponte estaiada",
+    "pt:title:ponte coberta",
+    "pt:title:ponte flutuante",
+    "pt:title:ponte bailey",
+    "pt:title:concreto",
+    "pt:title:concreto armado",
+    "pt:title:betão pré-esforçado",
+    "pt:title:cimento",
+    "pt:title:corrosão",
+    "pt:title:cabo de aço",
+    "pt:title:viga",
+    "pt:title:aduela",
+    "pt:title:tabuleiro (ponte)",
+    "pt:title:cimbre",
+    "pt:title:andaime",
+    "pt:title:ressonância",
+    "pt:title:túnel de vento",
+    "pt:title:fausto veranzio",
+    "pt:title:louis vicat",
+    "pt:title:claude louis marie henri navier",
+    "pt:title:thomas telford",
+    "pt:title:john augustus roebling",
+    "pt:title:gustave eiffel",
+    "pt:title:théophile seyrig",
+    "pt:title:albert caquot",
+    "pt:title:othmar ammann",
+    "pt:title:edgar cardoso",
+    "pt:title:michel virlogeux",
+    "pt:title:santiago calatrava",
+    "pt:title:ponte do gard",
+    "pt:title:ponte de alcântara",
+    "pt:title:ponte vecchio",
+    "pt:title:ponte carlos",
+    "pt:title:ponte de rialto",
+    "pt:title:pont neuf",
+    "pt:title:ponte dos suspiros",
+    "pt:title:ponte da arrábida",
+    "pt:title:ponte 25 de abril",
+    "pt:title:ponte vasco da gama",
+    "pt:title:ponte infante dom henrique",
+    "pt:title:ponte hercílio luz",
+    "pt:title:ponte rio-niterói",
+    "pt:title:ponte octávio frias de oliveira",
+    "pt:title:ponte juscelino kubitschek",
+    "pt:title:ponte suspensa de menai",
+    "pt:title:ponte do forth",
+    "pt:title:ponte da torre",
+    "pt:title:ponte pegasus",
+    "pt:title:ponte do humber",
+    "pt:title:ponte da normandia",
+    "pt:title:ponte do grande belt",
+    "pt:title:ponte do øresund",
+    "pt:title:ponte rio-antirio",
+    "pt:title:viaduto de millau",
+    "pt:title:ponte dos três países",
+    "pt:title:ponte do brooklyn",
+    "pt:title:ponte de quebec",
+    "pt:title:ponte george washington",
+    "pt:title:ponte são francisco–oakland bay",
+    "pt:title:ponte golden gate",
+    "pt:title:golden gate",
+    "pt:title:ponte verrazzano-narrows",
+    "pt:title:ponte baluarte",
+    "pt:title:ponte da baía de sydney",
+    "pt:title:ponte do estreito de akashi",
+    "pt:title:ponte tatara",
+    "pt:title:ponte de tsing ma",
+    "pt:title:ponte runyang rio yangtzé",
+    "pt:title:ponte da baía de hancheu",
+    "pt:title:ponte de danyang-kunshan",
+    "pt:title:ponte da ilha russky",
+    "pt:title:ponte yavuz sultan selim",
+    "pt:title:ponte çanakkale 1915"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}
