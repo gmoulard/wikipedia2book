@@ -1,0 +1,695 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-musique-electronique",
+   "name": "La musique électronique",
+   "book_title": "La musique électronique",
+   "book_subtitle": "Machines et courants",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Du theremin aux ordinateurs, des studios de recherche aux pistes de danse, des machines ont inventé de nouveaux sons. Voici leurs pionniers et leurs courants.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit la musique faite avec l'électricité, depuis les premiers instruments électroniques jusqu'aux grands rassemblements de danse. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les instruments et les techniques. Le deuxième visite les studios de recherche, de la musique concrète à l'Ircam. Le troisième réunit des artistes qui ont fait entendre ces sons au grand public. Le quatrième parcourt la house, la techno et leurs descendants. Le cinquième s'arrête sur la French touch, et le dernier sur les clubs et les fêtes.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un synthétiseur Minimoog, et la dernière page la thérémiste Lydia Kavina. La conclusion est « La Musique », de Charles Baudelaire, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les courants se divisent en d'innombrables sous-genres que ce livre ne peut pas tous distinguer. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Musique — Charles Baudelaire\n\nLa musique souvent me prend comme une mer !\nVers ma pâle étoile,\nSous un plafond de brume ou dans un vaste éther,\nJe mets à la voile ;\n\nLa poitrine en avant et les poumons gonflés\nComme de la toile,\nJ’escalade le dos des flots amoncelés\nQue la nuit me voile ;\n\nJe sens vibrer en moi toutes les passions\nD’un vaisseau qui souffre ;\nLe bon vent, la tempête et ses convulsions\n\nSur l’immense gouffre\nMe bercent. D’autre fois, calme plat, grand miroir\nDe mon désespoir !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Musique",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Musique électronique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_%C3%A9lectronique",
+     "selected": true
+    },
+    {
+     "title": "Synthétiseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synth%C3%A9tiseur",
+     "selected": true
+    },
+    {
+     "title": "Séquenceur musical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9quenceur_musical",
+     "selected": true
+    },
+    {
+     "title": "Échantillonneur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chantillonneur",
+     "selected": true
+    },
+    {
+     "title": "Boîte à rythmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bo%C3%AEte_%C3%A0_rythmes",
+     "selected": true
+    },
+    {
+     "title": "Thérémine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A9mine",
+     "selected": true
+    },
+    {
+     "title": "Ondes Martenot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ondes_Martenot",
+     "selected": true
+    },
+    {
+     "title": "Vocodeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vocodeur",
+     "selected": true
+    },
+    {
+     "title": "Musical Instrument Digital Interface",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musical_Instrument_Digital_Interface",
+     "selected": true
+    },
+    {
+     "title": "Roland TB-303",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roland_TB-303",
+     "selected": true
+    },
+    {
+     "title": "Roland TR-808",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roland_TR-808",
+     "selected": true
+    },
+    {
+     "title": "Console de mixage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Console_de_mixage",
+     "selected": true
+    },
+    {
+     "title": "Musique assistée par ordinateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_assist%C3%A9e_par_ordinateur",
+     "selected": true
+    },
+    {
+     "title": "Musique concrète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_concr%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Pierre Schaeffer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Schaeffer",
+     "selected": true
+    },
+    {
+     "title": "Pierre Henry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Henry",
+     "selected": true
+    },
+    {
+     "title": "Musique électroacoustique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_%C3%A9lectroacoustique",
+     "selected": true
+    },
+    {
+     "title": "Groupe de recherches musicales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_de_recherches_musicales",
+     "selected": true
+    },
+    {
+     "title": "Karlheinz Stockhausen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karlheinz_Stockhausen",
+     "selected": true
+    },
+    {
+     "title": "Edgard Varèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edgard_Var%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Institut de recherche et coordination acoustique/musique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_de_recherche_et_coordination_acoustique/musique",
+     "selected": true
+    },
+    {
+     "title": "Wendy Carlos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wendy_Carlos",
+     "selected": true
+    },
+    {
+     "title": "Delia Derbyshire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Delia_Derbyshire",
+     "selected": true
+    },
+    {
+     "title": "Kraftwerk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kraftwerk",
+     "selected": true
+    },
+    {
+     "title": "Jean-Michel Jarre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Jarre",
+     "selected": true
+    },
+    {
+     "title": "Vangelis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vangelis",
+     "selected": true
+    },
+    {
+     "title": "Tangerine Dream",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tangerine_Dream",
+     "selected": true
+    },
+    {
+     "title": "Giorgio Moroder",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giorgio_Moroder",
+     "selected": true
+    },
+    {
+     "title": "Klaus Schulze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Klaus_Schulze",
+     "selected": true
+    },
+    {
+     "title": "Yellow Magic Orchestra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+     "selected": true
+    },
+    {
+     "title": "Brian Eno",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brian_Eno",
+     "selected": true
+    },
+    {
+     "title": "Ambient",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambient",
+     "selected": true
+    },
+    {
+     "title": "Synthpop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synthpop",
+     "selected": true
+    },
+    {
+     "title": "Depeche Mode",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Depeche_Mode",
+     "selected": true
+    },
+    {
+     "title": "New Order",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/New_Order",
+     "selected": true
+    },
+    {
+     "title": "Disco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Disco",
+     "selected": true
+    },
+    {
+     "title": "House music",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/House_music",
+     "selected": true
+    },
+    {
+     "title": "Techno",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Techno",
+     "selected": true
+    },
+    {
+     "title": "Frankie Knuckles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frankie_Knuckles",
+     "selected": true
+    },
+    {
+     "title": "Juan Atkins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juan_Atkins",
+     "selected": true
+    },
+    {
+     "title": "Derrick May",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Derrick_May",
+     "selected": true
+    },
+    {
+     "title": "Jeff Mills",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeff_Mills",
+     "selected": true
+    },
+    {
+     "title": "Acid house",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acid_house",
+     "selected": true
+    },
+    {
+     "title": "Trance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trance",
+     "selected": true
+    },
+    {
+     "title": "Drum and bass",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drum_and_bass",
+     "selected": true
+    },
+    {
+     "title": "Dubstep",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dubstep",
+     "selected": true
+    },
+    {
+     "title": "Electronica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Electronica",
+     "selected": true
+    },
+    {
+     "title": "Électro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectro",
+     "selected": true
+    },
+    {
+     "title": "Disc jockey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Disc_jockey",
+     "selected": true
+    },
+    {
+     "title": "Rave party",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rave_party",
+     "selected": true
+    },
+    {
+     "title": "French touch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/French_touch",
+     "selected": true
+    },
+    {
+     "title": "Daft Punk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daft_Punk",
+     "selected": true
+    },
+    {
+     "title": "Air (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Air_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Laurent Garnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_Garnier",
+     "selected": true
+    },
+    {
+     "title": "Cassius (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cassius_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Justice (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justice_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "David Guetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Guetta",
+     "selected": true
+    },
+    {
+     "title": "Bob Sinclar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bob_Sinclar",
+     "selected": true
+    },
+    {
+     "title": "Étienne de Crécy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_de_Cr%C3%A9cy",
+     "selected": true
+    },
+    {
+     "title": "St Germain (musicien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St_Germain_%28musicien%29",
+     "selected": true
+    },
+    {
+     "title": "Discothèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Discoth%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Free party",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Free_party",
+     "selected": true
+    },
+    {
+     "title": "Teknival",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teknival",
+     "selected": true
+    },
+    {
+     "title": "Love Parade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Love_Parade",
+     "selected": true
+    },
+    {
+     "title": "Technoparade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Technoparade",
+     "selected": true
+    },
+    {
+     "title": "Tomorrowland (festival)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tomorrowland_%28festival%29",
+     "selected": true
+    },
+    {
+     "title": "Berghain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berghain",
+     "selected": true
+    },
+    {
+     "title": "The Haçienda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Ha%C3%A7ienda",
+     "selected": true
+    },
+    {
+     "title": "Nuits sonores",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuits_sonores",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le son et ses machines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:musique électronique",
+      "fr:title:synthétiseur",
+      "fr:title:séquenceur musical",
+      "fr:title:échantillonneur",
+      "fr:title:boîte à rythmes",
+      "fr:title:thérémine",
+      "fr:title:ondes martenot",
+      "fr:title:vocodeur",
+      "fr:title:musical instrument digital interface",
+      "fr:title:roland tb-303",
+      "fr:title:roland tr-808",
+      "fr:title:console de mixage",
+      "fr:title:musique assistée par ordinateur"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les laboratoires",
+     "level": 1,
+     "article_keys": [
+      "fr:title:musique concrète",
+      "fr:title:pierre schaeffer",
+      "fr:title:pierre henry",
+      "fr:title:musique électroacoustique",
+      "fr:title:groupe de recherches musicales",
+      "fr:title:karlheinz stockhausen",
+      "fr:title:edgard varèse",
+      "fr:title:institut de recherche et coordination acoustique/musique",
+      "fr:title:wendy carlos",
+      "fr:title:delia derbyshire"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les pionniers populaires",
+     "level": 1,
+     "article_keys": [
+      "fr:title:kraftwerk",
+      "fr:title:jean-michel jarre",
+      "fr:title:vangelis",
+      "fr:title:tangerine dream",
+      "fr:title:giorgio moroder",
+      "fr:title:klaus schulze",
+      "fr:title:yellow magic orchestra",
+      "fr:title:brian eno",
+      "fr:title:ambient",
+      "fr:title:synthpop",
+      "fr:title:depeche mode",
+      "fr:title:new order"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La piste de danse",
+     "level": 1,
+     "article_keys": [
+      "fr:title:disco",
+      "fr:title:house music",
+      "fr:title:techno",
+      "fr:title:frankie knuckles",
+      "fr:title:juan atkins",
+      "fr:title:derrick may",
+      "fr:title:jeff mills",
+      "fr:title:acid house",
+      "fr:title:trance",
+      "fr:title:drum and bass",
+      "fr:title:dubstep",
+      "fr:title:electronica",
+      "fr:title:électro",
+      "fr:title:disc jockey",
+      "fr:title:rave party"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La French touch",
+     "level": 1,
+     "article_keys": [
+      "fr:title:french touch",
+      "fr:title:daft punk",
+      "fr:title:air (groupe)",
+      "fr:title:laurent garnier",
+      "fr:title:cassius (groupe)",
+      "fr:title:justice (groupe)",
+      "fr:title:david guetta",
+      "fr:title:bob sinclar",
+      "fr:title:étienne de crécy",
+      "fr:title:st germain (musicien)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Lieux et fêtes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:discothèque",
+      "fr:title:free party",
+      "fr:title:teknival",
+      "fr:title:love parade",
+      "fr:title:technoparade",
+      "fr:title:tomorrowland (festival)",
+      "fr:title:berghain",
+      "fr:title:the haçienda",
+      "fr:title:nuits sonores"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:musique électronique",
+    "fr:title:synthétiseur",
+    "fr:title:séquenceur musical",
+    "fr:title:échantillonneur",
+    "fr:title:boîte à rythmes",
+    "fr:title:thérémine",
+    "fr:title:ondes martenot",
+    "fr:title:vocodeur",
+    "fr:title:musical instrument digital interface",
+    "fr:title:roland tb-303",
+    "fr:title:roland tr-808",
+    "fr:title:console de mixage",
+    "fr:title:musique assistée par ordinateur",
+    "fr:title:musique concrète",
+    "fr:title:pierre schaeffer",
+    "fr:title:pierre henry",
+    "fr:title:musique électroacoustique",
+    "fr:title:groupe de recherches musicales",
+    "fr:title:karlheinz stockhausen",
+    "fr:title:edgard varèse",
+    "fr:title:institut de recherche et coordination acoustique/musique",
+    "fr:title:wendy carlos",
+    "fr:title:delia derbyshire",
+    "fr:title:kraftwerk",
+    "fr:title:jean-michel jarre",
+    "fr:title:vangelis",
+    "fr:title:tangerine dream",
+    "fr:title:giorgio moroder",
+    "fr:title:klaus schulze",
+    "fr:title:yellow magic orchestra",
+    "fr:title:brian eno",
+    "fr:title:ambient",
+    "fr:title:synthpop",
+    "fr:title:depeche mode",
+    "fr:title:new order",
+    "fr:title:disco",
+    "fr:title:house music",
+    "fr:title:techno",
+    "fr:title:frankie knuckles",
+    "fr:title:juan atkins",
+    "fr:title:derrick may",
+    "fr:title:jeff mills",
+    "fr:title:acid house",
+    "fr:title:trance",
+    "fr:title:drum and bass",
+    "fr:title:dubstep",
+    "fr:title:electronica",
+    "fr:title:électro",
+    "fr:title:disc jockey",
+    "fr:title:rave party",
+    "fr:title:french touch",
+    "fr:title:daft punk",
+    "fr:title:air (groupe)",
+    "fr:title:laurent garnier",
+    "fr:title:cassius (groupe)",
+    "fr:title:justice (groupe)",
+    "fr:title:david guetta",
+    "fr:title:bob sinclar",
+    "fr:title:étienne de crécy",
+    "fr:title:st germain (musicien)",
+    "fr:title:discothèque",
+    "fr:title:free party",
+    "fr:title:teknival",
+    "fr:title:love parade",
+    "fr:title:technoparade",
+    "fr:title:tomorrowland (festival)",
+    "fr:title:berghain",
+    "fr:title:the haçienda",
+    "fr:title:nuits sonores"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Minimoog_(Buffalo_Museum_of_Science).jpg",
+    "title": "Minimoog_(Buffalo_Museum_of_Science).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Lydia_kavina.jpg",
+    "title": "Lydia_kavina.jpg"
+   }
+  }
+ ]
+}

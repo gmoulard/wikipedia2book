@@ -1,0 +1,650 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-guitare",
+   "name": "La guitare",
+   "book_title": "La guitare",
+   "book_subtitle": "Luthiers et styles",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Six cordes et une caisse : la guitare accompagne le flamenco comme le rock, la berceuse comme le concert. Voici l'instrument, ses artisans et ses styles.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre réunit ce qui touche à la guitare, de l'atelier du luthier à la scène. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les différentes guitares et leur jeu. Le deuxième montre les instruments plus anciens ou voisins. Le troisième s'intéresse aux luthiers, aux marques et aux modèles célèbres. Le quatrième suit la guitare classique. Le cinquième passe par le flamenco, le jazz manouche, la bossa nova et le blues, et le dernier par des guitaristes électriques.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une guitare classique vue de deux côtés, et la dernière page une Fender Stratocaster. La conclusion est « Autre guitare », de Victor Hugo, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce n'est pas une méthode pour apprendre à jouer, et la liste des guitaristes est loin d'être complète. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Autre guitare — Victor Hugo\n\nComment, disaient-ils,\nAvec nos nacelles,\nFuir les alguazils ?\n— Ramez, disaient-elles.\n\nComment, disaient-ils,\nOublier querelles,\nMisère et périls ?\n— Dormez, disaient-elles.\n\nComment, disaient-ils,\nEnchanter les belles\nSans philtres subtils ?\n— Aimez, disaient-elles.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Rayons_et_les_Ombres/Autre_guitare",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Guitare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare",
+     "selected": true
+    },
+    {
+     "title": "Lutherie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutherie",
+     "selected": true
+    },
+    {
+     "title": "Luthier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luthier",
+     "selected": true
+    },
+    {
+     "title": "Guitare classique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_classique",
+     "selected": true
+    },
+    {
+     "title": "Guitare acoustique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_acoustique",
+     "selected": true
+    },
+    {
+     "title": "Guitare électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Guitare basse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_basse",
+     "selected": true
+    },
+    {
+     "title": "Guitare à douze cordes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_%C3%A0_douze_cordes",
+     "selected": true
+    },
+    {
+     "title": "Accordage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accordage",
+     "selected": true
+    },
+    {
+     "title": "Tablature",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tablature",
+     "selected": true
+    },
+    {
+     "title": "Plectre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plectre",
+     "selected": true
+    },
+    {
+     "title": "Capodastre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capodastre",
+     "selected": true
+    },
+    {
+     "title": "Luth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luth",
+     "selected": true
+    },
+    {
+     "title": "Vihuela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vihuela",
+     "selected": true
+    },
+    {
+     "title": "Guitare baroque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_baroque",
+     "selected": true
+    },
+    {
+     "title": "Oud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oud",
+     "selected": true
+    },
+    {
+     "title": "Ukulélé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ukul%C3%A9l%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Mandoline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandoline",
+     "selected": true
+    },
+    {
+     "title": "Banjo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banjo",
+     "selected": true
+    },
+    {
+     "title": "Balalaïka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balala%C3%AFka",
+     "selected": true
+    },
+    {
+     "title": "Cavaquinho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavaquinho",
+     "selected": true
+    },
+    {
+     "title": "Guitare hawaïenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_hawa%C3%AFenne",
+     "selected": true
+    },
+    {
+     "title": "Antonio de Torres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antonio_de_Torres",
+     "selected": true
+    },
+    {
+     "title": "Christian Frederick Martin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christian_Frederick_Martin",
+     "selected": true
+    },
+    {
+     "title": "Gibson Guitar Corporation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gibson_Guitar_Corporation",
+     "selected": true
+    },
+    {
+     "title": "Fender",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fender",
+     "selected": true
+    },
+    {
+     "title": "Leo Fender",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leo_Fender",
+     "selected": true
+    },
+    {
+     "title": "Les Paul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Paul",
+     "selected": true
+    },
+    {
+     "title": "Gibson Les Paul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gibson_Les_Paul",
+     "selected": true
+    },
+    {
+     "title": "Fender Stratocaster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fender_Stratocaster",
+     "selected": true
+    },
+    {
+     "title": "Fender Telecaster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fender_Telecaster",
+     "selected": true
+    },
+    {
+     "title": "Ibanez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ibanez",
+     "selected": true
+    },
+    {
+     "title": "Selmer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selmer",
+     "selected": true
+    },
+    {
+     "title": "Mario Maccaferri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mario_Maccaferri",
+     "selected": true
+    },
+    {
+     "title": "Fernando Sor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fernando_Sor",
+     "selected": true
+    },
+    {
+     "title": "Mauro Giuliani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mauro_Giuliani",
+     "selected": true
+    },
+    {
+     "title": "Francisco Tárrega",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francisco_T%C3%A1rrega",
+     "selected": true
+    },
+    {
+     "title": "Andrés Segovia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9s_Segovia",
+     "selected": true
+    },
+    {
+     "title": "Joaquín Rodrigo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joaqu%C3%ADn_Rodrigo",
+     "selected": true
+    },
+    {
+     "title": "Concerto d'Aranjuez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concerto_d%27Aranjuez",
+     "selected": true
+    },
+    {
+     "title": "Heitor Villa-Lobos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heitor_Villa-Lobos",
+     "selected": true
+    },
+    {
+     "title": "Narciso Yepes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Narciso_Yepes",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Lagoya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Lagoya",
+     "selected": true
+    },
+    {
+     "title": "Ida Presti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ida_Presti",
+     "selected": true
+    },
+    {
+     "title": "Flamenco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flamenco",
+     "selected": true
+    },
+    {
+     "title": "Paco de Lucía",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paco_de_Luc%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Django Reinhardt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Django_Reinhardt",
+     "selected": true
+    },
+    {
+     "title": "Jazz manouche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jazz_manouche",
+     "selected": true
+    },
+    {
+     "title": "Bossa nova",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bossa_nova",
+     "selected": true
+    },
+    {
+     "title": "Baden Powell (guitariste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baden_Powell_%28guitariste%29",
+     "selected": true
+    },
+    {
+     "title": "Wes Montgomery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wes_Montgomery",
+     "selected": true
+    },
+    {
+     "title": "Robert Johnson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Johnson",
+     "selected": true
+    },
+    {
+     "title": "B. B. King",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B._B._King",
+     "selected": true
+    },
+    {
+     "title": "Fado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fado",
+     "selected": true
+    },
+    {
+     "title": "Jimi Hendrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jimi_Hendrix",
+     "selected": true
+    },
+    {
+     "title": "Eric Clapton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eric_Clapton",
+     "selected": true
+    },
+    {
+     "title": "Jimmy Page",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jimmy_Page",
+     "selected": true
+    },
+    {
+     "title": "Jeff Beck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeff_Beck",
+     "selected": true
+    },
+    {
+     "title": "Keith Richards",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Keith_Richards",
+     "selected": true
+    },
+    {
+     "title": "Carlos Santana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carlos_Santana",
+     "selected": true
+    },
+    {
+     "title": "David Gilmour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Gilmour",
+     "selected": true
+    },
+    {
+     "title": "Mark Knopfler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mark_Knopfler",
+     "selected": true
+    },
+    {
+     "title": "Eddie Van Halen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eddie_Van_Halen",
+     "selected": true
+    },
+    {
+     "title": "Brian May",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brian_May",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'instrument",
+     "level": 1,
+     "article_keys": [
+      "fr:title:guitare",
+      "fr:title:lutherie",
+      "fr:title:luthier",
+      "fr:title:guitare classique",
+      "fr:title:guitare acoustique",
+      "fr:title:guitare électrique",
+      "fr:title:guitare basse",
+      "fr:title:guitare à douze cordes",
+      "fr:title:accordage",
+      "fr:title:tablature",
+      "fr:title:plectre",
+      "fr:title:capodastre"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Ancêtres et cousines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:luth",
+      "fr:title:vihuela",
+      "fr:title:guitare baroque",
+      "fr:title:oud",
+      "fr:title:ukulélé",
+      "fr:title:mandoline",
+      "fr:title:banjo",
+      "fr:title:balalaïka",
+      "fr:title:cavaquinho",
+      "fr:title:guitare hawaïenne"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Luthiers et marques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:antonio de torres",
+      "fr:title:christian frederick martin",
+      "fr:title:gibson guitar corporation",
+      "fr:title:fender",
+      "fr:title:leo fender",
+      "fr:title:les paul",
+      "fr:title:gibson les paul",
+      "fr:title:fender stratocaster",
+      "fr:title:fender telecaster",
+      "fr:title:ibanez",
+      "fr:title:selmer",
+      "fr:title:mario maccaferri"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le répertoire classique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fernando sor",
+      "fr:title:mauro giuliani",
+      "fr:title:francisco tárrega",
+      "fr:title:andrés segovia",
+      "fr:title:joaquín rodrigo",
+      "fr:title:concerto d'aranjuez",
+      "fr:title:heitor villa-lobos",
+      "fr:title:narciso yepes",
+      "fr:title:alexandre lagoya",
+      "fr:title:ida presti"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Flamenco, jazz et blues",
+     "level": 1,
+     "article_keys": [
+      "fr:title:flamenco",
+      "fr:title:paco de lucía",
+      "fr:title:django reinhardt",
+      "fr:title:jazz manouche",
+      "fr:title:bossa nova",
+      "fr:title:baden powell (guitariste)",
+      "fr:title:wes montgomery",
+      "fr:title:robert johnson",
+      "fr:title:b. b. king",
+      "fr:title:fado"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les héros électriques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jimi hendrix",
+      "fr:title:eric clapton",
+      "fr:title:jimmy page",
+      "fr:title:jeff beck",
+      "fr:title:keith richards",
+      "fr:title:carlos santana",
+      "fr:title:david gilmour",
+      "fr:title:mark knopfler",
+      "fr:title:eddie van halen",
+      "fr:title:brian may"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:guitare",
+    "fr:title:lutherie",
+    "fr:title:luthier",
+    "fr:title:guitare classique",
+    "fr:title:guitare acoustique",
+    "fr:title:guitare électrique",
+    "fr:title:guitare basse",
+    "fr:title:guitare à douze cordes",
+    "fr:title:accordage",
+    "fr:title:tablature",
+    "fr:title:plectre",
+    "fr:title:capodastre",
+    "fr:title:luth",
+    "fr:title:vihuela",
+    "fr:title:guitare baroque",
+    "fr:title:oud",
+    "fr:title:ukulélé",
+    "fr:title:mandoline",
+    "fr:title:banjo",
+    "fr:title:balalaïka",
+    "fr:title:cavaquinho",
+    "fr:title:guitare hawaïenne",
+    "fr:title:antonio de torres",
+    "fr:title:christian frederick martin",
+    "fr:title:gibson guitar corporation",
+    "fr:title:fender",
+    "fr:title:leo fender",
+    "fr:title:les paul",
+    "fr:title:gibson les paul",
+    "fr:title:fender stratocaster",
+    "fr:title:fender telecaster",
+    "fr:title:ibanez",
+    "fr:title:selmer",
+    "fr:title:mario maccaferri",
+    "fr:title:fernando sor",
+    "fr:title:mauro giuliani",
+    "fr:title:francisco tárrega",
+    "fr:title:andrés segovia",
+    "fr:title:joaquín rodrigo",
+    "fr:title:concerto d'aranjuez",
+    "fr:title:heitor villa-lobos",
+    "fr:title:narciso yepes",
+    "fr:title:alexandre lagoya",
+    "fr:title:ida presti",
+    "fr:title:flamenco",
+    "fr:title:paco de lucía",
+    "fr:title:django reinhardt",
+    "fr:title:jazz manouche",
+    "fr:title:bossa nova",
+    "fr:title:baden powell (guitariste)",
+    "fr:title:wes montgomery",
+    "fr:title:robert johnson",
+    "fr:title:b. b. king",
+    "fr:title:fado",
+    "fr:title:jimi hendrix",
+    "fr:title:eric clapton",
+    "fr:title:jimmy page",
+    "fr:title:jeff beck",
+    "fr:title:keith richards",
+    "fr:title:carlos santana",
+    "fr:title:david gilmour",
+    "fr:title:mark knopfler",
+    "fr:title:eddie van halen",
+    "fr:title:brian may"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Classical_Guitar_two_views.jpg",
+    "title": "Classical_Guitar_two_views.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Strat1997.jpg",
+    "title": "Strat1997.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-piano",
+   "name": "Le piano",
+   "book_title": "Le piano",
+   "book_subtitle": "Facture et virtuoses",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Né en Italie vers 1700, le piano est devenu l'instrument des salons, des salles de concert et des apprentis. Voici sa fabrique, son répertoire et ses interprètes.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre est consacré au piano : sa mécanique, ceux qui le fabriquent, ceux qui ont écrit pour lui et ceux qui le jouent. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier décrit l'instrument et son entretien. Le deuxième remonte à ses ancêtres et présente des facteurs réputés. Le troisième parcourt le répertoire de Mozart à Brahms, le quatrième de Debussy au ragtime. Le cinquième réunit des interprètes du concert, et le dernier des musiciens de jazz et un grand concours.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un piano à queue et un piano droit, et la dernière page un piano-forte construit par Cristofori en 1720. La conclusion est « Le piano que baise une main frêle », de Paul Verlaine, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les pianistes retenus ne forment pas un palmarès, et beaucoup d'autres auraient leur place. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le piano que baise une main frêle — Paul Verlaine\n\nLe piano que baise une main frêle\nLuit dans le soir rose et gris vaguement.\nTandis qu’avec un très léger bruit d’aile\nUn air bien vieux, bien faible et bien charmant\nRôde discret, épeuré quasiment,\nPar le boudoir longtemps parfumé d’Elle.\n\nQu’est-ce que c’est que ce berceau soudain\nQui lentement dorlote mon pauvre être ?\nQue voudrais-tu de moi, doux chant badin ?\nQu’as-tu voulu, fin refrain incertain\nQui vas tantôt mourir vers la fenêtre\nOuverte un peu sur le petit jardin ?\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Romances_sans_paroles_(1891)/Le_piano_que_baise_une_main_fr%C3%AAle",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Piano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano",
+     "selected": true
+    },
+    {
+     "title": "Piano à queue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano_%C3%A0_queue",
+     "selected": true
+    },
+    {
+     "title": "Piano droit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano_droit",
+     "selected": true
+    },
+    {
+     "title": "Clavier (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clavier_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Pédale de piano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9dale_de_piano",
+     "selected": true
+    },
+    {
+     "title": "Accord (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accord_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Table d'harmonie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Table_d%27harmonie",
+     "selected": true
+    },
+    {
+     "title": "Accordeur (métier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accordeur_%28m%C3%A9tier%29",
+     "selected": true
+    },
+    {
+     "title": "Piano numérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano_num%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Piano préparé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano_pr%C3%A9par%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Clavecin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clavecin",
+     "selected": true
+    },
+    {
+     "title": "Clavicorde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clavicorde",
+     "selected": true
+    },
+    {
+     "title": "Bartolomeo Cristofori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bartolomeo_Cristofori",
+     "selected": true
+    },
+    {
+     "title": "Piano-forte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano-forte",
+     "selected": true
+    },
+    {
+     "title": "Sébastien Érard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_%C3%89rard",
+     "selected": true
+    },
+    {
+     "title": "Pleyel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleyel",
+     "selected": true
+    },
+    {
+     "title": "Steinway & Sons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steinway_%26_Sons",
+     "selected": true
+    },
+    {
+     "title": "Bösendorfer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%B6sendorfer",
+     "selected": true
+    },
+    {
+     "title": "Yamaha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yamaha",
+     "selected": true
+    },
+    {
+     "title": "Fazioli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fazioli",
+     "selected": true
+    },
+    {
+     "title": "Wolfgang Amadeus Mozart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+     "selected": true
+    },
+    {
+     "title": "Ludwig van Beethoven",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven",
+     "selected": true
+    },
+    {
+     "title": "Sonate pour piano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sonate_pour_piano",
+     "selected": true
+    },
+    {
+     "title": "Franz Schubert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Schubert",
+     "selected": true
+    },
+    {
+     "title": "Frédéric Chopin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+     "selected": true
+    },
+    {
+     "title": "Nocturne (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nocturne_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Étude (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tude_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Robert Schumann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Schumann",
+     "selected": true
+    },
+    {
+     "title": "Franz Liszt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Liszt",
+     "selected": true
+    },
+    {
+     "title": "Johannes Brahms",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johannes_Brahms",
+     "selected": true
+    },
+    {
+     "title": "Concerto pour piano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concerto_pour_piano",
+     "selected": true
+    },
+    {
+     "title": "Claude Debussy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Debussy",
+     "selected": true
+    },
+    {
+     "title": "Maurice Ravel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Ravel",
+     "selected": true
+    },
+    {
+     "title": "Erik Satie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erik_Satie",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Fauré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriel_Faur%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sergueï Rachmaninov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Rachmaninov",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Scriabine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Scriabine",
+     "selected": true
+    },
+    {
+     "title": "Sergueï Prokofiev",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Prokofiev",
+     "selected": true
+    },
+    {
+     "title": "Béla Bartók",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k",
+     "selected": true
+    },
+    {
+     "title": "Scott Joplin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scott_Joplin",
+     "selected": true
+    },
+    {
+     "title": "Ragtime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ragtime",
+     "selected": true
+    },
+    {
+     "title": "Piano stride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano_stride",
+     "selected": true
+    },
+    {
+     "title": "Clara Schumann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clara_Schumann",
+     "selected": true
+    },
+    {
+     "title": "Arthur Rubinstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arthur_Rubinstein",
+     "selected": true
+    },
+    {
+     "title": "Vladimir Horowitz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vladimir_Horowitz",
+     "selected": true
+    },
+    {
+     "title": "Alfred Cortot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Cortot",
+     "selected": true
+    },
+    {
+     "title": "Glenn Gould",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glenn_Gould",
+     "selected": true
+    },
+    {
+     "title": "Sviatoslav Richter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sviatoslav_Richter",
+     "selected": true
+    },
+    {
+     "title": "Martha Argerich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martha_Argerich",
+     "selected": true
+    },
+    {
+     "title": "Daniel Barenboim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel_Barenboim",
+     "selected": true
+    },
+    {
+     "title": "Maurizio Pollini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurizio_Pollini",
+     "selected": true
+    },
+    {
+     "title": "Samson François",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samson_Fran%C3%A7ois",
+     "selected": true
+    },
+    {
+     "title": "Aldo Ciccolini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aldo_Ciccolini",
+     "selected": true
+    },
+    {
+     "title": "Lang Lang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lang_Lang",
+     "selected": true
+    },
+    {
+     "title": "Art Tatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_Tatum",
+     "selected": true
+    },
+    {
+     "title": "Thelonious Monk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thelonious_Monk",
+     "selected": true
+    },
+    {
+     "title": "Bill Evans (pianiste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bill_Evans_%28pianiste%29",
+     "selected": true
+    },
+    {
+     "title": "Duke Ellington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duke_Ellington",
+     "selected": true
+    },
+    {
+     "title": "Oscar Peterson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oscar_Peterson",
+     "selected": true
+    },
+    {
+     "title": "Keith Jarrett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Keith_Jarrett",
+     "selected": true
+    },
+    {
+     "title": "Michel Petrucciani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Petrucciani",
+     "selected": true
+    },
+    {
+     "title": "Concours international de piano Frédéric-Chopin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concours_international_de_piano_Fr%C3%A9d%C3%A9ric-Chopin",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'instrument",
+     "level": 1,
+     "article_keys": [
+      "fr:title:piano",
+      "fr:title:piano à queue",
+      "fr:title:piano droit",
+      "fr:title:clavier (instrument)",
+      "fr:title:pédale de piano",
+      "fr:title:accord (musique)",
+      "fr:title:table d'harmonie",
+      "fr:title:accordeur (métier)",
+      "fr:title:piano numérique",
+      "fr:title:piano préparé"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Ancêtres et facteurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:clavecin",
+      "fr:title:clavicorde",
+      "fr:title:bartolomeo cristofori",
+      "fr:title:piano-forte",
+      "fr:title:sébastien érard",
+      "fr:title:pleyel",
+      "fr:title:steinway & sons",
+      "fr:title:bösendorfer",
+      "fr:title:yamaha",
+      "fr:title:fazioli"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le grand répertoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:wolfgang amadeus mozart",
+      "fr:title:ludwig van beethoven",
+      "fr:title:sonate pour piano",
+      "fr:title:franz schubert",
+      "fr:title:frédéric chopin",
+      "fr:title:nocturne (musique)",
+      "fr:title:étude (musique)",
+      "fr:title:robert schumann",
+      "fr:title:franz liszt",
+      "fr:title:johannes brahms",
+      "fr:title:concerto pour piano"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Après le romantisme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:claude debussy",
+      "fr:title:maurice ravel",
+      "fr:title:erik satie",
+      "fr:title:gabriel fauré",
+      "fr:title:sergueï rachmaninov",
+      "fr:title:alexandre scriabine",
+      "fr:title:sergueï prokofiev",
+      "fr:title:béla bartók",
+      "fr:title:scott joplin",
+      "fr:title:ragtime",
+      "fr:title:piano stride"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les virtuoses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:clara schumann",
+      "fr:title:arthur rubinstein",
+      "fr:title:vladimir horowitz",
+      "fr:title:alfred cortot",
+      "fr:title:glenn gould",
+      "fr:title:sviatoslav richter",
+      "fr:title:martha argerich",
+      "fr:title:daniel barenboim",
+      "fr:title:maurizio pollini",
+      "fr:title:samson françois",
+      "fr:title:aldo ciccolini",
+      "fr:title:lang lang"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Le jazz et au-delà",
+     "level": 1,
+     "article_keys": [
+      "fr:title:art tatum",
+      "fr:title:thelonious monk",
+      "fr:title:bill evans (pianiste)",
+      "fr:title:duke ellington",
+      "fr:title:oscar peterson",
+      "fr:title:keith jarrett",
+      "fr:title:michel petrucciani",
+      "fr:title:concours international de piano frédéric-chopin"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:piano",
+    "fr:title:piano à queue",
+    "fr:title:piano droit",
+    "fr:title:clavier (instrument)",
+    "fr:title:pédale de piano",
+    "fr:title:accord (musique)",
+    "fr:title:table d'harmonie",
+    "fr:title:accordeur (métier)",
+    "fr:title:piano numérique",
+    "fr:title:piano préparé",
+    "fr:title:clavecin",
+    "fr:title:clavicorde",
+    "fr:title:bartolomeo cristofori",
+    "fr:title:piano-forte",
+    "fr:title:sébastien érard",
+    "fr:title:pleyel",
+    "fr:title:steinway & sons",
+    "fr:title:bösendorfer",
+    "fr:title:yamaha",
+    "fr:title:fazioli",
+    "fr:title:wolfgang amadeus mozart",
+    "fr:title:ludwig van beethoven",
+    "fr:title:sonate pour piano",
+    "fr:title:franz schubert",
+    "fr:title:frédéric chopin",
+    "fr:title:nocturne (musique)",
+    "fr:title:étude (musique)",
+    "fr:title:robert schumann",
+    "fr:title:franz liszt",
+    "fr:title:johannes brahms",
+    "fr:title:concerto pour piano",
+    "fr:title:claude debussy",
+    "fr:title:maurice ravel",
+    "fr:title:erik satie",
+    "fr:title:gabriel fauré",
+    "fr:title:sergueï rachmaninov",
+    "fr:title:alexandre scriabine",
+    "fr:title:sergueï prokofiev",
+    "fr:title:béla bartók",
+    "fr:title:scott joplin",
+    "fr:title:ragtime",
+    "fr:title:piano stride",
+    "fr:title:clara schumann",
+    "fr:title:arthur rubinstein",
+    "fr:title:vladimir horowitz",
+    "fr:title:alfred cortot",
+    "fr:title:glenn gould",
+    "fr:title:sviatoslav richter",
+    "fr:title:martha argerich",
+    "fr:title:daniel barenboim",
+    "fr:title:maurizio pollini",
+    "fr:title:samson françois",
+    "fr:title:aldo ciccolini",
+    "fr:title:lang lang",
+    "fr:title:art tatum",
+    "fr:title:thelonious monk",
+    "fr:title:bill evans (pianiste)",
+    "fr:title:duke ellington",
+    "fr:title:oscar peterson",
+    "fr:title:keith jarrett",
+    "fr:title:michel petrucciani",
+    "fr:title:concours international de piano frédéric-chopin"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Two_pianos_-_grand_piano_and_upright_piano.jpg",
+    "title": "Two_pianos_-_grand_piano_and_upright_piano.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pianoforte_Cristofori_1720.jpg",
+    "title": "Pianoforte_Cristofori_1720.jpg"
+   }
+  }
+ ]
+}
