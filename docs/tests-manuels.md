@@ -142,6 +142,7 @@ To read only the structure, without a PDF: same body on `POST /api/books/from-wi
 | 6.4 | JSON, then more sources | `T/?json=https://gmoulard.github.io/wikipedia2book/static/Cosmologie.json&source=b:Programmation%20Python` | - | The JSON book opens, then the choice window for the added table of contents | 1.12.0 |
 | 6.5 | Sources in the page address | `T/?source=https://fr.wikibooks.org/wiki/Cosmologie&source=Montagne%20Pel%C3%A9e&wiki=fr` | See 3.3 and 1.2 | Each source is added as if it had been typed, including the question | 1.12.0 |
 | 6.6 | Refused address | `T/?json=http://example.com/livre.json` | `T/api/pdf/from-json?url=http://example.com/livre.json` | Error message, nothing is imported; the API answers 422 "doit commencer par https://" | 1.9.6 |
+| 6.7 | Link to a PDF opened in a browser | `T/api/pdf/from-source?source=https://fr.wikipedia.org/wiki/Chat&language=en`, on a computer and in the Android application | Same address with `curl -OJ` | The steps are shown at once, then the PDF is downloaded; `curl` receives the PDF directly | 1.31.0 |
 
 ## 7. Documents and background images
 
