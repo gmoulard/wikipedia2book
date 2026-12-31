@@ -65,5 +65,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FVeilig_op_het_internet"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibooks</span><h4>Veilig op het internet</h4><p class="sub">Bescherming</p><p class="note">Virussen, wachtwoorden, back-ups en firewalls.</p><p class="note count">19 pagina’s</p><p class="note"><a href="https://nl.wikibooks.org/wiki/Veilig_op_het_internet">Oorspronkelijke pagina en auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fnl.wikibooks.org%2Fwiki%2FVeilig_op_het_internet">Openen</a></p></div>
 </div>
 
+## Gegenereerde boeken
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Felektronica.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gegenereerd (MCP)</span><h4>Elektronica</h4><p class="sub">Van elektron tot chip</p><p class="note">Elektronica stuurt de stroom van elektronen om te versterken, te rekenen en te communiceren. Van transistor tot microprocessor zit zij in bijna alle dingen om ons heen.</p><p class="note count">185 artikelen · 1 deel</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fnl%2Felektronica.json">Openen</a><a class="yaml" href="catalogue/nl/elektronica.yaml">YAML</a></p></div>
+</div>
+
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.
