@@ -24,12 +24,12 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [~] agent-lot35-tr-7k3 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
 | LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
 | LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [~] agent-ja-lot37 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
-| LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [~] agent-ar-38 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
-| LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [~] agent-lot39-fa-b7e · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
+| LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [~] claude/pensive-cray-1zau6l |
+| LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot40 · claude/zealous-fermi-gzczyj · 2026-12-30 16:39 |
 | LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [~] agent-lot41-pl-7c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
 | LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [~] agent-lot42-id-7b3 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
-| LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [~] agent-lot43-cs-7f1 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
+| LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-44 | Bibliothèque des livres existants : coréen (ko) | TODO-30dec26-09:54-592 | LOT-29 | [~] agent-lot44-ko-7c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
 | LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [~] agent-lot45-vi-9c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
 | LOT-46 | Bibliothèque des livres existants : ukrainien (uk) | TODO-30dec26-09:54-482 | LOT-29 | [~] agent-lot46-uk-7b3 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
@@ -56,7 +56,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-24 | Livres : Sexualité et érotisme (adultes) | TODO-30dec26-00:26-562, TODO-30dec26-00:26-316, TODO-30dec26-00:26-21, TODO-30dec26-09:40-200 | aucun | [~] session_014quUWUwgmZkTbHMyLzWDEL-lot24 · claude/dazzling-mayer-6txz2a · 2026-12-30 17:13 |
 | LOT-25 | Livres : plan de lecture et doublons (1/4) | TODO-30dec26-06:49-182, TODO-30dec26-06:49-850, TODO-30dec26-06:49-343, TODO-30dec26-06:49-193, TODO-30dec26-06:49-504, TODO-30dec26-06:49-567, TODO-30dec26-06:49-378 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot25 · claude/sharp-bell-xprhl5 · 2026-12-30 09:38 |
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [?] claude/sharp-bell-xprhl5 |
-| LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] claude/sharp-bell-xprhl5 |
+| LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot27 · claude/sharp-bell-xprhl5 · 2026-12-31 04:09 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] claude/sharp-bell-xprhl5 |
 
 ## 0. Suivi et statistiques
