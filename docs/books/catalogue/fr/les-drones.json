@@ -1,0 +1,416 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-drones",
+   "name": "Les drones",
+   "book_title": "Les drones",
+   "book_subtitle": "Usages et règles",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Aéronefs sans pilote à bord : comment ils volent, à quoi ils servent, ce que la réglementation permet et les questions qu'ils posent.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les drones, du jouet à l'appareil militaire. Les articles ont été retenus pour la technique du vol, les capteurs, les usages et le cadre légal. Les chapitres s'intitulent « Découvrir », « Comment ça vole », « Images et mesures », « Les usages civils », « Les usages militaires », « Règles et débats ».\n\nOn découvre d'abord les familles d'appareils puis ce qui les fait tenir en l'air et se repérer. Viennent les images et les mesures, les services civils et l'emploi armé. Le dernier chapitre traite des autorités, de la vie privée et de deux fabricants. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes images viennent des articles sur les drones. La conclusion est le poème « Le Sommeil du condor » de Leconte de Lisle, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les règles de vol changent : vérifiez-les auprès de l'aviation civile avant de décoller.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Sommeil du condor — Leconte de Lisle\n\nPar delà l’escalier des roides Cordillères,\nPar delà les brouillards hantés des aigles noirs,\nPlus haut que les sommets creusés en entonnoirs\nOù bout le flux sanglant des laves familières,\nL’envergure pendante et rouge par endroits,\nLe vaste Oiseau, tout plein d’une morne indolence,\nRegarde l’Amérique et l’espace en silence,\nEt le sombre soleil qui meurt dans ses yeux froids.\nLa nuit roule de l’Est, où les pampas sauvages\nSous les monts étagés s’élargissent sans fin ;\nElle endort le Chili, les villes, les rivages,\nEt la mer Pacifique, et l’horizon divin ;\nDu continent muet elle s’est emparée :\nDes sables aux coteaux, des gorges aux versants,\nDe cime en cime, elle enfle, en tourbillons croissants,\nLe lourd débordement de sa haute marée.\nLui, comme un spectre, seul, au front du pic altier,\nBaigné d’une lueur qui saigne sur la neige,\nIl attend cette mer sinistre qui l’assiège :\nElle arrive, déferle, et le couvre en entier.\nDans l’abîme sans fond la Croix australe allume\nSur les côtes du ciel son phare constellé.\nIl râle de plaisir, il agite sa plume,\nIl érige son cou musculeux et pelé,\nIl s’enlève en fouettant l’âpre neige des Andes,\nDans un cri rauque il monte où n’atteint pas le vent,\nEt, loin du globe noir, loin de l’astre vivant,\nIl dort dans l’air glacé, les ailes toutes grandes.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Sommeil_du_condor",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Drone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drone",
+     "selected": true
+    },
+    {
+     "title": "Modélisme aérien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A9lisme_a%C3%A9rien",
+     "selected": true
+    },
+    {
+     "title": "Aérogire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%A9rogire",
+     "selected": true
+    },
+    {
+     "title": "Quadrirotor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quadrirotor",
+     "selected": true
+    },
+    {
+     "title": "Robot sous-marin autonome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robot_sous-marin_autonome",
+     "selected": true
+    },
+    {
+     "title": "Portance (aérodynamique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Portance_%28a%C3%A9rodynamique%29",
+     "selected": true
+    },
+    {
+     "title": "Hélice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9lice",
+     "selected": true
+    },
+    {
+     "title": "Centrale à inertie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centrale_%C3%A0_inertie",
+     "selected": true
+    },
+    {
+     "title": "Gyromètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gyrom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Accéléromètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Pilote automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pilote_automatique",
+     "selected": true
+    },
+    {
+     "title": "Système de positionnement par satellites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_positionnement_par_satellites",
+     "selected": true
+    },
+    {
+     "title": "Accumulateur lithium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accumulateur_lithium",
+     "selected": true
+    },
+    {
+     "title": "Photographie aérienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photographie_a%C3%A9rienne",
+     "selected": true
+    },
+    {
+     "title": "Photogrammétrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photogramm%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Lidar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lidar",
+     "selected": true
+    },
+    {
+     "title": "Thermographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermographie",
+     "selected": true
+    },
+    {
+     "title": "Télédétection",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9d%C3%A9tection",
+     "selected": true
+    },
+    {
+     "title": "Pilotage en immersion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pilotage_en_immersion",
+     "selected": true
+    },
+    {
+     "title": "Agriculture de précision",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_de_pr%C3%A9cision",
+     "selected": true
+    },
+    {
+     "title": "Livraison par drone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Livraison_par_drone",
+     "selected": true
+    },
+    {
+     "title": "Sécurité civile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_civile",
+     "selected": true
+    },
+    {
+     "title": "Spectacle de drones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spectacle_de_drones",
+     "selected": true
+    },
+    {
+     "title": "Course de drones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Course_de_drones",
+     "selected": true
+    },
+    {
+     "title": "Cartographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cartographie",
+     "selected": true
+    },
+    {
+     "title": "Drone de combat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drone_de_combat",
+     "selected": true
+    },
+    {
+     "title": "General Atomics MQ-1 Predator",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+     "selected": true
+    },
+    {
+     "title": "General Atomics MQ-9 Reaper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+     "selected": true
+    },
+    {
+     "title": "Bayraktar TB2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bayraktar_TB2",
+     "selected": true
+    },
+    {
+     "title": "Munition rôdeuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Munition_r%C3%B4deuse",
+     "selected": true
+    },
+    {
+     "title": "Lutte anti-drone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutte_anti-drone",
+     "selected": true
+    },
+    {
+     "title": "Direction générale de l'Aviation civile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Direction_g%C3%A9n%C3%A9rale_de_l%27Aviation_civile",
+     "selected": true
+    },
+    {
+     "title": "Agence de l'Union européenne pour la sécurité aérienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_de_l%27Union_europ%C3%A9enne_pour_la_s%C3%A9curit%C3%A9_a%C3%A9rienne",
+     "selected": true
+    },
+    {
+     "title": "Vie privée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Espace aérien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Espace_a%C3%A9rien",
+     "selected": true
+    },
+    {
+     "title": "Robot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robot",
+     "selected": true
+    },
+    {
+     "title": "Parrot (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parrot_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "DJI (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/DJI_%28entreprise%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Découvrir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:drone",
+      "fr:title:modélisme aérien",
+      "fr:title:aérogire",
+      "fr:title:quadrirotor",
+      "fr:title:robot sous-marin autonome"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Comment ça vole",
+     "level": 1,
+     "article_keys": [
+      "fr:title:portance (aérodynamique)",
+      "fr:title:hélice",
+      "fr:title:centrale à inertie",
+      "fr:title:gyromètre",
+      "fr:title:accéléromètre",
+      "fr:title:pilote automatique",
+      "fr:title:système de positionnement par satellites",
+      "fr:title:accumulateur lithium"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Images et mesures",
+     "level": 1,
+     "article_keys": [
+      "fr:title:photographie aérienne",
+      "fr:title:photogrammétrie",
+      "fr:title:lidar",
+      "fr:title:thermographie",
+      "fr:title:télédétection",
+      "fr:title:pilotage en immersion"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les usages civils",
+     "level": 1,
+     "article_keys": [
+      "fr:title:agriculture de précision",
+      "fr:title:livraison par drone",
+      "fr:title:sécurité civile",
+      "fr:title:spectacle de drones",
+      "fr:title:course de drones",
+      "fr:title:cartographie"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les usages militaires",
+     "level": 1,
+     "article_keys": [
+      "fr:title:drone de combat",
+      "fr:title:general atomics mq-1 predator",
+      "fr:title:general atomics mq-9 reaper",
+      "fr:title:bayraktar tb2",
+      "fr:title:munition rôdeuse",
+      "fr:title:lutte anti-drone"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Règles et débats",
+     "level": 1,
+     "article_keys": [
+      "fr:title:direction générale de l'aviation civile",
+      "fr:title:agence de l'union européenne pour la sécurité aérienne",
+      "fr:title:vie privée",
+      "fr:title:espace aérien",
+      "fr:title:robot",
+      "fr:title:parrot (entreprise)",
+      "fr:title:dji (entreprise)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:drone",
+    "fr:title:modélisme aérien",
+    "fr:title:aérogire",
+    "fr:title:quadrirotor",
+    "fr:title:robot sous-marin autonome",
+    "fr:title:portance (aérodynamique)",
+    "fr:title:hélice",
+    "fr:title:centrale à inertie",
+    "fr:title:gyromètre",
+    "fr:title:accéléromètre",
+    "fr:title:pilote automatique",
+    "fr:title:système de positionnement par satellites",
+    "fr:title:accumulateur lithium",
+    "fr:title:photographie aérienne",
+    "fr:title:photogrammétrie",
+    "fr:title:lidar",
+    "fr:title:thermographie",
+    "fr:title:télédétection",
+    "fr:title:pilotage en immersion",
+    "fr:title:agriculture de précision",
+    "fr:title:livraison par drone",
+    "fr:title:sécurité civile",
+    "fr:title:spectacle de drones",
+    "fr:title:course de drones",
+    "fr:title:cartographie",
+    "fr:title:drone de combat",
+    "fr:title:general atomics mq-1 predator",
+    "fr:title:general atomics mq-9 reaper",
+    "fr:title:bayraktar tb2",
+    "fr:title:munition rôdeuse",
+    "fr:title:lutte anti-drone",
+    "fr:title:direction générale de l'aviation civile",
+    "fr:title:agence de l'union européenne pour la sécurité aérienne",
+    "fr:title:vie privée",
+    "fr:title:espace aérien",
+    "fr:title:robot",
+    "fr:title:parrot (entreprise)",
+    "fr:title:dji (entreprise)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:IAI_Heron(_framed).jpg",
+    "title": "IAI_Heron(_framed).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mini-Quadrokopter.JPG",
+    "title": "Mini-Quadrokopter.JPG"
+   }
+  }
+ ]
+}
