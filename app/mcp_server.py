@@ -31,7 +31,7 @@ FORWARDED = ("host", "x-forwarded-proto")
 INSTRUCTIONS = """Wikipedia2Book makes print-ready PDF books from pages of Wikipedia and its sister projects.
 1. Find the pages: resolve_source for a title, an address or a Wikipedia book page, search_articles for a subject, web_page_links for the pages linked from a web page outside Wikimedia.
 2. Build the book: a Project whose main_articles are the articles returned by the tools, unchanged. A chapter lists the keys of its articles, in reading order. The key of an article is language:page_id when page_id is set, otherwise language:title:title in lower case, with site: in front outside Wikipedia (example: fr:title:tarte tatin). article_order gives the order of the keys in the whole book.
-3. Call create_pdf_link and give the user the link, complete and unchanged. The PDF is generated when the user opens it, which can take several minutes for a large book.
+3. Call create_pdf_link and give the user the link, complete and unchanged. The PDF is generated when the user opens it: a page shows the steps, which can take several minutes for a large book.
 The server keeps nothing between two calls: send the whole book each time.
 language is the language of the pages in the search tools, and of the generated titles in create_pdf_link: always set it.
 A book has a limited number of articles (article_limit in version). Above it, call plan_book_volumes, then create_pdf_link once per volume."""
