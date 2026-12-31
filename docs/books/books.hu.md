@@ -16,14 +16,14 @@ Ez a könyvtár kétféle könyvet tartalmaz.
 A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa meg ugyanezt a licencet); minden fotó licence a saját fájloldalán szerepel. Válasszon témát.
 
 <div class="stats">
-<div markdown="span">**0 könyv** generált</div>
+<div markdown="span">**2 könyv** generált</div>
 <div markdown="span">**193 könyv** a közreműködőktől</div>
 </div>
 
 ## Minden téma
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Állatok</h4></a><p>12 könyv</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Állatok</h4></a><p>13 könyv</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Növények és kert</h4></a><p>6 könyv</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Tenger és víz</h4></a><p>0 könyv</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Föld és környezet</h4></a><p>3 könyv</p></div>
@@ -31,7 +31,7 @@ A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Tudomány</h4></a><p>19 könyv</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Egészség és emberi test</h4></a><p>7 könyv</p></div>
 <div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Informatika és elektronika</h4></a><p>16 könyv</p></div>
-<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Mérnöki tudományok és technika</h4></a><p>4 könyv</p></div>
+<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Mérnöki tudományok és technika</h4></a><p>5 könyv</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Közlekedés</h4></a><p>7 könyv</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Haditengerészet</h4></a><p>0 könyv</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Ókor és mítoszok</h4></a><p>3 könyv</p></div>
