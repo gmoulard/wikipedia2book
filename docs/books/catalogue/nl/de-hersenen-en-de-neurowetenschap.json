@@ -1,0 +1,2284 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-nl-de-hersenen-en-de-neurowetenschap",
+   "name": "De hersenen en de neurowetenschap",
+   "book_title": "De hersenen en de neurowetenschap",
+   "book_subtitle": "Zenuwcellen, geheugen, ziekten en ontdekkingen",
+   "book_author": "Gemaakt door Wikipedia2Book - MCP",
+   "description": "De bouw van de hersenen, zenuwcellen en synapsen, geheugen en bewustzijn, beeldvorming, hersenziekten, geleerden en beroemde patiënten: hoe de hersenen in elkaar zitten en hoe men ze leerde begrijpen.",
+   "introduction": "Hoe de artikelen van dit boek zijn gekozen\nDit boek gaat over de hersenen en over de wetenschappen die ze bestuderen. Het vertrekpunt is een Frans boek uit dezelfde bibliotheek, waarvan de artikelen een voor een zijn gekozen; hier staan de artikelen die ook op de Nederlandstalige Wikipedia bestaan.\n\nHet boek telt acht hoofdstukken. De eerste twee beschrijven de bouw van de hersenen en daarna de zenuwcellen en de stoffen die hun boodschappen overbrengen. Het derde gaat over de ontwikkeling en de plasticiteit. Het vierde brengt geheugen, zintuigen en denken samen. Het vijfde stelt de meettechnieken voor, het zesde de ziekten en stoornissen. Het zevende is gewijd aan geleerden, van Galenus en Andreas Vesalius tot Eric Kandel en Oliver Sacks, en aan beroemde patiënten zoals Phineas Gage. Het laatste behandelt enkele ideeën, boeken en films.\n\nWat elk artikel bevat\nElk artikel is de officiële pdf van Wikipedia, ongewijzigd zoals die is op de dag waarop u het boek maakt. Twee exemplaren van verschillende datums kunnen dus verschillen. De inhoudsopgave verwijst naar de eerste pagina van elk artikel en de pagina's zijn genummerd.\n\nDe foto's en het gedicht\nOp het omslag staan purkinjecellen, zenuwcellen van de kleine hersenen, gezien door een confocale microscoop. Op de laatste pagina staat Santiago Ramón y Cajal, die liet zien dat zenuwcellen afzonderlijke cellen zijn. Het slot is «Denken», een kort leekedichtje van Petrus Augustus de Génestet, van Wikisource.\n\nBeperkingen van de selectie\nDe selectie is niet volledig en de artikelen zijn niet van begin tot eind gelezen. Wikipedia wordt door vrijwilligers geschreven: controleer belangrijke informatie aan de hand van de vermelde bronnen. Dit boek geeft informatie en vervangt het advies van een arts niet.\n\nDit boek aanpassen\nOpen het in Wikipedia2Book om artikelen te verwijderen, toe te voegen of te verplaatsen, maak daarna uw pdf en exporteer het JSON-bestand om het te bewaren. De teksten vallen onder de licentie CC BY-SA 4.0; elke foto heeft een eigen licentie, vermeld op de bestandspagina.",
+   "conclusion": "Denken, van P.A. de Génestet\n\nWie 't met zijn denken hier beneden\nNog wel het verste brengen kan?....\nMij dunkt somtijds, en dat om reden!\nEen needrig en weldenkend man.\n\nBron: Wikisource, https://nl.wikisource.org/wiki/De_G%C3%A9nestet/Denken",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Hersenen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenen",
+     "selected": true
+    },
+    {
+     "title": "Menselijke hersenen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Menselijke_hersenen",
+     "selected": true
+    },
+    {
+     "title": "Zenuwstelsel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zenuwstelsel",
+     "selected": true
+    },
+    {
+     "title": "Centraal zenuwstelsel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Centraal_zenuwstelsel",
+     "selected": true
+    },
+    {
+     "title": "Hersenschors",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenschors",
+     "selected": true
+    },
+    {
+     "title": "Neocortex",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neocortex",
+     "selected": true
+    },
+    {
+     "title": "Frontale kwab",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Frontale_kwab",
+     "selected": true
+    },
+    {
+     "title": "Pariëtale kwab",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pari%C3%ABtale_kwab",
+     "selected": true
+    },
+    {
+     "title": "Temporale kwab",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Temporale_kwab",
+     "selected": true
+    },
+    {
+     "title": "Occipitale kwab",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Occipitale_kwab",
+     "selected": true
+    },
+    {
+     "title": "Prefrontale cortex",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Prefrontale_cortex",
+     "selected": true
+    },
+    {
+     "title": "Motorische schors",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Motorische_schors",
+     "selected": true
+    },
+    {
+     "title": "Visuele cortex",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Visuele_cortex",
+     "selected": true
+    },
+    {
+     "title": "Insula (hersenen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Insula_%28hersenen%29",
+     "selected": true
+    },
+    {
+     "title": "Hippocampus (hersenen)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hippocampus_%28hersenen%29",
+     "selected": true
+    },
+    {
+     "title": "Amygdala",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Amygdala",
+     "selected": true
+    },
+    {
+     "title": "Hersenbalk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenbalk",
+     "selected": true
+    },
+    {
+     "title": "Thalamus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Thalamus",
+     "selected": true
+    },
+    {
+     "title": "Hypothalamus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hypothalamus",
+     "selected": true
+    },
+    {
+     "title": "Corpus striatum",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Corpus_striatum",
+     "selected": true
+    },
+    {
+     "title": "Nucleus caudatus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nucleus_caudatus",
+     "selected": true
+    },
+    {
+     "title": "Substantia nigra",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Substantia_nigra",
+     "selected": true
+    },
+    {
+     "title": "Nucleus accumbens",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nucleus_accumbens",
+     "selected": true
+    },
+    {
+     "title": "Kleine hersenen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kleine_hersenen",
+     "selected": true
+    },
+    {
+     "title": "Hersenstam",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenstam",
+     "selected": true
+    },
+    {
+     "title": "Medulla oblongata",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Medulla_oblongata",
+     "selected": true
+    },
+    {
+     "title": "Mesencephalon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mesencephalon",
+     "selected": true
+    },
+    {
+     "title": "Ruggenmerg",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ruggenmerg",
+     "selected": true
+    },
+    {
+     "title": "Hypofyse",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hypofyse",
+     "selected": true
+    },
+    {
+     "title": "Pijnappelklier",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pijnappelklier",
+     "selected": true
+    },
+    {
+     "title": "Hersenvliezen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenvliezen",
+     "selected": true
+    },
+    {
+     "title": "Hersenvocht",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenvocht",
+     "selected": true
+    },
+    {
+     "title": "Ventrikelstelsel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ventrikelstelsel",
+     "selected": true
+    },
+    {
+     "title": "Bloed-hersenbarrière",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bloed-hersenbarri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Grijze stof",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Grijze_stof",
+     "selected": true
+    },
+    {
+     "title": "Hersenzenuw",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenzenuw",
+     "selected": true
+    },
+    {
+     "title": "Reukkolf",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Reukkolf",
+     "selected": true
+    },
+    {
+     "title": "Centrum van Broca",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Centrum_van_Broca",
+     "selected": true
+    },
+    {
+     "title": "Centrum van Wernicke",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Centrum_van_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Gebied van Brodmann",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gebied_van_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Cerebrale hemisfeer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cerebrale_hemisfeer",
+     "selected": true
+    },
+    {
+     "title": "Nucleus suprachiasmaticus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nucleus_suprachiasmaticus",
+     "selected": true
+    },
+    {
+     "title": "Locus caeruleus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Locus_caeruleus",
+     "selected": true
+    },
+    {
+     "title": "Zenuwcel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zenuwcel",
+     "selected": true
+    },
+    {
+     "title": "Synaps",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Synaps",
+     "selected": true
+    },
+    {
+     "title": "Axon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Axon",
+     "selected": true
+    },
+    {
+     "title": "Dendriet (neurologie)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dendriet_%28neurologie%29",
+     "selected": true
+    },
+    {
+     "title": "Myeline",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Myeline",
+     "selected": true
+    },
+    {
+     "title": "Insnoering van Ranvier",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Insnoering_van_Ranvier",
+     "selected": true
+    },
+    {
+     "title": "Gliacel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gliacel",
+     "selected": true
+    },
+    {
+     "title": "Astrocyt",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Astrocyt",
+     "selected": true
+    },
+    {
+     "title": "Oligodendrocyt",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oligodendrocyt",
+     "selected": true
+    },
+    {
+     "title": "Microglia",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Microglia",
+     "selected": true
+    },
+    {
+     "title": "Schwanncel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Schwanncel",
+     "selected": true
+    },
+    {
+     "title": "Piramidecellen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Piramidecellen",
+     "selected": true
+    },
+    {
+     "title": "Purkinjecel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Purkinjecel",
+     "selected": true
+    },
+    {
+     "title": "Interneuron",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Interneuron",
+     "selected": true
+    },
+    {
+     "title": "Spiegelneuron",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spiegelneuron",
+     "selected": true
+    },
+    {
+     "title": "Motorische zenuwcel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Motorische_zenuwcel",
+     "selected": true
+    },
+    {
+     "title": "Plaatscel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Plaatscel",
+     "selected": true
+    },
+    {
+     "title": "Gridcel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gridcel",
+     "selected": true
+    },
+    {
+     "title": "Actiepotentiaal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Actiepotentiaal",
+     "selected": true
+    },
+    {
+     "title": "Rustpotentiaal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rustpotentiaal",
+     "selected": true
+    },
+    {
+     "title": "Ionkanaal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ionkanaal",
+     "selected": true
+    },
+    {
+     "title": "Calciumkanaal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Calciumkanaal",
+     "selected": true
+    },
+    {
+     "title": "Neurotransmitter",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurotransmitter",
+     "selected": true
+    },
+    {
+     "title": "Dopamine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dopamine",
+     "selected": true
+    },
+    {
+     "title": "Serotonine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Serotonine",
+     "selected": true
+    },
+    {
+     "title": "Glutaminezuur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Glutaminezuur",
+     "selected": true
+    },
+    {
+     "title": "Gamma-aminoboterzuur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gamma-aminoboterzuur",
+     "selected": true
+    },
+    {
+     "title": "Acetylcholine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Acetylcholine",
+     "selected": true
+    },
+    {
+     "title": "Noradrenaline",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Noradrenaline",
+     "selected": true
+    },
+    {
+     "title": "Endorfine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Endorfine",
+     "selected": true
+    },
+    {
+     "title": "Oxytocine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oxytocine",
+     "selected": true
+    },
+    {
+     "title": "NMDA-receptor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/NMDA-receptor",
+     "selected": true
+    },
+    {
+     "title": "Motorische eindplaat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Motorische_eindplaat",
+     "selected": true
+    },
+    {
+     "title": "Reflex (biologie)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Reflex_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "BDNF",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/BDNF",
+     "selected": true
+    },
+    {
+     "title": "Neurogenese",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurogenese",
+     "selected": true
+    },
+    {
+     "title": "Neurale buis",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurale_buis",
+     "selected": true
+    },
+    {
+     "title": "Synaptogenese",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Synaptogenese",
+     "selected": true
+    },
+    {
+     "title": "Pruning",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pruning",
+     "selected": true
+    },
+    {
+     "title": "Neurale plasticiteit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurale_plasticiteit",
+     "selected": true
+    },
+    {
+     "title": "Langetermijnpotentiëring",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Langetermijnpotenti%C3%ABring",
+     "selected": true
+    },
+    {
+     "title": "Neurale stamcel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurale_stamcel",
+     "selected": true
+    },
+    {
+     "title": "Encefalisatiequotiënt",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Encefalisatiequoti%C3%ABnt",
+     "selected": true
+    },
+    {
+     "title": "Connectoom",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Connectoom",
+     "selected": true
+    },
+    {
+     "title": "Geheugen (psychologie)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Geheugen_%28psychologie%29",
+     "selected": true
+    },
+    {
+     "title": "Kortetermijngeheugen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kortetermijngeheugen",
+     "selected": true
+    },
+    {
+     "title": "Werkgeheugen (mens)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Werkgeheugen_%28mens%29",
+     "selected": true
+    },
+    {
+     "title": "Langetermijngeheugen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Langetermijngeheugen",
+     "selected": true
+    },
+    {
+     "title": "Episodisch geheugen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Episodisch_geheugen",
+     "selected": true
+    },
+    {
+     "title": "Semantisch geheugen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Semantisch_geheugen",
+     "selected": true
+    },
+    {
+     "title": "Procedureel geheugen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Procedureel_geheugen",
+     "selected": true
+    },
+    {
+     "title": "Vergeten",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vergeten",
+     "selected": true
+    },
+    {
+     "title": "Habituatie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Habituatie",
+     "selected": true
+    },
+    {
+     "title": "Aandacht",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Aandacht",
+     "selected": true
+    },
+    {
+     "title": "Bewustzijn",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bewustzijn",
+     "selected": true
+    },
+    {
+     "title": "Moeilijk probleem van het bewustzijn",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Moeilijk_probleem_van_het_bewustzijn",
+     "selected": true
+    },
+    {
+     "title": "Executieve functies",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Executieve_functies",
+     "selected": true
+    },
+    {
+     "title": "Emotie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Emotie",
+     "selected": true
+    },
+    {
+     "title": "Beloningssysteem",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Beloningssysteem",
+     "selected": true
+    },
+    {
+     "title": "Neurolinguïstiek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurolingu%C3%AFstiek",
+     "selected": true
+    },
+    {
+     "title": "Waarneming (perceptie)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Waarneming_%28perceptie%29",
+     "selected": true
+    },
+    {
+     "title": "Tastzin",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tastzin",
+     "selected": true
+    },
+    {
+     "title": "Proprioceptie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Proprioceptie",
+     "selected": true
+    },
+    {
+     "title": "Pijn",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pijn",
+     "selected": true
+    },
+    {
+     "title": "Nociceptie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nociceptie",
+     "selected": true
+    },
+    {
+     "title": "Synesthesie (zintuig)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Synesthesie_%28zintuig%29",
+     "selected": true
+    },
+    {
+     "title": "Lateraliteit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lateraliteit",
+     "selected": true
+    },
+    {
+     "title": "Gespleten brein",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gespleten_brein",
+     "selected": true
+    },
+    {
+     "title": "Empathie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Empathie",
+     "selected": true
+    },
+    {
+     "title": "Theory of mind",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Theory_of_mind",
+     "selected": true
+    },
+    {
+     "title": "Motorische homunculus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Motorische_homunculus",
+     "selected": true
+    },
+    {
+     "title": "Slaap (rust)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Slaap_%28rust%29",
+     "selected": true
+    },
+    {
+     "title": "Circadiaan ritme",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Circadiaan_ritme",
+     "selected": true
+    },
+    {
+     "title": "Defaultnetwerk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Defaultnetwerk",
+     "selected": true
+    },
+    {
+     "title": "Somatische stempel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Somatische_stempel",
+     "selected": true
+    },
+    {
+     "title": "Fantoomledemaat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Fantoomledemaat",
+     "selected": true
+    },
+    {
+     "title": "Fotografisch geheugen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Fotografisch_geheugen",
+     "selected": true
+    },
+    {
+     "title": "Hyperthymesie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hyperthymesie",
+     "selected": true
+    },
+    {
+     "title": "Cognitieve neurowetenschap",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cognitieve_neurowetenschap",
+     "selected": true
+    },
+    {
+     "title": "Neurowetenschap",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurowetenschap",
+     "selected": true
+    },
+    {
+     "title": "Neurologie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurologie",
+     "selected": true
+    },
+    {
+     "title": "Neuropsychologie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neuropsychologie",
+     "selected": true
+    },
+    {
+     "title": "Elektro-encefalografie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektro-encefalografie",
+     "selected": true
+    },
+    {
+     "title": "Magneto-encefalografie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Magneto-encefalografie",
+     "selected": true
+    },
+    {
+     "title": "Magnetic resonance imaging",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Magnetic_resonance_imaging",
+     "selected": true
+    },
+    {
+     "title": "Functionele MRI",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Functionele_MRI",
+     "selected": true
+    },
+    {
+     "title": "Positronemissietomografie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Positronemissietomografie",
+     "selected": true
+    },
+    {
+     "title": "Transcraniële magnetische stimulatie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Transcrani%C3%ABle_magnetische_stimulatie",
+     "selected": true
+    },
+    {
+     "title": "Diepe hersenstimulatie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Diepe_hersenstimulatie",
+     "selected": true
+    },
+    {
+     "title": "Elektrofysiologie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elektrofysiologie",
+     "selected": true
+    },
+    {
+     "title": "Patch-clamptechniek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Patch-clamptechniek",
+     "selected": true
+    },
+    {
+     "title": "Optogenetica",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Optogenetica",
+     "selected": true
+    },
+    {
+     "title": "Golgikleuring",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Golgikleuring",
+     "selected": true
+    },
+    {
+     "title": "Wadatest",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wadatest",
+     "selected": true
+    },
+    {
+     "title": "Institut du cerveau et de la moelle épinière",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Institut_du_cerveau_et_de_la_moelle_%C3%A9pini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Brain-computer interface",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Brain-computer_interface",
+     "selected": true
+    },
+    {
+     "title": "Cochleair implantaat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cochleair_implantaat",
+     "selected": true
+    },
+    {
+     "title": "Neurodegeneratie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neurodegeneratie",
+     "selected": true
+    },
+    {
+     "title": "Ziekte van Alzheimer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ziekte_van_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "Ziekte van Parkinson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ziekte_van_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "Ziekte van Huntington",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ziekte_van_Huntington",
+     "selected": true
+    },
+    {
+     "title": "Multiple sclerose",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Multiple_sclerose",
+     "selected": true
+    },
+    {
+     "title": "Amyotrofe laterale sclerose",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Amyotrofe_laterale_sclerose",
+     "selected": true
+    },
+    {
+     "title": "Cerebrovasculair accident",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cerebrovasculair_accident",
+     "selected": true
+    },
+    {
+     "title": "Epilepsie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Epilepsie",
+     "selected": true
+    },
+    {
+     "title": "Migraine",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Migraine",
+     "selected": true
+    },
+    {
+     "title": "Traumatisch hersenletsel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Traumatisch_hersenletsel",
+     "selected": true
+    },
+    {
+     "title": "Hersenschudding",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenschudding",
+     "selected": true
+    },
+    {
+     "title": "Coma (geneeskunde)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Coma_%28geneeskunde%29",
+     "selected": true
+    },
+    {
+     "title": "Locked-in-syndroom",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Locked-in-syndroom",
+     "selected": true
+    },
+    {
+     "title": "Hersendood",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersendood",
+     "selected": true
+    },
+    {
+     "title": "Afasie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Afasie",
+     "selected": true
+    },
+    {
+     "title": "Apraxie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Apraxie",
+     "selected": true
+    },
+    {
+     "title": "Agnosie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Agnosie",
+     "selected": true
+    },
+    {
+     "title": "Prosopagnosie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Prosopagnosie",
+     "selected": true
+    },
+    {
+     "title": "Geheugenverlies",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Geheugenverlies",
+     "selected": true
+    },
+    {
+     "title": "Syndroom van Korsakov",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Syndroom_van_Korsakov",
+     "selected": true
+    },
+    {
+     "title": "Dementie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dementie",
+     "selected": true
+    },
+    {
+     "title": "Neglect",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Neglect",
+     "selected": true
+    },
+    {
+     "title": "Anosognosie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Anosognosie",
+     "selected": true
+    },
+    {
+     "title": "Alien-handsyndroom",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Alien-handsyndroom",
+     "selected": true
+    },
+    {
+     "title": "Ataxie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ataxie",
+     "selected": true
+    },
+    {
+     "title": "Essentiële tremor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Essenti%C3%ABle_tremor",
+     "selected": true
+    },
+    {
+     "title": "Syndroom van Gilles de la Tourette",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Syndroom_van_Gilles_de_la_Tourette",
+     "selected": true
+    },
+    {
+     "title": "Dyslexie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dyslexie",
+     "selected": true
+    },
+    {
+     "title": "ADHD",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/ADHD",
+     "selected": true
+    },
+    {
+     "title": "Autismespectrumstoornis",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Autismespectrumstoornis",
+     "selected": true
+    },
+    {
+     "title": "Hersenontsteking",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenontsteking",
+     "selected": true
+    },
+    {
+     "title": "Hersenvliesontsteking",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenvliesontsteking",
+     "selected": true
+    },
+    {
+     "title": "Encephalitis lethargica",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Encephalitis_lethargica",
+     "selected": true
+    },
+    {
+     "title": "Ziekte van Creutzfeldt-Jakob",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ziekte_van_Creutzfeldt-Jakob",
+     "selected": true
+    },
+    {
+     "title": "Prion",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Prion",
+     "selected": true
+    },
+    {
+     "title": "Hydrocefalus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hydrocefalus",
+     "selected": true
+    },
+    {
+     "title": "Hersentumor",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersentumor",
+     "selected": true
+    },
+    {
+     "title": "Glioblastoom",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Glioblastoom",
+     "selected": true
+    },
+    {
+     "title": "Narcolepsie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Narcolepsie",
+     "selected": true
+    },
+    {
+     "title": "Tau-eiwit",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tau-eiwit",
+     "selected": true
+    },
+    {
+     "title": "Lobotomie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lobotomie",
+     "selected": true
+    },
+    {
+     "title": "Santiago Ramón y Cajal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+     "selected": true
+    },
+    {
+     "title": "Camillo Golgi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Camillo_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Paul Pierre Broca",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Paul_Pierre_Broca",
+     "selected": true
+    },
+    {
+     "title": "Carl Wernicke",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Carl_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Charcot",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Jean-Martin_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Charles Scott Sherrington",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Charles_Scott_Sherrington",
+     "selected": true
+    },
+    {
+     "title": "Edgar Douglas Adrian",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Edgar_Douglas_Adrian",
+     "selected": true
+    },
+    {
+     "title": "Otto Loewi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Otto_Loewi",
+     "selected": true
+    },
+    {
+     "title": "Henry Hallett Dale",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Henry_Hallett_Dale",
+     "selected": true
+    },
+    {
+     "title": "Alan Lloyd Hodgkin",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Alan_Lloyd_Hodgkin",
+     "selected": true
+    },
+    {
+     "title": "Andrew Huxley",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Andrew_Huxley",
+     "selected": true
+    },
+    {
+     "title": "John Eccles (neurofysioloog)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/John_Eccles_%28neurofysioloog%29",
+     "selected": true
+    },
+    {
+     "title": "Bernard Katz",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bernard_Katz",
+     "selected": true
+    },
+    {
+     "title": "Arvid Carlsson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Arvid_Carlsson",
+     "selected": true
+    },
+    {
+     "title": "Paul Greengard",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Paul_Greengard",
+     "selected": true
+    },
+    {
+     "title": "Eric Kandel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eric_Kandel",
+     "selected": true
+    },
+    {
+     "title": "Roger Sperry",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Roger_Sperry",
+     "selected": true
+    },
+    {
+     "title": "David H. Hubel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/David_H._Hubel",
+     "selected": true
+    },
+    {
+     "title": "Torsten Wiesel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Torsten_Wiesel",
+     "selected": true
+    },
+    {
+     "title": "Wilder Penfield",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Wilder_Penfield",
+     "selected": true
+    },
+    {
+     "title": "Brenda Milner",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Brenda_Milner",
+     "selected": true
+    },
+    {
+     "title": "Donald Hebb",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Donald_Hebb",
+     "selected": true
+    },
+    {
+     "title": "Aleksandr Loeria",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Aleksandr_Loeria",
+     "selected": true
+    },
+    {
+     "title": "Oliver Sacks",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oliver_Sacks",
+     "selected": true
+    },
+    {
+     "title": "Antonio Damasio",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Antonio_Damasio",
+     "selected": true
+    },
+    {
+     "title": "Joseph LeDoux",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Joseph_LeDoux",
+     "selected": true
+    },
+    {
+     "title": "Michael Gazzaniga",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Michael_Gazzaniga",
+     "selected": true
+    },
+    {
+     "title": "Vilayanur Ramachandran",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vilayanur_Ramachandran",
+     "selected": true
+    },
+    {
+     "title": "Stanislas Dehaene",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stanislas_Dehaene",
+     "selected": true
+    },
+    {
+     "title": "Michel Jouvet",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Michel_Jouvet",
+     "selected": true
+    },
+    {
+     "title": "Giacomo Rizzolatti",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Giacomo_Rizzolatti",
+     "selected": true
+    },
+    {
+     "title": "John O'Keefe",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/John_O%27Keefe",
+     "selected": true
+    },
+    {
+     "title": "Edvard Moser",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Edvard_Moser",
+     "selected": true
+    },
+    {
+     "title": "May-Britt Moser",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/May-Britt_Moser",
+     "selected": true
+    },
+    {
+     "title": "Rita Levi-Montalcini",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rita_Levi-Montalcini",
+     "selected": true
+    },
+    {
+     "title": "Stanley B. Prusiner",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stanley_B._Prusiner",
+     "selected": true
+    },
+    {
+     "title": "Franz Joseph Gall",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Franz_Joseph_Gall",
+     "selected": true
+    },
+    {
+     "title": "Frenologie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Frenologie",
+     "selected": true
+    },
+    {
+     "title": "Pierre Flourens",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pierre_Flourens",
+     "selected": true
+    },
+    {
+     "title": "Luigi Galvani",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Luigi_Galvani",
+     "selected": true
+    },
+    {
+     "title": "Hermann von Helmholtz",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hermann_von_Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "Louis-Antoine Ranvier",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Louis-Antoine_Ranvier",
+     "selected": true
+    },
+    {
+     "title": "Alois Alzheimer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Alois_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "James Parkinson",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/James_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "Guillaume-Benjamin Duchenne",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Guillaume-Benjamin_Duchenne",
+     "selected": true
+    },
+    {
+     "title": "António Egas Moniz",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ant%C3%B3nio_Egas_Moniz",
+     "selected": true
+    },
+    {
+     "title": "Thomas Willis",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Thomas_Willis",
+     "selected": true
+    },
+    {
+     "title": "Andreas Vesalius",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Andreas_Vesalius",
+     "selected": true
+    },
+    {
+     "title": "Claudius Galenus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Claudius_Galenus",
+     "selected": true
+    },
+    {
+     "title": "Herophilos van Chalcedon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Herophilos_van_Chalcedon",
+     "selected": true
+    },
+    {
+     "title": "Papyrus Edwin Smith",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Papyrus_Edwin_Smith",
+     "selected": true
+    },
+    {
+     "title": "Phineas Gage",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Phineas_Gage",
+     "selected": true
+    },
+    {
+     "title": "HM (patiënt)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/HM_%28pati%C3%ABnt%29",
+     "selected": true
+    },
+    {
+     "title": "Kim Peek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kim_Peek",
+     "selected": true
+    },
+    {
+     "title": "Solomon Sjeresjevski",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Solomon_Sjeresjevski",
+     "selected": true
+    },
+    {
+     "title": "Karl Deisseroth",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Karl_Deisseroth",
+     "selected": true
+    },
+    {
+     "title": "Awakenings (film)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Awakenings_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Hersenen in een vat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hersenen_in_een_vat",
+     "selected": true
+    },
+    {
+     "title": "Lichaam-geestprobleem",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lichaam-geestprobleem",
+     "selected": true
+    },
+    {
+     "title": "Jean-Dominique Bauby",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Jean-Dominique_Bauby",
+     "selected": true
+    },
+    {
+     "title": "Inside Out (2015)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Inside_Out_%282015%29",
+     "selected": true
+    },
+    {
+     "title": "Schedeltrepanatie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Schedeltrepanatie",
+     "selected": true
+    },
+    {
+     "title": "Mnemotechniek",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mnemotechniek",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "De bouw van de hersenen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:hersenen",
+      "nl:title:menselijke hersenen",
+      "nl:title:zenuwstelsel",
+      "nl:title:centraal zenuwstelsel",
+      "nl:title:hersenschors",
+      "nl:title:neocortex",
+      "nl:title:frontale kwab",
+      "nl:title:pariëtale kwab",
+      "nl:title:temporale kwab",
+      "nl:title:occipitale kwab",
+      "nl:title:prefrontale cortex",
+      "nl:title:motorische schors",
+      "nl:title:visuele cortex",
+      "nl:title:insula (hersenen)",
+      "nl:title:hippocampus (hersenen)",
+      "nl:title:amygdala",
+      "nl:title:hersenbalk",
+      "nl:title:thalamus",
+      "nl:title:hypothalamus",
+      "nl:title:corpus striatum",
+      "nl:title:nucleus caudatus",
+      "nl:title:substantia nigra",
+      "nl:title:nucleus accumbens",
+      "nl:title:kleine hersenen",
+      "nl:title:hersenstam",
+      "nl:title:medulla oblongata",
+      "nl:title:mesencephalon",
+      "nl:title:ruggenmerg",
+      "nl:title:hypofyse",
+      "nl:title:pijnappelklier",
+      "nl:title:hersenvliezen",
+      "nl:title:hersenvocht",
+      "nl:title:ventrikelstelsel",
+      "nl:title:bloed-hersenbarrière",
+      "nl:title:grijze stof",
+      "nl:title:hersenzenuw",
+      "nl:title:reukkolf",
+      "nl:title:centrum van broca",
+      "nl:title:centrum van wernicke",
+      "nl:title:gebied van brodmann",
+      "nl:title:cerebrale hemisfeer",
+      "nl:title:nucleus suprachiasmaticus",
+      "nl:title:locus caeruleus"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Zenuwcellen en hun boodschappen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:zenuwcel",
+      "nl:title:synaps",
+      "nl:title:axon",
+      "nl:title:dendriet (neurologie)",
+      "nl:title:myeline",
+      "nl:title:insnoering van ranvier",
+      "nl:title:gliacel",
+      "nl:title:astrocyt",
+      "nl:title:oligodendrocyt",
+      "nl:title:microglia",
+      "nl:title:schwanncel",
+      "nl:title:piramidecellen",
+      "nl:title:purkinjecel",
+      "nl:title:interneuron",
+      "nl:title:spiegelneuron",
+      "nl:title:motorische zenuwcel",
+      "nl:title:plaatscel",
+      "nl:title:gridcel",
+      "nl:title:actiepotentiaal",
+      "nl:title:rustpotentiaal",
+      "nl:title:ionkanaal",
+      "nl:title:calciumkanaal",
+      "nl:title:neurotransmitter",
+      "nl:title:dopamine",
+      "nl:title:serotonine",
+      "nl:title:glutaminezuur",
+      "nl:title:gamma-aminoboterzuur",
+      "nl:title:acetylcholine",
+      "nl:title:noradrenaline",
+      "nl:title:endorfine",
+      "nl:title:oxytocine",
+      "nl:title:nmda-receptor",
+      "nl:title:motorische eindplaat",
+      "nl:title:reflex (biologie)",
+      "nl:title:bdnf"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Ontstaan en ontwikkeling van het zenuwstelsel",
+     "level": 1,
+     "article_keys": [
+      "nl:title:neurogenese",
+      "nl:title:neurale buis",
+      "nl:title:synaptogenese",
+      "nl:title:pruning",
+      "nl:title:neurale plasticiteit",
+      "nl:title:langetermijnpotentiëring",
+      "nl:title:neurale stamcel",
+      "nl:title:encefalisatiequotiënt",
+      "nl:title:connectoom"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Geheugen, zintuigen en denken",
+     "level": 1,
+     "article_keys": [
+      "nl:title:geheugen (psychologie)",
+      "nl:title:kortetermijngeheugen",
+      "nl:title:werkgeheugen (mens)",
+      "nl:title:langetermijngeheugen",
+      "nl:title:episodisch geheugen",
+      "nl:title:semantisch geheugen",
+      "nl:title:procedureel geheugen",
+      "nl:title:vergeten",
+      "nl:title:habituatie",
+      "nl:title:aandacht",
+      "nl:title:bewustzijn",
+      "nl:title:moeilijk probleem van het bewustzijn",
+      "nl:title:executieve functies",
+      "nl:title:emotie",
+      "nl:title:beloningssysteem",
+      "nl:title:neurolinguïstiek",
+      "nl:title:waarneming (perceptie)",
+      "nl:title:tastzin",
+      "nl:title:proprioceptie",
+      "nl:title:pijn",
+      "nl:title:nociceptie",
+      "nl:title:synesthesie (zintuig)",
+      "nl:title:lateraliteit",
+      "nl:title:gespleten brein",
+      "nl:title:empathie",
+      "nl:title:theory of mind",
+      "nl:title:motorische homunculus",
+      "nl:title:slaap (rust)",
+      "nl:title:circadiaan ritme",
+      "nl:title:defaultnetwerk",
+      "nl:title:somatische stempel",
+      "nl:title:fantoomledemaat",
+      "nl:title:fotografisch geheugen",
+      "nl:title:hyperthymesie",
+      "nl:title:cognitieve neurowetenschap"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "De hersenen bekijken en meten",
+     "level": 1,
+     "article_keys": [
+      "nl:title:neurowetenschap",
+      "nl:title:neurologie",
+      "nl:title:neuropsychologie",
+      "nl:title:elektro-encefalografie",
+      "nl:title:magneto-encefalografie",
+      "nl:title:magnetic resonance imaging",
+      "nl:title:functionele mri",
+      "nl:title:positronemissietomografie",
+      "nl:title:transcraniële magnetische stimulatie",
+      "nl:title:diepe hersenstimulatie",
+      "nl:title:elektrofysiologie",
+      "nl:title:patch-clamptechniek",
+      "nl:title:optogenetica",
+      "nl:title:golgikleuring",
+      "nl:title:wadatest",
+      "nl:title:institut du cerveau et de la moelle épinière",
+      "nl:title:brain-computer interface",
+      "nl:title:cochleair implantaat"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Ziekten en stoornissen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:neurodegeneratie",
+      "nl:title:ziekte van alzheimer",
+      "nl:title:ziekte van parkinson",
+      "nl:title:ziekte van huntington",
+      "nl:title:multiple sclerose",
+      "nl:title:amyotrofe laterale sclerose",
+      "nl:title:cerebrovasculair accident",
+      "nl:title:epilepsie",
+      "nl:title:migraine",
+      "nl:title:traumatisch hersenletsel",
+      "nl:title:hersenschudding",
+      "nl:title:coma (geneeskunde)",
+      "nl:title:locked-in-syndroom",
+      "nl:title:hersendood",
+      "nl:title:afasie",
+      "nl:title:apraxie",
+      "nl:title:agnosie",
+      "nl:title:prosopagnosie",
+      "nl:title:geheugenverlies",
+      "nl:title:syndroom van korsakov",
+      "nl:title:dementie",
+      "nl:title:neglect",
+      "nl:title:anosognosie",
+      "nl:title:alien-handsyndroom",
+      "nl:title:ataxie",
+      "nl:title:essentiële tremor",
+      "nl:title:syndroom van gilles de la tourette",
+      "nl:title:dyslexie",
+      "nl:title:adhd",
+      "nl:title:autismespectrumstoornis",
+      "nl:title:hersenontsteking",
+      "nl:title:hersenvliesontsteking",
+      "nl:title:encephalitis lethargica",
+      "nl:title:ziekte van creutzfeldt-jakob",
+      "nl:title:prion",
+      "nl:title:hydrocefalus",
+      "nl:title:hersentumor",
+      "nl:title:glioblastoom",
+      "nl:title:narcolepsie",
+      "nl:title:tau-eiwit",
+      "nl:title:lobotomie"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Geleerden en beroemde patiënten",
+     "level": 1,
+     "article_keys": [
+      "nl:title:santiago ramón y cajal",
+      "nl:title:camillo golgi",
+      "nl:title:paul pierre broca",
+      "nl:title:carl wernicke",
+      "nl:title:jean-martin charcot",
+      "nl:title:charles scott sherrington",
+      "nl:title:edgar douglas adrian",
+      "nl:title:otto loewi",
+      "nl:title:henry hallett dale",
+      "nl:title:alan lloyd hodgkin",
+      "nl:title:andrew huxley",
+      "nl:title:john eccles (neurofysioloog)",
+      "nl:title:bernard katz",
+      "nl:title:arvid carlsson",
+      "nl:title:paul greengard",
+      "nl:title:eric kandel",
+      "nl:title:roger sperry",
+      "nl:title:david h. hubel",
+      "nl:title:torsten wiesel",
+      "nl:title:wilder penfield",
+      "nl:title:brenda milner",
+      "nl:title:donald hebb",
+      "nl:title:aleksandr loeria",
+      "nl:title:oliver sacks",
+      "nl:title:antonio damasio",
+      "nl:title:joseph ledoux",
+      "nl:title:michael gazzaniga",
+      "nl:title:vilayanur ramachandran",
+      "nl:title:stanislas dehaene",
+      "nl:title:michel jouvet",
+      "nl:title:giacomo rizzolatti",
+      "nl:title:john o'keefe",
+      "nl:title:edvard moser",
+      "nl:title:may-britt moser",
+      "nl:title:rita levi-montalcini",
+      "nl:title:stanley b. prusiner",
+      "nl:title:franz joseph gall",
+      "nl:title:frenologie",
+      "nl:title:pierre flourens",
+      "nl:title:luigi galvani",
+      "nl:title:hermann von helmholtz",
+      "nl:title:louis-antoine ranvier",
+      "nl:title:alois alzheimer",
+      "nl:title:james parkinson",
+      "nl:title:guillaume-benjamin duchenne",
+      "nl:title:antónio egas moniz",
+      "nl:title:thomas willis",
+      "nl:title:andreas vesalius",
+      "nl:title:claudius galenus",
+      "nl:title:herophilos van chalcedon",
+      "nl:title:papyrus edwin smith",
+      "nl:title:phineas gage",
+      "nl:title:hm (patiënt)",
+      "nl:title:kim peek",
+      "nl:title:solomon sjeresjevski",
+      "nl:title:karl deisseroth"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Ideeën, boeken en films",
+     "level": 1,
+     "article_keys": [
+      "nl:title:awakenings (film)",
+      "nl:title:hersenen in een vat",
+      "nl:title:lichaam-geestprobleem",
+      "nl:title:jean-dominique bauby",
+      "nl:title:inside out (2015)",
+      "nl:title:schedeltrepanatie",
+      "nl:title:mnemotechniek"
+     ]
+    }
+   ],
+   "article_order": [
+    "nl:title:hersenen",
+    "nl:title:menselijke hersenen",
+    "nl:title:zenuwstelsel",
+    "nl:title:centraal zenuwstelsel",
+    "nl:title:hersenschors",
+    "nl:title:neocortex",
+    "nl:title:frontale kwab",
+    "nl:title:pariëtale kwab",
+    "nl:title:temporale kwab",
+    "nl:title:occipitale kwab",
+    "nl:title:prefrontale cortex",
+    "nl:title:motorische schors",
+    "nl:title:visuele cortex",
+    "nl:title:insula (hersenen)",
+    "nl:title:hippocampus (hersenen)",
+    "nl:title:amygdala",
+    "nl:title:hersenbalk",
+    "nl:title:thalamus",
+    "nl:title:hypothalamus",
+    "nl:title:corpus striatum",
+    "nl:title:nucleus caudatus",
+    "nl:title:substantia nigra",
+    "nl:title:nucleus accumbens",
+    "nl:title:kleine hersenen",
+    "nl:title:hersenstam",
+    "nl:title:medulla oblongata",
+    "nl:title:mesencephalon",
+    "nl:title:ruggenmerg",
+    "nl:title:hypofyse",
+    "nl:title:pijnappelklier",
+    "nl:title:hersenvliezen",
+    "nl:title:hersenvocht",
+    "nl:title:ventrikelstelsel",
+    "nl:title:bloed-hersenbarrière",
+    "nl:title:grijze stof",
+    "nl:title:hersenzenuw",
+    "nl:title:reukkolf",
+    "nl:title:centrum van broca",
+    "nl:title:centrum van wernicke",
+    "nl:title:gebied van brodmann",
+    "nl:title:cerebrale hemisfeer",
+    "nl:title:nucleus suprachiasmaticus",
+    "nl:title:locus caeruleus",
+    "nl:title:zenuwcel",
+    "nl:title:synaps",
+    "nl:title:axon",
+    "nl:title:dendriet (neurologie)",
+    "nl:title:myeline",
+    "nl:title:insnoering van ranvier",
+    "nl:title:gliacel",
+    "nl:title:astrocyt",
+    "nl:title:oligodendrocyt",
+    "nl:title:microglia",
+    "nl:title:schwanncel",
+    "nl:title:piramidecellen",
+    "nl:title:purkinjecel",
+    "nl:title:interneuron",
+    "nl:title:spiegelneuron",
+    "nl:title:motorische zenuwcel",
+    "nl:title:plaatscel",
+    "nl:title:gridcel",
+    "nl:title:actiepotentiaal",
+    "nl:title:rustpotentiaal",
+    "nl:title:ionkanaal",
+    "nl:title:calciumkanaal",
+    "nl:title:neurotransmitter",
+    "nl:title:dopamine",
+    "nl:title:serotonine",
+    "nl:title:glutaminezuur",
+    "nl:title:gamma-aminoboterzuur",
+    "nl:title:acetylcholine",
+    "nl:title:noradrenaline",
+    "nl:title:endorfine",
+    "nl:title:oxytocine",
+    "nl:title:nmda-receptor",
+    "nl:title:motorische eindplaat",
+    "nl:title:reflex (biologie)",
+    "nl:title:bdnf",
+    "nl:title:neurogenese",
+    "nl:title:neurale buis",
+    "nl:title:synaptogenese",
+    "nl:title:pruning",
+    "nl:title:neurale plasticiteit",
+    "nl:title:langetermijnpotentiëring",
+    "nl:title:neurale stamcel",
+    "nl:title:encefalisatiequotiënt",
+    "nl:title:connectoom",
+    "nl:title:geheugen (psychologie)",
+    "nl:title:kortetermijngeheugen",
+    "nl:title:werkgeheugen (mens)",
+    "nl:title:langetermijngeheugen",
+    "nl:title:episodisch geheugen",
+    "nl:title:semantisch geheugen",
+    "nl:title:procedureel geheugen",
+    "nl:title:vergeten",
+    "nl:title:habituatie",
+    "nl:title:aandacht",
+    "nl:title:bewustzijn",
+    "nl:title:moeilijk probleem van het bewustzijn",
+    "nl:title:executieve functies",
+    "nl:title:emotie",
+    "nl:title:beloningssysteem",
+    "nl:title:neurolinguïstiek",
+    "nl:title:waarneming (perceptie)",
+    "nl:title:tastzin",
+    "nl:title:proprioceptie",
+    "nl:title:pijn",
+    "nl:title:nociceptie",
+    "nl:title:synesthesie (zintuig)",
+    "nl:title:lateraliteit",
+    "nl:title:gespleten brein",
+    "nl:title:empathie",
+    "nl:title:theory of mind",
+    "nl:title:motorische homunculus",
+    "nl:title:slaap (rust)",
+    "nl:title:circadiaan ritme",
+    "nl:title:defaultnetwerk",
+    "nl:title:somatische stempel",
+    "nl:title:fantoomledemaat",
+    "nl:title:fotografisch geheugen",
+    "nl:title:hyperthymesie",
+    "nl:title:cognitieve neurowetenschap",
+    "nl:title:neurowetenschap",
+    "nl:title:neurologie",
+    "nl:title:neuropsychologie",
+    "nl:title:elektro-encefalografie",
+    "nl:title:magneto-encefalografie",
+    "nl:title:magnetic resonance imaging",
+    "nl:title:functionele mri",
+    "nl:title:positronemissietomografie",
+    "nl:title:transcraniële magnetische stimulatie",
+    "nl:title:diepe hersenstimulatie",
+    "nl:title:elektrofysiologie",
+    "nl:title:patch-clamptechniek",
+    "nl:title:optogenetica",
+    "nl:title:golgikleuring",
+    "nl:title:wadatest",
+    "nl:title:institut du cerveau et de la moelle épinière",
+    "nl:title:brain-computer interface",
+    "nl:title:cochleair implantaat",
+    "nl:title:neurodegeneratie",
+    "nl:title:ziekte van alzheimer",
+    "nl:title:ziekte van parkinson",
+    "nl:title:ziekte van huntington",
+    "nl:title:multiple sclerose",
+    "nl:title:amyotrofe laterale sclerose",
+    "nl:title:cerebrovasculair accident",
+    "nl:title:epilepsie",
+    "nl:title:migraine",
+    "nl:title:traumatisch hersenletsel",
+    "nl:title:hersenschudding",
+    "nl:title:coma (geneeskunde)",
+    "nl:title:locked-in-syndroom",
+    "nl:title:hersendood",
+    "nl:title:afasie",
+    "nl:title:apraxie",
+    "nl:title:agnosie",
+    "nl:title:prosopagnosie",
+    "nl:title:geheugenverlies",
+    "nl:title:syndroom van korsakov",
+    "nl:title:dementie",
+    "nl:title:neglect",
+    "nl:title:anosognosie",
+    "nl:title:alien-handsyndroom",
+    "nl:title:ataxie",
+    "nl:title:essentiële tremor",
+    "nl:title:syndroom van gilles de la tourette",
+    "nl:title:dyslexie",
+    "nl:title:adhd",
+    "nl:title:autismespectrumstoornis",
+    "nl:title:hersenontsteking",
+    "nl:title:hersenvliesontsteking",
+    "nl:title:encephalitis lethargica",
+    "nl:title:ziekte van creutzfeldt-jakob",
+    "nl:title:prion",
+    "nl:title:hydrocefalus",
+    "nl:title:hersentumor",
+    "nl:title:glioblastoom",
+    "nl:title:narcolepsie",
+    "nl:title:tau-eiwit",
+    "nl:title:lobotomie",
+    "nl:title:santiago ramón y cajal",
+    "nl:title:camillo golgi",
+    "nl:title:paul pierre broca",
+    "nl:title:carl wernicke",
+    "nl:title:jean-martin charcot",
+    "nl:title:charles scott sherrington",
+    "nl:title:edgar douglas adrian",
+    "nl:title:otto loewi",
+    "nl:title:henry hallett dale",
+    "nl:title:alan lloyd hodgkin",
+    "nl:title:andrew huxley",
+    "nl:title:john eccles (neurofysioloog)",
+    "nl:title:bernard katz",
+    "nl:title:arvid carlsson",
+    "nl:title:paul greengard",
+    "nl:title:eric kandel",
+    "nl:title:roger sperry",
+    "nl:title:david h. hubel",
+    "nl:title:torsten wiesel",
+    "nl:title:wilder penfield",
+    "nl:title:brenda milner",
+    "nl:title:donald hebb",
+    "nl:title:aleksandr loeria",
+    "nl:title:oliver sacks",
+    "nl:title:antonio damasio",
+    "nl:title:joseph ledoux",
+    "nl:title:michael gazzaniga",
+    "nl:title:vilayanur ramachandran",
+    "nl:title:stanislas dehaene",
+    "nl:title:michel jouvet",
+    "nl:title:giacomo rizzolatti",
+    "nl:title:john o'keefe",
+    "nl:title:edvard moser",
+    "nl:title:may-britt moser",
+    "nl:title:rita levi-montalcini",
+    "nl:title:stanley b. prusiner",
+    "nl:title:franz joseph gall",
+    "nl:title:frenologie",
+    "nl:title:pierre flourens",
+    "nl:title:luigi galvani",
+    "nl:title:hermann von helmholtz",
+    "nl:title:louis-antoine ranvier",
+    "nl:title:alois alzheimer",
+    "nl:title:james parkinson",
+    "nl:title:guillaume-benjamin duchenne",
+    "nl:title:antónio egas moniz",
+    "nl:title:thomas willis",
+    "nl:title:andreas vesalius",
+    "nl:title:claudius galenus",
+    "nl:title:herophilos van chalcedon",
+    "nl:title:papyrus edwin smith",
+    "nl:title:phineas gage",
+    "nl:title:hm (patiënt)",
+    "nl:title:kim peek",
+    "nl:title:solomon sjeresjevski",
+    "nl:title:karl deisseroth",
+    "nl:title:awakenings (film)",
+    "nl:title:hersenen in een vat",
+    "nl:title:lichaam-geestprobleem",
+    "nl:title:jean-dominique bauby",
+    "nl:title:inside out (2015)",
+    "nl:title:schedeltrepanatie",
+    "nl:title:mnemotechniek"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}
