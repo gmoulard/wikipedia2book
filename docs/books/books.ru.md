@@ -17,7 +17,7 @@ title: Книги
 Тексты статей распространяются по лицензии CC BY-SA 4.0 (укажите источник и сохраните ту же лицензию); у каждой фотографии та лицензия, которая указана на странице её файла. Выберите тему.
 
 <div class="stats">
-<div markdown="span">**1 книга** создано (MCP)</div>
+<div markdown="span">**2 книги** создано (MCP)</div>
 <div markdown="span">**243 книги** от участников</div>
 </div>
 
@@ -25,7 +25,7 @@ title: Книги
 
 <div class="grid">
 <div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Животные</h4></a><p>4 книги</p></div>
-<div class="card" style="display:none"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Растения и сады</h4></a><p>0 книг</p></div>
+<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Растения и сады</h4></a><p>1 книга</p></div>
 <div class="card"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Море и вода</h4></a><p>1 книга</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Земля и окружающая среда</h4></a><p>2 книги</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Космос</h4></a><p>4 книги</p></div>
