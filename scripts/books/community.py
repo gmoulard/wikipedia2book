@@ -26,8 +26,15 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa")))
 TEXTS = {
+    "fa": {
+        "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
+        "generated": "تولیدشده (MCP)", "wikibooks": "ویکی‌کتاب", "wikipedia": "ویکی‌پدیا", "articles": ("مقاله",),
+        "pages": ("صفحه",), "source": "صفحهٔ اصلی و نویسندگان", "open": "گشودن", "soon": "کتاب‌ها به‌زودی می‌رسند.",
+        "photos": "عکس‌ها", "books": ("کتاب",), "stats_generated": "تولیدشده", "stats_contributors": "ساختهٔ کاربران",
+        "total": " در مجموع",
+    },
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
         "generated": "Généré (MCP)", "wikibooks": "Wikilivres", "wikipedia": "Wikipédia", "articles": ("article", "articles"),
@@ -122,6 +129,7 @@ DONUT_LANGUAGES = (
     ("ko", "Coréen", "#4a3aa7"), ("zh", "Chinois", "#e34948"), ("pl", "Polonais", "#8a4b08"), ("tr", "Turc", "#6b7775"),
     ("nl", "Néerlandais", "#0f7f8c"),
     ("ar", "Arabe", "#0b7285"),
+    ("fa", "Persan", "#7a1f5c"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
