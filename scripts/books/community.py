@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "uk", "ru")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "uk", "vi", "ru")))
 TEXTS = {
     "fa": {
         "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
@@ -139,6 +139,13 @@ TEXTS = {
         "books": ("книга", "книги", "книг"), "stats_generated": "створено за допомогою MCP",
         "stats_contributors": "від учасників", "total": "",
     },
+    "vi": {
+        "portal": "books.vi.md", "suffix": ".vi", "title": "Sách của người đóng góp", "generated_title": "Sách được tạo",
+        "generated": "Được tạo (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("bài viết",),
+        "pages": ("trang",), "source": "Trang gốc và tác giả", "open": "Mở", "soon": "Sách sắp ra mắt.",
+        "photos": "Ảnh", "books": ("cuốn sách",), "stats_generated": "được tạo",
+        "stats_contributors": "của người đóng góp", "total": "",
+    },
     "ru": {
         "portal": "books.ru.md", "suffix": ".ru", "title": "Книги участников", "generated_title": "Созданные книги",
         "generated": "Создано (MCP)", "wikibooks": "Викиучебник", "wikipedia": "Википедия",
@@ -173,7 +180,8 @@ DONUT_LANGUAGES = (
     ("id", "Indonésien", "#c2410c"),
     ("hu", "Hongrois", "#5b6b1f"),
     ("uk", "Ukrainien", "#1d5fb4"),
-    ("ru", "Russe", "#9d174d"),
+    ("vi", "Vietnamien", "#9d174d"),
+    ("ru", "Russe", "#6d4c9f"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"

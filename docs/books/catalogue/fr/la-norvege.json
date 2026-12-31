@@ -1,0 +1,1055 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-norvege",
+   "name": "La Norvège",
+   "book_title": "La Norvège",
+   "book_subtitle": "Fjords et Grand Nord",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Des fjords de l'ouest au Svalbard. Oslo et Bergen, les Samis, les Vikings, Nansen et Amundsen, Ibsen, Grieg, Munch, le pétrole et le ski.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la Norvège : ses paysages, son histoire et sa société. Les articles ont été retenus un par un autour de ce pays, sans collecte automatique de liens : chacun porte sur un lieu, un peuple, un souverain, un explorateur, un artiste ou un produit norvégien.\n\nSix chapitres se suivent. Le premier va des fjords aux sommets et jusqu'aux îles de l'Arctique. Le deuxième visite les villes et les monuments. Le troisième monte dans le Grand Nord, chez les Samis, parmi les rennes et les ours blancs. L'histoire vient ensuite, des Vikings à la monarchie actuelle. Les deux derniers parlent des explorateurs, écrivains et artistes, puis de la vie quotidienne.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le Geirangerfjord, et la dernière page le village de Reine, aux Lofoten. La conclusion est « Le Cœur de Hialmar » de Leconte de Lisle, pris sur Wikisource, un poème inspiré des légendes scandinaves, qui se passe près d'Upsal, en Suède.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les paysages et l'histoire y tiennent plus de place que l'économie et la vie politique d'aujourd'hui.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Cœur de Hialmar\n\nUne nuit claire, un vent glacé. La neige est rouge.\nMille braves sont là qui dorment sans tombeaux,\nL’épée au poing, les yeux hagards. Pas un ne bouge.\nAu-dessus tourne et crie un vol de noirs corbeaux.\n\nLa lune froide verse au loin sa pâle flamme.\nHialmar se soulève entre les morts sanglants,\nAppuyé des deux mains au tronçon de sa lame.\nLa pourpre du combat ruisselle de ses flancs.\n\n— Holà ! Quelqu’un a-t-il encore un peu d’haleine,\nParmi tant de joyeux et robustes garçons\nQui, ce matin, riaient et chantaient à voix pleine\nComme des merles dans l’épaisseur des buissons ?\n\nTous sont muets. Mon casque est rompu, mon armure\nEst trouée, et la hache a fait sauter ses clous.\nMes yeux saignent. J’entends un immense murmure\nPareil aux hurlements de la mer ou des loups.\n\nViens par ici, Corbeau, mon brave mangeur d’hommes !\nOuvre-moi la poitrine avec ton bec de fer.\nTu nous retrouveras demain tels que nous sommes.\nPorte mon cœur tout chaud à la fille d’Ylmer.\n\nDans Upsal, où les Jarls boivent la bonne bière,\nEt chantent, en heurtant les cruches d’or, en chœur,\nÀ tire d’aile vole, ô rôdeur de bruyère !\nCherche ma fiancée et porte-lui mon cœur.\n\nAu sommet de la tour que hantent les corneilles\nTu la verras debout, blanche, aux longs cheveux noirs.\nDeux anneaux d’argent fin lui pendent aux oreilles,\nEt ses yeux sont plus clairs que l’astre des beaux soirs.\n\nVa, sombre messager, dis-lui bien que je l’aime,\nEt que voici mon cœur. Elle reconnaîtra\nQu’il est rouge et solide et non tremblant et blême ;\nEt la fille d’Ylmer, Corbeau, te sourira !\n\nMoi, je meurs. Mon esprit coule par vingt blessures.\nJ’ai fait mon temps. Buvez, ô loups, mon sang vermeil.\nJeune, brave, riant, libre et sans flétrissures,\nJe vais m’asseoir parmi les Dieux, dans le soleil !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_C%C5%93ur_de_Hialmar",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Géographie de la Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_de_la_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Fjord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fjord",
+     "selected": true
+    },
+    {
+     "title": "Sognefjord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sognefjord",
+     "selected": true
+    },
+    {
+     "title": "Geirangerfjord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geirangerfjord",
+     "selected": true
+    },
+    {
+     "title": "Nærøyfjord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A6r%C3%B8yfjord",
+     "selected": true
+    },
+    {
+     "title": "Hardangerfjord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hardangerfjord",
+     "selected": true
+    },
+    {
+     "title": "Lysefjord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lysefjord",
+     "selected": true
+    },
+    {
+     "title": "Preikestolen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Preikestolen",
+     "selected": true
+    },
+    {
+     "title": "Kjeragbolten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kjeragbolten",
+     "selected": true
+    },
+    {
+     "title": "Trolltunga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trolltunga",
+     "selected": true
+    },
+    {
+     "title": "Jostedalsbreen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jostedalsbreen",
+     "selected": true
+    },
+    {
+     "title": "Galdhøpiggen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galdh%C3%B8piggen",
+     "selected": true
+    },
+    {
+     "title": "Jotunheimen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jotunheimen",
+     "selected": true
+    },
+    {
+     "title": "Hardangervidda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hardangervidda",
+     "selected": true
+    },
+    {
+     "title": "Alpes scandinaves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alpes_scandinaves",
+     "selected": true
+    },
+    {
+     "title": "Îles Lofoten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Lofoten",
+     "selected": true
+    },
+    {
+     "title": "Vesterålen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vester%C3%A5len",
+     "selected": true
+    },
+    {
+     "title": "Cap Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cap_Nord",
+     "selected": true
+    },
+    {
+     "title": "Svalbard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Svalbard",
+     "selected": true
+    },
+    {
+     "title": "Île Jan Mayen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Jan_Mayen",
+     "selected": true
+    },
+    {
+     "title": "Oslo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oslo",
+     "selected": true
+    },
+    {
+     "title": "Bergen (Norvège)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bergen_%28Norv%C3%A8ge%29",
+     "selected": true
+    },
+    {
+     "title": "Trondheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trondheim",
+     "selected": true
+    },
+    {
+     "title": "Stavanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stavanger",
+     "selected": true
+    },
+    {
+     "title": "Tromsø",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troms%C3%B8",
+     "selected": true
+    },
+    {
+     "title": "Ålesund",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%85lesund",
+     "selected": true
+    },
+    {
+     "title": "Bodø",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bod%C3%B8",
+     "selected": true
+    },
+    {
+     "title": "Kristiansand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kristiansand",
+     "selected": true
+    },
+    {
+     "title": "Drammen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drammen",
+     "selected": true
+    },
+    {
+     "title": "Fredrikstad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fredrikstad",
+     "selected": true
+    },
+    {
+     "title": "Lillehammer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lillehammer",
+     "selected": true
+    },
+    {
+     "title": "Narvik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Narvik",
+     "selected": true
+    },
+    {
+     "title": "Hammerfest (Norvège)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hammerfest_%28Norv%C3%A8ge%29",
+     "selected": true
+    },
+    {
+     "title": "Kirkenes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirkenes",
+     "selected": true
+    },
+    {
+     "title": "Longyearbyen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longyearbyen",
+     "selected": true
+    },
+    {
+     "title": "Røros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%B8ros",
+     "selected": true
+    },
+    {
+     "title": "Bryggen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryggen",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale de Nidaros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Nidaros",
+     "selected": true
+    },
+    {
+     "title": "Stavkirke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stavkirke",
+     "selected": true
+    },
+    {
+     "title": "Ligne de Flåm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligne_de_Fl%C3%A5m",
+     "selected": true
+    },
+    {
+     "title": "Route de l'Atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_de_l%27Atlantique",
+     "selected": true
+    },
+    {
+     "title": "Samis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samis",
+     "selected": true
+    },
+    {
+     "title": "Laponie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laponie",
+     "selected": true
+    },
+    {
+     "title": "Langues sames",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langues_sames",
+     "selected": true
+    },
+    {
+     "title": "Rangifer tarandus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rangifer_tarandus",
+     "selected": true
+    },
+    {
+     "title": "Aurore polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aurore_polaire",
+     "selected": true
+    },
+    {
+     "title": "Jour polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jour_polaire",
+     "selected": true
+    },
+    {
+     "title": "Nuit polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuit_polaire",
+     "selected": true
+    },
+    {
+     "title": "Ours blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ours_blanc",
+     "selected": true
+    },
+    {
+     "title": "Morse (animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morse_%28animal%29",
+     "selected": true
+    },
+    {
+     "title": "Bœuf musqué",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C5%93uf_musqu%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Alces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alces",
+     "selected": true
+    },
+    {
+     "title": "Macareux moine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macareux_moine",
+     "selected": true
+    },
+    {
+     "title": "Lynx boréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lynx_bor%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Toundra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toundra",
+     "selected": true
+    },
+    {
+     "title": "Océan Arctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oc%C3%A9an_Arctique",
+     "selected": true
+    },
+    {
+     "title": "Mer de Barents",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_de_Barents",
+     "selected": true
+    },
+    {
+     "title": "Gulf Stream",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gulf_Stream",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Vikings",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vikings",
+     "selected": true
+    },
+    {
+     "title": "Bateau viking",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bateau_viking",
+     "selected": true
+    },
+    {
+     "title": "Harald à la Belle Chevelure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harald_%C3%A0_la_Belle_Chevelure",
+     "selected": true
+    },
+    {
+     "title": "Olaf II (roi de Norvège)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olaf_II_%28roi_de_Norv%C3%A8ge%29",
+     "selected": true
+    },
+    {
+     "title": "Håkon IV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A5kon_IV",
+     "selected": true
+    },
+    {
+     "title": "Hanse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanse",
+     "selected": true
+    },
+    {
+     "title": "Union de Kalmar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_de_Kalmar",
+     "selected": true
+    },
+    {
+     "title": "Suède-Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Su%C3%A8de-Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Constitution de la Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Haakon VII",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haakon_VII",
+     "selected": true
+    },
+    {
+     "title": "Vidkun Quisling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vidkun_Quisling",
+     "selected": true
+    },
+    {
+     "title": "Campagne de Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Narvik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Narvik",
+     "selected": true
+    },
+    {
+     "title": "Harald V",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harald_V",
+     "selected": true
+    },
+    {
+     "title": "Famille royale de Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Famille_royale_de_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Storting",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Storting",
+     "selected": true
+    },
+    {
+     "title": "Fridtjof Nansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fridtjof_Nansen",
+     "selected": true
+    },
+    {
+     "title": "Roald Amundsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roald_Amundsen",
+     "selected": true
+    },
+    {
+     "title": "Thor Heyerdahl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thor_Heyerdahl",
+     "selected": true
+    },
+    {
+     "title": "Henrik Ibsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henrik_Ibsen",
+     "selected": true
+    },
+    {
+     "title": "Knut Hamsun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Knut_Hamsun",
+     "selected": true
+    },
+    {
+     "title": "Sigrid Undset",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sigrid_Undset",
+     "selected": true
+    },
+    {
+     "title": "Jon Fosse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jon_Fosse",
+     "selected": true
+    },
+    {
+     "title": "Jo Nesbø",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jo_Nesb%C3%B8",
+     "selected": true
+    },
+    {
+     "title": "Edvard Grieg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edvard_Grieg",
+     "selected": true
+    },
+    {
+     "title": "Edvard Munch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edvard_Munch",
+     "selected": true
+    },
+    {
+     "title": "Le Cri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Cri",
+     "selected": true
+    },
+    {
+     "title": "Gustav Vigeland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustav_Vigeland",
+     "selected": true
+    },
+    {
+     "title": "Frognerparken",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frognerparken",
+     "selected": true
+    },
+    {
+     "title": "A-ha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A-ha",
+     "selected": true
+    },
+    {
+     "title": "Snøhetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sn%C3%B8hetta",
+     "selected": true
+    },
+    {
+     "title": "Opéra d'Oslo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_d%27Oslo",
+     "selected": true
+    },
+    {
+     "title": "Prix Nobel de la paix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prix_Nobel_de_la_paix",
+     "selected": true
+    },
+    {
+     "title": "Norvégien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norv%C3%A9gien",
+     "selected": true
+    },
+    {
+     "title": "Bokmål",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bokm%C3%A5l",
+     "selected": true
+    },
+    {
+     "title": "Nynorsk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nynorsk",
+     "selected": true
+    },
+    {
+     "title": "Économie de la Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Énergie en Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_en_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Government Pension Fund-Global",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Government_Pension_Fund-Global",
+     "selected": true
+    },
+    {
+     "title": "Énergie hydroélectrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_hydro%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Morue de l'Atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morue_de_l%27Atlantique",
+     "selected": true
+    },
+    {
+     "title": "Salmo salar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmo_salar",
+     "selected": true
+    },
+    {
+     "title": "Brunost",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brunost",
+     "selected": true
+    },
+    {
+     "title": "Aquavit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquavit",
+     "selected": true
+    },
+    {
+     "title": "Lutefisk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutefisk",
+     "selected": true
+    },
+    {
+     "title": "Ski nordique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ski_nordique",
+     "selected": true
+    },
+    {
+     "title": "Saut à ski",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saut_%C3%A0_ski",
+     "selected": true
+    },
+    {
+     "title": "Holmenkollen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Holmenkollen",
+     "selected": true
+    },
+    {
+     "title": "Jeux olympiques d'hiver de 1994",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1994",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le pays des fjords",
+     "level": 1,
+     "article_keys": [
+      "fr:title:norvège",
+      "fr:title:géographie de la norvège",
+      "fr:title:fjord",
+      "fr:title:sognefjord",
+      "fr:title:geirangerfjord",
+      "fr:title:nærøyfjord",
+      "fr:title:hardangerfjord",
+      "fr:title:lysefjord",
+      "fr:title:preikestolen",
+      "fr:title:kjeragbolten",
+      "fr:title:trolltunga",
+      "fr:title:jostedalsbreen",
+      "fr:title:galdhøpiggen",
+      "fr:title:jotunheimen",
+      "fr:title:hardangervidda",
+      "fr:title:alpes scandinaves",
+      "fr:title:îles lofoten",
+      "fr:title:vesterålen",
+      "fr:title:cap nord",
+      "fr:title:svalbard",
+      "fr:title:île jan mayen"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Villes et régions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:oslo",
+      "fr:title:bergen (norvège)",
+      "fr:title:trondheim",
+      "fr:title:stavanger",
+      "fr:title:tromsø",
+      "fr:title:ålesund",
+      "fr:title:bodø",
+      "fr:title:kristiansand",
+      "fr:title:drammen",
+      "fr:title:fredrikstad",
+      "fr:title:lillehammer",
+      "fr:title:narvik",
+      "fr:title:hammerfest (norvège)",
+      "fr:title:kirkenes",
+      "fr:title:longyearbyen",
+      "fr:title:røros",
+      "fr:title:bryggen",
+      "fr:title:cathédrale de nidaros",
+      "fr:title:stavkirke",
+      "fr:title:ligne de flåm",
+      "fr:title:route de l'atlantique"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le Grand Nord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:samis",
+      "fr:title:laponie",
+      "fr:title:langues sames",
+      "fr:title:rangifer tarandus",
+      "fr:title:aurore polaire",
+      "fr:title:jour polaire",
+      "fr:title:nuit polaire",
+      "fr:title:ours blanc",
+      "fr:title:morse (animal)",
+      "fr:title:bœuf musqué",
+      "fr:title:alces",
+      "fr:title:macareux moine",
+      "fr:title:lynx boréal",
+      "fr:title:toundra",
+      "fr:title:océan arctique",
+      "fr:title:mer de barents",
+      "fr:title:gulf stream"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Des Vikings à l'indépendance",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de la norvège",
+      "fr:title:vikings",
+      "fr:title:bateau viking",
+      "fr:title:harald à la belle chevelure",
+      "fr:title:olaf ii (roi de norvège)",
+      "fr:title:håkon iv",
+      "fr:title:hanse",
+      "fr:title:union de kalmar",
+      "fr:title:suède-norvège",
+      "fr:title:constitution de la norvège",
+      "fr:title:haakon vii",
+      "fr:title:vidkun quisling",
+      "fr:title:campagne de norvège",
+      "fr:title:bataille de narvik",
+      "fr:title:harald v",
+      "fr:title:famille royale de norvège",
+      "fr:title:storting"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Explorateurs, écrivains et artistes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fridtjof nansen",
+      "fr:title:roald amundsen",
+      "fr:title:thor heyerdahl",
+      "fr:title:henrik ibsen",
+      "fr:title:knut hamsun",
+      "fr:title:sigrid undset",
+      "fr:title:jon fosse",
+      "fr:title:jo nesbø",
+      "fr:title:edvard grieg",
+      "fr:title:edvard munch",
+      "fr:title:le cri",
+      "fr:title:gustav vigeland",
+      "fr:title:frognerparken",
+      "fr:title:a-ha",
+      "fr:title:snøhetta",
+      "fr:title:opéra d'oslo",
+      "fr:title:prix nobel de la paix"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Vivre en Norvège",
+     "level": 1,
+     "article_keys": [
+      "fr:title:norvégien",
+      "fr:title:bokmål",
+      "fr:title:nynorsk",
+      "fr:title:économie de la norvège",
+      "fr:title:énergie en norvège",
+      "fr:title:government pension fund-global",
+      "fr:title:énergie hydroélectrique",
+      "fr:title:morue de l'atlantique",
+      "fr:title:salmo salar",
+      "fr:title:brunost",
+      "fr:title:aquavit",
+      "fr:title:lutefisk",
+      "fr:title:ski nordique",
+      "fr:title:saut à ski",
+      "fr:title:holmenkollen",
+      "fr:title:jeux olympiques d'hiver de 1994"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:norvège",
+    "fr:title:géographie de la norvège",
+    "fr:title:fjord",
+    "fr:title:sognefjord",
+    "fr:title:geirangerfjord",
+    "fr:title:nærøyfjord",
+    "fr:title:hardangerfjord",
+    "fr:title:lysefjord",
+    "fr:title:preikestolen",
+    "fr:title:kjeragbolten",
+    "fr:title:trolltunga",
+    "fr:title:jostedalsbreen",
+    "fr:title:galdhøpiggen",
+    "fr:title:jotunheimen",
+    "fr:title:hardangervidda",
+    "fr:title:alpes scandinaves",
+    "fr:title:îles lofoten",
+    "fr:title:vesterålen",
+    "fr:title:cap nord",
+    "fr:title:svalbard",
+    "fr:title:île jan mayen",
+    "fr:title:oslo",
+    "fr:title:bergen (norvège)",
+    "fr:title:trondheim",
+    "fr:title:stavanger",
+    "fr:title:tromsø",
+    "fr:title:ålesund",
+    "fr:title:bodø",
+    "fr:title:kristiansand",
+    "fr:title:drammen",
+    "fr:title:fredrikstad",
+    "fr:title:lillehammer",
+    "fr:title:narvik",
+    "fr:title:hammerfest (norvège)",
+    "fr:title:kirkenes",
+    "fr:title:longyearbyen",
+    "fr:title:røros",
+    "fr:title:bryggen",
+    "fr:title:cathédrale de nidaros",
+    "fr:title:stavkirke",
+    "fr:title:ligne de flåm",
+    "fr:title:route de l'atlantique",
+    "fr:title:samis",
+    "fr:title:laponie",
+    "fr:title:langues sames",
+    "fr:title:rangifer tarandus",
+    "fr:title:aurore polaire",
+    "fr:title:jour polaire",
+    "fr:title:nuit polaire",
+    "fr:title:ours blanc",
+    "fr:title:morse (animal)",
+    "fr:title:bœuf musqué",
+    "fr:title:alces",
+    "fr:title:macareux moine",
+    "fr:title:lynx boréal",
+    "fr:title:toundra",
+    "fr:title:océan arctique",
+    "fr:title:mer de barents",
+    "fr:title:gulf stream",
+    "fr:title:histoire de la norvège",
+    "fr:title:vikings",
+    "fr:title:bateau viking",
+    "fr:title:harald à la belle chevelure",
+    "fr:title:olaf ii (roi de norvège)",
+    "fr:title:håkon iv",
+    "fr:title:hanse",
+    "fr:title:union de kalmar",
+    "fr:title:suède-norvège",
+    "fr:title:constitution de la norvège",
+    "fr:title:haakon vii",
+    "fr:title:vidkun quisling",
+    "fr:title:campagne de norvège",
+    "fr:title:bataille de narvik",
+    "fr:title:harald v",
+    "fr:title:famille royale de norvège",
+    "fr:title:storting",
+    "fr:title:fridtjof nansen",
+    "fr:title:roald amundsen",
+    "fr:title:thor heyerdahl",
+    "fr:title:henrik ibsen",
+    "fr:title:knut hamsun",
+    "fr:title:sigrid undset",
+    "fr:title:jon fosse",
+    "fr:title:jo nesbø",
+    "fr:title:edvard grieg",
+    "fr:title:edvard munch",
+    "fr:title:le cri",
+    "fr:title:gustav vigeland",
+    "fr:title:frognerparken",
+    "fr:title:a-ha",
+    "fr:title:snøhetta",
+    "fr:title:opéra d'oslo",
+    "fr:title:prix nobel de la paix",
+    "fr:title:norvégien",
+    "fr:title:bokmål",
+    "fr:title:nynorsk",
+    "fr:title:économie de la norvège",
+    "fr:title:énergie en norvège",
+    "fr:title:government pension fund-global",
+    "fr:title:énergie hydroélectrique",
+    "fr:title:morue de l'atlantique",
+    "fr:title:salmo salar",
+    "fr:title:brunost",
+    "fr:title:aquavit",
+    "fr:title:lutefisk",
+    "fr:title:ski nordique",
+    "fr:title:saut à ski",
+    "fr:title:holmenkollen",
+    "fr:title:jeux olympiques d'hiver de 1994"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Geirangerfjord_from_%C3%98rnesvingen%2C_2013_June.jpg",
+    "title": "Geirangerfjord_from_Ørnesvingen,_2013_June.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Reine_Lofoten.jpg",
+    "title": "Reine_Lofoten.jpg"
+   }
+  }
+ ]
+}
