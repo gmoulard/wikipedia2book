@@ -97,6 +97,8 @@ wikipedia2book/
 │       ├── footer.js            # Footer of the application and of the home page
 │       ├── manifest.webmanifest, sw.js, icon-*.png   # Installable app (PWA): a link to the site, served at /sw.js, no offline cache
 │       ├── app.js               # Front-end logic
+│       ├── pdf-progress.js      # Generation progress, shared by the application and the progress page
+│       ├── generation.html, generation.js   # Progress page shown when a link to a PDF is opened in a browser
 │       ├── i18n.js              # Interface translations (20 languages)
 │       ├── admin.html, admin.js, admin.css   # Administration page (/admin)
 │       ├── styles.css

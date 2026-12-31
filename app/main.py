@@ -95,7 +95,7 @@ from app.book_link import MAX_LINK_BOOK, BookLinkError, decode_book, encode_book
 from app.explorer import discover_related_articles
 from app.isolation import WORKER_PROCESSES, IsolatedProcessDied, preload, run_in_thread, run_in_worker, run_isolated
 from app.resource_gate import Reservation, ResourceGate, release_memory
-from app.request_limits import Alerts, ClosingStreamingResponse, GenerationLimits, LimitRefused, RequestGuard, client_keys, count_setting
+from app.request_limits import PROGRESS_QUERY, Alerts, ClosingStreamingResponse, GenerationLimits, LimitRefused, RequestGuard, asks_for_progress_page, client_keys, count_setting
 from app import wikipedia_api
 from app.json_source import JsonSourceError, download, fetch_project, project_from_payload
 from app.html_document import HTML_TYPES, html_for_print, page_links, without_styles
@@ -319,7 +319,10 @@ PDF_LINK_PATH = "/api/pdf/from-link"
 # NE PAS retirer : l'adresse d'un lien contient tout le livre, dont les textes de l'utilisateur, et uvicorn l'écrirait dans les journaux de la plateforme.
 def _hide_book_link(record: logging.LogRecord) -> bool:
     if isinstance(record.args, tuple):
-        record.args = tuple(PDF_LINK_PATH if isinstance(value, str) and value.startswith(PDF_LINK_PATH) else value for value in record.args)
+        record.args = tuple(
+            PDF_LINK_PATH + (f"?{PROGRESS_QUERY}" if value.endswith(f"&{PROGRESS_QUERY}") else "") if isinstance(value, str) and value.startswith(PDF_LINK_PATH) else value
+            for value in record.args
+        )
     return True
 
 
@@ -423,6 +426,13 @@ async def revalidate_web_app_files(request: Request, call_next):
     if request.url.path == ADMIN_PATH or request.url.path.startswith((ADMIN_PATH + "/", "/api/health/")):
         response.headers.update(SECURITY_HEADERS)
     return response
+
+
+@app.middleware("http")
+async def show_progress_page(request: Request, call_next):
+    if asks_for_progress_page(request.method, request.url.path, request.url.query, request.headers.get("accept", "")):
+        return FileResponse(static_directory / "generation.html", media_type="text/html", headers={"Cache-Control": "no-store", "Vary": "Accept"})
+    return await call_next(request)
 
 
 APP_PATH = "/app"
@@ -2173,6 +2183,7 @@ async def _pdf_chunks(path: Path):
 
 
 VOLUME_QUERY = Query(default=None, ge=1, le=1000)
+PROGRESS_PARAMETER = Query(default=False, description="Send the generation steps, then the PDF, in the same stream as POST /api/pdf/stream.")
 
 
 def _volume_of(project: Project, volume: int | None) -> Project:
@@ -2223,6 +2234,7 @@ async def create_pdf_from_source(
     wiki: str = Query(default="", max_length=12),
     summary: bool = False,
     volume: int | None = VOLUME_QUERY,
+    progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
     try:
         project = await project_from_sources(source, wiki or language, summary)
@@ -2231,7 +2243,7 @@ async def create_pdf_from_source(
         for item in source:
             note_refused_url(item, refusal)
         raise refusal from error
-    return await _create_pdf_response(_volume_of(project, volume), language)
+    return await _create_pdf_response(_volume_of(project, volume), language, progress=progress)
 
 
 @app.post("/api/pdf/link", response_model=PdfLink, description="Make the link that generates the PDF of a book when the user opens it. The link holds the whole book: documents and images are given by address (url), never by content. volume asks for one volume of a book above the article limit.")
@@ -2250,13 +2262,15 @@ def create_pdf_link(
 
 @app.get(PDF_LINK_PATH)
 async def create_pdf_from_link(
-    book: str = Query(min_length=1, max_length=MAX_LINK_BOOK), language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN)
+    book: str = Query(min_length=1, max_length=MAX_LINK_BOOK),
+    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
     try:
         project = decode_book(book)
     except BookLinkError as error:
         raise HTTPException(status_code=422, detail=str(error)) from error
-    return await _create_pdf_response(project, language)
+    return await _create_pdf_response(project, language, progress=progress)
 
 
 @app.get("/api/pdf/from-json")
@@ -2264,6 +2278,7 @@ async def create_pdf_from_json(
     url: str = Query(min_length=1, max_length=2048),
     language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
     volume: int | None = VOLUME_QUERY,
+    progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
     try:
         project = await fetch_project(url)
@@ -2271,7 +2286,7 @@ async def create_pdf_from_json(
         refusal = HTTPException(status_code=error.status_code, detail=str(error))
         note_refused_url(url, refusal)
         raise refusal from error
-    return await _create_pdf_response(_volume_of(project, volume), language)
+    return await _create_pdf_response(_volume_of(project, volume), language, progress=progress)
 
 
 @app.post("/api/pdf/from-json")
@@ -2308,9 +2323,11 @@ async def create_pdf_from_wikitext(
     return await _create_pdf_response(_volume_of(project, volume), language)
 
 
-async def _create_pdf_response(project: Project, language: str) -> Response:
+async def _create_pdf_response(project: Project, language: str, progress: bool = False) -> Response:
     selected = _selected_items(project)
     _apply_default_book_title(project, selected)
+    if progress:
+        return _pdf_event_stream(project, selected, language)
     events = build_book_pdf(project, selected, language)
     try:
         async for event in events:
@@ -2336,10 +2353,14 @@ async def _create_pdf_response(project: Project, language: str) -> Response:
         body(),
         media_type="application/pdf",
         headers={
-            "Content-Disposition": _attachment_header(f"{project.book_title or project.name}.pdf"),
+            "Content-Disposition": _attachment_header(_pdf_name(project)),
             "Content-Length": str(done["size"]),
         },
     )
+
+
+def _pdf_name(project: Project) -> str:
+    return f"{project.book_title or project.name}.pdf"
 
 
 def _attachment_header(filename: str) -> str:
@@ -2392,6 +2413,7 @@ async def generate_book_from_wikipedia_book_get(
     page_numbers: bool = True,
     table_of_contents: bool = True,
     language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
     response = await _generate_book_from_wikipedia_book(
         url=url,
@@ -2404,6 +2426,7 @@ async def generate_book_from_wikipedia_book_get(
         page_numbers=page_numbers,
         table_of_contents=table_of_contents,
         language=language,
+        progress=progress,
     )
     response.headers["Cache-Control"] = "no-store"
     return response
@@ -2420,6 +2443,7 @@ async def _generate_book_from_wikipedia_book(
     page_numbers: bool,
     table_of_contents: bool,
     language: str,
+    progress: bool = False,
 ) -> Response:
     try:
         source_language, source_title = _book_page_url(url)
@@ -2444,7 +2468,7 @@ async def _generate_book_from_wikipedia_book(
         page_numbers=page_numbers,
         table_of_contents=table_of_contents,
     )
-    return await _create_pdf_response(project, language)
+    return await _create_pdf_response(project, language, progress=progress)
 
 
 def _book_name(page_title: str) -> str:
@@ -2460,13 +2484,16 @@ async def create_pdf_stream(
     project = _volume_of(project, volume)
     selected = _selected_items(project)
     _apply_default_book_title(project, selected)
+    return _pdf_event_stream(project, selected, language)
 
+
+def _pdf_event_stream(project: Project, selected: list[Article | UploadedDocument], language: str) -> StreamingResponse:
     async def events():
         book = build_book_pdf(project, selected, language)
         try:
             async for event in book:
                 if event["type"] == "done":
-                    yield json.dumps({"type": "done", "size": event["size"]}) + "\n"
+                    yield json.dumps({"type": "done", "size": event["size"], "name": _pdf_name(project)}, ensure_ascii=False) + "\n"
                     async for chunk in _pdf_chunks(event["path"]):
                         yield chunk
                     return
