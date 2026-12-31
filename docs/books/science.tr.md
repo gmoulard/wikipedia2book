@@ -11,6 +11,14 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACh.Vugar%2FKitaplar%2FAtom_ve_Parcaciklar"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Helium_atom_QM.svg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Atom ve Parçacıklar</h4><p class="sub">Maddenin yapı taşları</p><p class="note">Atomaltı parçacıklar, leptonlar, bozonlar ve fermiyonlar.</p><p class="note count">41 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Ch.Vugar/Kitaplar/Atom_ve_Parcaciklar">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACh.Vugar%2FKitaplar%2FAtom_ve_Parcaciklar">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACagdix%2FKitaplar%2FPeriyodik_Tablo"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Helium_discharge_tube.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Periyodik Tablo</h4><p class="sub">Elementler tek tek</p><p class="note">Hidrojenden başlayarak periyodik tablonun elementleri.</p><p class="note count">119 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Cagdix/Kitaplar/Periyodik_Tablo">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACagdix%2FKitaplar%2FPeriyodik_Tablo">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAoguz007%2FKitaplar%2FFizik"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Albert_Einstein_Head_cleaned.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Fizik</h4><p class="sub">Kuramlar ve fizikçiler</p><p class="note">Dalga mekaniğinden elektrostatiğe fiziğin kavramları ve isimleri.</p><p class="note count">43 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Aoguz007/Kitaplar/Fizik">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAoguz007%2FKitaplar%2FFizik">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

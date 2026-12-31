@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AApeironur%2FKitaplar%2FSiyasi_%25C4%25B0deolojiler"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Parlementaires_du_Rh%C3%B4ne_le_18_novembre_2024_%C3%A0_Lyon.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Siyasi İdeolojiler</h4><p class="sub">Anarşizmden feminizme</p><p class="note">Başlıca siyasi akımlara kısa bir giriş.</p><p class="note count">16 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Apeironur/Kitaplar/Siyasi_%C4%B0deolojiler">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AApeironur%2FKitaplar%2FSiyasi_%25C4%25B0deolojiler">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABaybilimci%2FKitaplar%2FUluslararas%25C4%25B1_%25C4%25B0li%25C5%259Fkiler"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Soviet-R-12-nuclear-ballistic_missile.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Uluslararası İlişkiler</h4><p class="sub">Kuram ve Soğuk Savaş</p><p class="note">Siyaset bilimi, NATO, yumuşama ve büyük krizler.</p><p class="note count">23 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Baybilimci/Kitaplar/Uluslararas%C4%B1_%C4%B0li%C5%9Fkiler">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABaybilimci%2FKitaplar%2FUluslararas%25C4%25B1_%25C4%25B0li%25C5%259Fkiler">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.
