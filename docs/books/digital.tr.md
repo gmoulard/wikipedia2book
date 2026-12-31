@@ -35,5 +35,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikibooks.org%2Fwiki%2FHTML"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Vikikitap</span><h4>HTML</h4><p class="sub">Etiket etiket web sayfası</p><p class="note">Metin, bağlantı, resim, tablo ve formlarla HTML dersleri.</p><p class="note count">17 sayfa</p><p class="note"><a href="https://tr.wikibooks.org/wiki/HTML">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikibooks.org%2Fwiki%2FHTML">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Felektronik.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Elektronik</h4><p class="sub">Elektrondan tümleşik devreye</p><p class="note">Elektronik; yükseltmek, hesaplamak ve iletişim kurmak için elektronların akışını yönetir. Vakum tüpünden transistöre ve tümleşik devreye.</p><p class="note count">204 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Felektronik.json">Aç</a><a class="yaml" href="catalogue/tr/elektronik.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.
