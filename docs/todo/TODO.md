@@ -59,7 +59,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-50 | Livres générés (MCP) en portugais : 10 livres (pt) | TODO-30dec26-16:50-170 | LOT-49, LOT-33 | [?] claude/zealous-fermi-gzczyj |
-| LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot51 · claude/zealous-fermi-gzczyj · 2026-12-31 06:27 |
+| LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [?] claude/zealous-fermi-gzczyj |
 | LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [ ] |
 | LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [?] claude/zealous-fermi-gzczyj |
 | LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [?] claude/zealous-fermi-gzczyj |
@@ -162,7 +162,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-09:54-440](item/TODO-30dec26-09h54-440.md)**: Bibliothèque en vietnamien : les livres existants des contributeurs (vi) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-482](item/TODO-30dec26-09h54-482.md)**: Bibliothèque en ukrainien : les livres existants des contributeurs (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [~] **[TODO-30dec26-09:54-316](item/TODO-30dec26-09h54-316.md)**: Bibliothèque en hongrois : les livres existants des contributeurs (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
-- [ ] **[TODO-30dec26-16:50-583](item/TODO-30dec26-16h50-583.md)**: Livres générés (MCP) en néerlandais : 10 livres (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-230.
 - [ ] **[TODO-30dec26-16:50-607](item/TODO-30dec26-16h50-607.md)**: Livres générés (MCP) en turc : 10 livres (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-38.
 - [ ] **[TODO-30dec26-16:50-178](item/TODO-30dec26-16h50-178.md)**: Livres générés (MCP) en arabe : 10 livres (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-928.
 - [ ] **[TODO-30dec26-16:50-646](item/TODO-30dec26-16h50-646.md)**: Livres générés (MCP) en persan : 10 livres (fa) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-344.

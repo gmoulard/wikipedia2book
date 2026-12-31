@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25D8%25B1%25D9%2584%25D9%2587_%25D8%25AF%25D9%2582%25DB%258C%25D9%2582_%25D8%25AD%25D8%25B1%25D8%25A7%25D8%25B1%25D8%25AA%25DB%258C"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ویکی‌کتاب</span><h4>رله دقیق حرارتی</h4><p class="sub">رلهٔ حرارتی</p><p class="note">ساختار و کاربرد رلهٔ حرارتی دقیق.</p><p class="note count">14 صفحه</p><p class="note"><a href="https://fa.wikibooks.org/wiki/%D8%B1%D9%84%D9%87_%D8%AF%D9%82%DB%8C%D9%82_%D8%AD%D8%B1%D8%A7%D8%B1%D8%AA%DB%8C">صفحهٔ اصلی و نویسندگان ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25D8%25B1%25D9%2584%25D9%2587_%25D8%25AF%25D9%2582%25DB%258C%25D9%2582_%25D8%25AD%25D8%25B1%25D8%25A7%25D8%25B1%25D8%25AA%25DB%258C">گشودن</a></p></div>
 </div>
 
+## کتاب‌های تولیدشده
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Fpol-ha.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">تولیدشده (MCP)</span><h4>پل‌ها</h4><p class="sub">مهندسی و فنون: پل‌های قوسی، معلق، متحرک…</p><p class="note">پل‌ها کرانه‌ها و مردم را به هم می‌رسانند. از پون دو گار رومی تا پل آکاشی کای‌کیو، داستان پل‌های نامدار و فن ساختن آن‌ها.</p><p class="note count">59 مقاله · 1 جلد</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Fpol-ha.json">گشودن</a><a class="yaml" href="catalogue/fa/pol-ha.yaml">YAML</a></p></div>
+</div>
+
 عکس‌ها: ویکی‌انبار و ویکی‌پدیا؛ نام پدیدآور و پروانه در صفحهٔ هر فایل آمده است. متن مقاله‌ها: CC BY-SA 4.0.
