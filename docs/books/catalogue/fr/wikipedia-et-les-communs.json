@@ -1,0 +1,1715 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-wikipedia-et-les-communs",
+   "name": "Wikipédia et les communs",
+   "book_title": "Wikipédia et les communs",
+   "book_subtitle": "Le savoir écrit et partagé par tous",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Une encyclopédie que chacun peut modifier, des logiciels que chacun peut copier, une carte du monde dessinée par des bénévoles. Comment Wikipédia est née, comment elle fonctionne et à quelle famille elle appartient.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente Wikipédia et, autour d'elle, les autres biens communs du savoir. Les articles ont été retenus un par un, sans collecte automatique de liens : chacun porte sur un projet, une personne, une idée, une licence ou un outil.\n\nNeuf chapitres se suivent. Le premier remonte aux encyclopédies d'autrefois et aux machines rêvées pour relier les connaissances. Les deux suivants racontent Wikipédia, sa communauté, les critiques qu'on lui adresse, puis ses projets frères. Le quatrième explique ce qu'est un commun, du pâturage partagé au travail en ligne. Le cinquième est consacré au droit d'auteur et aux licences libres. Viennent ensuite les logiciels libres, la science ouverte, puis les bibliothèques et les cartes que chacun peut enrichir. Le dernier compare d'autres encyclopédies en ligne et d'autres wikis.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le monument à Wikipédia de Słubice, en Pologne, et la dernière page le titre du premier tome de l'Encyclopédie. La conclusion est « Un songe » de Sully Prudhomme, sur ce que chacun doit au travail des autres, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Wikipédia parle ici d'elle-même : gardez-le en tête, en particulier dans les articles sur sa fiabilité et sur ses critiques.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Un songe — Sully Prudhomme\n\nLe laboureur m’a dit en songe : Fais ton pain,\nJe ne te nourris plus, gratte la terre et sème.\nLe tisserand m’a dit : Fais tes habits toi-même.\nEt le maçon m’a dit : Prends ta truelle en main.\n\nEt seul, abandonné de tout le genre humain\nDont je traînais partout l’implacable anathème,\nQuand j’implorais du ciel une pitié suprême,\nJe trouvais des lions debout dans mon chemin.\n\nJ’ouvris les yeux, doutant si l’aube était réelle :\nDe hardis compagnons sifflaient sur leur échelle,\nLes métiers bourdonnaient, les champs étaient semés ;\n\nJe connus mon bonheur et qu’au monde où nous sommes\nNul ne se peut vanter de se passer des hommes ;\nEt depuis ce jour-là je les ai tous aimés.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Un_songe_(Sully_Prudhomme)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Encyclopédie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die",
+     "selected": true
+    },
+    {
+     "title": "Histoire naturelle (Pline l'Ancien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_naturelle_%28Pline_l%27Ancien%29",
+     "selected": true
+    },
+    {
+     "title": "Etymologiae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Etymologiae",
+     "selected": true
+    },
+    {
+     "title": "Encyclopédie de Yongle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die_de_Yongle",
+     "selected": true
+    },
+    {
+     "title": "Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die_ou_Dictionnaire_raisonn%C3%A9_des_sciences%2C_des_arts_et_des_m%C3%A9tiers",
+     "selected": true
+    },
+    {
+     "title": "Denis Diderot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Denis_Diderot",
+     "selected": true
+    },
+    {
+     "title": "Jean Le Rond d'Alembert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Le_Rond_d%27Alembert",
+     "selected": true
+    },
+    {
+     "title": "Encyclopædia Britannica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica",
+     "selected": true
+    },
+    {
+     "title": "Grand Dictionnaire universel du XIXe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Dictionnaire_universel_du_XIXe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Oxford English Dictionary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxford_English_Dictionary",
+     "selected": true
+    },
+    {
+     "title": "Paul Otlet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Otlet",
+     "selected": true
+    },
+    {
+     "title": "Mundaneum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mundaneum",
+     "selected": true
+    },
+    {
+     "title": "World Brain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/World_Brain",
+     "selected": true
+    },
+    {
+     "title": "Vannevar Bush",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vannevar_Bush",
+     "selected": true
+    },
+    {
+     "title": "Memex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Memex",
+     "selected": true
+    },
+    {
+     "title": "Hypertexte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypertexte",
+     "selected": true
+    },
+    {
+     "title": "Tim Berners-Lee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee",
+     "selected": true
+    },
+    {
+     "title": "World Wide Web",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/World_Wide_Web",
+     "selected": true
+    },
+    {
+     "title": "Encarta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encarta",
+     "selected": true
+    },
+    {
+     "title": "Wiki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wiki",
+     "selected": true
+    },
+    {
+     "title": "Ward Cunningham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ward_Cunningham",
+     "selected": true
+    },
+    {
+     "title": "WikiWikiWeb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/WikiWikiWeb",
+     "selected": true
+    },
+    {
+     "title": "Nupedia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nupedia",
+     "selected": true
+    },
+    {
+     "title": "Jimmy Wales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jimmy_Wales",
+     "selected": true
+    },
+    {
+     "title": "Larry Sanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Larry_Sanger",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Histoire de Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Logo de Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logo_de_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia en anglais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_en_anglais",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia en français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_en_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia en allemand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_en_allemand",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia en anglais simple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_en_anglais_simple",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia en cebuano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_en_cebuano",
+     "selected": true
+    },
+    {
+     "title": "Communauté wikipédienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Communaut%C3%A9_wikip%C3%A9dienne",
+     "selected": true
+    },
+    {
+     "title": "Bot de Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bot_de_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Vandalisme sur Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vandalisme_sur_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Fiabilité de Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fiabilit%C3%A9_de_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Critiques de Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Critiques_de_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Affaire Seigenthaler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affaire_Seigenthaler",
+     "selected": true
+    },
+    {
+     "title": "Biais de genre sur Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biais_de_genre_sur_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Women in Red",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Women_in_Red",
+     "selected": true
+    },
+    {
+     "title": "Art+Feminism",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%2BFeminism",
+     "selected": true
+    },
+    {
+     "title": "Edit-a-thon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edit-a-thon",
+     "selected": true
+    },
+    {
+     "title": "Censure de Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Censure_de_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Manifestations contre SOPA et PIPA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manifestations_contre_SOPA_et_PIPA",
+     "selected": true
+    },
+    {
+     "title": "Monument à Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monument_%C3%A0_Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Fondation Wikimédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondation_Wikim%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Mouvement Wikimédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_Wikim%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Wikimania",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikimania",
+     "selected": true
+    },
+    {
+     "title": "Florence Devouard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Florence_Devouard",
+     "selected": true
+    },
+    {
+     "title": "Sue Gardner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sue_Gardner",
+     "selected": true
+    },
+    {
+     "title": "Katherine Maher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Katherine_Maher",
+     "selected": true
+    },
+    {
+     "title": "MediaWiki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MediaWiki",
+     "selected": true
+    },
+    {
+     "title": "Wikimedia Commons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikimedia_Commons",
+     "selected": true
+    },
+    {
+     "title": "Wiki Loves Monuments",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wiki_Loves_Monuments",
+     "selected": true
+    },
+    {
+     "title": "Wiktionnaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wiktionnaire",
+     "selected": true
+    },
+    {
+     "title": "Wikibooks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikibooks",
+     "selected": true
+    },
+    {
+     "title": "Wikiquote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikiquote",
+     "selected": true
+    },
+    {
+     "title": "Wikisource",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikisource",
+     "selected": true
+    },
+    {
+     "title": "Wikinews",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikinews",
+     "selected": true
+    },
+    {
+     "title": "Wikiversité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikiversit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Wikivoyage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikivoyage",
+     "selected": true
+    },
+    {
+     "title": "Wikispecies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikispecies",
+     "selected": true
+    },
+    {
+     "title": "Wikidata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikidata",
+     "selected": true
+    },
+    {
+     "title": "Denny Vrandečić",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Denny_Vrande%C4%8Di%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia abstraite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_abstraite",
+     "selected": true
+    },
+    {
+     "title": "Kiwix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiwix",
+     "selected": true
+    },
+    {
+     "title": "Wikipedia Zero",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikipedia_Zero",
+     "selected": true
+    },
+    {
+     "title": "Wikimédia France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikim%C3%A9dia_France",
+     "selected": true
+    },
+    {
+     "title": "Communs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Communs",
+     "selected": true
+    },
+    {
+     "title": "Biens communaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biens_communaux",
+     "selected": true
+    },
+    {
+     "title": "Enclosure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enclosure",
+     "selected": true
+    },
+    {
+     "title": "Tragédie des biens communs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trag%C3%A9die_des_biens_communs",
+     "selected": true
+    },
+    {
+     "title": "Garrett Hardin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garrett_Hardin",
+     "selected": true
+    },
+    {
+     "title": "Elinor Ostrom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elinor_Ostrom",
+     "selected": true
+    },
+    {
+     "title": "Bien collectif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bien_collectif",
+     "selected": true
+    },
+    {
+     "title": "Biens communs informationnels",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biens_communs_informationnels",
+     "selected": true
+    },
+    {
+     "title": "Commun numérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commun_num%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Production par les pairs sur la base des biens communs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Production_par_les_pairs_sur_la_base_des_biens_communs",
+     "selected": true
+    },
+    {
+     "title": "Yochai Benkler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yochai_Benkler",
+     "selected": true
+    },
+    {
+     "title": "La Richesse des réseaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Richesse_des_r%C3%A9seaux",
+     "selected": true
+    },
+    {
+     "title": "Travail collaboratif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travail_collaboratif",
+     "selected": true
+    },
+    {
+     "title": "Intelligence collective",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_collective",
+     "selected": true
+    },
+    {
+     "title": "La Sagesse des foules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Sagesse_des_foules",
+     "selected": true
+    },
+    {
+     "title": "Production participative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Production_participative",
+     "selected": true
+    },
+    {
+     "title": "Économie de don",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_don",
+     "selected": true
+    },
+    {
+     "title": "Michel Bauwens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Bauwens",
+     "selected": true
+    },
+    {
+     "title": "Domaine public (propriété intellectuelle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_public_%28propri%C3%A9t%C3%A9_intellectuelle%29",
+     "selected": true
+    },
+    {
+     "title": "Journée du domaine public",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_du_domaine_public",
+     "selected": true
+    },
+    {
+     "title": "Copyleft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Copyleft",
+     "selected": true
+    },
+    {
+     "title": "Licence de documentation libre GNU",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_de_documentation_libre_GNU",
+     "selected": true
+    },
+    {
+     "title": "Œuvre libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uvre_libre",
+     "selected": true
+    },
+    {
+     "title": "Culture libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_libre",
+     "selected": true
+    },
+    {
+     "title": "Lawrence Lessig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lawrence_Lessig",
+     "selected": true
+    },
+    {
+     "title": "Culture libre (livre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_libre_%28livre%29",
+     "selected": true
+    },
+    {
+     "title": "Creative Commons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Creative_Commons",
+     "selected": true
+    },
+    {
+     "title": "Licences Creative Commons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licences_Creative_Commons",
+     "selected": true
+    },
+    {
+     "title": "Culture remix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_remix",
+     "selected": true
+    },
+    {
+     "title": "Fair use",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fair_use",
+     "selected": true
+    },
+    {
+     "title": "Liberté de panorama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Libert%C3%A9_de_panorama",
+     "selected": true
+    },
+    {
+     "title": "Selfies de singe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selfies_de_singe",
+     "selected": true
+    },
+    {
+     "title": "Aaron Swartz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aaron_Swartz",
+     "selected": true
+    },
+    {
+     "title": "Droit d'auteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_d%27auteur",
+     "selected": true
+    },
+    {
+     "title": "Partage dans les mêmes conditions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Partage_dans_les_m%C3%AAmes_conditions",
+     "selected": true
+    },
+    {
+     "title": "Logiciel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logiciel_libre",
+     "selected": true
+    },
+    {
+     "title": "Richard Stallman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Stallman",
+     "selected": true
+    },
+    {
+     "title": "Projet GNU",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Projet_GNU",
+     "selected": true
+    },
+    {
+     "title": "Free Software Foundation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Free_Software_Foundation",
+     "selected": true
+    },
+    {
+     "title": "Licence publique générale GNU",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU",
+     "selected": true
+    },
+    {
+     "title": "Open source",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_source",
+     "selected": true
+    },
+    {
+     "title": "Open Source Initiative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_Source_Initiative",
+     "selected": true
+    },
+    {
+     "title": "Eric Raymond",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eric_Raymond",
+     "selected": true
+    },
+    {
+     "title": "La Cathédrale et le Bazar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cath%C3%A9drale_et_le_Bazar",
+     "selected": true
+    },
+    {
+     "title": "Linux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linux",
+     "selected": true
+    },
+    {
+     "title": "Linus Torvalds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linus_Torvalds",
+     "selected": true
+    },
+    {
+     "title": "Git",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Git",
+     "selected": true
+    },
+    {
+     "title": "Debian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Debian",
+     "selected": true
+    },
+    {
+     "title": "Apache HTTP Server",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apache_HTTP_Server",
+     "selected": true
+    },
+    {
+     "title": "Mozilla (communauté)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mozilla_%28communaut%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Mozilla Firefox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mozilla_Firefox",
+     "selected": true
+    },
+    {
+     "title": "LibreOffice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LibreOffice",
+     "selected": true
+    },
+    {
+     "title": "VLC media player",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/VLC_media_player",
+     "selected": true
+    },
+    {
+     "title": "Blender",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blender",
+     "selected": true
+    },
+    {
+     "title": "Framasoft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Framasoft",
+     "selected": true
+    },
+    {
+     "title": "Matériel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riel_libre",
+     "selected": true
+    },
+    {
+     "title": "Arduino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arduino",
+     "selected": true
+    },
+    {
+     "title": "RepRap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RepRap",
+     "selected": true
+    },
+    {
+     "title": "Fab lab",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fab_lab",
+     "selected": true
+    },
+    {
+     "title": "Hackerspace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hackerspace",
+     "selected": true
+    },
+    {
+     "title": "Libre accès (édition scientifique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Libre_acc%C3%A8s_%28%C3%A9dition_scientifique%29",
+     "selected": true
+    },
+    {
+     "title": "Open Archives Initiative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_Archives_Initiative",
+     "selected": true
+    },
+    {
+     "title": "Déclaration de Berlin sur le libre accès à la connaissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_de_Berlin_sur_le_libre_acc%C3%A8s_%C3%A0_la_connaissance",
+     "selected": true
+    },
+    {
+     "title": "ArXiv",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ArXiv",
+     "selected": true
+    },
+    {
+     "title": "Public Library of Science",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Public_Library_of_Science",
+     "selected": true
+    },
+    {
+     "title": "Directory of Open Access Journals",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Directory_of_Open_Access_Journals",
+     "selected": true
+    },
+    {
+     "title": "HAL (archive ouverte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HAL_%28archive_ouverte%29",
+     "selected": true
+    },
+    {
+     "title": "Plan S",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_S",
+     "selected": true
+    },
+    {
+     "title": "Science ouverte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Science_ouverte",
+     "selected": true
+    },
+    {
+     "title": "Données ouvertes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donn%C3%A9es_ouvertes",
+     "selected": true
+    },
+    {
+     "title": "Open Knowledge Foundation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_Knowledge_Foundation",
+     "selected": true
+    },
+    {
+     "title": "Web des données",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Web_des_donn%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "DBpedia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/DBpedia",
+     "selected": true
+    },
+    {
+     "title": "Ressources éducatives libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ressources_%C3%A9ducatives_libres",
+     "selected": true
+    },
+    {
+     "title": "MIT OpenCourseWare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MIT_OpenCourseWare",
+     "selected": true
+    },
+    {
+     "title": "Sciences participatives",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sciences_participatives",
+     "selected": true
+    },
+    {
+     "title": "Zooniverse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zooniverse",
+     "selected": true
+    },
+    {
+     "title": "Galaxy Zoo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galaxy_Zoo",
+     "selected": true
+    },
+    {
+     "title": "INaturalist",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/INaturalist",
+     "selected": true
+    },
+    {
+     "title": "Global Biodiversity Information Facility",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Global_Biodiversity_Information_Facility",
+     "selected": true
+    },
+    {
+     "title": "Tela Botanica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tela_Botanica",
+     "selected": true
+    },
+    {
+     "title": "Projet Gutenberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Projet_Gutenberg",
+     "selected": true
+    },
+    {
+     "title": "Michael Hart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Hart",
+     "selected": true
+    },
+    {
+     "title": "Distributed Proofreaders",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Distributed_Proofreaders",
+     "selected": true
+    },
+    {
+     "title": "Internet Archive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Internet_Archive",
+     "selected": true
+    },
+    {
+     "title": "Brewster Kahle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brewster_Kahle",
+     "selected": true
+    },
+    {
+     "title": "Wayback Machine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wayback_Machine",
+     "selected": true
+    },
+    {
+     "title": "Open Library",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_Library",
+     "selected": true
+    },
+    {
+     "title": "LibriVox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LibriVox",
+     "selected": true
+    },
+    {
+     "title": "IMSLP",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/IMSLP",
+     "selected": true
+    },
+    {
+     "title": "HathiTrust",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HathiTrust",
+     "selected": true
+    },
+    {
+     "title": "Europeana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Europeana",
+     "selected": true
+    },
+    {
+     "title": "Digital Public Library of America",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digital_Public_Library_of_America",
+     "selected": true
+    },
+    {
+     "title": "OpenStreetMap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/OpenStreetMap",
+     "selected": true
+    },
+    {
+     "title": "Steve Coast",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steve_Coast",
+     "selected": true
+    },
+    {
+     "title": "Open Food Facts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_Food_Facts",
+     "selected": true
+    },
+    {
+     "title": "Common Voice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Common_Voice",
+     "selected": true
+    },
+    {
+     "title": "Freesound",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freesound",
+     "selected": true
+    },
+    {
+     "title": "Gallica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gallica",
+     "selected": true
+    },
+    {
+     "title": "H2g2 (site web)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H2g2_%28site_web%29",
+     "selected": true
+    },
+    {
+     "title": "Enciclopedia Libre Universal en Español",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enciclopedia_Libre_Universal_en_Espa%C3%B1ol",
+     "selected": true
+    },
+    {
+     "title": "Baidu Baike",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baidu_Baike",
+     "selected": true
+    },
+    {
+     "title": "Citizendium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Citizendium",
+     "selected": true
+    },
+    {
+     "title": "Scholarpedia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scholarpedia",
+     "selected": true
+    },
+    {
+     "title": "Wikitravel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikitravel",
+     "selected": true
+    },
+    {
+     "title": "WikiHow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/WikiHow",
+     "selected": true
+    },
+    {
+     "title": "Fandom (site web)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fandom_%28site_web%29",
+     "selected": true
+    },
+    {
+     "title": "Uncyclopedia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uncyclopedia",
+     "selected": true
+    },
+    {
+     "title": "Knol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Knol",
+     "selected": true
+    },
+    {
+     "title": "Fork (développement logiciel)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fork_%28d%C3%A9veloppement_logiciel%29",
+     "selected": true
+    },
+    {
+     "title": "Vikidia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vikidia",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Avant Wikipédia",
+     "level": 1,
+     "article_keys": [
+      "fr:title:encyclopédie",
+      "fr:title:histoire naturelle (pline l'ancien)",
+      "fr:title:etymologiae",
+      "fr:title:encyclopédie de yongle",
+      "fr:title:encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers",
+      "fr:title:denis diderot",
+      "fr:title:jean le rond d'alembert",
+      "fr:title:encyclopædia britannica",
+      "fr:title:grand dictionnaire universel du xixe siècle",
+      "fr:title:oxford english dictionary",
+      "fr:title:paul otlet",
+      "fr:title:mundaneum",
+      "fr:title:world brain",
+      "fr:title:vannevar bush",
+      "fr:title:memex",
+      "fr:title:hypertexte",
+      "fr:title:tim berners-lee",
+      "fr:title:world wide web",
+      "fr:title:encarta"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Wikipédia",
+     "level": 1,
+     "article_keys": [
+      "fr:title:wiki",
+      "fr:title:ward cunningham",
+      "fr:title:wikiwikiweb",
+      "fr:title:nupedia",
+      "fr:title:jimmy wales",
+      "fr:title:larry sanger",
+      "fr:title:wikipédia",
+      "fr:title:histoire de wikipédia",
+      "fr:title:logo de wikipédia",
+      "fr:title:wikipédia en anglais",
+      "fr:title:wikipédia en français",
+      "fr:title:wikipédia en allemand",
+      "fr:title:wikipédia en anglais simple",
+      "fr:title:wikipédia en cebuano",
+      "fr:title:communauté wikipédienne",
+      "fr:title:bot de wikipédia",
+      "fr:title:vandalisme sur wikipédia",
+      "fr:title:fiabilité de wikipédia",
+      "fr:title:critiques de wikipédia",
+      "fr:title:affaire seigenthaler",
+      "fr:title:biais de genre sur wikipédia",
+      "fr:title:women in red",
+      "fr:title:art+feminism",
+      "fr:title:edit-a-thon",
+      "fr:title:censure de wikipédia",
+      "fr:title:manifestations contre sopa et pipa",
+      "fr:title:monument à wikipédia"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le mouvement Wikimédia",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fondation wikimédia",
+      "fr:title:mouvement wikimédia",
+      "fr:title:wikimania",
+      "fr:title:florence devouard",
+      "fr:title:sue gardner",
+      "fr:title:katherine maher",
+      "fr:title:mediawiki",
+      "fr:title:wikimedia commons",
+      "fr:title:wiki loves monuments",
+      "fr:title:wiktionnaire",
+      "fr:title:wikibooks",
+      "fr:title:wikiquote",
+      "fr:title:wikisource",
+      "fr:title:wikinews",
+      "fr:title:wikiversité",
+      "fr:title:wikivoyage",
+      "fr:title:wikispecies",
+      "fr:title:wikidata",
+      "fr:title:denny vrandečić",
+      "fr:title:wikipédia abstraite",
+      "fr:title:kiwix",
+      "fr:title:wikipedia zero",
+      "fr:title:wikimédia france"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les communs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:communs",
+      "fr:title:biens communaux",
+      "fr:title:enclosure",
+      "fr:title:tragédie des biens communs",
+      "fr:title:garrett hardin",
+      "fr:title:elinor ostrom",
+      "fr:title:bien collectif",
+      "fr:title:biens communs informationnels",
+      "fr:title:commun numérique",
+      "fr:title:production par les pairs sur la base des biens communs",
+      "fr:title:yochai benkler",
+      "fr:title:la richesse des réseaux",
+      "fr:title:travail collaboratif",
+      "fr:title:intelligence collective",
+      "fr:title:la sagesse des foules",
+      "fr:title:production participative",
+      "fr:title:économie de don",
+      "fr:title:michel bauwens"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Droit d'auteur et licences libres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:domaine public (propriété intellectuelle)",
+      "fr:title:journée du domaine public",
+      "fr:title:copyleft",
+      "fr:title:licence de documentation libre gnu",
+      "fr:title:œuvre libre",
+      "fr:title:culture libre",
+      "fr:title:lawrence lessig",
+      "fr:title:culture libre (livre)",
+      "fr:title:creative commons",
+      "fr:title:licences creative commons",
+      "fr:title:culture remix",
+      "fr:title:fair use",
+      "fr:title:liberté de panorama",
+      "fr:title:selfies de singe",
+      "fr:title:aaron swartz",
+      "fr:title:droit d'auteur",
+      "fr:title:partage dans les mêmes conditions"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les logiciels et le matériel libres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:logiciel libre",
+      "fr:title:richard stallman",
+      "fr:title:projet gnu",
+      "fr:title:free software foundation",
+      "fr:title:licence publique générale gnu",
+      "fr:title:open source",
+      "fr:title:open source initiative",
+      "fr:title:eric raymond",
+      "fr:title:la cathédrale et le bazar",
+      "fr:title:linux",
+      "fr:title:linus torvalds",
+      "fr:title:git",
+      "fr:title:debian",
+      "fr:title:apache http server",
+      "fr:title:mozilla (communauté)",
+      "fr:title:mozilla firefox",
+      "fr:title:libreoffice",
+      "fr:title:vlc media player",
+      "fr:title:blender",
+      "fr:title:framasoft",
+      "fr:title:matériel libre",
+      "fr:title:arduino",
+      "fr:title:reprap",
+      "fr:title:fab lab",
+      "fr:title:hackerspace"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La science et les données ouvertes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:libre accès (édition scientifique)",
+      "fr:title:open archives initiative",
+      "fr:title:déclaration de berlin sur le libre accès à la connaissance",
+      "fr:title:arxiv",
+      "fr:title:public library of science",
+      "fr:title:directory of open access journals",
+      "fr:title:hal (archive ouverte)",
+      "fr:title:plan s",
+      "fr:title:science ouverte",
+      "fr:title:données ouvertes",
+      "fr:title:open knowledge foundation",
+      "fr:title:web des données",
+      "fr:title:dbpedia",
+      "fr:title:ressources éducatives libres",
+      "fr:title:mit opencourseware",
+      "fr:title:sciences participatives",
+      "fr:title:zooniverse",
+      "fr:title:galaxy zoo",
+      "fr:title:inaturalist",
+      "fr:title:global biodiversity information facility",
+      "fr:title:tela botanica"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Bibliothèques, cartes et collections libres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:projet gutenberg",
+      "fr:title:michael hart",
+      "fr:title:distributed proofreaders",
+      "fr:title:internet archive",
+      "fr:title:brewster kahle",
+      "fr:title:wayback machine",
+      "fr:title:open library",
+      "fr:title:librivox",
+      "fr:title:imslp",
+      "fr:title:hathitrust",
+      "fr:title:europeana",
+      "fr:title:digital public library of america",
+      "fr:title:openstreetmap",
+      "fr:title:steve coast",
+      "fr:title:open food facts",
+      "fr:title:common voice",
+      "fr:title:freesound",
+      "fr:title:gallica"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Autres encyclopédies et autres wikis",
+     "level": 1,
+     "article_keys": [
+      "fr:title:h2g2 (site web)",
+      "fr:title:enciclopedia libre universal en español",
+      "fr:title:baidu baike",
+      "fr:title:citizendium",
+      "fr:title:scholarpedia",
+      "fr:title:wikitravel",
+      "fr:title:wikihow",
+      "fr:title:fandom (site web)",
+      "fr:title:uncyclopedia",
+      "fr:title:knol",
+      "fr:title:fork (développement logiciel)",
+      "fr:title:vikidia"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:encyclopédie",
+    "fr:title:histoire naturelle (pline l'ancien)",
+    "fr:title:etymologiae",
+    "fr:title:encyclopédie de yongle",
+    "fr:title:encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers",
+    "fr:title:denis diderot",
+    "fr:title:jean le rond d'alembert",
+    "fr:title:encyclopædia britannica",
+    "fr:title:grand dictionnaire universel du xixe siècle",
+    "fr:title:oxford english dictionary",
+    "fr:title:paul otlet",
+    "fr:title:mundaneum",
+    "fr:title:world brain",
+    "fr:title:vannevar bush",
+    "fr:title:memex",
+    "fr:title:hypertexte",
+    "fr:title:tim berners-lee",
+    "fr:title:world wide web",
+    "fr:title:encarta",
+    "fr:title:wiki",
+    "fr:title:ward cunningham",
+    "fr:title:wikiwikiweb",
+    "fr:title:nupedia",
+    "fr:title:jimmy wales",
+    "fr:title:larry sanger",
+    "fr:title:wikipédia",
+    "fr:title:histoire de wikipédia",
+    "fr:title:logo de wikipédia",
+    "fr:title:wikipédia en anglais",
+    "fr:title:wikipédia en français",
+    "fr:title:wikipédia en allemand",
+    "fr:title:wikipédia en anglais simple",
+    "fr:title:wikipédia en cebuano",
+    "fr:title:communauté wikipédienne",
+    "fr:title:bot de wikipédia",
+    "fr:title:vandalisme sur wikipédia",
+    "fr:title:fiabilité de wikipédia",
+    "fr:title:critiques de wikipédia",
+    "fr:title:affaire seigenthaler",
+    "fr:title:biais de genre sur wikipédia",
+    "fr:title:women in red",
+    "fr:title:art+feminism",
+    "fr:title:edit-a-thon",
+    "fr:title:censure de wikipédia",
+    "fr:title:manifestations contre sopa et pipa",
+    "fr:title:monument à wikipédia",
+    "fr:title:fondation wikimédia",
+    "fr:title:mouvement wikimédia",
+    "fr:title:wikimania",
+    "fr:title:florence devouard",
+    "fr:title:sue gardner",
+    "fr:title:katherine maher",
+    "fr:title:mediawiki",
+    "fr:title:wikimedia commons",
+    "fr:title:wiki loves monuments",
+    "fr:title:wiktionnaire",
+    "fr:title:wikibooks",
+    "fr:title:wikiquote",
+    "fr:title:wikisource",
+    "fr:title:wikinews",
+    "fr:title:wikiversité",
+    "fr:title:wikivoyage",
+    "fr:title:wikispecies",
+    "fr:title:wikidata",
+    "fr:title:denny vrandečić",
+    "fr:title:wikipédia abstraite",
+    "fr:title:kiwix",
+    "fr:title:wikipedia zero",
+    "fr:title:wikimédia france",
+    "fr:title:communs",
+    "fr:title:biens communaux",
+    "fr:title:enclosure",
+    "fr:title:tragédie des biens communs",
+    "fr:title:garrett hardin",
+    "fr:title:elinor ostrom",
+    "fr:title:bien collectif",
+    "fr:title:biens communs informationnels",
+    "fr:title:commun numérique",
+    "fr:title:production par les pairs sur la base des biens communs",
+    "fr:title:yochai benkler",
+    "fr:title:la richesse des réseaux",
+    "fr:title:travail collaboratif",
+    "fr:title:intelligence collective",
+    "fr:title:la sagesse des foules",
+    "fr:title:production participative",
+    "fr:title:économie de don",
+    "fr:title:michel bauwens",
+    "fr:title:domaine public (propriété intellectuelle)",
+    "fr:title:journée du domaine public",
+    "fr:title:copyleft",
+    "fr:title:licence de documentation libre gnu",
+    "fr:title:œuvre libre",
+    "fr:title:culture libre",
+    "fr:title:lawrence lessig",
+    "fr:title:culture libre (livre)",
+    "fr:title:creative commons",
+    "fr:title:licences creative commons",
+    "fr:title:culture remix",
+    "fr:title:fair use",
+    "fr:title:liberté de panorama",
+    "fr:title:selfies de singe",
+    "fr:title:aaron swartz",
+    "fr:title:droit d'auteur",
+    "fr:title:partage dans les mêmes conditions",
+    "fr:title:logiciel libre",
+    "fr:title:richard stallman",
+    "fr:title:projet gnu",
+    "fr:title:free software foundation",
+    "fr:title:licence publique générale gnu",
+    "fr:title:open source",
+    "fr:title:open source initiative",
+    "fr:title:eric raymond",
+    "fr:title:la cathédrale et le bazar",
+    "fr:title:linux",
+    "fr:title:linus torvalds",
+    "fr:title:git",
+    "fr:title:debian",
+    "fr:title:apache http server",
+    "fr:title:mozilla (communauté)",
+    "fr:title:mozilla firefox",
+    "fr:title:libreoffice",
+    "fr:title:vlc media player",
+    "fr:title:blender",
+    "fr:title:framasoft",
+    "fr:title:matériel libre",
+    "fr:title:arduino",
+    "fr:title:reprap",
+    "fr:title:fab lab",
+    "fr:title:hackerspace",
+    "fr:title:libre accès (édition scientifique)",
+    "fr:title:open archives initiative",
+    "fr:title:déclaration de berlin sur le libre accès à la connaissance",
+    "fr:title:arxiv",
+    "fr:title:public library of science",
+    "fr:title:directory of open access journals",
+    "fr:title:hal (archive ouverte)",
+    "fr:title:plan s",
+    "fr:title:science ouverte",
+    "fr:title:données ouvertes",
+    "fr:title:open knowledge foundation",
+    "fr:title:web des données",
+    "fr:title:dbpedia",
+    "fr:title:ressources éducatives libres",
+    "fr:title:mit opencourseware",
+    "fr:title:sciences participatives",
+    "fr:title:zooniverse",
+    "fr:title:galaxy zoo",
+    "fr:title:inaturalist",
+    "fr:title:global biodiversity information facility",
+    "fr:title:tela botanica",
+    "fr:title:projet gutenberg",
+    "fr:title:michael hart",
+    "fr:title:distributed proofreaders",
+    "fr:title:internet archive",
+    "fr:title:brewster kahle",
+    "fr:title:wayback machine",
+    "fr:title:open library",
+    "fr:title:librivox",
+    "fr:title:imslp",
+    "fr:title:hathitrust",
+    "fr:title:europeana",
+    "fr:title:digital public library of america",
+    "fr:title:openstreetmap",
+    "fr:title:steve coast",
+    "fr:title:open food facts",
+    "fr:title:common voice",
+    "fr:title:freesound",
+    "fr:title:gallica",
+    "fr:title:h2g2 (site web)",
+    "fr:title:enciclopedia libre universal en español",
+    "fr:title:baidu baike",
+    "fr:title:citizendium",
+    "fr:title:scholarpedia",
+    "fr:title:wikitravel",
+    "fr:title:wikihow",
+    "fr:title:fandom (site web)",
+    "fr:title:uncyclopedia",
+    "fr:title:knol",
+    "fr:title:fork (développement logiciel)",
+    "fr:title:vikidia"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Wikipedia_Monument_2.JPG",
+    "title": "Wikipedia_Monument_2.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg",
+    "title": "Encyclopedie_de_D'Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg"
+   }
+  }
+ ]
+}
