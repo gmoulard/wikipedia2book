@@ -13,6 +13,8 @@ nav_exclude: true
 
 **For adults only (18+):** sexuality and erotic literature.
 
-Books coming soon.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fen%2Fsexuality.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generated (MCP)</span><h4>Sexuality</h4><p class="sub">Body, health, history and society</p><p class="note">Adults only. The words, the body, health and contraception, the history of the subject, the pioneers of sexology, orientations and identities, couples, society and the law, and sexuality in myth and art.</p><p class="note count">180 articles · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fen%2Fsexuality.json">Open</a><a class="yaml" href="catalogue/en/sexuality.yaml">YAML</a></p></div>
+</div>
 
 Photos: Wikimedia Commons and Wikipedia; author and licence on the page of each file. Article texts: CC BY-SA 4.0.
