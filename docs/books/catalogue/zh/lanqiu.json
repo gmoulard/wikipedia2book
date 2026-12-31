@@ -1,0 +1,785 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-zh-lanqiu",
+   "name": "篮球",
+   "book_title": "篮球",
+   "book_subtitle": "体育与游戏：规则、NBA、传奇球星……",
+   "book_author": "由 Wikipedia2Book - MCP 生成",
+   "description": "1891年，篮球诞生在美国的一座体育馆里，后来成为风靡世界的运动。本书介绍规则、NBA、著名球员和各项赛事。",
+   "introduction": "本书条目的选择方式\n本书改编自一本法语的维基百科图书。我们通过维基数据逐一查找法语条目对应的中文条目，去掉没有中文版本、过短或重复的条目，最后留下 79 篇。\n\n第一章从篮球的发明者詹姆斯·奈史密斯讲起，介绍场地、位置和扣篮、三分球、篮板球等基本技术。第二章讲NBA的赛制和几支著名球队。第三章是人物：从乔治·迈肯、比尔·拉塞尔到迈克尔·乔丹和勒布朗·詹姆斯，还有几位著名教练。随后介绍世界杯、奥运会和欧洲的赛事，以及法国的联赛与球员。最后一章收入三人篮球、轮椅篮球、街头篮球和女子篮球。刚开始看球的读者，可以先读第一章，再翻到自己喜欢的球员。\n\n每篇条目的内容\n每篇条目都是维基百科的官方 PDF，与您生成本书当天的内容完全一致，因此不同日期生成的两本书可能有所不同。目录指向每篇条目的第一页，各页均有页码。\n\n照片与诗歌\n首页是效力于芝加哥公牛的迈克尔·乔丹正在上篮，末页是拿着篮球的奈史密斯。结尾选用唐代诗人王维的《寒食城东即事》，诗中写到蹴鞠：球踢得比飞鸟还高。\n\n需要了解的局限\n所选条目并不完整，也没有逐篇从头到尾审读。维基百科由志愿者撰写：对您重要的信息，请依据条目所列的参考资料加以核实。 原书是法语书，所以专设一章介绍法国篮球，而中国的联赛和球员没有收入，您可以自行添加。现役球员的数据和球队的战绩经常变化，请以生成本书当天的条目为准。\n\n修改本书\n在 Wikipedia2Book 中打开本书，可以删除、添加或移动条目，然后生成 PDF，并导出 JSON 文件加以保存。条目文字采用 CC BY-SA 4.0 许可协议；每张照片各有其许可协议，见其文件页面。",
+   "conclusion": "寒食城東即事 — 王維\n\n清溪一道穿桃李，演漾綠蒲涵白芷。\n溪上人家凡幾家，落花半落東流水。\n蹴鞠屢過飛鳥上，鞦韆競出垂楊裏。\n少年分日作遨遊，不用清明兼上巳。\n\n来源：Wikisource, https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E5%9F%8E%E6%9D%B1%E5%8D%B3%E4%BA%8B",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "篮球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "詹姆斯·奈史密斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "走步",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B5%B0%E6%AD%A5",
+     "selected": true
+    },
+    {
+     "title": "籃球場",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B1%83%E7%90%83%E5%A0%B4",
+     "selected": true
+    },
+    {
+     "title": "篮球 (球)",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E7%90%83_%28%E7%90%83%29",
+     "selected": true
+    },
+    {
+     "title": "籃球位置",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B1%83%E7%90%83%E4%BD%8D%E7%BD%AE",
+     "selected": true
+    },
+    {
+     "title": "控球后卫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%8E%A7%E7%90%83%E5%90%8E%E5%8D%AB",
+     "selected": true
+    },
+    {
+     "title": "得分后卫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BE%97%E5%88%86%E5%90%8E%E5%8D%AB",
+     "selected": true
+    },
+    {
+     "title": "小前锋",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E5%89%8D%E9%94%8B",
+     "selected": true
+    },
+    {
+     "title": "中鋒 (籃球)",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%8B%92_%28%E7%B1%83%E7%90%83%29",
+     "selected": true
+    },
+    {
+     "title": "扣篮",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%89%A3%E7%AF%AE",
+     "selected": true
+    },
+    {
+     "title": "三分球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%88%86%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "篮板球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E6%9D%BF%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "助攻 (籃球)",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8A%A9%E6%94%BB_%28%E7%B1%83%E7%90%83%29",
+     "selected": true
+    },
+    {
+     "title": "盖帽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9B%96%E5%B8%BD",
+     "selected": true
+    },
+    {
+     "title": "抢断",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%8A%A2%E6%96%AD",
+     "selected": true
+    },
+    {
+     "title": "运动教练",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BF%90%E5%8A%A8%E6%95%99%E7%BB%83",
+     "selected": true
+    },
+    {
+     "title": "NBA",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/NBA",
+     "selected": true
+    },
+    {
+     "title": "NBA选秀",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/NBA%E9%80%89%E7%A7%80",
+     "selected": true
+    },
+    {
+     "title": "NBA季后赛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/NBA%E5%AD%A3%E5%90%8E%E8%B5%9B",
+     "selected": true
+    },
+    {
+     "title": "NBA总决赛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/NBA%E6%80%BB%E5%86%B3%E8%B5%9B",
+     "selected": true
+    },
+    {
+     "title": "NBA全明星赛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/NBA%E5%85%A8%E6%98%8E%E6%98%9F%E8%B5%9B",
+     "selected": true
+    },
+    {
+     "title": "NBA最有价值球员",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/NBA%E6%9C%80%E6%9C%89%E4%BB%B7%E5%80%BC%E7%90%83%E5%91%98",
+     "selected": true
+    },
+    {
+     "title": "美國籃球協會",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E7%B1%83%E7%90%83%E5%8D%94%E6%9C%83",
+     "selected": true
+    },
+    {
+     "title": "波士顿凯尔特人",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%A3%AB%E9%A1%BF%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "洛杉矶湖人",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6%E6%B9%96%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "芝加哥公牛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8A%9D%E5%8A%A0%E5%93%A5%E5%85%AC%E7%89%9B",
+     "selected": true
+    },
+    {
+     "title": "金州勇士",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B7%9E%E5%8B%87%E5%A3%AB",
+     "selected": true
+    },
+    {
+     "title": "圣安东尼奥马刺",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%E9%A9%AC%E5%88%BA",
+     "selected": true
+    },
+    {
+     "title": "纽约尼克斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E7%BA%A6%E5%B0%BC%E5%85%8B%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "迈阿密热火",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BF%88%E9%98%BF%E5%AF%86%E7%83%AD%E7%81%AB",
+     "selected": true
+    },
+    {
+     "title": "乔治·迈肯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%C2%B7%E8%BF%88%E8%82%AF",
+     "selected": true
+    },
+    {
+     "title": "比尔·拉塞尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%C2%B7%E6%8B%89%E5%A1%9E%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "威尔特·张伯伦",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%B0%94%E7%89%B9%C2%B7%E5%BC%A0%E4%BC%AF%E4%BC%A6",
+     "selected": true
+    },
+    {
+     "title": "杰里·韦斯特",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%B0%E9%87%8C%C2%B7%E9%9F%A6%E6%96%AF%E7%89%B9",
+     "selected": true
+    },
+    {
+     "title": "奥斯卡·罗伯逊",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%8D%A1%C2%B7%E7%BD%97%E4%BC%AF%E9%80%8A",
+     "selected": true
+    },
+    {
+     "title": "卡里姆·阿卜杜勒-贾巴尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%87%8C%E5%A7%86%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92-%E8%B4%BE%E5%B7%B4%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "朱利叶斯·欧文",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%88%A9%E5%8F%B6%E6%96%AF%C2%B7%E6%AC%A7%E6%96%87",
+     "selected": true
+    },
+    {
+     "title": "魔术师约翰逊",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%AD%94%E6%9C%AF%E5%B8%88%E7%BA%A6%E7%BF%B0%E9%80%8A",
+     "selected": true
+    },
+    {
+     "title": "拉里·伯德",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%87%8C%C2%B7%E4%BC%AF%E5%BE%B7",
+     "selected": true
+    },
+    {
+     "title": "迈克尔·乔丹",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BF%88%E5%85%8B%E5%B0%94%C2%B7%E4%B9%94%E4%B8%B9",
+     "selected": true
+    },
+    {
+     "title": "哈基姆·奥拉朱旺",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%9F%BA%E5%A7%86%C2%B7%E5%A5%A5%E6%8B%89%E6%9C%B1%E6%97%BA",
+     "selected": true
+    },
+    {
+     "title": "沙奎尔·奥尼尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E5%A5%8E%E5%B0%94%C2%B7%E5%A5%A5%E5%B0%BC%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "蒂姆·邓肯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E9%82%93%E8%82%AF",
+     "selected": true
+    },
+    {
+     "title": "科比·布莱恩特",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%AF%94%C2%B7%E5%B8%83%E8%8E%B1%E6%81%A9%E7%89%B9",
+     "selected": true
+    },
+    {
+     "title": "勒布朗·詹姆斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8B%92%E5%B8%83%E6%9C%97%C2%B7%E8%A9%B9%E5%A7%86%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "斯蒂芬·库里",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E8%92%82%E8%8A%AC%C2%B7%E5%BA%93%E9%87%8C",
+     "selected": true
+    },
+    {
+     "title": "凯文·杜兰特",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%87%AF%E6%96%87%C2%B7%E6%9D%9C%E5%85%B0%E7%89%B9",
+     "selected": true
+    },
+    {
+     "title": "德克·诺维茨基",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%C2%B7%E8%AF%BA%E7%BB%B4%E8%8C%A8%E5%9F%BA",
+     "selected": true
+    },
+    {
+     "title": "揚尼斯·安戴托昆波",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%8F%9A%E5%B0%BC%E6%96%AF%C2%B7%E5%AE%89%E6%88%B4%E6%89%98%E6%98%86%E6%B3%A2",
+     "selected": true
+    },
+    {
+     "title": "尼古拉·約基奇",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E7%B4%84%E5%9F%BA%E5%A5%87",
+     "selected": true
+    },
+    {
+     "title": "帕特·莱利",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E7%89%B9%C2%B7%E8%8E%B1%E5%88%A9",
+     "selected": true
+    },
+    {
+     "title": "菲尔·杰克逊",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%B0%94%C2%B7%E6%9D%B0%E5%85%8B%E9%80%8A",
+     "selected": true
+    },
+    {
+     "title": "阿诺·奥尔巴赫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%AF%BA%C2%B7%E5%A5%A5%E5%B0%94%E5%B7%B4%E8%B5%AB",
+     "selected": true
+    },
+    {
+     "title": "国际篮球联合会",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%AF%AE%E7%90%83%E8%81%94%E5%90%88%E4%BC%9A",
+     "selected": true
+    },
+    {
+     "title": "世界盃籃球賽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E7%9B%83%E7%B1%83%E7%90%83%E8%B3%BD",
+     "selected": true
+    },
+    {
+     "title": "世界盃女子籃球賽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E7%9B%83%E5%A5%B3%E5%AD%90%E7%B1%83%E7%90%83%E8%B3%BD",
+     "selected": true
+    },
+    {
+     "title": "夏季奥林匹克运动会篮球比赛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A%E7%AF%AE%E7%90%83%E6%AF%94%E8%B5%9B",
+     "selected": true
+    },
+    {
+     "title": "欧洲篮球锦标赛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E7%AF%AE%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B",
+     "selected": true
+    },
+    {
+     "title": "歐洲籃球聯賽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AD%90%E6%B4%B2%E7%B1%83%E7%90%83%E8%81%AF%E8%B3%BD",
+     "selected": true
+    },
+    {
+     "title": "歐洲盃籃球賽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AD%90%E6%B4%B2%E7%9B%83%E7%B1%83%E7%90%83%E8%B3%BD",
+     "selected": true
+    },
+    {
+     "title": "NCAA一级男子篮球锦标赛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/NCAA%E4%B8%80%E7%BA%A7%E7%94%B7%E5%AD%90%E7%AF%AE%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B",
+     "selected": true
+    },
+    {
+     "title": "美國國家男子籃球隊",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E5%AE%B6%E7%94%B7%E5%AD%90%E7%B1%83%E7%90%83%E9%9A%8A",
+     "selected": true
+    },
+    {
+     "title": "1992年夏季奥林匹克运动会篮球比赛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/1992%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A%E7%AF%AE%E7%90%83%E6%AF%94%E8%B5%9B",
+     "selected": true
+    },
+    {
+     "title": "法國籃球甲級聯賽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E7%B1%83%E7%90%83%E7%94%B2%E7%B4%9A%E8%81%AF%E8%B3%BD",
+     "selected": true
+    },
+    {
+     "title": "托尼·帕克",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%B0%BC%C2%B7%E5%B8%95%E5%85%8B",
+     "selected": true
+    },
+    {
+     "title": "伯利斯·迪奥",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E5%88%A9%E6%96%AF%C2%B7%E8%BF%AA%E5%A5%A5",
+     "selected": true
+    },
+    {
+     "title": "尼古拉·巴頓",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%B7%B4%E9%A0%93",
+     "selected": true
+    },
+    {
+     "title": "魯迪·戈貝爾",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%AD%AF%E8%BF%AA%C2%B7%E6%88%88%E8%B2%9D%E7%88%BE",
+     "selected": true
+    },
+    {
+     "title": "維克托·文班亞馬",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E5%85%8B%E6%89%98%C2%B7%E6%96%87%E7%8F%AD%E4%BA%9E%E9%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "利摩日CSP",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%91%A9%E6%97%A5CSP",
+     "selected": true
+    },
+    {
+     "title": "WNBA",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/WNBA",
+     "selected": true
+    },
+    {
+     "title": "3x3籃球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/3x3%E7%B1%83%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "輪椅籃球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BC%AA%E6%A4%85%E7%B1%83%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "街頭籃球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A1%97%E9%A0%AD%E7%B1%83%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "哈林篮球队",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E6%9E%97%E7%AF%AE%E7%90%83%E9%98%9F",
+     "selected": true
+    },
+    {
+     "title": "谢丽尔·斯伍普斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E4%B8%BD%E5%B0%94%C2%B7%E6%96%AF%E4%BC%8D%E6%99%AE%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "莉萨·莱斯利",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8E%89%E8%90%A8%C2%B7%E8%8E%B1%E6%96%AF%E5%88%A9",
+     "selected": true
+    },
+    {
+     "title": "黛安娜·陶乐西",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%BB%9B%E5%AE%89%E5%A8%9C%C2%B7%E9%99%B6%E4%B9%90%E8%A5%BF",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "比赛与规则",
+     "level": 1,
+     "article_keys": [
+      "zh:title:篮球",
+      "zh:title:詹姆斯·奈史密斯",
+      "zh:title:走步",
+      "zh:title:籃球場",
+      "zh:title:篮球 (球)",
+      "zh:title:籃球位置",
+      "zh:title:控球后卫",
+      "zh:title:得分后卫",
+      "zh:title:小前锋",
+      "zh:title:中鋒 (籃球)",
+      "zh:title:扣篮",
+      "zh:title:三分球",
+      "zh:title:篮板球",
+      "zh:title:助攻 (籃球)",
+      "zh:title:盖帽",
+      "zh:title:抢断",
+      "zh:title:运动教练"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "NBA",
+     "level": 1,
+     "article_keys": [
+      "zh:title:nba",
+      "zh:title:nba选秀",
+      "zh:title:nba季后赛",
+      "zh:title:nba总决赛",
+      "zh:title:nba全明星赛",
+      "zh:title:nba最有价值球员",
+      "zh:title:美國籃球協會",
+      "zh:title:波士顿凯尔特人",
+      "zh:title:洛杉矶湖人",
+      "zh:title:芝加哥公牛",
+      "zh:title:金州勇士",
+      "zh:title:圣安东尼奥马刺",
+      "zh:title:纽约尼克斯",
+      "zh:title:迈阿密热火"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "传奇球员与教练",
+     "level": 1,
+     "article_keys": [
+      "zh:title:乔治·迈肯",
+      "zh:title:比尔·拉塞尔",
+      "zh:title:威尔特·张伯伦",
+      "zh:title:杰里·韦斯特",
+      "zh:title:奥斯卡·罗伯逊",
+      "zh:title:卡里姆·阿卜杜勒-贾巴尔",
+      "zh:title:朱利叶斯·欧文",
+      "zh:title:魔术师约翰逊",
+      "zh:title:拉里·伯德",
+      "zh:title:迈克尔·乔丹",
+      "zh:title:哈基姆·奥拉朱旺",
+      "zh:title:沙奎尔·奥尼尔",
+      "zh:title:蒂姆·邓肯",
+      "zh:title:科比·布莱恩特",
+      "zh:title:勒布朗·詹姆斯",
+      "zh:title:斯蒂芬·库里",
+      "zh:title:凯文·杜兰特",
+      "zh:title:德克·诺维茨基",
+      "zh:title:揚尼斯·安戴托昆波",
+      "zh:title:尼古拉·約基奇",
+      "zh:title:帕特·莱利",
+      "zh:title:菲尔·杰克逊",
+      "zh:title:阿诺·奥尔巴赫"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "国际赛事",
+     "level": 1,
+     "article_keys": [
+      "zh:title:国际篮球联合会",
+      "zh:title:世界盃籃球賽",
+      "zh:title:世界盃女子籃球賽",
+      "zh:title:夏季奥林匹克运动会篮球比赛",
+      "zh:title:欧洲篮球锦标赛",
+      "zh:title:歐洲籃球聯賽",
+      "zh:title:歐洲盃籃球賽",
+      "zh:title:ncaa一级男子篮球锦标赛",
+      "zh:title:美國國家男子籃球隊",
+      "zh:title:1992年夏季奥林匹克运动会篮球比赛"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "法国篮球",
+     "level": 1,
+     "article_keys": [
+      "zh:title:法國籃球甲級聯賽",
+      "zh:title:托尼·帕克",
+      "zh:title:伯利斯·迪奥",
+      "zh:title:尼古拉·巴頓",
+      "zh:title:魯迪·戈貝爾",
+      "zh:title:維克托·文班亞馬",
+      "zh:title:利摩日csp"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "其他打法与女子篮球",
+     "level": 1,
+     "article_keys": [
+      "zh:title:wnba",
+      "zh:title:3x3籃球",
+      "zh:title:輪椅籃球",
+      "zh:title:街頭籃球",
+      "zh:title:哈林篮球队",
+      "zh:title:谢丽尔·斯伍普斯",
+      "zh:title:莉萨·莱斯利",
+      "zh:title:黛安娜·陶乐西"
+     ]
+    }
+   ],
+   "article_order": [
+    "zh:title:篮球",
+    "zh:title:詹姆斯·奈史密斯",
+    "zh:title:走步",
+    "zh:title:籃球場",
+    "zh:title:篮球 (球)",
+    "zh:title:籃球位置",
+    "zh:title:控球后卫",
+    "zh:title:得分后卫",
+    "zh:title:小前锋",
+    "zh:title:中鋒 (籃球)",
+    "zh:title:扣篮",
+    "zh:title:三分球",
+    "zh:title:篮板球",
+    "zh:title:助攻 (籃球)",
+    "zh:title:盖帽",
+    "zh:title:抢断",
+    "zh:title:运动教练",
+    "zh:title:nba",
+    "zh:title:nba选秀",
+    "zh:title:nba季后赛",
+    "zh:title:nba总决赛",
+    "zh:title:nba全明星赛",
+    "zh:title:nba最有价值球员",
+    "zh:title:美國籃球協會",
+    "zh:title:波士顿凯尔特人",
+    "zh:title:洛杉矶湖人",
+    "zh:title:芝加哥公牛",
+    "zh:title:金州勇士",
+    "zh:title:圣安东尼奥马刺",
+    "zh:title:纽约尼克斯",
+    "zh:title:迈阿密热火",
+    "zh:title:乔治·迈肯",
+    "zh:title:比尔·拉塞尔",
+    "zh:title:威尔特·张伯伦",
+    "zh:title:杰里·韦斯特",
+    "zh:title:奥斯卡·罗伯逊",
+    "zh:title:卡里姆·阿卜杜勒-贾巴尔",
+    "zh:title:朱利叶斯·欧文",
+    "zh:title:魔术师约翰逊",
+    "zh:title:拉里·伯德",
+    "zh:title:迈克尔·乔丹",
+    "zh:title:哈基姆·奥拉朱旺",
+    "zh:title:沙奎尔·奥尼尔",
+    "zh:title:蒂姆·邓肯",
+    "zh:title:科比·布莱恩特",
+    "zh:title:勒布朗·詹姆斯",
+    "zh:title:斯蒂芬·库里",
+    "zh:title:凯文·杜兰特",
+    "zh:title:德克·诺维茨基",
+    "zh:title:揚尼斯·安戴托昆波",
+    "zh:title:尼古拉·約基奇",
+    "zh:title:帕特·莱利",
+    "zh:title:菲尔·杰克逊",
+    "zh:title:阿诺·奥尔巴赫",
+    "zh:title:国际篮球联合会",
+    "zh:title:世界盃籃球賽",
+    "zh:title:世界盃女子籃球賽",
+    "zh:title:夏季奥林匹克运动会篮球比赛",
+    "zh:title:欧洲篮球锦标赛",
+    "zh:title:歐洲籃球聯賽",
+    "zh:title:歐洲盃籃球賽",
+    "zh:title:ncaa一级男子篮球锦标赛",
+    "zh:title:美國國家男子籃球隊",
+    "zh:title:1992年夏季奥林匹克运动会篮球比赛",
+    "zh:title:法國籃球甲級聯賽",
+    "zh:title:托尼·帕克",
+    "zh:title:伯利斯·迪奥",
+    "zh:title:尼古拉·巴頓",
+    "zh:title:魯迪·戈貝爾",
+    "zh:title:維克托·文班亞馬",
+    "zh:title:利摩日csp",
+    "zh:title:wnba",
+    "zh:title:3x3籃球",
+    "zh:title:輪椅籃球",
+    "zh:title:街頭籃球",
+    "zh:title:哈林篮球队",
+    "zh:title:谢丽尔·斯伍普斯",
+    "zh:title:莉萨·莱斯利",
+    "zh:title:黛安娜·陶乐西"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}

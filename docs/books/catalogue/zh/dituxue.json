@@ -1,0 +1,664 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-zh-dituxue",
+   "name": "地图学",
+   "book_title": "地图学",
+   "book_subtitle": "历史：地图、经纬度、投影、卫星定位……",
+   "book_author": "由 Wikipedia2Book - MCP 生成",
+   "description": "画地图，就是弄清自己身在何处。从托勒密到全球定位系统，本书讲述人们怎样把圆形的地球画在平面上。",
+   "introduction": "本书条目的选择方式\n本书改编自一本法语的维基百科图书。我们通过维基数据逐一查找法语条目对应的中文条目，去掉没有中文版本、过短或重复的条目，又删去与地图关系不大的条目，最后留下 64 篇。原书中有几章剩下的条目很少，我们把它们合并在一起。\n\n第一章介绍地图、地球仪和方位等基本概念。第二章讲历史：托勒密、中世纪的TO地图、波特兰型海图，直到墨卡托和卡西尼地图。第三、四章讲怎样确定位置，从经度难题与时钟讲到卫星导航。接着两章专讲地图投影：球面无法不变形地展开成平面，每种投影都要有所取舍。最后两章介绍地形图、海图、天气图等不同用途的地图，以及今天的数字地图。对数学不感兴趣的读者，可以跳过投影两章。\n\n每篇条目的内容\n每篇条目都是维基百科的官方 PDF，与您生成本书当天的内容完全一致，因此不同日期生成的两本书可能有所不同。目录指向每篇条目的第一页，各页均有页码。\n\n照片与诗歌\n首页是《大明混一图》，末页是用卫星影像制成的墨卡托投影世界地图。结尾选用唐诗《登鹳雀楼》：想要看得更远，就要再登上一层楼。\n\n需要了解的局限\n所选条目并不完整，也没有逐篇从头到尾审读。维基百科由志愿者撰写：对您重要的信息，请依据条目所列的参考资料加以核实。 原书偏重欧洲的制图历史，中国古代地图的条目没有收入，封面的《大明混一图》也没有专门的条目，需要您自己添加。\n\n修改本书\n在 Wikipedia2Book 中打开本书，可以删除、添加或移动条目，然后生成 PDF，并导出 JSON 文件加以保存。条目文字采用 CC BY-SA 4.0 许可协议；每张照片各有其许可协议，见其文件页面。",
+   "conclusion": "登鸛雀樓 — 王之渙\n\n白日依山盡，黃河入海流。\n欲窮千里目，更上一層樓。\n\n来源：Wikisource, https://zh.wikisource.org/wiki/%E7%99%BB%E9%B8%9B%E9%9B%80%E6%A8%93_(%E7%8E%8B%E4%B9%8B%E6%B8%99)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "地图学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9B%BE%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "地图",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9B%BE",
+     "selected": true
+    },
+    {
+     "title": "地球儀",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E5%84%80",
+     "selected": true
+    },
+    {
+     "title": "世界地图",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%9C%B0%E5%9B%BE",
+     "selected": true
+    },
+    {
+     "title": "方位圈",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B9%E4%BD%8D%E5%9C%88",
+     "selected": true
+    },
+    {
+     "title": "北",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8C%97",
+     "selected": true
+    },
+    {
+     "title": "西半球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8D%8A%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "地理学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "地圖學歷史",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9C%96%E5%AD%B8%E6%AD%B7%E5%8F%B2",
+     "selected": true
+    },
+    {
+     "title": "TO地圖",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/TO%E5%9C%B0%E5%9C%96",
+     "selected": true
+    },
+    {
+     "title": "穆罕默德·伊德里西",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%C2%B7%E4%BC%8A%E5%BE%B7%E9%87%8C%E8%A5%BF",
+     "selected": true
+    },
+    {
+     "title": "波特蘭型海圖",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E7%89%B9%E8%98%AD%E5%9E%8B%E6%B5%B7%E5%9C%96",
+     "selected": true
+    },
+    {
+     "title": "馬略卡製圖學派",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%95%A5%E5%8D%A1%E8%A3%BD%E5%9C%96%E5%AD%B8%E6%B4%BE",
+     "selected": true
+    },
+    {
+     "title": "欧多克索斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%A4%9A%E5%85%8B%E7%B4%A2%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "地平說",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%B9%B3%E8%AA%AA",
+     "selected": true
+    },
+    {
+     "title": "克劳狄乌斯·托勒密",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8A%B3%E7%8B%84%E4%B9%8C%E6%96%AF%C2%B7%E6%89%98%E5%8B%92%E5%AF%86",
+     "selected": true
+    },
+    {
+     "title": "格拉杜斯·墨卡托",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E6%9D%9C%E6%96%AF%C2%B7%E5%A2%A8%E5%8D%A1%E6%89%98",
+     "selected": true
+    },
+    {
+     "title": "卡西尼地图",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%A5%BF%E5%B0%BC%E5%9C%B0%E5%9B%BE",
+     "selected": true
+    },
+    {
+     "title": "愛德華·賴特 (數學家)",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%8F%AF%C2%B7%E8%B3%B4%E7%89%B9_%28%E6%95%B8%E5%AD%B8%E5%AE%B6%29",
+     "selected": true
+    },
+    {
+     "title": "地理坐标系",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%9D%90%E6%A0%87%E7%B3%BB",
+     "selected": true
+    },
+    {
+     "title": "纬度",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BA%AC%E5%BA%A6",
+     "selected": true
+    },
+    {
+     "title": "纬线",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BA%AC%E7%BA%BF",
+     "selected": true
+    },
+    {
+     "title": "经度",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E5%BA%A6",
+     "selected": true
+    },
+    {
+     "title": "地理極點",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E6%A5%B5%E9%BB%9E",
+     "selected": true
+    },
+    {
+     "title": "格林尼治子午線",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97%E5%B0%BC%E6%B2%BB%E5%AD%90%E5%8D%88%E7%B7%9A",
+     "selected": true
+    },
+    {
+     "title": "南极点",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%9E%81%E7%82%B9",
+     "selected": true
+    },
+    {
+     "title": "經度獎",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B6%93%E5%BA%A6%E7%8D%8E",
+     "selected": true
+    },
+    {
+     "title": "恒向线",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%81%92%E5%90%91%E7%BA%BF",
+     "selected": true
+    },
+    {
+     "title": "時鐘",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%99%82%E9%90%98",
+     "selected": true
+    },
+    {
+     "title": "全球定位系统",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E5%AE%9A%E4%BD%8D%E7%B3%BB%E7%BB%9F",
+     "selected": true
+    },
+    {
+     "title": "同时定位与地图构建",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%90%8C%E6%97%B6%E5%AE%9A%E4%BD%8D%E4%B8%8E%E5%9C%B0%E5%9B%BE%E6%9E%84%E5%BB%BA",
+     "selected": true
+    },
+    {
+     "title": "氣旋全球導航衛星系統",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B0%A3%E6%97%8B%E5%85%A8%E7%90%83%E5%B0%8E%E8%88%AA%E8%A1%9B%E6%98%9F%E7%B3%BB%E7%B5%B1",
+     "selected": true
+    },
+    {
+     "title": "地图投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9B%BE%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "正投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "麥卡托投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%BA%A5%E5%8D%A1%E6%89%98%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "通用横轴墨卡托投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%80%9A%E7%94%A8%E6%A8%AA%E8%BD%B4%E5%A2%A8%E5%8D%A1%E6%89%98%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "高尔-彼得斯投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%B0%94-%E5%BD%BC%E5%BE%97%E6%96%AF%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "等距長方投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AD%89%E8%B7%9D%E9%95%B7%E6%96%B9%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "兰伯特等角圆锥投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E4%BC%AF%E7%89%B9%E7%AD%89%E8%A7%92%E5%9C%86%E9%94%A5%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "彭纳投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BD%AD%E7%BA%B3%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "維爾納投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E7%88%BE%E7%B4%8D%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "球極平面投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%90%83%E6%A5%B5%E5%B9%B3%E9%9D%A2%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "罗宾森投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%AE%BE%E6%A3%AE%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "平等地球投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E7%AD%89%E5%9C%B0%E7%90%83%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "戴美克森氏地圖投影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%88%B4%E7%BE%8E%E5%85%8B%E6%A3%AE%E6%B0%8F%E5%9C%B0%E5%9C%96%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "Authagraph",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/Authagraph",
+     "selected": true
+    },
+    {
+     "title": "地形图",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%BD%A2%E5%9B%BE",
+     "selected": true
+    },
+    {
+     "title": "地质图",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E8%B4%A8%E5%9B%BE",
+     "selected": true
+    },
+    {
+     "title": "海图",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%9B%BE",
+     "selected": true
+    },
+    {
+     "title": "道路地圖",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%81%93%E8%B7%AF%E5%9C%B0%E5%9C%96",
+     "selected": true
+    },
+    {
+     "title": "经纬汇合工程",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E7%BA%AC%E6%B1%87%E5%90%88%E5%B7%A5%E7%A8%8B",
+     "selected": true
+    },
+    {
+     "title": "专题地图",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%93%E9%A2%98%E5%9C%B0%E5%9B%BE",
+     "selected": true
+    },
+    {
+     "title": "示意地圖",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A4%BA%E6%84%8F%E5%9C%B0%E5%9C%96",
+     "selected": true
+    },
+    {
+     "title": "天氣圖",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B0%A3%E5%9C%96",
+     "selected": true
+    },
+    {
+     "title": "繪畫地圖",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B9%AA%E7%95%AB%E5%9C%B0%E5%9C%96",
+     "selected": true
+    },
+    {
+     "title": "星曆表",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%9B%86%E8%A1%A8",
+     "selected": true
+    },
+    {
+     "title": "火星全球探勘者號",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E5%85%A8%E7%90%83%E6%8E%A2%E5%8B%98%E8%80%85%E8%99%9F",
+     "selected": true
+    },
+    {
+     "title": "地理信息系统",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F",
+     "selected": true
+    },
+    {
+     "title": "地球空间信息科学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E7%A9%BA%E9%97%B4%E4%BF%A1%E6%81%AF%E7%A7%91%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "網路地圖服務",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E8%B7%AF%E5%9C%B0%E5%9C%96%E6%9C%8D%E5%8B%99",
+     "selected": true
+    },
+    {
+     "title": "Bing Maps",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/Bing_Maps",
+     "selected": true
+    },
+    {
+     "title": "Google地球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/Google%E5%9C%B0%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "陸地衛星計畫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%99%B8%E5%9C%B0%E8%A1%9B%E6%98%9F%E8%A8%88%E7%95%AB",
+     "selected": true
+    },
+    {
+     "title": "美國國家地理空間情報局",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E5%AE%B6%E5%9C%B0%E7%90%86%E7%A9%BA%E9%96%93%E6%83%85%E5%A0%B1%E5%B1%80",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "什么是地图",
+     "level": 1,
+     "article_keys": [
+      "zh:title:地图学",
+      "zh:title:地图",
+      "zh:title:地球儀",
+      "zh:title:世界地图",
+      "zh:title:方位圈",
+      "zh:title:北",
+      "zh:title:西半球",
+      "zh:title:地理学"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "从最早的地图到大航海时代",
+     "level": 1,
+     "article_keys": [
+      "zh:title:地圖學歷史",
+      "zh:title:to地圖",
+      "zh:title:穆罕默德·伊德里西",
+      "zh:title:波特蘭型海圖",
+      "zh:title:馬略卡製圖學派",
+      "zh:title:欧多克索斯",
+      "zh:title:地平說",
+      "zh:title:克劳狄乌斯·托勒密",
+      "zh:title:格拉杜斯·墨卡托",
+      "zh:title:卡西尼地图",
+      "zh:title:愛德華·賴特 (數學家)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "纬度、经度与坐标",
+     "level": 1,
+     "article_keys": [
+      "zh:title:地理坐标系",
+      "zh:title:纬度",
+      "zh:title:纬线",
+      "zh:title:经度",
+      "zh:title:地理極點",
+      "zh:title:格林尼治子午線",
+      "zh:title:南极点",
+      "zh:title:經度獎",
+      "zh:title:恒向线",
+      "zh:title:時鐘"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "卫星定位",
+     "level": 1,
+     "article_keys": [
+      "zh:title:全球定位系统",
+      "zh:title:同时定位与地图构建",
+      "zh:title:氣旋全球導航衛星系統"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "墨卡托与圆柱投影",
+     "level": 1,
+     "article_keys": [
+      "zh:title:地图投影",
+      "zh:title:正投影",
+      "zh:title:麥卡托投影",
+      "zh:title:通用横轴墨卡托投影",
+      "zh:title:高尔-彼得斯投影",
+      "zh:title:等距長方投影"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "其他地图投影",
+     "level": 1,
+     "article_keys": [
+      "zh:title:兰伯特等角圆锥投影",
+      "zh:title:彭纳投影",
+      "zh:title:維爾納投影",
+      "zh:title:球極平面投影",
+      "zh:title:罗宾森投影",
+      "zh:title:平等地球投影",
+      "zh:title:戴美克森氏地圖投影",
+      "zh:title:authagraph"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "各种用途的地图",
+     "level": 1,
+     "article_keys": [
+      "zh:title:地形图",
+      "zh:title:地质图",
+      "zh:title:海图",
+      "zh:title:道路地圖",
+      "zh:title:经纬汇合工程",
+      "zh:title:专题地图",
+      "zh:title:示意地圖",
+      "zh:title:天氣圖",
+      "zh:title:繪畫地圖"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "数字地图与地理信息",
+     "level": 1,
+     "article_keys": [
+      "zh:title:星曆表",
+      "zh:title:火星全球探勘者號",
+      "zh:title:地理信息系统",
+      "zh:title:地球空间信息科学",
+      "zh:title:網路地圖服務",
+      "zh:title:bing maps",
+      "zh:title:google地球",
+      "zh:title:陸地衛星計畫",
+      "zh:title:美國國家地理空間情報局"
+     ]
+    }
+   ],
+   "article_order": [
+    "zh:title:地图学",
+    "zh:title:地图",
+    "zh:title:地球儀",
+    "zh:title:世界地图",
+    "zh:title:方位圈",
+    "zh:title:北",
+    "zh:title:西半球",
+    "zh:title:地理学",
+    "zh:title:地圖學歷史",
+    "zh:title:to地圖",
+    "zh:title:穆罕默德·伊德里西",
+    "zh:title:波特蘭型海圖",
+    "zh:title:馬略卡製圖學派",
+    "zh:title:欧多克索斯",
+    "zh:title:地平說",
+    "zh:title:克劳狄乌斯·托勒密",
+    "zh:title:格拉杜斯·墨卡托",
+    "zh:title:卡西尼地图",
+    "zh:title:愛德華·賴特 (數學家)",
+    "zh:title:地理坐标系",
+    "zh:title:纬度",
+    "zh:title:纬线",
+    "zh:title:经度",
+    "zh:title:地理極點",
+    "zh:title:格林尼治子午線",
+    "zh:title:南极点",
+    "zh:title:經度獎",
+    "zh:title:恒向线",
+    "zh:title:時鐘",
+    "zh:title:全球定位系统",
+    "zh:title:同时定位与地图构建",
+    "zh:title:氣旋全球導航衛星系統",
+    "zh:title:地图投影",
+    "zh:title:正投影",
+    "zh:title:麥卡托投影",
+    "zh:title:通用横轴墨卡托投影",
+    "zh:title:高尔-彼得斯投影",
+    "zh:title:等距長方投影",
+    "zh:title:兰伯特等角圆锥投影",
+    "zh:title:彭纳投影",
+    "zh:title:維爾納投影",
+    "zh:title:球極平面投影",
+    "zh:title:罗宾森投影",
+    "zh:title:平等地球投影",
+    "zh:title:戴美克森氏地圖投影",
+    "zh:title:authagraph",
+    "zh:title:地形图",
+    "zh:title:地质图",
+    "zh:title:海图",
+    "zh:title:道路地圖",
+    "zh:title:经纬汇合工程",
+    "zh:title:专题地图",
+    "zh:title:示意地圖",
+    "zh:title:天氣圖",
+    "zh:title:繪畫地圖",
+    "zh:title:星曆表",
+    "zh:title:火星全球探勘者號",
+    "zh:title:地理信息系统",
+    "zh:title:地球空间信息科学",
+    "zh:title:網路地圖服務",
+    "zh:title:bing maps",
+    "zh:title:google地球",
+    "zh:title:陸地衛星計畫",
+    "zh:title:美國國家地理空間情報局"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Da-ming-hun-yi-tu.jpg",
+    "title": "Da-ming-hun-yi-tu.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}
