@@ -16,7 +16,7 @@ Ez a könyvtár kétféle könyvet tartalmaz.
 A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa meg ugyanezt a licencet); minden fotó licence a saját fájloldalán szerepel. Válasszon témát.
 
 <div class="stats">
-<div markdown="span">**9 könyv** generált</div>
+<div markdown="span">**10 könyv** generált</div>
 <div markdown="span">**193 könyv** a közreműködőktől</div>
 </div>
 
@@ -46,7 +46,7 @@ A szócikkek szövege CC BY-SA 4.0 licencű (jelölje meg a forrást, és tartsa
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Művészet</h4></a><p>11 könyv</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Zene és előadó-művészet</h4></a><p>7 könyv</p></div>
 <div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Ételek és italok</h4></a><p>10 könyv</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sport és játékok</h4></a><p>4 könyv</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sport és játékok</h4></a><p>5 könyv</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Szabadidő és gyűjtemények</h4></a><p>3 könyv</p></div>
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Találmányok, kézművesség és mesterségek</h4></a><p>2 könyv</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Felnőtteknek (18+): szexualitás és erotikus irodalom</h4></a><p>0 könyv</p></div>
