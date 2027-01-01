@@ -73,6 +73,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [?] |
 | LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [?] claude/zealous-fermi-gzczyj |
 | LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [?] claude/zealous-fermi-gzczyj |
+| LOT-65 | Lien Wikipedia2Book dans les modèles de livre des wikis | TODO-1jan27-17:08-851, TODO-1jan27-17:08-198, TODO-1jan27-17:08-706, TODO-1jan27-17:08-698, TODO-1jan27-17:08-395, TODO-1jan27-17:08-696, TODO-1jan27-17:08-460 | aucun | [ ] |
 
 ## 0. Suivi et statistiques
 
@@ -172,6 +173,13 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-09:54-482](item/TODO-30dec26-09h54-482.md)**: Bibliothèque en ukrainien : les livres existants des contributeurs (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [~] **[TODO-30dec26-09:54-316](item/TODO-30dec26-09h54-316.md)**: Bibliothèque en hongrois : les livres existants des contributeurs (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [~] **[TODO-30dec26-16:50-607](item/TODO-30dec26-16h50-607.md)**: Livres générés (MCP) en turc : 10 livres (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-38.
+- [ ] **[TODO-1jan27-17:08-851](item/TODO-1jan27-17h08-851.md)**: Lien Wikipedia2Book dans les modèles de livre : relevé par langue et contrôle des wikis non joignables (demande du 01/01/2027). Dépend de : aucune.
+- [ ] **[TODO-1jan27-17:08-198](item/TODO-1jan27-17h08-198.md)**: Lien Wikipedia2Book dans le modèle de livre italien (it) : proposition en page de discussion (demande du 01/01/2027). Dépend de : aucune.
+- [ ] **[TODO-1jan27-17:08-706](item/TODO-1jan27-17h08-706.md)**: Lien Wikipedia2Book dans le modèle de livre allemand (de) : demande en page de discussion (demande du 01/01/2027). Dépend de : aucune.
+- [ ] **[TODO-1jan27-17:08-698](item/TODO-1jan27-17h08-698.md)**: Lien Wikipedia2Book dans les modèles de livre portugais, néerlandais, tchèque et indonésien (pt, nl, cs, id) (demande du 01/01/2027). Dépend de : TODO-1jan27-17:08-851.
+- [ ] **[TODO-1jan27-17:08-395](item/TODO-1jan27-17h08-395.md)**: Lien Wikipedia2Book dans les modèles de livre russe, turc, hongrois, ukrainien, polonais et vietnamien (ru, tr, hu, uk, pl, vi) (demande du 01/01/2027). Dépend de : TODO-1jan27-17:08-851.
+- [ ] **[TODO-1jan27-17:08-696](item/TODO-1jan27-17h08-696.md)**: Lien Wikipedia2Book dans les modèles de livre arabe et persan (ar, fa) (demande du 01/01/2027). Dépend de : TODO-1jan27-17:08-851.
+- [ ] **[TODO-1jan27-17:08-460](item/TODO-1jan27-17h08-460.md)**: Lien Wikipedia2Book dans les modèles de livre des autres Wikipédias et des projets frères (demande du 01/01/2027). Dépend de : TODO-1jan27-17:08-698, TODO-1jan27-17:08-395, TODO-1jan27-17:08-696.
 
 ## 2. Améliorations possibles
 
