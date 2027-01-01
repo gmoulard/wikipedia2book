@@ -11,6 +11,15 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
+<!-- contributeurs -->
+## Katkıcıların kitapları
+
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AKriptocu%2FKitaplar%2FHayvanlar"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/African_Buffalo.JPG?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Hayvanlar</h4><p class="sub">Mandadan zürafaya</p><p class="note">Yetmiş hayvan: yaban hayvanları ve çiftlik hayvanları.</p><p class="note count">70 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Kriptocu/Kitaplar/Hayvanlar">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AKriptocu%2FKitaplar%2FHayvanlar">Aç</a></p></div>
+</div>
+
+## Üretilen kitaplar
+<!-- /contributeurs -->
 <div class="grid">
 <div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fbuyuk-kediler.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Büyük Kediler</h4><p class="sub">Aslanlar, kaplanlar, parslar ve akrabaları</p><p class="note">Aslan, kaplan, pars, jaguar, çita ve puma: türler, kılıç dişli atalar, koruma çalışmaları, sanattaki ve öykülerdeki yerleri.</p><p class="note count">99 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fbuyuk-kediler.json">Aç</a><a class="yaml" href="catalogue/tr/buyuk-kediler.yaml">YAML</a></p></div>
 </div>
