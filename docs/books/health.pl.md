@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADwgm%2FKsi%25C4%2585%25C5%25BCki%2FSpektrum_autystyczne"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Autism-stacking-cans_edit.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Spektrum autystyczne</h4><p class="sub">Zaburzenia i pojęcia pokrewne</p><p class="note">Artykuły o autyzmie, zespole Aspergera i zagadnieniach z nimi związanych.</p><p class="note count">39 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Dwgm/Ksi%C4%85%C5%BCki/Spektrum_autystyczne">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADwgm%2FKsi%25C4%2585%25C5%25BCki%2FSpektrum_autystyczne">Otwórz</a></p></div>
 </div>
 
+## Książki wygenerowane
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fmozg-i-neuronauki.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Wygenerowana (MCP)</span><h4>Mózg i neuronauki</h4><p class="sub">Neurony, pamięć i choroby układu nerwowego</p><p class="note">Budowa mózgu, komórki nerwowe, neuroprzekaźniki, pamięć i choroby neurologiczne.</p><p class="note count">48 artykułów · 1 tom</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fmozg-i-neuronauki.json">Otwórz</a><a class="yaml" href="catalogue/pl/mozg-i-neuronauki.yaml">YAML</a></p></div>
+</div>
+
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

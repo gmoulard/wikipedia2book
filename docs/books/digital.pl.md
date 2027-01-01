@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ABogmis%2FKsi%25C4%2585%25C5%25BCki%2FHistoria_informatyki_i_internetu"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Historia informatyki i internetu</h4><p class="sub">Od XVII wieku do 2000 roku</p><p class="note">Informatyka rok po roku oraz dzieje internetu, także w Polsce.</p><p class="note count">76 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Bogmis/Ksi%C4%85%C5%BCki/Historia_informatyki_i_internetu">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ABogmis%2FKsi%25C4%2585%25C5%25BCki%2FHistoria_informatyki_i_internetu">Otwórz</a></p></div>
 </div>
 
+## Książki wygenerowane
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Felektronika.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Wygenerowana (MCP)</span><h4>Elektronika</h4><p class="sub">Od prawa Ohma do układów scalonych</p><p class="note">Prąd i obwody, elementy, półprzewodniki, wzmacniacze i technika cyfrowa.</p><p class="note count">53 artykuły · 1 tom</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Felektronika.json">Otwórz</a><a class="yaml" href="catalogue/pl/elektronika.yaml">YAML</a></p></div>
+</div>
+
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

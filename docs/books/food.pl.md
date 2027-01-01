@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fkuchnia-wloska.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Wygenerowana (MCP)</span><h4>Kuchnia włoska</h4><p class="sub">Makarony, sery, wina i desery</p><p class="note">Pizza, makarony, sery, wędliny, sosy, słodycze i wina z Włoch.</p><p class="note count">55 artykułów · 1 tom</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fkuchnia-wloska.json">Otwórz</a><a class="yaml" href="catalogue/pl/kuchnia-wloska.yaml">YAML</a></p></div>
+</div>
 
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

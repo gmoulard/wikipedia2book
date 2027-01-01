@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fwielkie-koty.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Wygenerowana (MCP)</span><h4>Wielkie koty</h4><p class="sub">Lew, tygrys, lampart i ich krewni</p><p class="note">Gatunki i podgatunki wielkich kotów, kotowate wymarłe i miejsca, gdzie się je chroni.</p><p class="note count">46 artykułów · 1 tom</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fwielkie-koty.json">Otwórz</a><a class="yaml" href="catalogue/pl/wielkie-koty.yaml">YAML</a></p></div>
+</div>
 
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

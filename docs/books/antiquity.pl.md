@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADurski%2FKsi%25C4%2585%25C5%25BCki%2FPompeje"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roman_fresco_Villa_dei_Misteri_Pompeii_003.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Pompeje</h4><p class="sub">Materiały z Wikipedii</p><p class="note">Świątynie, domy, amfiteatr i malarstwo zasypanego miasta.</p><p class="note count">15 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Durski/Ksi%C4%85%C5%BCki/Pompeje">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADurski%2FKsi%25C4%2585%25C5%25BCki%2FPompeje">Otwórz</a></p></div>
 </div>
 
+## Książki wygenerowane
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fmezopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Wygenerowana (MCP)</span><h4>Mezopotamia</h4><p class="sub">Sumer, Akad, Babilon i Asyria</p><p class="note">Miasta między Tygrysem a Eufratem, ich władcy, pismo, bogowie i eposy.</p><p class="note count">61 artykułów · 1 tom</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Fmezopotamia.json">Otwórz</a><a class="yaml" href="catalogue/pl/mezopotamia.yaml">YAML</a></p></div>
+</div>
+
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

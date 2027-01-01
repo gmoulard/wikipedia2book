@@ -1,0 +1,544 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pl-elektronika",
+   "name": "Elektronika",
+   "book_title": "Elektronika",
+   "book_subtitle": "Od prawa Ohma do układów scalonych",
+   "book_author": "Wygenerowano przez Wikipedia2Book - MCP",
+   "description": "Prąd i obwody, elementy, półprzewodniki, wzmacniacze i technika cyfrowa.",
+   "introduction": "Jak wybrano artykuły do tej książki\nKsiążka wprowadza w elektronikę za pomocą artykułów polskiej Wikipedii. Temat wzięto z francuskiej książki tej biblioteki, a artykuły wyszukano w polskiej Wikipedii i wybrano automatycznie na podstawie tytułów.\n\nZaczyna się od praw obwodów, potem idą elementy i półprzewodniki, wzmacniacze, układy cyfrowe oraz kilku twórców.\n\nCo zawiera każdy artykuł\nKażdy artykuł to oficjalny plik PDF Wikipedii, bez zmian, w postaci z dnia wygenerowania książki, dlatego dwa egzemplarze z różnych dni mogą się różnić. Spis treści prowadzi do pierwszej strony każdego artykułu, a strony są numerowane.\n\nZdjęcia i wiersz\nZdjęcia na okładce i na ostatniej stronie pochodzą z książki francuskiej. Książkę zamyka sonet „Burza” Adama Mickiewicza; nie mówi o elektronice, ale o żywiole, który ludzie długo próbowali zrozumieć.\n\nO czym warto pamiętać\nWybór nie jest pełny, a artykuły nie zostały przeczytane od początku do końca. Wikipedię piszą wolontariusze: ważne dla siebie informacje sprawdzaj w podanych źródłach. Książka nie jest kursem: brak w niej zadań i schematów do budowy. Listę artykułów możesz dowolnie uzupełnić.\n\nJak zmienić tę książkę\nOtwórz ją w Wikipedia2Book, aby usunąć, dodać lub przenieść artykuły, a następnie wygeneruj plik PDF i wyeksportuj plik JSON, aby ją zachować. Teksty artykułów są dostępne na licencji CC BY-SA 4.0; każde zdjęcie ma własną licencję, podaną na stronie pliku.",
+   "conclusion": "Burza — Adam Mickiewicz\n\nZdarto żagle, ster prysnął, ryk wód, szum zawiei,\nGłosy trwożnej gromady, pomp złowieszcze jęki,\nOstatnie liny majtkom wyrwały się z ręki,\nSłońce krwawo zachodzi, z niem reszta nadziei.\nWicher z tryumfem zawył, a na mokre góry,\nWznoszące się piętrami z morskiego odmętu,\nWstąpił jenijusz śmierci i szedł do okrętu,\nJak żołnierz, szturmujący w połamane mury.\nCi leżą napół martwi, ów załamał dłonie,\nTen w objęcia przyjaciół, żegnając się, pada,\nCi modlą się przed śmiercią, aby śmierć odegnać.\nJeden podróżny siedział w milczeniu na stronie\nI pomyślił: «Szczęśliwy, kto siły postrada,\nAlbo modlić się umie, lub ma z kim się żegnać.»\n\nŹródło: Wikisource, https://pl.wikisource.org/wiki/Burza_(Mickiewicz%2C_1929)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Elektronika",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Elektronika",
+     "selected": true
+    },
+    {
+     "title": "Prąd elektryczny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pr%C4%85d_elektryczny",
+     "selected": true
+    },
+    {
+     "title": "Napięcie elektryczne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Napi%C4%99cie_elektryczne",
+     "selected": true
+    },
+    {
+     "title": "Ładunek elektryczny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/%C5%81adunek_elektryczny",
+     "selected": true
+    },
+    {
+     "title": "Natężenie prądu elektrycznego",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Nat%C4%99%C5%BCenie_pr%C4%85du_elektrycznego",
+     "selected": true
+    },
+    {
+     "title": "Obwód elektryczny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Obw%C3%B3d_elektryczny",
+     "selected": true
+    },
+    {
+     "title": "Prawo Ohma",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Prawo_Ohma",
+     "selected": true
+    },
+    {
+     "title": "Prawa Kirchhoffa (elektryczność)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Prawa_Kirchhoffa_%28elektryczno%C5%9B%C4%87%29",
+     "selected": true
+    },
+    {
+     "title": "Twierdzenie Thévenina",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Twierdzenie_Th%C3%A9venina",
+     "selected": true
+    },
+    {
+     "title": "Impedancja",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Impedancja",
+     "selected": true
+    },
+    {
+     "title": "Prąd przemienny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pr%C4%85d_przemienny",
+     "selected": true
+    },
+    {
+     "title": "Połączenie szeregowe",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Po%C5%82%C4%85czenie_szeregowe",
+     "selected": true
+    },
+    {
+     "title": "Połączenie równoległe",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Po%C5%82%C4%85czenie_r%C3%B3wnoleg%C5%82e",
+     "selected": true
+    },
+    {
+     "title": "Rezystor",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Rezystor",
+     "selected": true
+    },
+    {
+     "title": "Kondensator",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kondensator",
+     "selected": true
+    },
+    {
+     "title": "Cewka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Cewka",
+     "selected": true
+    },
+    {
+     "title": "Memrystor",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Memrystor",
+     "selected": true
+    },
+    {
+     "title": "Dioda",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dioda",
+     "selected": true
+    },
+    {
+     "title": "Dioda półprzewodnikowa",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dioda_p%C3%B3%C5%82przewodnikowa",
+     "selected": true
+    },
+    {
+     "title": "Dioda Zenera",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dioda_Zenera",
+     "selected": true
+    },
+    {
+     "title": "Dioda Schottky’ego",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dioda_Schottky%E2%80%99ego",
+     "selected": true
+    },
+    {
+     "title": "Dioda elektroluminescencyjna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dioda_elektroluminescencyjna",
+     "selected": true
+    },
+    {
+     "title": "Tranzystor",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Tranzystor",
+     "selected": true
+    },
+    {
+     "title": "Tranzystor bipolarny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Tranzystor_bipolarny",
+     "selected": true
+    },
+    {
+     "title": "Tranzystor polowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Tranzystor_polowy",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "IGBT",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/IGBT",
+     "selected": true
+    },
+    {
+     "title": "Układ scalony",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Uk%C5%82ad_scalony",
+     "selected": true
+    },
+    {
+     "title": "Wzmacniacz",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Wzmacniacz",
+     "selected": true
+    },
+    {
+     "title": "Wzmacniacz operacyjny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Wzmacniacz_operacyjny",
+     "selected": true
+    },
+    {
+     "title": "Wzmacniacz różnicowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Wzmacniacz_r%C3%B3%C5%BCnicowy",
+     "selected": true
+    },
+    {
+     "title": "Wzmacniacz lampowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Wzmacniacz_lampowy",
+     "selected": true
+    },
+    {
+     "title": "Generator drgań elektrycznych",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Generator_drga%C5%84_elektrycznych",
+     "selected": true
+    },
+    {
+     "title": "Filtr (elektronika)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Filtr_%28elektronika%29",
+     "selected": true
+    },
+    {
+     "title": "Timer 555",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Timer_555",
+     "selected": true
+    },
+    {
+     "title": "Superheterodyna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Superheterodyna",
+     "selected": true
+    },
+    {
+     "title": "Energoelektronika",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Energoelektronika",
+     "selected": true
+    },
+    {
+     "title": "Elektronika cyfrowa",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Elektronika_cyfrowa",
+     "selected": true
+    },
+    {
+     "title": "Bramka logiczna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Bramka_logiczna",
+     "selected": true
+    },
+    {
+     "title": "Układ cyfrowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Uk%C5%82ad_cyfrowy",
+     "selected": true
+    },
+    {
+     "title": "Przerzutnik",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Przerzutnik",
+     "selected": true
+    },
+    {
+     "title": "Multiplekser",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Multiplekser",
+     "selected": true
+    },
+    {
+     "title": "Sumator (układ logiczny)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sumator_%28uk%C5%82ad_logiczny%29",
+     "selected": true
+    },
+    {
+     "title": "Jednostka arytmetyczno-logiczna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Jednostka_arytmetyczno-logiczna",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Mikroprocesor",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mikroprocesor",
+     "selected": true
+    },
+    {
+     "title": "Montaż powierzchniowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Monta%C5%BC_powierzchniowy",
+     "selected": true
+    },
+    {
+     "title": "Harry Nyquist",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Harry_Nyquist",
+     "selected": true
+    },
+    {
+     "title": "Robert Noyce",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Robert_Noyce",
+     "selected": true
+    },
+    {
+     "title": "Jan Czochralski",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Jan_Czochralski",
+     "selected": true
+    },
+    {
+     "title": "Karol Pollak (elektrotechnik)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Karol_Pollak_%28elektrotechnik%29",
+     "selected": true
+    },
+    {
+     "title": "Józef Kosacki",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/J%C3%B3zef_Kosacki",
+     "selected": true
+    },
+    {
+     "title": "Mohamed Atalla",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mohamed_Atalla",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Obwody i prawa",
+     "level": 1,
+     "article_keys": [
+      "pl:title:elektronika",
+      "pl:title:prąd elektryczny",
+      "pl:title:napięcie elektryczne",
+      "pl:title:ładunek elektryczny",
+      "pl:title:natężenie prądu elektrycznego",
+      "pl:title:obwód elektryczny",
+      "pl:title:prawo ohma",
+      "pl:title:prawa kirchhoffa (elektryczność)",
+      "pl:title:twierdzenie thévenina",
+      "pl:title:impedancja",
+      "pl:title:prąd przemienny",
+      "pl:title:połączenie szeregowe",
+      "pl:title:połączenie równoległe"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Elementy i półprzewodniki",
+     "level": 1,
+     "article_keys": [
+      "pl:title:rezystor",
+      "pl:title:kondensator",
+      "pl:title:cewka",
+      "pl:title:memrystor",
+      "pl:title:dioda",
+      "pl:title:dioda półprzewodnikowa",
+      "pl:title:dioda zenera",
+      "pl:title:dioda schottky’ego",
+      "pl:title:dioda elektroluminescencyjna",
+      "pl:title:tranzystor",
+      "pl:title:tranzystor bipolarny",
+      "pl:title:tranzystor polowy",
+      "pl:title:mosfet",
+      "pl:title:igbt",
+      "pl:title:układ scalony"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Wzmacniacze i sygnały",
+     "level": 1,
+     "article_keys": [
+      "pl:title:wzmacniacz",
+      "pl:title:wzmacniacz operacyjny",
+      "pl:title:wzmacniacz różnicowy",
+      "pl:title:wzmacniacz lampowy",
+      "pl:title:generator drgań elektrycznych",
+      "pl:title:filtr (elektronika)",
+      "pl:title:timer 555",
+      "pl:title:superheterodyna",
+      "pl:title:energoelektronika"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Technika cyfrowa",
+     "level": 1,
+     "article_keys": [
+      "pl:title:elektronika cyfrowa",
+      "pl:title:bramka logiczna",
+      "pl:title:układ cyfrowy",
+      "pl:title:przerzutnik",
+      "pl:title:multiplekser",
+      "pl:title:sumator (układ logiczny)",
+      "pl:title:jednostka arytmetyczno-logiczna",
+      "pl:title:cmos",
+      "pl:title:mikroprocesor",
+      "pl:title:montaż powierzchniowy"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Twórcy",
+     "level": 1,
+     "article_keys": [
+      "pl:title:harry nyquist",
+      "pl:title:robert noyce",
+      "pl:title:jan czochralski",
+      "pl:title:karol pollak (elektrotechnik)",
+      "pl:title:józef kosacki",
+      "pl:title:mohamed atalla"
+     ]
+    }
+   ],
+   "article_order": [
+    "pl:title:elektronika",
+    "pl:title:prąd elektryczny",
+    "pl:title:napięcie elektryczne",
+    "pl:title:ładunek elektryczny",
+    "pl:title:natężenie prądu elektrycznego",
+    "pl:title:obwód elektryczny",
+    "pl:title:prawo ohma",
+    "pl:title:prawa kirchhoffa (elektryczność)",
+    "pl:title:twierdzenie thévenina",
+    "pl:title:impedancja",
+    "pl:title:prąd przemienny",
+    "pl:title:połączenie szeregowe",
+    "pl:title:połączenie równoległe",
+    "pl:title:rezystor",
+    "pl:title:kondensator",
+    "pl:title:cewka",
+    "pl:title:memrystor",
+    "pl:title:dioda",
+    "pl:title:dioda półprzewodnikowa",
+    "pl:title:dioda zenera",
+    "pl:title:dioda schottky’ego",
+    "pl:title:dioda elektroluminescencyjna",
+    "pl:title:tranzystor",
+    "pl:title:tranzystor bipolarny",
+    "pl:title:tranzystor polowy",
+    "pl:title:mosfet",
+    "pl:title:igbt",
+    "pl:title:układ scalony",
+    "pl:title:wzmacniacz",
+    "pl:title:wzmacniacz operacyjny",
+    "pl:title:wzmacniacz różnicowy",
+    "pl:title:wzmacniacz lampowy",
+    "pl:title:generator drgań elektrycznych",
+    "pl:title:filtr (elektronika)",
+    "pl:title:timer 555",
+    "pl:title:superheterodyna",
+    "pl:title:energoelektronika",
+    "pl:title:elektronika cyfrowa",
+    "pl:title:bramka logiczna",
+    "pl:title:układ cyfrowy",
+    "pl:title:przerzutnik",
+    "pl:title:multiplekser",
+    "pl:title:sumator (układ logiczny)",
+    "pl:title:jednostka arytmetyczno-logiczna",
+    "pl:title:cmos",
+    "pl:title:mikroprocesor",
+    "pl:title:montaż powierzchniowy",
+    "pl:title:harry nyquist",
+    "pl:title:robert noyce",
+    "pl:title:jan czochralski",
+    "pl:title:karol pollak (elektrotechnik)",
+    "pl:title:józef kosacki",
+    "pl:title:mohamed atalla"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}

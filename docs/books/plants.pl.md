@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FPokojowe_ro%25C5%259Bliny_u%25C5%25BCyteczne"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gr%C3%BCnlilie.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Pokojowe rośliny użyteczne</h4><p class="sub">Atlas roślin domowych</p><p class="note">Rośliny doniczkowe lecznicze, przyprawowe, jadalne, wonne i oczyszczające powietrze.</p><p class="note count">36 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedia:Ksi%C4%85%C5%BCki/Pokojowe_ro%C5%9Bliny_u%C5%BCyteczne">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FPokojowe_ro%25C5%259Bliny_u%25C5%25BCyteczne">Otwórz</a></p></div>
 </div>
 
+## Książki wygenerowane
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Frosliny-drapiezne.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Wygenerowana (MCP)</span><h4>Rośliny drapieżne</h4><p class="sub">Pułapki, które żywią się owadami</p><p class="note">Rosiczki, dzbaneczniki, tłustosze, pływacze, kapturnice i torfowiska, na których rosną.</p><p class="note count">43 artykuły · 1 tom</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpl%2Frosliny-drapiezne.json">Otwórz</a><a class="yaml" href="catalogue/pl/rosliny-drapiezne.yaml">YAML</a></p></div>
+</div>
+
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.
