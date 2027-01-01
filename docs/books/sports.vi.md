@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3AAhoang%2FS%25C3%25A1ch%2FTCQ"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/OlympicRaceTrackOlympia.JPG?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Thái cực quyền</h4><p class="sub">Các phái quyền</p><p class="note">Thái cực quyền và các dòng Trần, Dương, Vũ, Ngô, Tôn.</p><p class="note count">19 bài viết</p><p class="note"><a href="https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Ahoang/S%C3%A1ch/TCQ">Trang gốc và tác giả ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3AAhoang%2FS%25C3%25A1ch%2FTCQ">Mở</a></p></div>
 </div>
 
+## Sách được tạo
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fbong-ro.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Được tạo (MCP)</span><h4>Bóng rổ</h4><p class="sub">Từ James Naismith đến NBA và các giải lớn</p><p class="note">Ra đời năm 1891 trong một phòng tập ở Mỹ, bóng rổ đã thành môn thể thao toàn cầu: luật chơi, NBA, ngôi sao và giải đấu.</p><p class="note count">50 bài viết · 1 tập</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fbong-ro.json">Mở</a><a class="yaml" href="catalogue/vi/bong-ro.yaml">YAML</a></p></div>
+</div>
+
 Ảnh: Wikimedia Commons và Wikipedia; tác giả và giấy phép xem trên từng trang tập tin. Văn bản bài viết: CC BY-SA 4.0.

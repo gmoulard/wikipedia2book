@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← Tất cả chủ đề</a></p>
 
-Sách sắp ra mắt.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fho-meo-lon.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Được tạo (MCP)</span><h4>Các loài mèo lớn</h4><p class="sub">Sư tử, hổ, báo và họ hàng của chúng</p><p class="note">Sư tử, hổ, báo, báo đốm, báo săn và báo sư tử: các loài, tổ tiên, việc bảo tồn và hình ảnh của chúng trong văn hóa.</p><p class="note count">72 bài viết · 1 tập</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fho-meo-lon.json">Mở</a><a class="yaml" href="catalogue/vi/ho-meo-lon.yaml">YAML</a></p></div>
+</div>
 
 Ảnh: Wikimedia Commons và Wikipedia; tác giả và giấy phép xem trên từng trang tập tin. Văn bản bài viết: CC BY-SA 4.0.

@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3ABinhmt1102%2FS%25C3%25A1ch%2FC%25E1%25BA%25A5u_tr%25C3%25BAc_m%25C3%25A1y_t%25C3%25ACnh"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/IBM_POWER1_processor.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Cấu trúc máy tính</h4><p class="sub">Bo mạch, bộ xử lý và chipset</p><p class="note">Các linh kiện tạo nên một máy tính và cách chúng liên hệ.</p><p class="note count">72 bài viết</p><p class="note"><a href="https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Binhmt1102/S%C3%A1ch/C%E1%BA%A5u_tr%C3%BAc_m%C3%A1y_t%C3%ACnh">Trang gốc và tác giả ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3ABinhmt1102%2FS%25C3%25A1ch%2FC%25E1%25BA%25A5u_tr%25C3%25BAc_m%25C3%25A1y_t%25C3%25ACnh">Mở</a></p></div>
 </div>
 
+## Sách được tạo
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fdien-tu-hoc.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Được tạo (MCP)</span><h4>Điện tử học</h4><p class="sub">Từ dòng điện đến con chip</p><p class="note">Điện tử học điều khiển dòng electron để khuếch đại, tính toán và truyền tin: từ bóng bán dẫn đến vi mạch.</p><p class="note count">73 bài viết · 1 tập</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fdien-tu-hoc.json">Mở</a><a class="yaml" href="catalogue/vi/dien-tu-hoc.yaml">YAML</a></p></div>
+</div>
+
 Ảnh: Wikimedia Commons và Wikipedia; tác giả và giấy phép xem trên từng trang tập tin. Văn bản bài viết: CC BY-SA 4.0.

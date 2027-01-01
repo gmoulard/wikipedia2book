@@ -21,5 +21,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3AThiensucodon%2FS%25C3%25A1ch%2FTri%25E1%25BB%2581u_%25C4%2591%25E1%25BA%25A1i_Trung_Hoa"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Triều đại Trung Hoa</h4><p class="sub">Từ Tam Hoàng Ngũ Đế</p><p class="note">Các triều đại nối tiếp nhau trong lịch sử Trung Quốc.</p><p class="note count">44 bài viết</p><p class="note"><a href="https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Thiensucodon/S%C3%A1ch/Tri%E1%BB%81u_%C4%91%E1%BA%A1i_Trung_Hoa">Trang gốc và tác giả ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3AThiensucodon%2FS%25C3%25A1ch%2FTri%25E1%25BB%2581u_%25C4%2591%25E1%25BA%25A1i_Trung_Hoa">Mở</a></p></div>
 </div>
 
+## Sách được tạo
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fthoi-tien-su.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Được tạo (MCP)</span><h4>Thời tiền sử</h4><p class="sub">Từ những công cụ đầu tiên đến chữ viết</p><p class="note">Gần ba triệu năm không chữ viết: con người ghè đá, làm chủ lửa, vẽ trong hang và dựng cự thạch.</p><p class="note count">67 bài viết · 1 tập</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fthoi-tien-su.json">Mở</a><a class="yaml" href="catalogue/vi/thoi-tien-su.yaml">YAML</a></p></div>
+</div>
+
 Ảnh: Wikimedia Commons và Wikipedia; tác giả và giấy phép xem trên từng trang tập tin. Văn bản bài viết: CC BY-SA 4.0.

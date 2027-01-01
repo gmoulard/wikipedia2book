@@ -17,37 +17,37 @@ Thư viện có hai loại sách.
 Văn bản bài viết theo giấy phép CC BY-SA 4.0 (ghi nguồn và giữ nguyên giấy phép); giấy phép của mỗi ảnh ghi trên trang tập tin của ảnh. Hãy chọn một chủ đề.
 
 <div class="stats">
-<div markdown="span">**0 cuốn sách** được tạo</div>
+<div markdown="span">**10 cuốn sách** được tạo</div>
 <div markdown="span">**30 cuốn sách** của người đóng góp</div>
 </div>
 
 ## Tất cả chủ đề
 
 <div class="grid">
-<div class="card" style="display:none"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Động vật</h4></a><p>0 cuốn sách</p></div>
-<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Thực vật và làm vườn</h4></a><p>1 cuốn sách</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Động vật</h4></a><p>1 cuốn sách</p></div>
+<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Thực vật và làm vườn</h4></a><p>2 cuốn sách</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Biển và nước</h4></a><p>0 cuốn sách</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Trái Đất và môi trường</h4></a><p>1 cuốn sách</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Vũ trụ</h4></a><p>3 cuốn sách</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Khoa học</h4></a><p>3 cuốn sách</p></div>
-<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Sức khỏe và cơ thể</h4></a><p>1 cuốn sách</p></div>
-<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Tin học và điện tử</h4></a><p>1 cuốn sách</p></div>
-<div class="card" style="display:none"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Kỹ thuật và công nghệ</h4></a><p>0 cuốn sách</p></div>
+<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Sức khỏe và cơ thể</h4></a><p>2 cuốn sách</p></div>
+<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Tin học và điện tử</h4></a><p>2 cuốn sách</p></div>
+<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Kỹ thuật và công nghệ</h4></a><p>1 cuốn sách</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Giao thông</h4></a><p>1 cuốn sách</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Hải quân</h4></a><p>0 cuốn sách</p></div>
-<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Cổ đại và thần thoại</h4></a><p>2 cuốn sách</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Lịch sử</h4></a><p>4 cuốn sách</p></div>
+<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Cổ đại và thần thoại</h4></a><p>3 cuốn sách</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Lịch sử</h4></a><p>5 cuốn sách</p></div>
 <div class="card" style="display:none"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Nhân vật</h4></a><p>0 cuốn sách</p></div>
 <div class="card" style="display:none"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Các vùng của Pháp</h4></a><p>0 cuốn sách</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>Thế giới và các dân tộc</h4></a><p>1 cuốn sách</p></div>
-<div class="card" style="display:none"><a href="exploration.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"><h4>Thám hiểm và phiêu lưu</h4></a><p>0 cuốn sách</p></div>
+<div class="card"><a href="exploration.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"><h4>Thám hiểm và phiêu lưu</h4></a><p>1 cuốn sách</p></div>
 <div class="card"><a href="society.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Parlementaires_du_Rh%C3%B4ne_le_18_novembre_2024_%C3%A0_Lyon.jpg?width=420" alt="" loading="lazy"><h4>Chính trị và xã hội</h4></a><p>1 cuốn sách</p></div>
 <div class="card"><a href="ideas.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG?width=420" alt="" loading="lazy"><h4>Tư tưởng và tín ngưỡng</h4></a><p>3 cuốn sách</p></div>
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Văn học và ngôn ngữ</h4></a><p>1 cuốn sách</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Nghệ thuật</h4></a><p>1 cuốn sách</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Âm nhạc và sân khấu</h4></a><p>1 cuốn sách</p></div>
-<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Ẩm thực</h4></a><p>1 cuốn sách</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Thể thao và trò chơi</h4></a><p>2 cuốn sách</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Ẩm thực</h4></a><p>2 cuốn sách</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Thể thao và trò chơi</h4></a><p>3 cuốn sách</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Giải trí và sưu tầm</h4></a><p>1 cuốn sách</p></div>
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Phát minh, nghề thủ công và nghề nghiệp</h4></a><p>1 cuốn sách</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Người lớn (18+): tình dục và văn học khiêu dâm</h4></a><p>0 cuốn sách</p></div>

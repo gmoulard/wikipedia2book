@@ -1,0 +1,636 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-vi-nhung-cay-cau",
+   "name": "Những cây cầu",
+   "book_title": "Những cây cầu",
+   "book_subtitle": "Kỹ thuật, vật liệu và các công trình nổi tiếng",
+   "book_author": "Tạo bởi Wikipedia2Book - MCP",
+   "description": "Cầu nối đôi bờ và các dân tộc: các loại cầu, vật liệu, cầu nổi tiếng trên thế giới và ở Việt Nam.",
+   "introduction": "Các bài viết trong sách được chọn như thế nào\nCuốn sách giới thiệu cách người ta bắc cầu qua sông, thung lũng và eo biển. Danh sách bài viết dựa trên cuốn sách tiếng Pháp cùng chủ đề trong thư viện này, được chọn theo những bài hiện có trên Wikipedia tiếng Việt; phần cầu nước Pháp được thay bằng cầu Việt Nam.\n\nSách gồm bốn chương: các loại cầu; vật liệu và bộ phận; những cây cầu nổi tiếng trên thế giới; những cây cầu Việt Nam.\n\nNội dung của mỗi bài viết\nMỗi bài viết là bản PDF chính thức của Wikipedia, giữ nguyên như trong ngày bạn tạo sách, vì vậy hai bản tạo vào những ngày khác nhau có thể khác nhau. Mục lục dẫn đến trang đầu của mỗi bài viết và các trang đều được đánh số.\n\nẢnh và bài thơ\nBìa trước là một cầu đường sắt đô thị, bìa sau là cầu máng Pont du Gard. Bài Qua đèo Ngang của Bà Huyện Thanh Quan là thơ của người đi đường, dừng lại giữa trời, non, nước.\n\nNhững giới hạn cần biết\nTuyển chọn này không đầy đủ và các bài viết chưa được đọc từ đầu đến cuối. Wikipedia do các tình nguyện viên viết: hãy kiểm tra những thông tin quan trọng với bạn qua các nguồn được dẫn. Kỷ lục về nhịp và chiều cao của cầu thay đổi khi có công trình mới.\n\nChỉnh sửa cuốn sách này\nHãy mở sách trong Wikipedia2Book để bớt, thêm hoặc di chuyển bài viết, sau đó tạo tệp PDF và xuất tệp JSON để lưu lại. Văn bản của các bài viết theo giấy phép CC BY-SA 4.0; mỗi ảnh có giấy phép riêng, ghi trên trang tập tin của ảnh.",
+   "conclusion": "Qua đèo Ngang — Bà Huyện Thanh Quan\n\nBước tới Đèo Ngang, bóng xế tà,\nCỏ cây chen đá, lá chen hoa.\nLom khom dưới núi, tiều vài chú,\nLác đác bên sông, chợ mấy nhà.\nNhớ nước đau lòng con quốc quốc,\nThương nhà mỏi miệng cái gia gia.\nDừng chân đứng lại trời, non, nước,\nMột mảnh tình riêng ta với ta.\n\nNguồn: Wikisource, https://vi.wikisource.org/wiki/Qua_%C4%91%C3%A8o_Ngang_(B%C3%A0_Huy%E1%BB%87n_Thanh_Quan)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cầu vòm",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_v%C3%B2m",
+     "selected": true
+    },
+    {
+     "title": "Cầu dây võng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_d%C3%A2y_v%C3%B5ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu dây văng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_d%C3%A2y_v%C4%83ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu giàn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_gi%C3%A0n",
+     "selected": true
+    },
+    {
+     "title": "Cầu xoay",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_xoay",
+     "selected": true
+    },
+    {
+     "title": "Cầu cất",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_c%E1%BA%A5t",
+     "selected": true
+    },
+    {
+     "title": "Cầu phao",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_phao",
+     "selected": true
+    },
+    {
+     "title": "Cầu dẫn nước",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_d%E1%BA%ABn_n%C6%B0%E1%BB%9Bc",
+     "selected": true
+    },
+    {
+     "title": "Cầu bộ hành",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_b%E1%BB%99_h%C3%A0nh",
+     "selected": true
+    },
+    {
+     "title": "Bê tông",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%C3%AA_t%C3%B4ng",
+     "selected": true
+    },
+    {
+     "title": "Bê tông cốt thép",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%C3%AA_t%C3%B4ng_c%E1%BB%91t_th%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Kết cấu bê tông ứng suất trước",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/K%E1%BA%BFt_c%E1%BA%A5u_b%C3%AA_t%C3%B4ng_%E1%BB%A9ng_su%E1%BA%A5t_tr%C6%B0%E1%BB%9Bc",
+     "selected": true
+    },
+    {
+     "title": "Xi măng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Xi_m%C4%83ng",
+     "selected": true
+    },
+    {
+     "title": "Thép",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Th%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Gang",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Gang",
+     "selected": true
+    },
+    {
+     "title": "Đá",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Gỗ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/G%E1%BB%97",
+     "selected": true
+    },
+    {
+     "title": "Dầm",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/D%E1%BA%A7m",
+     "selected": true
+    },
+    {
+     "title": "Vòm",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/V%C3%B2m",
+     "selected": true
+    },
+    {
+     "title": "Móng (công trình xây dựng)",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/M%C3%B3ng_%28c%C3%B4ng_tr%C3%ACnh_x%C3%A2y_d%E1%BB%B1ng%29",
+     "selected": true
+    },
+    {
+     "title": "Ăn mòn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%82n_m%C3%B2n",
+     "selected": true
+    },
+    {
+     "title": "Cộng hưởng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BB%99ng_h%C6%B0%E1%BB%9Fng",
+     "selected": true
+    },
+    {
+     "title": "Kỹ thuật xây dựng dân dụng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/K%E1%BB%B9_thu%E1%BA%ADt_x%C3%A2y_d%E1%BB%B1ng_d%C3%A2n_d%E1%BB%A5ng",
+     "selected": true
+    },
+    {
+     "title": "Hầm (giao thông)",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/H%E1%BA%A7m_%28giao_th%C3%B4ng%29",
+     "selected": true
+    },
+    {
+     "title": "Pont du Gard",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Pont_du_Gard",
+     "selected": true
+    },
+    {
+     "title": "Cầu Rialto",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Rialto",
+     "selected": true
+    },
+    {
+     "title": "Cầu Tháp Luân Đôn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Th%C3%A1p_Lu%C3%A2n_%C4%90%C3%B4n",
+     "selected": true
+    },
+    {
+     "title": "Cầu Luân Đôn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Lu%C3%A2n_%C4%90%C3%B4n",
+     "selected": true
+    },
+    {
+     "title": "Cầu Forth",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Forth",
+     "selected": true
+    },
+    {
+     "title": "Cầu Brooklyn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Brooklyn",
+     "selected": true
+    },
+    {
+     "title": "Cầu Cổng Vàng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_C%E1%BB%95ng_V%C3%A0ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu cạn Millau",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_c%E1%BA%A1n_Millau",
+     "selected": true
+    },
+    {
+     "title": "Cầu Cảng Sydney",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_C%E1%BA%A3ng_Sydney",
+     "selected": true
+    },
+    {
+     "title": "Cầu Karl",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Karl",
+     "selected": true
+    },
+    {
+     "title": "Cầu An Tế",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_An_T%E1%BA%BF",
+     "selected": true
+    },
+    {
+     "title": "Cầu Lư Câu",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_L%C6%B0_C%C3%A2u",
+     "selected": true
+    },
+    {
+     "title": "Cầu Đan Dương – Côn Sơn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_%C4%90an_D%C6%B0%C6%A1ng_%E2%80%93_C%C3%B4n_S%C6%A1n",
+     "selected": true
+    },
+    {
+     "title": "Cầu Tacoma Narrows",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Tacoma_Narrows",
+     "selected": true
+    },
+    {
+     "title": "Cầu Krym",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Krym",
+     "selected": true
+    },
+    {
+     "title": "Gustave Eiffel",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Gustave_Eiffel",
+     "selected": true
+    },
+    {
+     "title": "Cầu Long Biên",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Long_Bi%C3%AAn",
+     "selected": true
+    },
+    {
+     "title": "Cầu Chương Dương",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Ch%C6%B0%C6%A1ng_D%C6%B0%C6%A1ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu Thăng Long",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Th%C4%83ng_Long",
+     "selected": true
+    },
+    {
+     "title": "Cầu Nhật Tân",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Nh%E1%BA%ADt_T%C3%A2n",
+     "selected": true
+    },
+    {
+     "title": "Cầu Vĩnh Tuy",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_V%C4%A9nh_Tuy",
+     "selected": true
+    },
+    {
+     "title": "Cầu Thanh Trì",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Thanh_Tr%C3%AC",
+     "selected": true
+    },
+    {
+     "title": "Cầu Thê Húc",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Th%C3%AA_H%C3%BAc",
+     "selected": true
+    },
+    {
+     "title": "Chùa Cầu",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_C%E1%BA%A7u",
+     "selected": true
+    },
+    {
+     "title": "Cầu ngói Thanh Toàn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_ng%C3%B3i_Thanh_To%C3%A0n",
+     "selected": true
+    },
+    {
+     "title": "Cầu Trường Tiền",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Tr%C6%B0%E1%BB%9Dng_Ti%E1%BB%81n",
+     "selected": true
+    },
+    {
+     "title": "Cầu Hiền Lương",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Hi%E1%BB%81n_L%C6%B0%C6%A1ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu Hàm Rồng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_H%C3%A0m_R%E1%BB%93ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu Rồng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_R%E1%BB%93ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu Sông Hàn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_S%C3%B4ng_H%C3%A0n",
+     "selected": true
+    },
+    {
+     "title": "Cầu Thuận Phước",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Thu%E1%BA%ADn_Ph%C6%B0%E1%BB%9Bc",
+     "selected": true
+    },
+    {
+     "title": "Cầu Vàng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_V%C3%A0ng",
+     "selected": true
+    },
+    {
+     "title": "Cầu Mỹ Thuận",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_M%E1%BB%B9_Thu%E1%BA%ADn",
+     "selected": true
+    },
+    {
+     "title": "Cầu Cần Thơ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_C%E1%BA%A7n_Th%C6%A1",
+     "selected": true
+    },
+    {
+     "title": "Cầu Rạch Miễu",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_R%E1%BA%A1ch_Mi%E1%BB%85u",
+     "selected": true
+    },
+    {
+     "title": "Cầu Bãi Cháy",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_B%C3%A3i_Ch%C3%A1y",
+     "selected": true
+    },
+    {
+     "title": "Cầu Phú Mỹ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Ph%C3%BA_M%E1%BB%B9",
+     "selected": true
+    },
+    {
+     "title": "Cầu Thủ Thiêm",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Th%E1%BB%A7_Thi%C3%AAm",
+     "selected": true
+    },
+    {
+     "title": "Cầu Cao Lãnh",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Cao_L%C3%A3nh",
+     "selected": true
+    },
+    {
+     "title": "Cầu Vàm Cống",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_V%C3%A0m_C%E1%BB%91ng",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Các loại cầu",
+     "level": 1,
+     "article_keys": [
+      "vi:title:cầu vòm",
+      "vi:title:cầu dây võng",
+      "vi:title:cầu dây văng",
+      "vi:title:cầu giàn",
+      "vi:title:cầu xoay",
+      "vi:title:cầu cất",
+      "vi:title:cầu phao",
+      "vi:title:cầu dẫn nước",
+      "vi:title:cầu bộ hành"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Vật liệu và bộ phận",
+     "level": 1,
+     "article_keys": [
+      "vi:title:bê tông",
+      "vi:title:bê tông cốt thép",
+      "vi:title:kết cấu bê tông ứng suất trước",
+      "vi:title:xi măng",
+      "vi:title:thép",
+      "vi:title:gang",
+      "vi:title:đá",
+      "vi:title:gỗ",
+      "vi:title:dầm",
+      "vi:title:vòm",
+      "vi:title:móng (công trình xây dựng)",
+      "vi:title:ăn mòn",
+      "vi:title:cộng hưởng",
+      "vi:title:kỹ thuật xây dựng dân dụng",
+      "vi:title:hầm (giao thông)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Những cây cầu nổi tiếng",
+     "level": 1,
+     "article_keys": [
+      "vi:title:pont du gard",
+      "vi:title:cầu rialto",
+      "vi:title:cầu tháp luân đôn",
+      "vi:title:cầu luân đôn",
+      "vi:title:cầu forth",
+      "vi:title:cầu brooklyn",
+      "vi:title:cầu cổng vàng",
+      "vi:title:cầu cạn millau",
+      "vi:title:cầu cảng sydney",
+      "vi:title:cầu karl",
+      "vi:title:cầu an tế",
+      "vi:title:cầu lư câu",
+      "vi:title:cầu đan dương – côn sơn",
+      "vi:title:cầu tacoma narrows",
+      "vi:title:cầu krym",
+      "vi:title:gustave eiffel"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Cầu Việt Nam",
+     "level": 1,
+     "article_keys": [
+      "vi:title:cầu long biên",
+      "vi:title:cầu chương dương",
+      "vi:title:cầu thăng long",
+      "vi:title:cầu nhật tân",
+      "vi:title:cầu vĩnh tuy",
+      "vi:title:cầu thanh trì",
+      "vi:title:cầu thê húc",
+      "vi:title:chùa cầu",
+      "vi:title:cầu ngói thanh toàn",
+      "vi:title:cầu trường tiền",
+      "vi:title:cầu hiền lương",
+      "vi:title:cầu hàm rồng",
+      "vi:title:cầu rồng",
+      "vi:title:cầu sông hàn",
+      "vi:title:cầu thuận phước",
+      "vi:title:cầu vàng",
+      "vi:title:cầu mỹ thuận",
+      "vi:title:cầu cần thơ",
+      "vi:title:cầu rạch miễu",
+      "vi:title:cầu bãi cháy",
+      "vi:title:cầu phú mỹ",
+      "vi:title:cầu thủ thiêm",
+      "vi:title:cầu cao lãnh",
+      "vi:title:cầu vàm cống"
+     ]
+    }
+   ],
+   "article_order": [
+    "vi:title:cầu vòm",
+    "vi:title:cầu dây võng",
+    "vi:title:cầu dây văng",
+    "vi:title:cầu giàn",
+    "vi:title:cầu xoay",
+    "vi:title:cầu cất",
+    "vi:title:cầu phao",
+    "vi:title:cầu dẫn nước",
+    "vi:title:cầu bộ hành",
+    "vi:title:bê tông",
+    "vi:title:bê tông cốt thép",
+    "vi:title:kết cấu bê tông ứng suất trước",
+    "vi:title:xi măng",
+    "vi:title:thép",
+    "vi:title:gang",
+    "vi:title:đá",
+    "vi:title:gỗ",
+    "vi:title:dầm",
+    "vi:title:vòm",
+    "vi:title:móng (công trình xây dựng)",
+    "vi:title:ăn mòn",
+    "vi:title:cộng hưởng",
+    "vi:title:kỹ thuật xây dựng dân dụng",
+    "vi:title:hầm (giao thông)",
+    "vi:title:pont du gard",
+    "vi:title:cầu rialto",
+    "vi:title:cầu tháp luân đôn",
+    "vi:title:cầu luân đôn",
+    "vi:title:cầu forth",
+    "vi:title:cầu brooklyn",
+    "vi:title:cầu cổng vàng",
+    "vi:title:cầu cạn millau",
+    "vi:title:cầu cảng sydney",
+    "vi:title:cầu karl",
+    "vi:title:cầu an tế",
+    "vi:title:cầu lư câu",
+    "vi:title:cầu đan dương – côn sơn",
+    "vi:title:cầu tacoma narrows",
+    "vi:title:cầu krym",
+    "vi:title:gustave eiffel",
+    "vi:title:cầu long biên",
+    "vi:title:cầu chương dương",
+    "vi:title:cầu thăng long",
+    "vi:title:cầu nhật tân",
+    "vi:title:cầu vĩnh tuy",
+    "vi:title:cầu thanh trì",
+    "vi:title:cầu thê húc",
+    "vi:title:chùa cầu",
+    "vi:title:cầu ngói thanh toàn",
+    "vi:title:cầu trường tiền",
+    "vi:title:cầu hiền lương",
+    "vi:title:cầu hàm rồng",
+    "vi:title:cầu rồng",
+    "vi:title:cầu sông hàn",
+    "vi:title:cầu thuận phước",
+    "vi:title:cầu vàng",
+    "vi:title:cầu mỹ thuận",
+    "vi:title:cầu cần thơ",
+    "vi:title:cầu rạch miễu",
+    "vi:title:cầu bãi cháy",
+    "vi:title:cầu phú mỹ",
+    "vi:title:cầu thủ thiêm",
+    "vi:title:cầu cao lãnh",
+    "vi:title:cầu vàm cống"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

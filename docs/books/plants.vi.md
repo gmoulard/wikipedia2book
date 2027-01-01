@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3ADinhmenh90%2FS%25C3%25A1ch%2Fc%25C3%25A2y_c%25E1%25BA%25A3nh_-tr"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Natural-garden.JPG?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Cây cảnh</h4><p class="sub">Bonsai và hoa cảnh</p><p class="note">Những loài cây cảnh quen thuộc và nghệ thuật bonsai.</p><p class="note count">33 bài viết</p><p class="note"><a href="https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Dinhmenh90/S%C3%A1ch/c%C3%A2y_c%E1%BA%A3nh_-tr">Trang gốc và tác giả ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fvi.wikipedia.org%2Fwiki%2FTh%25C3%25A0nh_vi%25C3%25AAn%3ADinhmenh90%2FS%25C3%25A1ch%2Fc%25C3%25A2y_c%25E1%25BA%25A3nh_-tr">Mở</a></p></div>
 </div>
 
+## Sách được tạo
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fcay-an-thit.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Được tạo (MCP)</span><h4>Cây ăn thịt</h4><p class="sub">Bẫy, con mồi và nơi sống của những loài cây kỳ lạ</p><p class="note">Những loài cây bắt mồi, xếp theo kiểu bẫy: lá kẹp, lông dính, bình chứa, túi hút và các trường hợp gần như ăn thịt.</p><p class="note count">42 bài viết · 1 tập</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fvi%2Fcay-an-thit.json">Mở</a><a class="yaml" href="catalogue/vi/cay-an-thit.yaml">YAML</a></p></div>
+</div>
+
 Ảnh: Wikimedia Commons và Wikipedia; tác giả và giấy phép xem trên từng trang tập tin. Văn bản bài viết: CC BY-SA 4.0.
