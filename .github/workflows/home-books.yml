@@ -1,0 +1,75 @@
+# This file is part of Wikipedia2Book
+# <https://github.com/gmoulard/wikipedia2book>.
+# Copyright (c) 2026 Guillaume Moulard.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published
+# by the Free Software Foundation, version 3.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+name: Home page books
+
+on:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Régénérer tous les livres, même inchangés"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "23 1 3 * *"
+  push:
+    branches: [main]
+    paths:
+      - docs/books/catalogue/**
+      - app/static/i18n.js
+      - scripts/home_books.py
+      - .github/workflows/home-books.yml
+
+concurrency:
+  group: home-books
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  books:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      EVERYTHING: ${{ (github.event_name == 'schedule' || inputs.all) && '--all' || '' }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Release that holds the PDFs
+        run: |
+          gh release view home-books > /dev/null 2>&1 || gh release create home-books --target "$GITHUB_SHA" --latest=false \
+            --title "Home page books (PDF)" \
+            --notes "PDF of the books shown on the home page of https://wikipedia2book.toolforge.org/, in 20 languages, generated from Wikipedia articles (CC BY-SA 4.0). These files are replaced by the workflow « Home page books »: this is not a version of Wikipedia2Book."
+      - name: Books to generate
+        id: books
+        run: echo "count=$(python3 scripts/home_books.py --repository "$GITHUB_REPOSITORY" --list $EVERYTHING)" >> "$GITHUB_OUTPUT"
+      - name: Build and start the application
+        if: steps.books.outputs.count != '0'
+        run: |
+          docker build --build-arg GIT_COMMIT="$GITHUB_SHA" -t wikipedia2book-books .
+          docker run -d --name app -p 8000:8000 wikipedia2book-books
+          for _ in $(seq 1 60); do
+            curl -fsS http://localhost:8000/health && exit 0
+            sleep 2
+          done
+          docker logs app
+          exit 1
+      - name: Generate and publish the PDFs
+        if: steps.books.outputs.count != '0'
+        run: python3 scripts/home_books.py --repository "$GITHUB_REPOSITORY" $EVERYTHING
+      - name: Application logs
+        if: failure()
+        run: docker logs app | tail -100
