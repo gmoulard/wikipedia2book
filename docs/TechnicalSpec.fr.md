@@ -794,6 +794,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   | 1.28.0 | 2026-12-30 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.29.0 | 2026-12-30 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.31.0 | 2026-12-31 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.32.0 | 2027-01-01 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 
   Une ligne par passage, une colonne par scénario. ✅ ok ; <span class="bench-new">nouveau</span> : premier passage du scénario, pas encore de référence ; ⚠️ à surveiller et ❌ régression, avec entre parenthèses l'écart du temps *application par page* à la référence ; ❌ échec : la génération n'a pas abouti ; case vide : scénario non joué. Toutes les mesures (pages, phases *Wikipédia*, *Application*, *Transfert*, *Total*, écart) sont dans [benchmark-results.csv](benchmark-results.csv), une ligne par scénario et par passage.
   <!-- benchmark-table:end -->
@@ -847,6 +848,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   * Passage du 2026-12-30 dans le workflow, version 1.28.0 (couverture avec photo : texte blanc sur dégradé), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps de l'application par page 1 à 21 % plus court que la référence.
   * Passage du 2026-12-30 dans le workflow, version 1.29.0 (commit `1a51f8e` : boutons et pied de page de l'accueil), niveau maximal (version mineure) : `ok` sur les huit scénarios, temps de l'application par page de 17 % plus court à 5 % plus long que la référence ; les écarts du temps total viennent du téléchargement chez Wikipédia.
   * Passage du 2026-12-31 dans le workflow, niveau `max`, version 1.31.0 (commit `41795084` : page d'avancement des liens vers un PDF), avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 6 à 25 % sous la référence. Le temps *Wikipédia*, plus long que la référence pour `50-pages`, `200-pages` et `livre-reference-images`, ne dépend pas de l'application.
+  * Passage du 2027-01-01 dans le workflow, niveau `max`, version 1.32.0 (commit `add76d78` : page d'accueil pour les moteurs de recherche), avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 2 % sous la référence à 19 % au-dessus. Il est plus long qu'en 1.31.0 (2,03 s au lieu de 1,56 s pour `200-pages`), alors que la génération du PDF n'a pas changé, et comparable au passage de la 1.27.3 (2,0 s) : l'écart vient sans doute de la machine du workflow.
 
 ### 1.12 Test aux limites
 

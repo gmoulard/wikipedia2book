@@ -794,6 +794,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.28.0 | 2026-12-30 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.29.0 | 2026-12-30 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.31.0 | 2026-12-31 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.32.0 | 2027-01-01 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -847,6 +848,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * Run of 2026-12-30 in the workflow, version 1.28.0 (photo cover: white text on a gradient), maximum level before going to production on Toolforge: `ok` on the eight scenarios, application time per page 1 to 21 % shorter than the reference.
   * Run of 2026-12-31 in the workflow, `max` level, version 1.31.0 (commit `41795084`: progress page of the links to a PDF), before going to production on Toolforge: `ok` on all eight scenarios, *application per page* time 6 to 25% below the reference. The *Wikipedia* time, longer than the reference for `50-pages`, `200-pages` and `livre-reference-images`, does not depend on the application.
   * 2026-12-30 run in the workflow, version 1.29.0 (commit `1a51f8e`: buttons and footer of the home page), maximum level (minor version): `ok` on all eight scenarios, application time per page from 17% shorter to 5% longer than the reference; the total time gaps come from the download from Wikipedia.
+  * Run of 2027-01-01 in the workflow, `max` level, version 1.32.0 (commit `add76d78`: home page for search engines), before going to production on Toolforge: `ok` on all eight scenarios, *application per page* time from 2% below the reference to 19% above. It is longer than in 1.31.0 (2.03 s instead of 1.56 s for `200-pages`), although the PDF generation has not changed, and comparable to the 1.27.3 run (2.0 s): the gap probably comes from the workflow machine.
 
 ### 1.12 Limit test
 
