@@ -35,9 +35,10 @@ class HomeBooksTest(unittest.TestCase):
 
     def test_only_new_or_changed_books_are_generated(self):
         books = ["fr/les-ponts", "en/bridges", "de/mesopotamien"]
-        published = {"fr-les-ponts.pdf": home_books.fingerprint("fr/les-ponts"), "en-bridges.pdf": "old"}
+        published = {"fr-les-ponts.pdf": (home_books.fingerprint("fr/les-ponts"), "2027-01-01T00:00:00Z"), "en-bridges.pdf": ("old", "2027-01-01T00:00:00Z")}
         self.assertEqual(home_books.missing_books(books, published), ["en/bridges", "de/mesopotamien"])
-        self.assertEqual(home_books.missing_books(books, published, True), books)
+        self.assertEqual(home_books.missing_books(books, published, "2026-12-15T00:00:00Z"), ["en/bridges", "de/mesopotamien"])
+        self.assertEqual(home_books.missing_books(books, published, "2027-02-01T00:00:00Z"), books)
 
     def test_an_incomplete_pdf_is_refused(self):
         with tempfile.TemporaryDirectory() as directory, patch.object(home_books, "MIN_BYTES", 10):

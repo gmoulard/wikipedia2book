@@ -16,6 +16,7 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 import argparse
+import datetime
 import hashlib
 import json
 import re
@@ -53,8 +54,11 @@ def fingerprint(book):
     return hashlib.sha256((CATALOGUE / f"{book}.json").read_bytes()).hexdigest()[:12]
 
 
-def missing_books(books, published, everything=False):
-    return [book for book in books if everything or published.get(asset_name(book)) != fingerprint(book)]
+def missing_books(books, published, oldest=None):
+    def current(book):
+        label, updated = published.get(asset_name(book), (None, ""))
+        return label == fingerprint(book) and (oldest is None or updated >= oldest)
+    return [book for book in books if not current(book)]
 
 
 def check_pdf(path):
@@ -91,8 +95,8 @@ def gh(*arguments):
 
 def published_assets(repository):
     release = gh("api", f"repos/{repository}/releases/tags/{RELEASE}", "--jq", ".id").strip()
-    rows = gh("api", "--paginate", f"repos/{repository}/releases/{release}/assets?per_page=100", "--jq", '.[] | select(.state == "uploaded") | {name, label}')
-    return {asset["name"]: asset["label"] for asset in map(json.loads, rows.splitlines())}
+    rows = gh("api", "--paginate", f"repos/{repository}/releases/{release}/assets?per_page=100", "--jq", '.[] | select(.state == "uploaded") | {name, label, updated_at}')
+    return {asset["name"]: (asset["label"], asset["updated_at"]) for asset in map(json.loads, rows.splitlines())}
 
 
 def publish(repository, book, path):
@@ -125,10 +129,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="http://localhost:8000")
     parser.add_argument("--repository", required=True)
-    parser.add_argument("--all", action="store_true")
+    parser.add_argument("--max-age-days", type=float)
     parser.add_argument("--list", action="store_true")
     arguments = parser.parse_args()
-    books = missing_books(home_books(), published_assets(arguments.repository), arguments.all)
+    oldest = None
+    if arguments.max_age_days is not None:
+        oldest = (datetime.datetime.now(datetime.UTC) - datetime.timedelta(days=arguments.max_age_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    books = missing_books(home_books(), published_assets(arguments.repository), oldest)
     if arguments.list:
         print(len(books))
         return 0
