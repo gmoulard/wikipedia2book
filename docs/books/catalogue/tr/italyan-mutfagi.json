@@ -1,0 +1,855 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-italyan-mutfagi",
+   "name": "İtalyan Mutfağı",
+   "book_title": "İtalyan Mutfağı",
+   "book_subtitle": "Makarnalar, pizzalar, peynirler ve kahveler",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Apicius’un tariflerinden bugünün sofrasına: makarnalar ve soslar, pizza, peynirler, tatlılar, kahveler ve şaraplar.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap İtalya’nın mutfağını tanıtır: yemekleri, malzemeleri, içecekleri ve yemek kitabı yazarlarını. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; Türkçe maddeler Vikiveri bağlantıları yardımıyla bulundu; dondurma, affogato ve negroni gibi birkaç madde sonradan eklendi. Pek çok İtalyan yemeğinin Türkçe maddesi henüz yoktur ya da çok kısadır; bu yüzden kitap Fransızcasından epey kısadır.\n\nKitap yedi bölümden oluşur. Birinci bölüm Apicius ve Platina ile tarihi, Akdeniz diyetini ve bölgeleri ele alır. İkincisi makarnaları, sosları ve tarifleri, üçüncüsü Napoli’den Chicago’ya pizzayı anlatır. Dördüncü bölüm pirincin, çorbaların, etin ve sebzelerin bölümüdür. Beşincisi peynirleri, şarküteriyi ve çeşnileri toplar. Altıncı bölüm tatlıları ve kahveleri, sonuncusu şarapları, likörleri ve kokteylleri sunar.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta Napoli’de bir margarita pizza, son sayfada taze makarna görülür. Vikikaynak’ta İtalyan yemekleri üzerine bir şiir bulamadık; kitap Tevfik Fikret’in “Han-ı Yağma” şiirinden bir bölümle biter. Bu ünlü yergide sofra, ülkeyi yağmalayanların sofrasıdır.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Bu bir tarif kitabı değildir: maddeler yemekleri anlatır, ama ölçüleri her zaman vermez. Aşırı alkol sağlığa zararlıdır.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Han-ı Yağma (bölüm) — Tevfik Fikret\n\nBütün bu nazlı beylerin ne varsa ortalıkta say\nHaseb, neseb, şeref, oyun, düğün, konak, saray,\nBütün sizin, efendiler, konak, saray, gelin, alay;\nBütün sizin, bütün sizin, hazır hazır, kolay kolay...\nYiyin efendiler yiyin, bu han-ı iştiha sizin,\nDoyunca, tıksırınca, çatlayıncaya kadar yiyin!\n\nBüyüklüğün biraz ağır da olsa hazmı yok zarar\nGurur-ı ihtiıamı var, sürur-ı intikaamı var.\nBu sofra iltifatınızdan işte ab u tab umar.\nSizin bu baş, beyin, ciğer, bütün şu kanlı lokmalar...\nYiyin efendiler yiyin, bu han-ı iştiha sizin,\nDoyunca, tıksırınca, çatlayıncaya kadar yiyin!\n\nVerir zavallı memleket, verir ne varsa, malını\nVücudunu, hayatını, ümidini, hayalini\nBütün ferağ-ı halini, olanca şevk-i balini.\nHemen yutun düşünmeyin haramını, helalini...\nYiyin efendiler yiyin, bu han-ı iştiha sizin,\nDoyunca, tıksırınca, çatlayıncaya kadar yiyin!\n\nBu harmanın gelir sonu, kapıştırın giderayak!\nYarın bakarsınız söner bugün çıtırdayan ocak!\nBugünkü mideler kavi, bugünkü çorbalar sıcak,\nAtıştırın, tıkıştırın, kapış kapış, çanak çanak...\nYiyin efendiler yiyin, bu han-ı iştiha sizin,\nDoyunca, tıksırınca, çatlayıncaya kadar yiyin!\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Han-%C4%B1_Ya%C4%9Fma",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "İtalyan mutfağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0talyan_mutfa%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Antik Roma mutfağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Antik_Roma_mutfa%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "De re coquinaria",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/De_re_coquinaria",
+     "selected": true
+    },
+    {
+     "title": "Bartolomeo Platina",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bartolomeo_Platina",
+     "selected": true
+    },
+    {
+     "title": "Akdeniz diyeti",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akdeniz_diyeti",
+     "selected": true
+    },
+    {
+     "title": "Slow Food",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Slow_Food",
+     "selected": true
+    },
+    {
+     "title": "Antipasto",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Antipasto",
+     "selected": true
+    },
+    {
+     "title": "Marcus Gavius Apicius",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Marcus_Gavius_Apicius",
+     "selected": true
+    },
+    {
+     "title": "Sicilya mutfağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sicilya_mutfa%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Gragnano",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gragnano",
+     "selected": true
+    },
+    {
+     "title": "Makarna",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Makarna",
+     "selected": true
+    },
+    {
+     "title": "Barilla",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Barilla",
+     "selected": true
+    },
+    {
+     "title": "Spagetti",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Spagetti",
+     "selected": true
+    },
+    {
+     "title": "Bucatini",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bucatini",
+     "selected": true
+    },
+    {
+     "title": "Tagliatelle",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tagliatelle",
+     "selected": true
+    },
+    {
+     "title": "Fettuccine",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fettuccine",
+     "selected": true
+    },
+    {
+     "title": "Fusilli",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fusilli",
+     "selected": true
+    },
+    {
+     "title": "Casoncelli",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Casoncelli",
+     "selected": true
+    },
+    {
+     "title": "Casunziei",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Casunziei",
+     "selected": true
+    },
+    {
+     "title": "Lazanya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lazanya",
+     "selected": true
+    },
+    {
+     "title": "Gnocchi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gnocchi",
+     "selected": true
+    },
+    {
+     "title": "Carbonara",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Carbonara",
+     "selected": true
+    },
+    {
+     "title": "Pasta Puttanesca",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pasta_Puttanesca",
+     "selected": true
+    },
+    {
+     "title": "Arabiata sos",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Arabiata_sos",
+     "selected": true
+    },
+    {
+     "title": "Domates sosu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Domates_sosu",
+     "selected": true
+    },
+    {
+     "title": "Pesto",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pesto",
+     "selected": true
+    },
+    {
+     "title": "Pizza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pizza",
+     "selected": true
+    },
+    {
+     "title": "Napoli pizzası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Napoli_pizzas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Margarita pizza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Margarita_pizza",
+     "selected": true
+    },
+    {
+     "title": "Dört mevsim pizza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/D%C3%B6rt_mevsim_pizza",
+     "selected": true
+    },
+    {
+     "title": "Calzone",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Calzone",
+     "selected": true
+    },
+    {
+     "title": "Pizza al taglio",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pizza_al_taglio",
+     "selected": true
+    },
+    {
+     "title": "New York usulü pizza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/New_York_usul%C3%BC_pizza",
+     "selected": true
+    },
+    {
+     "title": "Chicago usulü pizza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Chicago_usul%C3%BC_pizza",
+     "selected": true
+    },
+    {
+     "title": "Panini (sandviç)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Panini_%28sandvi%C3%A7%29",
+     "selected": true
+    },
+    {
+     "title": "Roma pizzası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Roma_pizzas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Beyaz pizza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyaz_pizza",
+     "selected": true
+    },
+    {
+     "title": "Risotto",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Risotto",
+     "selected": true
+    },
+    {
+     "title": "Polenta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Polenta",
+     "selected": true
+    },
+    {
+     "title": "Acquacotta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Acquacotta",
+     "selected": true
+    },
+    {
+     "title": "Panzanella",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Panzanella",
+     "selected": true
+    },
+    {
+     "title": "Parmigiana",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Parmigiana",
+     "selected": true
+    },
+    {
+     "title": "Karpaçyo",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Karpa%C3%A7yo",
+     "selected": true
+    },
+    {
+     "title": "Bottarga",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bottarga",
+     "selected": true
+    },
+    {
+     "title": "Fesleğen",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fesle%C4%9Fen",
+     "selected": true
+    },
+    {
+     "title": "Parmesan peyniri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Parmesan_peyniri",
+     "selected": true
+    },
+    {
+     "title": "Grana Padano",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Grana_Padano",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mozzarella",
+     "selected": true
+    },
+    {
+     "title": "Burrata",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Burrata",
+     "selected": true
+    },
+    {
+     "title": "Ricotta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ricotta",
+     "selected": true
+    },
+    {
+     "title": "Scamorza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Scamorza",
+     "selected": true
+    },
+    {
+     "title": "Castelmagno",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Castelmagno",
+     "selected": true
+    },
+    {
+     "title": "Casu marzu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Casu_marzu",
+     "selected": true
+    },
+    {
+     "title": "Prosciutto",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Prosciutto",
+     "selected": true
+    },
+    {
+     "title": "Pancetta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pancetta",
+     "selected": true
+    },
+    {
+     "title": "Balzamik sirke",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Balzamik_sirke",
+     "selected": true
+    },
+    {
+     "title": "Zeytinyağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Zeytinya%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Gorgonzola",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gorgonzola",
+     "selected": true
+    },
+    {
+     "title": "Granita",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Granita",
+     "selected": true
+    },
+    {
+     "title": "Tiramisu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tiramisu",
+     "selected": true
+    },
+    {
+     "title": "Cannoli",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cannoli",
+     "selected": true
+    },
+    {
+     "title": "Panettone",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Panettone",
+     "selected": true
+    },
+    {
+     "title": "Pandoro",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pandoro",
+     "selected": true
+    },
+    {
+     "title": "Gianduya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gianduya",
+     "selected": true
+    },
+    {
+     "title": "Nutella",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nutella",
+     "selected": true
+    },
+    {
+     "title": "Ferrero",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ferrero",
+     "selected": true
+    },
+    {
+     "title": "Dondurma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dondurma",
+     "selected": true
+    },
+    {
+     "title": "Affogato",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Affogato",
+     "selected": true
+    },
+    {
+     "title": "Espresso",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Espresso",
+     "selected": true
+    },
+    {
+     "title": "Cappuccino",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cappuccino",
+     "selected": true
+    },
+    {
+     "title": "Caffè macchiato",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Caff%C3%A8_macchiato",
+     "selected": true
+    },
+    {
+     "title": "Lavazza",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lavazza",
+     "selected": true
+    },
+    {
+     "title": "İtalya'da şarapçılık",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0talya%27da_%C5%9Farap%C3%A7%C4%B1l%C4%B1k",
+     "selected": true
+    },
+    {
+     "title": "Prosecco",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Prosecco",
+     "selected": true
+    },
+    {
+     "title": "Marsala şarabı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Marsala_%C5%9Farab%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Vermut",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vermut",
+     "selected": true
+    },
+    {
+     "title": "Martini (vermut)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Martini_%28vermut%29",
+     "selected": true
+    },
+    {
+     "title": "Campari (şirket)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Campari_%28%C5%9Firket%29",
+     "selected": true
+    },
+    {
+     "title": "Aperol",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aperol",
+     "selected": true
+    },
+    {
+     "title": "Spritz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Spritz",
+     "selected": true
+    },
+    {
+     "title": "Negroni",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Negroni",
+     "selected": true
+    },
+    {
+     "title": "Bellini (kokteyl)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bellini_%28kokteyl%29",
+     "selected": true
+    },
+    {
+     "title": "Limoncello",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Limoncello",
+     "selected": true
+    },
+    {
+     "title": "Grappa",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Grappa",
+     "selected": true
+    },
+    {
+     "title": "Amaretto",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amaretto",
+     "selected": true
+    },
+    {
+     "title": "Sambuca",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sambuca",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Tarih, kitaplar ve bölgeler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:i̇talyan mutfağı",
+      "tr:title:antik roma mutfağı",
+      "tr:title:de re coquinaria",
+      "tr:title:bartolomeo platina",
+      "tr:title:akdeniz diyeti",
+      "tr:title:slow food",
+      "tr:title:antipasto",
+      "tr:title:marcus gavius apicius",
+      "tr:title:sicilya mutfağı",
+      "tr:title:gragnano"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Makarnalar, soslar ve tarifler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:makarna",
+      "tr:title:barilla",
+      "tr:title:spagetti",
+      "tr:title:bucatini",
+      "tr:title:tagliatelle",
+      "tr:title:fettuccine",
+      "tr:title:fusilli",
+      "tr:title:casoncelli",
+      "tr:title:casunziei",
+      "tr:title:lazanya",
+      "tr:title:gnocchi",
+      "tr:title:carbonara",
+      "tr:title:pasta puttanesca",
+      "tr:title:arabiata sos",
+      "tr:title:domates sosu",
+      "tr:title:pesto"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pizza ve sandviçler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:pizza",
+      "tr:title:napoli pizzası",
+      "tr:title:margarita pizza",
+      "tr:title:dört mevsim pizza",
+      "tr:title:calzone",
+      "tr:title:pizza al taglio",
+      "tr:title:new york usulü pizza",
+      "tr:title:chicago usulü pizza",
+      "tr:title:panini (sandviç)",
+      "tr:title:roma pizzası",
+      "tr:title:beyaz pizza"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Pirinç, çorbalar, et ve sebzeler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:risotto",
+      "tr:title:polenta",
+      "tr:title:acquacotta",
+      "tr:title:panzanella",
+      "tr:title:parmigiana",
+      "tr:title:karpaçyo",
+      "tr:title:bottarga",
+      "tr:title:fesleğen"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Peynirler, şarküteri ve çeşniler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:parmesan peyniri",
+      "tr:title:grana padano",
+      "tr:title:mozzarella",
+      "tr:title:burrata",
+      "tr:title:ricotta",
+      "tr:title:scamorza",
+      "tr:title:castelmagno",
+      "tr:title:casu marzu",
+      "tr:title:prosciutto",
+      "tr:title:pancetta",
+      "tr:title:balzamik sirke",
+      "tr:title:zeytinyağı",
+      "tr:title:gorgonzola"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Tatlılar ve kahveler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:granita",
+      "tr:title:tiramisu",
+      "tr:title:cannoli",
+      "tr:title:panettone",
+      "tr:title:pandoro",
+      "tr:title:gianduya",
+      "tr:title:nutella",
+      "tr:title:ferrero",
+      "tr:title:dondurma",
+      "tr:title:affogato",
+      "tr:title:espresso",
+      "tr:title:cappuccino",
+      "tr:title:caffè macchiato",
+      "tr:title:lavazza"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Şaraplar, likörler ve kokteyller",
+     "level": 1,
+     "article_keys": [
+      "tr:title:i̇talya'da şarapçılık",
+      "tr:title:prosecco",
+      "tr:title:marsala şarabı",
+      "tr:title:vermut",
+      "tr:title:martini (vermut)",
+      "tr:title:campari (şirket)",
+      "tr:title:aperol",
+      "tr:title:spritz",
+      "tr:title:negroni",
+      "tr:title:bellini (kokteyl)",
+      "tr:title:limoncello",
+      "tr:title:grappa",
+      "tr:title:amaretto",
+      "tr:title:sambuca"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:i̇talyan mutfağı",
+    "tr:title:antik roma mutfağı",
+    "tr:title:de re coquinaria",
+    "tr:title:bartolomeo platina",
+    "tr:title:akdeniz diyeti",
+    "tr:title:slow food",
+    "tr:title:antipasto",
+    "tr:title:marcus gavius apicius",
+    "tr:title:sicilya mutfağı",
+    "tr:title:gragnano",
+    "tr:title:makarna",
+    "tr:title:barilla",
+    "tr:title:spagetti",
+    "tr:title:bucatini",
+    "tr:title:tagliatelle",
+    "tr:title:fettuccine",
+    "tr:title:fusilli",
+    "tr:title:casoncelli",
+    "tr:title:casunziei",
+    "tr:title:lazanya",
+    "tr:title:gnocchi",
+    "tr:title:carbonara",
+    "tr:title:pasta puttanesca",
+    "tr:title:arabiata sos",
+    "tr:title:domates sosu",
+    "tr:title:pesto",
+    "tr:title:pizza",
+    "tr:title:napoli pizzası",
+    "tr:title:margarita pizza",
+    "tr:title:dört mevsim pizza",
+    "tr:title:calzone",
+    "tr:title:pizza al taglio",
+    "tr:title:new york usulü pizza",
+    "tr:title:chicago usulü pizza",
+    "tr:title:panini (sandviç)",
+    "tr:title:roma pizzası",
+    "tr:title:beyaz pizza",
+    "tr:title:risotto",
+    "tr:title:polenta",
+    "tr:title:acquacotta",
+    "tr:title:panzanella",
+    "tr:title:parmigiana",
+    "tr:title:karpaçyo",
+    "tr:title:bottarga",
+    "tr:title:fesleğen",
+    "tr:title:parmesan peyniri",
+    "tr:title:grana padano",
+    "tr:title:mozzarella",
+    "tr:title:burrata",
+    "tr:title:ricotta",
+    "tr:title:scamorza",
+    "tr:title:castelmagno",
+    "tr:title:casu marzu",
+    "tr:title:prosciutto",
+    "tr:title:pancetta",
+    "tr:title:balzamik sirke",
+    "tr:title:zeytinyağı",
+    "tr:title:gorgonzola",
+    "tr:title:granita",
+    "tr:title:tiramisu",
+    "tr:title:cannoli",
+    "tr:title:panettone",
+    "tr:title:pandoro",
+    "tr:title:gianduya",
+    "tr:title:nutella",
+    "tr:title:ferrero",
+    "tr:title:dondurma",
+    "tr:title:affogato",
+    "tr:title:espresso",
+    "tr:title:cappuccino",
+    "tr:title:caffè macchiato",
+    "tr:title:lavazza",
+    "tr:title:i̇talya'da şarapçılık",
+    "tr:title:prosecco",
+    "tr:title:marsala şarabı",
+    "tr:title:vermut",
+    "tr:title:martini (vermut)",
+    "tr:title:campari (şirket)",
+    "tr:title:aperol",
+    "tr:title:spritz",
+    "tr:title:negroni",
+    "tr:title:bellini (kokteyl)",
+    "tr:title:limoncello",
+    "tr:title:grappa",
+    "tr:title:amaretto",
+    "tr:title:sambuca"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}

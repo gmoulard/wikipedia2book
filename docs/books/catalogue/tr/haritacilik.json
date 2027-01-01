@@ -1,0 +1,889 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-haritacilik",
+   "name": "Haritacılık",
+   "book_title": "Haritacılık",
+   "book_subtitle": "İlk haritalardan uydulara",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Harita çizmek, nerede olduğumuzu anlamaktır. Batlamyus’tan Pîrî Reis’e, Mercator’dan uydulara.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap haritaları ve onları yapanları anlatır. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; maddeler burada yeniden seçildi: rastlantıyla girmiş konular çıkarıldı; ölçme aletleri, eski haritalar, kâşifler ve Pîrî Reis’ten Kâtip Çelebi’ye Türk haritacılığı üzerine bir bölüm eklendi.\n\nKitap sekiz bölümden oluşur. Birinci bölüm haritanın, lejantın ve eş yükselti eğrilerinin ne olduğunu açıklar. İkincisi Anaksimandros’tan Batlamyus’a Eski Çağ’ı, üçüncüsü Bîrûnî, İdrîsî ve portolan haritalarıyla Orta Çağ’ı ele alır. Dördüncü bölüm Osmanlı denizcilerine ve bilginlerine, beşincisi keşiflere ve büyük atlaslara ayrılmıştır. Altıncısı enlemi, boylamı ve ölçme aletlerini anlatır, yedincisi projeksiyonları karşılaştırır. Sonuncusu uydularla konum bulmayı ve dijital haritaları tanıtır.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta Ga-Sur’da bulunan kil tabletin çizimi, son sayfada Mercator’un dünya haritası görülür. Kitap, Ahmet Haşim’in Vikikaynak’ta yer alan “Yollar” şiirinin başıyla biter: şair, akşam vakti ıssız yolların hangi hayal ülkesine gittiğini sorar.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Her harita küreyi bozar: alanları ya da uzaklıkları karşılaştırmadan önce projeksiyonun özelliklerini okuyun.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Yollar (bölüm) — Ahmet Haşim\n\nBir lamba hüzniyle\nKısıldı altın ufuklarda akşamın güneşi;\nSöndü göllerde aks-i girye-veşi\nGecenin âvdet-i sükuniyle\n\nYollar\nKi gider kimsesiz, tehî, ebedi,\nYollar\nHep birer hatt-ı pür sükut oldu\nAkşamın sine-i gubârında.\n\nOnlar\nHangi bir belde-i hayale gider,\nBöyle sessiz ve kimsesiz şimdi?\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Yollar",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kartografya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kartografya",
+     "selected": true
+    },
+    {
+     "title": "Harita",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Harita",
+     "selected": true
+    },
+    {
+     "title": "Atlas (harita)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Atlas_%28harita%29",
+     "selected": true
+    },
+    {
+     "title": "Lejant",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lejant",
+     "selected": true
+    },
+    {
+     "title": "Eş yükselti eğrisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/E%C5%9F_y%C3%BCkselti_e%C4%9Frisi",
+     "selected": true
+    },
+    {
+     "title": "Topoğrafya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Topo%C4%9Frafya",
+     "selected": true
+    },
+    {
+     "title": "Topoğrafik harita",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Topo%C4%9Frafik_harita",
+     "selected": true
+    },
+    {
+     "title": "Coğrafya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Co%C4%9Frafya",
+     "selected": true
+    },
+    {
+     "title": "Anaksimandros",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anaksimandros",
+     "selected": true
+    },
+    {
+     "title": "Dikaiarhos",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dikaiarhos",
+     "selected": true
+    },
+    {
+     "title": "Eudoksos (bilgin)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Eudoksos_%28bilgin%29",
+     "selected": true
+    },
+    {
+     "title": "Eratosthenes",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Eratosthenes",
+     "selected": true
+    },
+    {
+     "title": "Hipparkos",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hipparkos",
+     "selected": true
+    },
+    {
+     "title": "Strabon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Strabon",
+     "selected": true
+    },
+    {
+     "title": "Batlamyus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Batlamyus",
+     "selected": true
+    },
+    {
+     "title": "Tabula Peutingeriana",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tabula_Peutingeriana",
+     "selected": true
+    },
+    {
+     "title": "Hârizmî",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/H%C3%A2rizm%C3%AE",
+     "selected": true
+    },
+    {
+     "title": "Mesûdî",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mes%C3%BBd%C3%AE",
+     "selected": true
+    },
+    {
+     "title": "Bîrûnî",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/B%C3%AEr%C3%BBn%C3%AE",
+     "selected": true
+    },
+    {
+     "title": "Kâşgarlı Mahmud",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C3%A2%C5%9Fgarl%C4%B1_Mahmud",
+     "selected": true
+    },
+    {
+     "title": "Dîvânu Lugâti't-Türk",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/D%C3%AEv%C3%A2nu_Lug%C3%A2ti%27t-T%C3%BCrk",
+     "selected": true
+    },
+    {
+     "title": "İdrîsî",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0dr%C3%AEs%C3%AE",
+     "selected": true
+    },
+    {
+     "title": "Mappa mundi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mappa_mundi",
+     "selected": true
+    },
+    {
+     "title": "Portolan haritası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Portolan_haritas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Katalan Atlası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Katalan_Atlas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Düz Dünya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/D%C3%BCz_D%C3%BCnya",
+     "selected": true
+    },
+    {
+     "title": "Pîrî Reis",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/P%C3%AEr%C3%AE_Reis",
+     "selected": true
+    },
+    {
+     "title": "Pîrî Reis Haritası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/P%C3%AEr%C3%AE_Reis_Haritas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kitâb-ı Bahriye",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kit%C3%A2b-%C4%B1_Bahriye",
+     "selected": true
+    },
+    {
+     "title": "Matrakçı Nasuh",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Matrak%C3%A7%C4%B1_Nasuh",
+     "selected": true
+    },
+    {
+     "title": "Seydi Ali Reis",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Seydi_Ali_Reis",
+     "selected": true
+    },
+    {
+     "title": "Ali Macar Reis",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ali_Macar_Reis",
+     "selected": true
+    },
+    {
+     "title": "Tunuslu Hacı Ahmed",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tunuslu_Hac%C4%B1_Ahmed",
+     "selected": true
+    },
+    {
+     "title": "Kâtip Çelebi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C3%A2tip_%C3%87elebi",
+     "selected": true
+    },
+    {
+     "title": "Evliya Çelebi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Evliya_%C3%87elebi",
+     "selected": true
+    },
+    {
+     "title": "Harita Genel Müdürlüğü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Harita_Genel_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Coğrafi keşifler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Co%C4%9Frafi_ke%C5%9Fifler",
+     "selected": true
+    },
+    {
+     "title": "Kristof Kolomb",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kristof_Kolomb",
+     "selected": true
+    },
+    {
+     "title": "Amerigo Vespucci",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amerigo_Vespucci",
+     "selected": true
+    },
+    {
+     "title": "Martin Waldseemüller",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Martin_Waldseem%C3%BCller",
+     "selected": true
+    },
+    {
+     "title": "Ferdinand Macellan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ferdinand_Macellan",
+     "selected": true
+    },
+    {
+     "title": "Gerardus Mercator",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gerardus_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Abraham Ortelius",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Abraham_Ortelius",
+     "selected": true
+    },
+    {
+     "title": "Terra Australis",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Terra_Australis",
+     "selected": true
+    },
+    {
+     "title": "James Cook",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/James_Cook",
+     "selected": true
+    },
+    {
+     "title": "Coğrafi koordinat sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Co%C4%9Frafi_koordinat_sistemi",
+     "selected": true
+    },
+    {
+     "title": "Enlem",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Enlem",
+     "selected": true
+    },
+    {
+     "title": "Enlem dairesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Enlem_dairesi",
+     "selected": true
+    },
+    {
+     "title": "Boylam",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Boylam",
+     "selected": true
+    },
+    {
+     "title": "Başlangıç meridyeni",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ba%C5%9Flang%C4%B1%C3%A7_meridyeni",
+     "selected": true
+    },
+    {
+     "title": "Ekvator",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ekvator",
+     "selected": true
+    },
+    {
+     "title": "Yengeç Dönencesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yenge%C3%A7_D%C3%B6nencesi",
+     "selected": true
+    },
+    {
+     "title": "Oğlak Dönencesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/O%C4%9Flak_D%C3%B6nencesi",
+     "selected": true
+    },
+    {
+     "title": "Kuzey",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kuzey",
+     "selected": true
+    },
+    {
+     "title": "Coğrafi kutup",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Co%C4%9Frafi_kutup",
+     "selected": true
+    },
+    {
+     "title": "Kuzey Kutbu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kuzey_Kutbu",
+     "selected": true
+    },
+    {
+     "title": "Güney Kutbu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C3%BCney_Kutbu",
+     "selected": true
+    },
+    {
+     "title": "Batı yarımküre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bat%C4%B1_yar%C4%B1mk%C3%BCre",
+     "selected": true
+    },
+    {
+     "title": "Büyük daire",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_daire",
+     "selected": true
+    },
+    {
+     "title": "Kerte hattı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kerte_hatt%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kutup Yıldızı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kutup_Y%C4%B1ld%C4%B1z%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Pusula",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pusula",
+     "selected": true
+    },
+    {
+     "title": "Usturlap",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Usturlap",
+     "selected": true
+    },
+    {
+     "title": "Sekstant",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sekstant",
+     "selected": true
+    },
+    {
+     "title": "John Harrison",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/John_Harrison",
+     "selected": true
+    },
+    {
+     "title": "Seyir",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Seyir",
+     "selected": true
+    },
+    {
+     "title": "Jeodezi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Jeodezi",
+     "selected": true
+    },
+    {
+     "title": "Nirengi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nirengi",
+     "selected": true
+    },
+    {
+     "title": "Harita projeksiyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Harita_projeksiyonu",
+     "selected": true
+    },
+    {
+     "title": "Merkatör projeksiyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Merkat%C3%B6r_projeksiyonu",
+     "selected": true
+    },
+    {
+     "title": "Evrensel Enlem Merkatörü koordinat sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Evrensel_Enlem_Merkat%C3%B6r%C3%BC_koordinat_sistemi",
+     "selected": true
+    },
+    {
+     "title": "Eşdikdörtgensel izdüşüm",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/E%C5%9Fdikd%C3%B6rtgensel_izd%C3%BC%C5%9F%C3%BCm",
+     "selected": true
+    },
+    {
+     "title": "Gnomonik projeksiyon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gnomonik_projeksiyon",
+     "selected": true
+    },
+    {
+     "title": "Robinson projeksiyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Robinson_projeksiyonu",
+     "selected": true
+    },
+    {
+     "title": "Mollweide projeksiyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mollweide_projeksiyonu",
+     "selected": true
+    },
+    {
+     "title": "Eşit Dünya projeksiyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/E%C5%9Fit_D%C3%BCnya_projeksiyonu",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "GPS yön bulma cihazı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/GPS_y%C3%B6n_bulma_cihaz%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "GLONASS",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/GLONASS",
+     "selected": true
+    },
+    {
+     "title": "BeiDou Uydu Konumlandırma Sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/BeiDou_Uydu_Konumland%C4%B1rma_Sistemi",
+     "selected": true
+    },
+    {
+     "title": "Uzaktan algılama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uzaktan_alg%C4%B1lama",
+     "selected": true
+    },
+    {
+     "title": "Landsat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Landsat",
+     "selected": true
+    },
+    {
+     "title": "Coğrafi bilgi sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Co%C4%9Frafi_bilgi_sistemi",
+     "selected": true
+    },
+    {
+     "title": "Geomatik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Geomatik",
+     "selected": true
+    },
+    {
+     "title": "OpenStreetMap",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/OpenStreetMap",
+     "selected": true
+    },
+    {
+     "title": "Google Haritalar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Google_Haritalar",
+     "selected": true
+    },
+    {
+     "title": "Google Earth",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Google_Earth",
+     "selected": true
+    },
+    {
+     "title": "Bing Haritalar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bing_Haritalar",
+     "selected": true
+    },
+    {
+     "title": "Ulusal Jeouzamsal İstihbarat Ajansı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ulusal_Jeouzamsal_%C4%B0stihbarat_Ajans%C4%B1",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Harita nedir?",
+     "level": 1,
+     "article_keys": [
+      "tr:title:kartografya",
+      "tr:title:harita",
+      "tr:title:atlas (harita)",
+      "tr:title:lejant",
+      "tr:title:eş yükselti eğrisi",
+      "tr:title:topoğrafya",
+      "tr:title:topoğrafik harita",
+      "tr:title:coğrafya"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Eski Çağ’ın coğrafyacıları",
+     "level": 1,
+     "article_keys": [
+      "tr:title:anaksimandros",
+      "tr:title:dikaiarhos",
+      "tr:title:eudoksos (bilgin)",
+      "tr:title:eratosthenes",
+      "tr:title:hipparkos",
+      "tr:title:strabon",
+      "tr:title:batlamyus",
+      "tr:title:tabula peutingeriana"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Orta Çağ’ın haritaları",
+     "level": 1,
+     "article_keys": [
+      "tr:title:hârizmî",
+      "tr:title:mesûdî",
+      "tr:title:bîrûnî",
+      "tr:title:kâşgarlı mahmud",
+      "tr:title:dîvânu lugâti't-türk",
+      "tr:title:i̇drîsî",
+      "tr:title:mappa mundi",
+      "tr:title:portolan haritası",
+      "tr:title:katalan atlası",
+      "tr:title:düz dünya"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Osmanlı’dan bugüne Türk haritacılığı",
+     "level": 1,
+     "article_keys": [
+      "tr:title:pîrî reis",
+      "tr:title:pîrî reis haritası",
+      "tr:title:kitâb-ı bahriye",
+      "tr:title:matrakçı nasuh",
+      "tr:title:seydi ali reis",
+      "tr:title:ali macar reis",
+      "tr:title:tunuslu hacı ahmed",
+      "tr:title:kâtip çelebi",
+      "tr:title:evliya çelebi",
+      "tr:title:harita genel müdürlüğü"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Keşifler ve büyük atlaslar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:coğrafi keşifler",
+      "tr:title:kristof kolomb",
+      "tr:title:amerigo vespucci",
+      "tr:title:martin waldseemüller",
+      "tr:title:ferdinand macellan",
+      "tr:title:gerardus mercator",
+      "tr:title:abraham ortelius",
+      "tr:title:terra australis",
+      "tr:title:james cook"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Koordinatlar, yön bulma ve ölçme",
+     "level": 1,
+     "article_keys": [
+      "tr:title:coğrafi koordinat sistemi",
+      "tr:title:enlem",
+      "tr:title:enlem dairesi",
+      "tr:title:boylam",
+      "tr:title:başlangıç meridyeni",
+      "tr:title:ekvator",
+      "tr:title:yengeç dönencesi",
+      "tr:title:oğlak dönencesi",
+      "tr:title:kuzey",
+      "tr:title:coğrafi kutup",
+      "tr:title:kuzey kutbu",
+      "tr:title:güney kutbu",
+      "tr:title:batı yarımküre",
+      "tr:title:büyük daire",
+      "tr:title:kerte hattı",
+      "tr:title:kutup yıldızı",
+      "tr:title:pusula",
+      "tr:title:usturlap",
+      "tr:title:sekstant",
+      "tr:title:john harrison",
+      "tr:title:seyir",
+      "tr:title:jeodezi",
+      "tr:title:nirengi"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Projeksiyonlar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:harita projeksiyonu",
+      "tr:title:merkatör projeksiyonu",
+      "tr:title:evrensel enlem merkatörü koordinat sistemi",
+      "tr:title:eşdikdörtgensel izdüşüm",
+      "tr:title:gnomonik projeksiyon",
+      "tr:title:robinson projeksiyonu",
+      "tr:title:mollweide projeksiyonu",
+      "tr:title:eşit dünya projeksiyonu"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Uydular ve dijital haritalar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:gps",
+      "tr:title:gps yön bulma cihazı",
+      "tr:title:glonass",
+      "tr:title:beidou uydu konumlandırma sistemi",
+      "tr:title:uzaktan algılama",
+      "tr:title:landsat",
+      "tr:title:coğrafi bilgi sistemi",
+      "tr:title:geomatik",
+      "tr:title:openstreetmap",
+      "tr:title:google haritalar",
+      "tr:title:google earth",
+      "tr:title:bing haritalar",
+      "tr:title:ulusal jeouzamsal i̇stihbarat ajansı"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:kartografya",
+    "tr:title:harita",
+    "tr:title:atlas (harita)",
+    "tr:title:lejant",
+    "tr:title:eş yükselti eğrisi",
+    "tr:title:topoğrafya",
+    "tr:title:topoğrafik harita",
+    "tr:title:coğrafya",
+    "tr:title:anaksimandros",
+    "tr:title:dikaiarhos",
+    "tr:title:eudoksos (bilgin)",
+    "tr:title:eratosthenes",
+    "tr:title:hipparkos",
+    "tr:title:strabon",
+    "tr:title:batlamyus",
+    "tr:title:tabula peutingeriana",
+    "tr:title:hârizmî",
+    "tr:title:mesûdî",
+    "tr:title:bîrûnî",
+    "tr:title:kâşgarlı mahmud",
+    "tr:title:dîvânu lugâti't-türk",
+    "tr:title:i̇drîsî",
+    "tr:title:mappa mundi",
+    "tr:title:portolan haritası",
+    "tr:title:katalan atlası",
+    "tr:title:düz dünya",
+    "tr:title:pîrî reis",
+    "tr:title:pîrî reis haritası",
+    "tr:title:kitâb-ı bahriye",
+    "tr:title:matrakçı nasuh",
+    "tr:title:seydi ali reis",
+    "tr:title:ali macar reis",
+    "tr:title:tunuslu hacı ahmed",
+    "tr:title:kâtip çelebi",
+    "tr:title:evliya çelebi",
+    "tr:title:harita genel müdürlüğü",
+    "tr:title:coğrafi keşifler",
+    "tr:title:kristof kolomb",
+    "tr:title:amerigo vespucci",
+    "tr:title:martin waldseemüller",
+    "tr:title:ferdinand macellan",
+    "tr:title:gerardus mercator",
+    "tr:title:abraham ortelius",
+    "tr:title:terra australis",
+    "tr:title:james cook",
+    "tr:title:coğrafi koordinat sistemi",
+    "tr:title:enlem",
+    "tr:title:enlem dairesi",
+    "tr:title:boylam",
+    "tr:title:başlangıç meridyeni",
+    "tr:title:ekvator",
+    "tr:title:yengeç dönencesi",
+    "tr:title:oğlak dönencesi",
+    "tr:title:kuzey",
+    "tr:title:coğrafi kutup",
+    "tr:title:kuzey kutbu",
+    "tr:title:güney kutbu",
+    "tr:title:batı yarımküre",
+    "tr:title:büyük daire",
+    "tr:title:kerte hattı",
+    "tr:title:kutup yıldızı",
+    "tr:title:pusula",
+    "tr:title:usturlap",
+    "tr:title:sekstant",
+    "tr:title:john harrison",
+    "tr:title:seyir",
+    "tr:title:jeodezi",
+    "tr:title:nirengi",
+    "tr:title:harita projeksiyonu",
+    "tr:title:merkatör projeksiyonu",
+    "tr:title:evrensel enlem merkatörü koordinat sistemi",
+    "tr:title:eşdikdörtgensel izdüşüm",
+    "tr:title:gnomonik projeksiyon",
+    "tr:title:robinson projeksiyonu",
+    "tr:title:mollweide projeksiyonu",
+    "tr:title:eşit dünya projeksiyonu",
+    "tr:title:gps",
+    "tr:title:gps yön bulma cihazı",
+    "tr:title:glonass",
+    "tr:title:beidou uydu konumlandırma sistemi",
+    "tr:title:uzaktan algılama",
+    "tr:title:landsat",
+    "tr:title:coğrafi bilgi sistemi",
+    "tr:title:geomatik",
+    "tr:title:openstreetmap",
+    "tr:title:google haritalar",
+    "tr:title:google earth",
+    "tr:title:bing haritalar",
+    "tr:title:ulusal jeouzamsal i̇stihbarat ajansı"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}

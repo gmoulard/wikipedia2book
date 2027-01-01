@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABagcivan%2FKitaplar%2FTeknoloji_Ge%25C3%25A7mi%25C5%259Fi"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Steve_Wozniak_by_Gage_Skidmore_3_(cropped).jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Teknoloji Geçmişi</h4><p class="sub">Şirketler ve kurucuları</p><p class="note">Microsoft, Apple, Google ve arkalarındaki isimler.</p><p class="note count">18 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Bagcivan/Kitaplar/Teknoloji_Ge%C3%A7mi%C5%9Fi">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABagcivan%2FKitaplar%2FTeknoloji_Ge%25C3%25A7mi%25C5%259Fi">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Felektronik.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Elektronik</h4><p class="sub">Elektrondan tümleşik devreye</p><p class="note">Elektronik; yükseltmek, hesaplamak ve iletişim kurmak için elektronların akışını yönetir. Vakum tüpünden transistöre ve tümleşik devreye.</p><p class="note count">204 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Felektronik.json">Aç</a><a class="yaml" href="catalogue/tr/elektronik.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

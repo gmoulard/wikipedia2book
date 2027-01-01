@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACan_%25C3%2596mer_-_Wiki%2FKitaplar%2FKartacaTarihi"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Hannibal_route_of_invasion.gif?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Kartaca Tarihi</h4><p class="sub">Pön Savaşları</p><p class="note">Roma ile Kartaca’nın üç büyük savaşı ve Hannibal.</p><p class="note count">6 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Can_%C3%96mer_-_Wiki/Kitaplar/KartacaTarihi">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACan_%25C3%2596mer_-_Wiki%2FKitaplar%2FKartacaTarihi">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fmezopotamya.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Mezopotamya</h4><p class="sub">Sümer, Babil, Asur</p><p class="note">Dicle ile Fırat arasında kentler, yazı, yasalar ve imparatorluklar doğdu. Kile yazılmış üç bin yıllık bir tarih.</p><p class="note count">161 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fmezopotamya.json">Aç</a><a class="yaml" href="catalogue/tr/mezopotamya.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

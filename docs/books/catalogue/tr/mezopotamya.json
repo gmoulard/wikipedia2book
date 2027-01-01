@@ -1,0 +1,1537 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-mezopotamya",
+   "name": "Mezopotamya",
+   "book_title": "Mezopotamya",
+   "book_subtitle": "Sümer, Babil, Asur",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Dicle ile Fırat arasında kentler, yazı, yasalar ve imparatorluklar doğdu. Kile yazılmış üç bin yıllık bir tarih.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap eski Mezopotamya’yı, Dicle ile Fırat arasındaki, bugünkü Irak’ı ve komşu toprakları kapsayan ülkeyi anlatır. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; Türkçe maddeler Vikiveri bağlantıları yardımıyla bulundu; Harran ve Muazzez İlmiye Çığ maddeleri sonradan eklendi. Kentler, krallar, tanrılar, metinler, anıtlar ve araştırmacılar yer alır.\n\nKitap sekiz bölümden oluşur. Birinci bölüm nehirleri, araziyi ve en eski kültürleri tanıtır. Sonraki dört bölüm zaman sırasını izler: Sümer ve Akad, Babil ve komşuları, Asur, ardından II. Nebukadnezar’dan İskender’e ve Partlara uzanan dönem. Altıncı bölüm tanrıları ve Gılgamış Destanı gibi anlatıları ele alır. Yedincisi çivi yazısını, matematiği, gökbilimi, hukuku ve zanaatları anlatır. Son bölüm bu uygarlığın nasıl yeniden keşfedildiğini gösterir.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta Berlin’deki Bergama Müzesi’nde duran İştar Kapısı, son sayfada Ur Zigguratı görülür. Kitap, Ahmet Haşim’in Vikikaynak’ta yer alan “Nehir Üzerinde” şiirinin bir bölümüyle biter: şair bir eylül akşamı Dicle’de kayıkla gezer.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. İlk hükümdarların tarihleri yaklaşıktır ve yazardan yazara değişir.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Nehir Üzerinde (bölüm) — Ahmet Haşim\n\nAkşam… Sarı bir hasta semâ… Bir gam-ı mechûl…\nSisler gibi tutmuş yine sahilleri eylûl,\nBir hüzn-i müzehheb gibi durgun yine Dicle,\nSessizliği olmuş yine rü’yâlara hacle.\n\nFaslın yeni lerzişleri her sâyede mahsûs,\nGûyâ ki uyur kalb-i tabiatta bir “efsus!”\nHer şey o kadar gamlı, soluk, mübhem ü bî-fer,\nGûyâ ki ölür hüzn-i sevâhilde perîler…\n\nÇıkmıştık o gün Dicle’ye, sessizce kürekler\nNehrin zehebî sîne-i emyâhını yırtar,\nAğlardı o altın suyun üstünde bir âhenk,\nSerperdi o bî-kes sese akşam sarı bir renk,\nGûyâ ki o gün Dicle’nin üstündeki mâtem,\nÂfaaka sürükler sarı güller, kırizantem…\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Nehir_%C3%9Czerinde",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mezopotamya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mezopotamya",
+     "selected": true
+    },
+    {
+     "title": "Dicle",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dicle",
+     "selected": true
+    },
+    {
+     "title": "Fırat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/F%C4%B1rat",
+     "selected": true
+    },
+    {
+     "title": "Dicle-Fırat havzası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dicle-F%C4%B1rat_havzas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Bereketli Hilal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bereketli_Hilal",
+     "selected": true
+    },
+    {
+     "title": "Yukarı Mezopotamya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yukar%C4%B1_Mezopotamya",
+     "selected": true
+    },
+    {
+     "title": "Aşağı Mezopotamya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/A%C5%9Fa%C4%9F%C4%B1_Mezopotamya",
+     "selected": true
+    },
+    {
+     "title": "Antik Yakın Doğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Antik_Yak%C4%B1n_Do%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Sulama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sulama",
+     "selected": true
+    },
+    {
+     "title": "Höyük",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/H%C3%B6y%C3%BCk",
+     "selected": true
+    },
+    {
+     "title": "Halaf kültürü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Halaf_k%C3%BClt%C3%BCr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Ubeyd kültürü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ubeyd_k%C3%BClt%C3%BCr%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Uruk dönemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uruk_d%C3%B6nemi",
+     "selected": true
+    },
+    {
+     "title": "Harran",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Harran",
+     "selected": true
+    },
+    {
+     "title": "Sümerler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C3%BCmerler",
+     "selected": true
+    },
+    {
+     "title": "Erken Hanedan Dönemi (Mezopotamya)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Erken_Hanedan_D%C3%B6nemi_%28Mezopotamya%29",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Eridu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Eridu",
+     "selected": true
+    },
+    {
+     "title": "Ur (antik kent)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ur_%28antik_kent%29",
+     "selected": true
+    },
+    {
+     "title": "Lagaş",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Laga%C5%9F",
+     "selected": true
+    },
+    {
+     "title": "Girsu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Girsu",
+     "selected": true
+    },
+    {
+     "title": "Umma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Umma",
+     "selected": true
+    },
+    {
+     "title": "Nippur",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nippur",
+     "selected": true
+    },
+    {
+     "title": "Kiş (antik kent)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ki%C5%9F_%28antik_kent%29",
+     "selected": true
+    },
+    {
+     "title": "Šuruppag",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C5%A0uruppag",
+     "selected": true
+    },
+    {
+     "title": "Sümer Kral Listesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C3%BCmer_Kral_Listesi",
+     "selected": true
+    },
+    {
+     "title": "Akbabalar Dikilitaşı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akbabalar_Dikilita%C5%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Urukagina",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Urukagina",
+     "selected": true
+    },
+    {
+     "title": "Ur Kraliyet Mezarlığı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ur_Kraliyet_Mezarl%C4%B1%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Puabi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Puabi",
+     "selected": true
+    },
+    {
+     "title": "Ur Standardı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ur_Standard%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Akad İmparatorluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akad_%C4%B0mparatorlu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Akad",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akad",
+     "selected": true
+    },
+    {
+     "title": "Sargon (Akad kralı)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sargon_%28Akad_kral%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Enheduanna",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Enheduanna",
+     "selected": true
+    },
+    {
+     "title": "Naram-Sin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Naram-Sin",
+     "selected": true
+    },
+    {
+     "title": "Gutiler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gutiler",
+     "selected": true
+    },
+    {
+     "title": "Gudea",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gudea",
+     "selected": true
+    },
+    {
+     "title": "Üçüncü Ur Hanedanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%9C%C3%A7%C3%BCnc%C3%BC_Ur_Hanedan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Ur-Nammu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ur-Nammu",
+     "selected": true
+    },
+    {
+     "title": "Şulgi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C5%9Eulgi",
+     "selected": true
+    },
+    {
+     "title": "Ur Zigguratı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ur_Ziggurat%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Babil",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil",
+     "selected": true
+    },
+    {
+     "title": "Babil (antik kent)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil_%28antik_kent%29",
+     "selected": true
+    },
+    {
+     "title": "Amoriler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amoriler",
+     "selected": true
+    },
+    {
+     "title": "İsin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0sin",
+     "selected": true
+    },
+    {
+     "title": "Larsa",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Larsa",
+     "selected": true
+    },
+    {
+     "title": "Eşnunna",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/E%C5%9Fnunna",
+     "selected": true
+    },
+    {
+     "title": "Zimri-Lim",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Zimri-Lim",
+     "selected": true
+    },
+    {
+     "title": "Birinci Babil İmparatorluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Birinci_Babil_%C4%B0mparatorlu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Hammurabi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hammurabi",
+     "selected": true
+    },
+    {
+     "title": "Hammurabi Kanunları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hammurabi_Kanunlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Samsu-iluna",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Samsu-iluna",
+     "selected": true
+    },
+    {
+     "title": "Hititler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hititler",
+     "selected": true
+    },
+    {
+     "title": "Kassitler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kassitler",
+     "selected": true
+    },
+    {
+     "title": "Dur-Kurigalzu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dur-Kurigalzu",
+     "selected": true
+    },
+    {
+     "title": "Kudurru",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kudurru",
+     "selected": true
+    },
+    {
+     "title": "Mitanni",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mitanni",
+     "selected": true
+    },
+    {
+     "title": "Hurriler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hurriler",
+     "selected": true
+    },
+    {
+     "title": "Elam",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elam",
+     "selected": true
+    },
+    {
+     "title": "Susa (antik kent)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Susa_%28antik_kent%29",
+     "selected": true
+    },
+    {
+     "title": "Aramiler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aramiler",
+     "selected": true
+    },
+    {
+     "title": "Kaldea",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kaldea",
+     "selected": true
+    },
+    {
+     "title": "Asurlular",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asurlular",
+     "selected": true
+    },
+    {
+     "title": "Asur",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asur",
+     "selected": true
+    },
+    {
+     "title": "Kültepe",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C3%BCltepe",
+     "selected": true
+    },
+    {
+     "title": "I. Tukulti-Ninurta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/I._Tukulti-Ninurta",
+     "selected": true
+    },
+    {
+     "title": "Yeni Asur İmparatorluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yeni_Asur_%C4%B0mparatorlu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "II. Aşurnasirpal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/II._A%C5%9Furnasirpal",
+     "selected": true
+    },
+    {
+     "title": "Nimrud",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nimrud",
+     "selected": true
+    },
+    {
+     "title": "Kara Dikilitaş",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kara_Dikilita%C5%9F",
+     "selected": true
+    },
+    {
+     "title": "Sammuramat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sammuramat",
+     "selected": true
+    },
+    {
+     "title": "Semiramis",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Semiramis",
+     "selected": true
+    },
+    {
+     "title": "III. Tiglat-Pileser",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/III._Tiglat-Pileser",
+     "selected": true
+    },
+    {
+     "title": "II. Sargon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/II._Sargon",
+     "selected": true
+    },
+    {
+     "title": "Dur-Şarrukin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dur-%C5%9Earrukin",
+     "selected": true
+    },
+    {
+     "title": "Lamassu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lamassu",
+     "selected": true
+    },
+    {
+     "title": "Sanherib",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sanherib",
+     "selected": true
+    },
+    {
+     "title": "Ninova",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ninova",
+     "selected": true
+    },
+    {
+     "title": "Esarhaddon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Esarhaddon",
+     "selected": true
+    },
+    {
+     "title": "Asurbanipal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asurbanipal",
+     "selected": true
+    },
+    {
+     "title": "Asurbanipal Kütüphanesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asurbanipal_K%C3%BCt%C3%BCphanesi",
+     "selected": true
+    },
+    {
+     "title": "Urartular",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Urartular",
+     "selected": true
+    },
+    {
+     "title": "Medler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Medler",
+     "selected": true
+    },
+    {
+     "title": "Yeni Babil İmparatorluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yeni_Babil_%C4%B0mparatorlu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Nabopolassar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nabopolassar",
+     "selected": true
+    },
+    {
+     "title": "II. Nebukadnezar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/II._Nebukadnezar",
+     "selected": true
+    },
+    {
+     "title": "İştar Kapısı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9Ftar_Kap%C4%B1s%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Etemenanki",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Etemenanki",
+     "selected": true
+    },
+    {
+     "title": "Esagila",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Esagila",
+     "selected": true
+    },
+    {
+     "title": "Babil Kulesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil_Kulesi",
+     "selected": true
+    },
+    {
+     "title": "Babil'in Asma Bahçeleri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil%27in_Asma_Bah%C3%A7eleri",
+     "selected": true
+    },
+    {
+     "title": "Babil Sürgünü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil_S%C3%BCrg%C3%BCn%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Belşazzar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bel%C5%9Fazzar",
+     "selected": true
+    },
+    {
+     "title": "Babil'in Düşüşü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil%27in_D%C3%BC%C5%9F%C3%BC%C5%9F%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "II. Kiros",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/II._Kiros",
+     "selected": true
+    },
+    {
+     "title": "Kiros Silindiri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kiros_Silindiri",
+     "selected": true
+    },
+    {
+     "title": "Ahameniş İmparatorluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ahameni%C5%9F_%C4%B0mparatorlu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "İskender",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0skender",
+     "selected": true
+    },
+    {
+     "title": "Seleukos İmparatorluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Seleukos_%C4%B0mparatorlu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Seleukia (Irak)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Seleukia_%28Irak%29",
+     "selected": true
+    },
+    {
+     "title": "Berossus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Berossus",
+     "selected": true
+    },
+    {
+     "title": "Part İmparatorluğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Part_%C4%B0mparatorlu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Tizpon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tizpon",
+     "selected": true
+    },
+    {
+     "title": "Hatra",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hatra",
+     "selected": true
+    },
+    {
+     "title": "Antik Mezopotamya dini",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Antik_Mezopotamya_dini",
+     "selected": true
+    },
+    {
+     "title": "Anu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anu",
+     "selected": true
+    },
+    {
+     "title": "Enlil",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Enlil",
+     "selected": true
+    },
+    {
+     "title": "Enki",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Enki",
+     "selected": true
+    },
+    {
+     "title": "İnanna",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0nanna",
+     "selected": true
+    },
+    {
+     "title": "Tammuz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tammuz",
+     "selected": true
+    },
+    {
+     "title": "Ninhursag",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ninhursag",
+     "selected": true
+    },
+    {
+     "title": "Sin (mitoloji)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sin_%28mitoloji%29",
+     "selected": true
+    },
+    {
+     "title": "Utu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Utu",
+     "selected": true
+    },
+    {
+     "title": "Marduk",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Marduk",
+     "selected": true
+    },
+    {
+     "title": "Nabu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nabu",
+     "selected": true
+    },
+    {
+     "title": "Aşur",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/A%C5%9Fur",
+     "selected": true
+    },
+    {
+     "title": "Ninurta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ninurta",
+     "selected": true
+    },
+    {
+     "title": "Ereşkigal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ere%C5%9Fkigal",
+     "selected": true
+    },
+    {
+     "title": "Tiamat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tiamat",
+     "selected": true
+    },
+    {
+     "title": "Pazuzu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pazuzu",
+     "selected": true
+    },
+    {
+     "title": "Lamaştu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lama%C5%9Ftu",
+     "selected": true
+    },
+    {
+     "title": "Anunnaki",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anunnaki",
+     "selected": true
+    },
+    {
+     "title": "Ziggurat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ziggurat",
+     "selected": true
+    },
+    {
+     "title": "Akitu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akitu",
+     "selected": true
+    },
+    {
+     "title": "Enûma Eliš",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/En%C3%BBma_Eli%C5%A1",
+     "selected": true
+    },
+    {
+     "title": "Gılgamış",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C4%B1lgam%C4%B1%C5%9F",
+     "selected": true
+    },
+    {
+     "title": "Gılgamış Destanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C4%B1lgam%C4%B1%C5%9F_Destan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Enkidu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Enkidu",
+     "selected": true
+    },
+    {
+     "title": "Utnapiştim",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Utnapi%C5%9Ftim",
+     "selected": true
+    },
+    {
+     "title": "Etana",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Etana",
+     "selected": true
+    },
+    {
+     "title": "Çivi yazısı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kil tablet",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kil_tablet",
+     "selected": true
+    },
+    {
+     "title": "Silindir mühür",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Silindir_m%C3%BCh%C3%BCr",
+     "selected": true
+    },
+    {
+     "title": "Sümerce",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C3%BCmerce",
+     "selected": true
+    },
+    {
+     "title": "Akadca",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Akadca",
+     "selected": true
+    },
+    {
+     "title": "Sümer edebiyatı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C3%BCmer_edebiyat%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Babil matematiği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil_matemati%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Altmışlı sayı sistemi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Altm%C4%B1%C5%9Fl%C4%B1_say%C4%B1_sistemi",
+     "selected": true
+    },
+    {
+     "title": "Babil astronomisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Babil_astronomisi",
+     "selected": true
+    },
+    {
+     "title": "MUL.APİN",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/MUL.AP%C4%B0N",
+     "selected": true
+    },
+    {
+     "title": "Çivi yazısı hukuku",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1_hukuku",
+     "selected": true
+    },
+    {
+     "title": "Ur-Nammu Kanunları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ur-Nammu_Kanunlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Ea-nāṣir'e şikayet tableti",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ea-n%C4%81%E1%B9%A3ir%27e_%C5%9Fikayet_tableti",
+     "selected": true
+    },
+    {
+     "title": "Mezopotamya sanatı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mezopotamya_sanat%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kerpiç",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kerpi%C3%A7",
+     "selected": true
+    },
+    {
+     "title": "Varka Vazosu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Varka_Vazosu",
+     "selected": true
+    },
+    {
+     "title": "Ur Kraliyet Oyunu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ur_Kraliyet_Oyunu",
+     "selected": true
+    },
+    {
+     "title": "Asuroloji",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asuroloji",
+     "selected": true
+    },
+    {
+     "title": "Behistun Yazıtı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Behistun_Yaz%C4%B1t%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Georg Friedrich Grotefend",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Georg_Friedrich_Grotefend",
+     "selected": true
+    },
+    {
+     "title": "Julius Oppert",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Julius_Oppert",
+     "selected": true
+    },
+    {
+     "title": "Austen Henry Layard",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Austen_Henry_Layard",
+     "selected": true
+    },
+    {
+     "title": "Ernest de Sarzec",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ernest_de_Sarzec",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Bell",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gertrude_Bell",
+     "selected": true
+    },
+    {
+     "title": "Leonard Woolley",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Leonard_Woolley",
+     "selected": true
+    },
+    {
+     "title": "Samuel Noah Kramer",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Samuel_Noah_Kramer",
+     "selected": true
+    },
+    {
+     "title": "Bergama Müzesi (Berlin)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bergama_M%C3%BCzesi_%28Berlin%29",
+     "selected": true
+    },
+    {
+     "title": "Irak Ulusal Müzesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Irak_Ulusal_M%C3%BCzesi",
+     "selected": true
+    },
+    {
+     "title": "Irak ve Şam İslam Devleti'nin kültürel mirası yok etmesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Irak_ve_%C5%9Eam_%C4%B0slam_Devleti%27nin_k%C3%BClt%C3%BCrel_miras%C4%B1_yok_etmesi",
+     "selected": true
+    },
+    {
+     "title": "Muazzez İlmiye Çığ",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Muazzez_%C4%B0lmiye_%C3%87%C4%B1%C4%9F",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "İki nehrin ülkesi",
+     "level": 1,
+     "article_keys": [
+      "tr:title:mezopotamya",
+      "tr:title:dicle",
+      "tr:title:fırat",
+      "tr:title:dicle-fırat havzası",
+      "tr:title:bereketli hilal",
+      "tr:title:yukarı mezopotamya",
+      "tr:title:aşağı mezopotamya",
+      "tr:title:antik yakın doğu",
+      "tr:title:sulama",
+      "tr:title:höyük",
+      "tr:title:halaf kültürü",
+      "tr:title:ubeyd kültürü",
+      "tr:title:uruk dönemi",
+      "tr:title:harran"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sümer ve Akad",
+     "level": 1,
+     "article_keys": [
+      "tr:title:sümerler",
+      "tr:title:erken hanedan dönemi (mezopotamya)",
+      "tr:title:uruk",
+      "tr:title:eridu",
+      "tr:title:ur (antik kent)",
+      "tr:title:lagaş",
+      "tr:title:girsu",
+      "tr:title:umma",
+      "tr:title:nippur",
+      "tr:title:kiş (antik kent)",
+      "tr:title:šuruppag",
+      "tr:title:sümer kral listesi",
+      "tr:title:akbabalar dikilitaşı",
+      "tr:title:urukagina",
+      "tr:title:ur kraliyet mezarlığı",
+      "tr:title:puabi",
+      "tr:title:ur standardı",
+      "tr:title:akad i̇mparatorluğu",
+      "tr:title:akad",
+      "tr:title:sargon (akad kralı)",
+      "tr:title:enheduanna",
+      "tr:title:naram-sin",
+      "tr:title:gutiler",
+      "tr:title:gudea",
+      "tr:title:üçüncü ur hanedanı",
+      "tr:title:ur-nammu",
+      "tr:title:şulgi",
+      "tr:title:ur zigguratı"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Babil ve komşuları",
+     "level": 1,
+     "article_keys": [
+      "tr:title:babil",
+      "tr:title:babil (antik kent)",
+      "tr:title:amoriler",
+      "tr:title:i̇sin",
+      "tr:title:larsa",
+      "tr:title:eşnunna",
+      "tr:title:zimri-lim",
+      "tr:title:birinci babil i̇mparatorluğu",
+      "tr:title:hammurabi",
+      "tr:title:hammurabi kanunları",
+      "tr:title:samsu-iluna",
+      "tr:title:hititler",
+      "tr:title:kassitler",
+      "tr:title:dur-kurigalzu",
+      "tr:title:kudurru",
+      "tr:title:mitanni",
+      "tr:title:hurriler",
+      "tr:title:elam",
+      "tr:title:susa (antik kent)",
+      "tr:title:aramiler",
+      "tr:title:kaldea"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Asur",
+     "level": 1,
+     "article_keys": [
+      "tr:title:asurlular",
+      "tr:title:asur",
+      "tr:title:kültepe",
+      "tr:title:i. tukulti-ninurta",
+      "tr:title:yeni asur i̇mparatorluğu",
+      "tr:title:ii. aşurnasirpal",
+      "tr:title:nimrud",
+      "tr:title:kara dikilitaş",
+      "tr:title:sammuramat",
+      "tr:title:semiramis",
+      "tr:title:iii. tiglat-pileser",
+      "tr:title:ii. sargon",
+      "tr:title:dur-şarrukin",
+      "tr:title:lamassu",
+      "tr:title:sanherib",
+      "tr:title:ninova",
+      "tr:title:esarhaddon",
+      "tr:title:asurbanipal",
+      "tr:title:asurbanipal kütüphanesi",
+      "tr:title:urartular",
+      "tr:title:medler"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Nebukadnezar’dan İskender’e",
+     "level": 1,
+     "article_keys": [
+      "tr:title:yeni babil i̇mparatorluğu",
+      "tr:title:nabopolassar",
+      "tr:title:ii. nebukadnezar",
+      "tr:title:i̇ştar kapısı",
+      "tr:title:etemenanki",
+      "tr:title:esagila",
+      "tr:title:babil kulesi",
+      "tr:title:babil'in asma bahçeleri",
+      "tr:title:babil sürgünü",
+      "tr:title:belşazzar",
+      "tr:title:babil'in düşüşü",
+      "tr:title:ii. kiros",
+      "tr:title:kiros silindiri",
+      "tr:title:ahameniş i̇mparatorluğu",
+      "tr:title:i̇skender",
+      "tr:title:seleukos i̇mparatorluğu",
+      "tr:title:seleukia (irak)",
+      "tr:title:berossus",
+      "tr:title:part i̇mparatorluğu",
+      "tr:title:tizpon",
+      "tr:title:hatra"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Tanrılar ve anlatılar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:antik mezopotamya dini",
+      "tr:title:anu",
+      "tr:title:enlil",
+      "tr:title:enki",
+      "tr:title:i̇nanna",
+      "tr:title:tammuz",
+      "tr:title:ninhursag",
+      "tr:title:sin (mitoloji)",
+      "tr:title:utu",
+      "tr:title:marduk",
+      "tr:title:nabu",
+      "tr:title:aşur",
+      "tr:title:ninurta",
+      "tr:title:ereşkigal",
+      "tr:title:tiamat",
+      "tr:title:pazuzu",
+      "tr:title:lamaştu",
+      "tr:title:anunnaki",
+      "tr:title:ziggurat",
+      "tr:title:akitu",
+      "tr:title:enûma eliš",
+      "tr:title:gılgamış",
+      "tr:title:gılgamış destanı",
+      "tr:title:enkidu",
+      "tr:title:utnapiştim",
+      "tr:title:etana"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Yazmak, saymak, yapmak",
+     "level": 1,
+     "article_keys": [
+      "tr:title:çivi yazısı",
+      "tr:title:kil tablet",
+      "tr:title:silindir mühür",
+      "tr:title:sümerce",
+      "tr:title:akadca",
+      "tr:title:sümer edebiyatı",
+      "tr:title:babil matematiği",
+      "tr:title:altmışlı sayı sistemi",
+      "tr:title:babil astronomisi",
+      "tr:title:mul.api̇n",
+      "tr:title:çivi yazısı hukuku",
+      "tr:title:ur-nammu kanunları",
+      "tr:title:ea-nāṣir'e şikayet tableti",
+      "tr:title:mezopotamya sanatı",
+      "tr:title:kerpiç",
+      "tr:title:varka vazosu",
+      "tr:title:ur kraliyet oyunu"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Yeniden keşif",
+     "level": 1,
+     "article_keys": [
+      "tr:title:asuroloji",
+      "tr:title:behistun yazıtı",
+      "tr:title:georg friedrich grotefend",
+      "tr:title:julius oppert",
+      "tr:title:austen henry layard",
+      "tr:title:ernest de sarzec",
+      "tr:title:gertrude bell",
+      "tr:title:leonard woolley",
+      "tr:title:samuel noah kramer",
+      "tr:title:bergama müzesi (berlin)",
+      "tr:title:irak ulusal müzesi",
+      "tr:title:irak ve şam i̇slam devleti'nin kültürel mirası yok etmesi",
+      "tr:title:muazzez i̇lmiye çığ"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:mezopotamya",
+    "tr:title:dicle",
+    "tr:title:fırat",
+    "tr:title:dicle-fırat havzası",
+    "tr:title:bereketli hilal",
+    "tr:title:yukarı mezopotamya",
+    "tr:title:aşağı mezopotamya",
+    "tr:title:antik yakın doğu",
+    "tr:title:sulama",
+    "tr:title:höyük",
+    "tr:title:halaf kültürü",
+    "tr:title:ubeyd kültürü",
+    "tr:title:uruk dönemi",
+    "tr:title:harran",
+    "tr:title:sümerler",
+    "tr:title:erken hanedan dönemi (mezopotamya)",
+    "tr:title:uruk",
+    "tr:title:eridu",
+    "tr:title:ur (antik kent)",
+    "tr:title:lagaş",
+    "tr:title:girsu",
+    "tr:title:umma",
+    "tr:title:nippur",
+    "tr:title:kiş (antik kent)",
+    "tr:title:šuruppag",
+    "tr:title:sümer kral listesi",
+    "tr:title:akbabalar dikilitaşı",
+    "tr:title:urukagina",
+    "tr:title:ur kraliyet mezarlığı",
+    "tr:title:puabi",
+    "tr:title:ur standardı",
+    "tr:title:akad i̇mparatorluğu",
+    "tr:title:akad",
+    "tr:title:sargon (akad kralı)",
+    "tr:title:enheduanna",
+    "tr:title:naram-sin",
+    "tr:title:gutiler",
+    "tr:title:gudea",
+    "tr:title:üçüncü ur hanedanı",
+    "tr:title:ur-nammu",
+    "tr:title:şulgi",
+    "tr:title:ur zigguratı",
+    "tr:title:babil",
+    "tr:title:babil (antik kent)",
+    "tr:title:amoriler",
+    "tr:title:i̇sin",
+    "tr:title:larsa",
+    "tr:title:eşnunna",
+    "tr:title:zimri-lim",
+    "tr:title:birinci babil i̇mparatorluğu",
+    "tr:title:hammurabi",
+    "tr:title:hammurabi kanunları",
+    "tr:title:samsu-iluna",
+    "tr:title:hititler",
+    "tr:title:kassitler",
+    "tr:title:dur-kurigalzu",
+    "tr:title:kudurru",
+    "tr:title:mitanni",
+    "tr:title:hurriler",
+    "tr:title:elam",
+    "tr:title:susa (antik kent)",
+    "tr:title:aramiler",
+    "tr:title:kaldea",
+    "tr:title:asurlular",
+    "tr:title:asur",
+    "tr:title:kültepe",
+    "tr:title:i. tukulti-ninurta",
+    "tr:title:yeni asur i̇mparatorluğu",
+    "tr:title:ii. aşurnasirpal",
+    "tr:title:nimrud",
+    "tr:title:kara dikilitaş",
+    "tr:title:sammuramat",
+    "tr:title:semiramis",
+    "tr:title:iii. tiglat-pileser",
+    "tr:title:ii. sargon",
+    "tr:title:dur-şarrukin",
+    "tr:title:lamassu",
+    "tr:title:sanherib",
+    "tr:title:ninova",
+    "tr:title:esarhaddon",
+    "tr:title:asurbanipal",
+    "tr:title:asurbanipal kütüphanesi",
+    "tr:title:urartular",
+    "tr:title:medler",
+    "tr:title:yeni babil i̇mparatorluğu",
+    "tr:title:nabopolassar",
+    "tr:title:ii. nebukadnezar",
+    "tr:title:i̇ştar kapısı",
+    "tr:title:etemenanki",
+    "tr:title:esagila",
+    "tr:title:babil kulesi",
+    "tr:title:babil'in asma bahçeleri",
+    "tr:title:babil sürgünü",
+    "tr:title:belşazzar",
+    "tr:title:babil'in düşüşü",
+    "tr:title:ii. kiros",
+    "tr:title:kiros silindiri",
+    "tr:title:ahameniş i̇mparatorluğu",
+    "tr:title:i̇skender",
+    "tr:title:seleukos i̇mparatorluğu",
+    "tr:title:seleukia (irak)",
+    "tr:title:berossus",
+    "tr:title:part i̇mparatorluğu",
+    "tr:title:tizpon",
+    "tr:title:hatra",
+    "tr:title:antik mezopotamya dini",
+    "tr:title:anu",
+    "tr:title:enlil",
+    "tr:title:enki",
+    "tr:title:i̇nanna",
+    "tr:title:tammuz",
+    "tr:title:ninhursag",
+    "tr:title:sin (mitoloji)",
+    "tr:title:utu",
+    "tr:title:marduk",
+    "tr:title:nabu",
+    "tr:title:aşur",
+    "tr:title:ninurta",
+    "tr:title:ereşkigal",
+    "tr:title:tiamat",
+    "tr:title:pazuzu",
+    "tr:title:lamaştu",
+    "tr:title:anunnaki",
+    "tr:title:ziggurat",
+    "tr:title:akitu",
+    "tr:title:enûma eliš",
+    "tr:title:gılgamış",
+    "tr:title:gılgamış destanı",
+    "tr:title:enkidu",
+    "tr:title:utnapiştim",
+    "tr:title:etana",
+    "tr:title:çivi yazısı",
+    "tr:title:kil tablet",
+    "tr:title:silindir mühür",
+    "tr:title:sümerce",
+    "tr:title:akadca",
+    "tr:title:sümer edebiyatı",
+    "tr:title:babil matematiği",
+    "tr:title:altmışlı sayı sistemi",
+    "tr:title:babil astronomisi",
+    "tr:title:mul.api̇n",
+    "tr:title:çivi yazısı hukuku",
+    "tr:title:ur-nammu kanunları",
+    "tr:title:ea-nāṣir'e şikayet tableti",
+    "tr:title:mezopotamya sanatı",
+    "tr:title:kerpiç",
+    "tr:title:varka vazosu",
+    "tr:title:ur kraliyet oyunu",
+    "tr:title:asuroloji",
+    "tr:title:behistun yazıtı",
+    "tr:title:georg friedrich grotefend",
+    "tr:title:julius oppert",
+    "tr:title:austen henry layard",
+    "tr:title:ernest de sarzec",
+    "tr:title:gertrude bell",
+    "tr:title:leonard woolley",
+    "tr:title:samuel noah kramer",
+    "tr:title:bergama müzesi (berlin)",
+    "tr:title:irak ulusal müzesi",
+    "tr:title:irak ve şam i̇slam devleti'nin kültürel mirası yok etmesi",
+    "tr:title:muazzez i̇lmiye çığ"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,983 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-basketbol",
+   "name": "Basketbol",
+   "book_title": "Basketbol",
+   "book_subtitle": "Kurallardan NBA’e ve büyük turnuvalara",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Basketbol 1891’de bir Amerikan spor salonunda doğdu ve dünya sporu oldu. Oyun, NBA, efsaneler, turnuvalar ve Türkiye’de basketbol.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap basketbolu, James Naismith’in ilk kurallarından bugünün turnuvalarına kadar anlatır. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; Türkçe maddeler Vikiveri bağlantıları yardımıyla bulundu; Fransa bölümünün yerine Türkiye’de basketbol üzerine bir bölüm konuldu.\n\nKitap altı bölümden oluşur. Birinci bölüm oyunu ve mevkileri açıklar. İkincisi NBA’i ve takımlarını, üçüncüsü büyük oyuncuları tanıtır. Dördüncü bölüm dünya ve Avrupa şampiyonalarını, olimpiyatları ve EuroLeague’i ele alır. Beşincisi Türkiye’nin millî takımlarını, liglerini, kulüplerini, oyuncularını ve antrenörlerini toplar. Son bölüm kadınlar profesyonel ligini, 3x3 basketbolu, tekerlekli sandalye basketbolunu, sokak basketbolunu ve Harlem Globetrotters’ı anlatır.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta Michael Jordan, son sayfada elinde topla James Naismith görülür. Vikikaynak’ta basketbol üzerine bir şiir bulamadık; kitap Mehmet Âkif Ersoy’un “Azmine Sarıl” dizeleriyle biter: umutsuzluğa kapılmamayı ve kararlı olmayı öğütler.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Kadrolar, rekorlar ve unvanlar sezondan sezona değişir.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Azmine Sarıl — Mehmet Âkif Ersoy\n\nYe's öyle bir bataktır ki,\nDüşersen boğulursun\nAzmine sarıl sımsıkı\nBak ne olursun.\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Azmine_Sar%C4%B1l",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Basketbol",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Basketbol",
+     "selected": true
+    },
+    {
+     "title": "James Naismith",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/James_Naismith",
+     "selected": true
+    },
+    {
+     "title": "Hatalı yürüme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hatal%C4%B1_y%C3%BCr%C3%BCme",
+     "selected": true
+    },
+    {
+     "title": "Pota (basketbol)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pota_%28basketbol%29",
+     "selected": true
+    },
+    {
+     "title": "Basketbol pozisyonları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Basketbol_pozisyonlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Oyun kurucu (basketbol)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Oyun_kurucu_%28basketbol%29",
+     "selected": true
+    },
+    {
+     "title": "Kısa forvet",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C4%B1sa_forvet",
+     "selected": true
+    },
+    {
+     "title": "Uzun forvet (basketbol)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uzun_forvet_%28basketbol%29",
+     "selected": true
+    },
+    {
+     "title": "Pivot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pivot",
+     "selected": true
+    },
+    {
+     "title": "Ribaund (basketbol)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ribaund_%28basketbol%29",
+     "selected": true
+    },
+    {
+     "title": "Antrenör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Antren%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Basketball Hall of Fame",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Basketball_Hall_of_Fame",
+     "selected": true
+    },
+    {
+     "title": "National Basketball Association",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "NBA seçmeleri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/NBA_se%C3%A7meleri",
+     "selected": true
+    },
+    {
+     "title": "NBA Finalleri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/NBA_Finalleri",
+     "selected": true
+    },
+    {
+     "title": "NBA All-Star",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/NBA_All-Star",
+     "selected": true
+    },
+    {
+     "title": "NBA En Değerli Oyuncu Ödülü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/NBA_En_De%C4%9Ferli_Oyuncu_%C3%96d%C3%BCl%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "American Basketball Association",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/American_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Boston Celtics",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Boston_Celtics",
+     "selected": true
+    },
+    {
+     "title": "Los Angeles Lakers",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Los_Angeles_Lakers",
+     "selected": true
+    },
+    {
+     "title": "Chicago Bulls",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Chicago_Bulls",
+     "selected": true
+    },
+    {
+     "title": "Golden State Warriors",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Golden_State_Warriors",
+     "selected": true
+    },
+    {
+     "title": "San Antonio Spurs",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/San_Antonio_Spurs",
+     "selected": true
+    },
+    {
+     "title": "New York Knicks",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/New_York_Knicks",
+     "selected": true
+    },
+    {
+     "title": "Miami Heat",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Miami_Heat",
+     "selected": true
+    },
+    {
+     "title": "George Mikan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/George_Mikan",
+     "selected": true
+    },
+    {
+     "title": "Bill Russell",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bill_Russell",
+     "selected": true
+    },
+    {
+     "title": "Wilt Chamberlain",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Wilt_Chamberlain",
+     "selected": true
+    },
+    {
+     "title": "Jerry West",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Jerry_West",
+     "selected": true
+    },
+    {
+     "title": "Oscar Robertson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Oscar_Robertson",
+     "selected": true
+    },
+    {
+     "title": "Kareem Abdul-Jabbar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+     "selected": true
+    },
+    {
+     "title": "Julius Erving",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Julius_Erving",
+     "selected": true
+    },
+    {
+     "title": "Magic Johnson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Magic_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Larry Bird",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Larry_Bird",
+     "selected": true
+    },
+    {
+     "title": "Michael Jordan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Michael_Jordan",
+     "selected": true
+    },
+    {
+     "title": "Hakeem Olajuwon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hakeem_Olajuwon",
+     "selected": true
+    },
+    {
+     "title": "Shaquille O'Neal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Shaquille_O%27Neal",
+     "selected": true
+    },
+    {
+     "title": "Tim Duncan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tim_Duncan",
+     "selected": true
+    },
+    {
+     "title": "Kobe Bryant",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kobe_Bryant",
+     "selected": true
+    },
+    {
+     "title": "LeBron James",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/LeBron_James",
+     "selected": true
+    },
+    {
+     "title": "Stephen Curry",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Stephen_Curry",
+     "selected": true
+    },
+    {
+     "title": "Kevin Durant",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kevin_Durant",
+     "selected": true
+    },
+    {
+     "title": "Dirk Nowitzki",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dirk_Nowitzki",
+     "selected": true
+    },
+    {
+     "title": "Yannis Adetokunbo",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yannis_Adetokunbo",
+     "selected": true
+    },
+    {
+     "title": "Nikola Jokić",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nikola_Joki%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Pat Riley",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pat_Riley",
+     "selected": true
+    },
+    {
+     "title": "Phil Jackson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Phil_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Tony Parker",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tony_Parker",
+     "selected": true
+    },
+    {
+     "title": "Boris Diaw",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Boris_Diaw",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Batum",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nicolas_Batum",
+     "selected": true
+    },
+    {
+     "title": "Rudy Gobert",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Rudy_Gobert",
+     "selected": true
+    },
+    {
+     "title": "Victor Wembanyama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Victor_Wembanyama",
+     "selected": true
+    },
+    {
+     "title": "FIBA",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/FIBA",
+     "selected": true
+    },
+    {
+     "title": "FIBA Basketbol Dünya Kupası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/FIBA_Basketbol_D%C3%BCnya_Kupas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "FIBA Kadınlar Basketbol Dünya Kupası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/FIBA_Kad%C4%B1nlar_Basketbol_D%C3%BCnya_Kupas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Yaz Olimpiyatları'nda basketbol",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yaz_Olimpiyatlar%C4%B1%27nda_basketbol",
+     "selected": true
+    },
+    {
+     "title": "Avrupa Basketbol Şampiyonası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Avrupa_Basketbol_%C5%9Eampiyonas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "EuroLeague",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/EuroLeague",
+     "selected": true
+    },
+    {
+     "title": "EuroCup (basketbol)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/EuroCup_%28basketbol%29",
+     "selected": true
+    },
+    {
+     "title": "Amerika Birleşik Devletleri millî basketbol takımı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri_mill%C3%AE_basketbol_tak%C4%B1m%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "1992 Yaz Olimpiyatları'nda basketbol",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/1992_Yaz_Olimpiyatlar%C4%B1%27nda_basketbol",
+     "selected": true
+    },
+    {
+     "title": "2001 Avrupa Basketbol Şampiyonası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/2001_Avrupa_Basketbol_%C5%9Eampiyonas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "2010 FIBA Dünya Basketbol Şampiyonası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/2010_FIBA_D%C3%BCnya_Basketbol_%C5%9Eampiyonas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Basketbol Şampiyonlar Ligi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Basketbol_%C5%9Eampiyonlar_Ligi",
+     "selected": true
+    },
+    {
+     "title": "Koraç Kupası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kora%C3%A7_Kupas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Türkiye Basketbol Federasyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Basketbol_Federasyonu",
+     "selected": true
+    },
+    {
+     "title": "Türkiye millî basketbol takımı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_mill%C3%AE_basketbol_tak%C4%B1m%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Türkiye kadın millî basketbol takımı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_kad%C4%B1n_mill%C3%AE_basketbol_tak%C4%B1m%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Basketbol Süper Ligi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Basketbol_S%C3%BCper_Ligi",
+     "selected": true
+    },
+    {
+     "title": "Kadınlar Basketbol Süper Ligi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kad%C4%B1nlar_Basketbol_S%C3%BCper_Ligi",
+     "selected": true
+    },
+    {
+     "title": "Anadolu Efes SK",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anadolu_Efes_SK",
+     "selected": true
+    },
+    {
+     "title": "Fenerbahçe (basketbol takımı)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fenerbah%C3%A7e_%28basketbol_tak%C4%B1m%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Fenerbahçe (kadın basketbol takımı)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fenerbah%C3%A7e_%28kad%C4%B1n_basketbol_tak%C4%B1m%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Galatasaray (basketbol takımı)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Galatasaray_%28basketbol_tak%C4%B1m%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Galatasaray (kadın basketbol takımı)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Galatasaray_%28kad%C4%B1n_basketbol_tak%C4%B1m%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Beşiktaş (basketbol takımı)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_%28basketbol_tak%C4%B1m%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Sinan Erdem Spor Salonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinan_Erdem_Spor_Salonu",
+     "selected": true
+    },
+    {
+     "title": "Ülker Spor ve Etkinlik Salonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%9Clker_Spor_ve_Etkinlik_Salonu",
+     "selected": true
+    },
+    {
+     "title": "Efe Aydan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Efe_Aydan",
+     "selected": true
+    },
+    {
+     "title": "Harun Erdenay",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Harun_Erdenay",
+     "selected": true
+    },
+    {
+     "title": "İbrahim Kutluay",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0brahim_Kutluay",
+     "selected": true
+    },
+    {
+     "title": "Hidayet Türkoğlu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hidayet_T%C3%BCrko%C4%9Flu",
+     "selected": true
+    },
+    {
+     "title": "Mehmet Okur",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mehmet_Okur",
+     "selected": true
+    },
+    {
+     "title": "Kerem Tunçeri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kerem_Tun%C3%A7eri",
+     "selected": true
+    },
+    {
+     "title": "Ersan İlyasova",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ersan_%C4%B0lyasova",
+     "selected": true
+    },
+    {
+     "title": "Cedi Osman",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cedi_Osman",
+     "selected": true
+    },
+    {
+     "title": "Furkan Korkmaz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Furkan_Korkmaz",
+     "selected": true
+    },
+    {
+     "title": "Alperen Şengün",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alperen_%C5%9Eeng%C3%BCn",
+     "selected": true
+    },
+    {
+     "title": "Shane Larkin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Shane_Larkin",
+     "selected": true
+    },
+    {
+     "title": "Nevriye Yılmaz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nevriye_Y%C4%B1lmaz",
+     "selected": true
+    },
+    {
+     "title": "Birsel Vardarlı Demirmen",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Birsel_Vardarl%C4%B1_Demirmen",
+     "selected": true
+    },
+    {
+     "title": "Işıl Alben",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/I%C5%9F%C4%B1l_Alben",
+     "selected": true
+    },
+    {
+     "title": "Aydın Örs",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ayd%C4%B1n_%C3%96rs",
+     "selected": true
+    },
+    {
+     "title": "Bogdan Tanjević",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bogdan_Tanjevi%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Ergin Ataman",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ergin_Ataman",
+     "selected": true
+    },
+    {
+     "title": "Women's National Basketball Association",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Women%27s_National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "3x3 basketbol",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/3x3_basketbol",
+     "selected": true
+    },
+    {
+     "title": "Tekerlekli sandalye basketbolu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tekerlekli_sandalye_basketbolu",
+     "selected": true
+    },
+    {
+     "title": "Sokak basketbolu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sokak_basketbolu",
+     "selected": true
+    },
+    {
+     "title": "Harlem Globetrotters",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Harlem_Globetrotters",
+     "selected": true
+    },
+    {
+     "title": "Diana Taurasi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Diana_Taurasi",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Oyun ve mevkiler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:basketbol",
+      "tr:title:james naismith",
+      "tr:title:hatalı yürüme",
+      "tr:title:pota (basketbol)",
+      "tr:title:basketbol pozisyonları",
+      "tr:title:oyun kurucu (basketbol)",
+      "tr:title:kısa forvet",
+      "tr:title:uzun forvet (basketbol)",
+      "tr:title:pivot",
+      "tr:title:ribaund (basketbol)",
+      "tr:title:antrenör",
+      "tr:title:basketball hall of fame"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "NBA",
+     "level": 1,
+     "article_keys": [
+      "tr:title:national basketball association",
+      "tr:title:nba seçmeleri",
+      "tr:title:nba finalleri",
+      "tr:title:nba all-star",
+      "tr:title:nba en değerli oyuncu ödülü",
+      "tr:title:american basketball association",
+      "tr:title:boston celtics",
+      "tr:title:los angeles lakers",
+      "tr:title:chicago bulls",
+      "tr:title:golden state warriors",
+      "tr:title:san antonio spurs",
+      "tr:title:new york knicks",
+      "tr:title:miami heat"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Efsaneler ve bugünün yıldızları",
+     "level": 1,
+     "article_keys": [
+      "tr:title:george mikan",
+      "tr:title:bill russell",
+      "tr:title:wilt chamberlain",
+      "tr:title:jerry west",
+      "tr:title:oscar robertson",
+      "tr:title:kareem abdul-jabbar",
+      "tr:title:julius erving",
+      "tr:title:magic johnson",
+      "tr:title:larry bird",
+      "tr:title:michael jordan",
+      "tr:title:hakeem olajuwon",
+      "tr:title:shaquille o'neal",
+      "tr:title:tim duncan",
+      "tr:title:kobe bryant",
+      "tr:title:lebron james",
+      "tr:title:stephen curry",
+      "tr:title:kevin durant",
+      "tr:title:dirk nowitzki",
+      "tr:title:yannis adetokunbo",
+      "tr:title:nikola jokić",
+      "tr:title:pat riley",
+      "tr:title:phil jackson",
+      "tr:title:tony parker",
+      "tr:title:boris diaw",
+      "tr:title:nicolas batum",
+      "tr:title:rudy gobert",
+      "tr:title:victor wembanyama"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Uluslararası turnuvalar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:fiba",
+      "tr:title:fiba basketbol dünya kupası",
+      "tr:title:fiba kadınlar basketbol dünya kupası",
+      "tr:title:yaz olimpiyatları'nda basketbol",
+      "tr:title:avrupa basketbol şampiyonası",
+      "tr:title:euroleague",
+      "tr:title:eurocup (basketbol)",
+      "tr:title:amerika birleşik devletleri millî basketbol takımı",
+      "tr:title:1992 yaz olimpiyatları'nda basketbol",
+      "tr:title:2001 avrupa basketbol şampiyonası",
+      "tr:title:2010 fiba dünya basketbol şampiyonası",
+      "tr:title:basketbol şampiyonlar ligi",
+      "tr:title:koraç kupası"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Türkiye’de basketbol",
+     "level": 1,
+     "article_keys": [
+      "tr:title:türkiye basketbol federasyonu",
+      "tr:title:türkiye millî basketbol takımı",
+      "tr:title:türkiye kadın millî basketbol takımı",
+      "tr:title:basketbol süper ligi",
+      "tr:title:kadınlar basketbol süper ligi",
+      "tr:title:anadolu efes sk",
+      "tr:title:fenerbahçe (basketbol takımı)",
+      "tr:title:fenerbahçe (kadın basketbol takımı)",
+      "tr:title:galatasaray (basketbol takımı)",
+      "tr:title:galatasaray (kadın basketbol takımı)",
+      "tr:title:beşiktaş (basketbol takımı)",
+      "tr:title:sinan erdem spor salonu",
+      "tr:title:ülker spor ve etkinlik salonu",
+      "tr:title:efe aydan",
+      "tr:title:harun erdenay",
+      "tr:title:i̇brahim kutluay",
+      "tr:title:hidayet türkoğlu",
+      "tr:title:mehmet okur",
+      "tr:title:kerem tunçeri",
+      "tr:title:ersan i̇lyasova",
+      "tr:title:cedi osman",
+      "tr:title:furkan korkmaz",
+      "tr:title:alperen şengün",
+      "tr:title:shane larkin",
+      "tr:title:nevriye yılmaz",
+      "tr:title:birsel vardarlı demirmen",
+      "tr:title:işıl alben",
+      "tr:title:aydın örs",
+      "tr:title:bogdan tanjević",
+      "tr:title:ergin ataman"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Oyunun başka biçimleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:women's national basketball association",
+      "tr:title:3x3 basketbol",
+      "tr:title:tekerlekli sandalye basketbolu",
+      "tr:title:sokak basketbolu",
+      "tr:title:harlem globetrotters",
+      "tr:title:diana taurasi"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:basketbol",
+    "tr:title:james naismith",
+    "tr:title:hatalı yürüme",
+    "tr:title:pota (basketbol)",
+    "tr:title:basketbol pozisyonları",
+    "tr:title:oyun kurucu (basketbol)",
+    "tr:title:kısa forvet",
+    "tr:title:uzun forvet (basketbol)",
+    "tr:title:pivot",
+    "tr:title:ribaund (basketbol)",
+    "tr:title:antrenör",
+    "tr:title:basketball hall of fame",
+    "tr:title:national basketball association",
+    "tr:title:nba seçmeleri",
+    "tr:title:nba finalleri",
+    "tr:title:nba all-star",
+    "tr:title:nba en değerli oyuncu ödülü",
+    "tr:title:american basketball association",
+    "tr:title:boston celtics",
+    "tr:title:los angeles lakers",
+    "tr:title:chicago bulls",
+    "tr:title:golden state warriors",
+    "tr:title:san antonio spurs",
+    "tr:title:new york knicks",
+    "tr:title:miami heat",
+    "tr:title:george mikan",
+    "tr:title:bill russell",
+    "tr:title:wilt chamberlain",
+    "tr:title:jerry west",
+    "tr:title:oscar robertson",
+    "tr:title:kareem abdul-jabbar",
+    "tr:title:julius erving",
+    "tr:title:magic johnson",
+    "tr:title:larry bird",
+    "tr:title:michael jordan",
+    "tr:title:hakeem olajuwon",
+    "tr:title:shaquille o'neal",
+    "tr:title:tim duncan",
+    "tr:title:kobe bryant",
+    "tr:title:lebron james",
+    "tr:title:stephen curry",
+    "tr:title:kevin durant",
+    "tr:title:dirk nowitzki",
+    "tr:title:yannis adetokunbo",
+    "tr:title:nikola jokić",
+    "tr:title:pat riley",
+    "tr:title:phil jackson",
+    "tr:title:tony parker",
+    "tr:title:boris diaw",
+    "tr:title:nicolas batum",
+    "tr:title:rudy gobert",
+    "tr:title:victor wembanyama",
+    "tr:title:fiba",
+    "tr:title:fiba basketbol dünya kupası",
+    "tr:title:fiba kadınlar basketbol dünya kupası",
+    "tr:title:yaz olimpiyatları'nda basketbol",
+    "tr:title:avrupa basketbol şampiyonası",
+    "tr:title:euroleague",
+    "tr:title:eurocup (basketbol)",
+    "tr:title:amerika birleşik devletleri millî basketbol takımı",
+    "tr:title:1992 yaz olimpiyatları'nda basketbol",
+    "tr:title:2001 avrupa basketbol şampiyonası",
+    "tr:title:2010 fiba dünya basketbol şampiyonası",
+    "tr:title:basketbol şampiyonlar ligi",
+    "tr:title:koraç kupası",
+    "tr:title:türkiye basketbol federasyonu",
+    "tr:title:türkiye millî basketbol takımı",
+    "tr:title:türkiye kadın millî basketbol takımı",
+    "tr:title:basketbol süper ligi",
+    "tr:title:kadınlar basketbol süper ligi",
+    "tr:title:anadolu efes sk",
+    "tr:title:fenerbahçe (basketbol takımı)",
+    "tr:title:fenerbahçe (kadın basketbol takımı)",
+    "tr:title:galatasaray (basketbol takımı)",
+    "tr:title:galatasaray (kadın basketbol takımı)",
+    "tr:title:beşiktaş (basketbol takımı)",
+    "tr:title:sinan erdem spor salonu",
+    "tr:title:ülker spor ve etkinlik salonu",
+    "tr:title:efe aydan",
+    "tr:title:harun erdenay",
+    "tr:title:i̇brahim kutluay",
+    "tr:title:hidayet türkoğlu",
+    "tr:title:mehmet okur",
+    "tr:title:kerem tunçeri",
+    "tr:title:ersan i̇lyasova",
+    "tr:title:cedi osman",
+    "tr:title:furkan korkmaz",
+    "tr:title:alperen şengün",
+    "tr:title:shane larkin",
+    "tr:title:nevriye yılmaz",
+    "tr:title:birsel vardarlı demirmen",
+    "tr:title:işıl alben",
+    "tr:title:aydın örs",
+    "tr:title:bogdan tanjević",
+    "tr:title:ergin ataman",
+    "tr:title:women's national basketball association",
+    "tr:title:3x3 basketbol",
+    "tr:title:tekerlekli sandalye basketbolu",
+    "tr:title:sokak basketbolu",
+    "tr:title:harlem globetrotters",
+    "tr:title:diana taurasi"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}

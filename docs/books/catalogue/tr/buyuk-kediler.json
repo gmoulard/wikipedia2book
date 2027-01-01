@@ -1,0 +1,979 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-buyuk-kediler",
+   "name": "Büyük Kediler",
+   "book_title": "Büyük Kediler",
+   "book_subtitle": "Aslanlar, kaplanlar, parslar ve akrabaları",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Aslan, kaplan, pars, jaguar, çita ve puma: türler, kılıç dişli atalar, koruma çalışmaları, sanattaki ve öykülerdeki yerleri.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap büyük kedileri anlatır: aslanları, kaplanları, parsları, jaguarları, çitaları ve pumaları. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; Türkçe maddeler Vikiveri bağlantıları yardımıyla bulundu; Anadolu parsı ve karakulak gibi birkaç madde sonradan eklendi. Her madde bir türü, bir alt türü, bir millî parkı, bir kişiyi, bir miti ya da bir yapıtı tanıtır.\n\nKitap sekiz bölümden oluşur. Birinci bölüm kedigiller ailesini ve soyu tükenmiş atalarını anlatır. Sonraki dört bölüm sırasıyla aslanı, kaplanı, parsları ve jaguarı, ardından çitayı, pumayı, vaşakları ve karakulak gibi daha küçük kedileri tanıtır. Altıncı bölüm hayvan ticaretini, korumayı, hayvan terbiyecilerini ve hayvanat bahçelerini ele alır. Son iki bölüm Nemea aslanından Luzern anıtına simgeleri ve yapıtları, sonra da filmleri ve çizgi kahramanları toplar.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta Tanzanya’daki Serengeti Millî Parkı’nda yaşayan bir erkek aslan, son sayfada Washington’daki Ulusal Hayvanat Bahçesi’nde bir Sumatra kaplanı görülür. Vikikaynak’ta büyük kediler üzerine bir şiir bulamadık; kitap Orhan Veli Kanık’ın “Kuyruklu Şiir”iyle biter: yiyeceği “aslan ağzında” olan bir sokak kedisi, ciğercinin kedisine seslenir.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Hayvan sayıları ve koruma durumları değişir: verinin hangi yıla ait olduğuna bakın.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Kuyruklu Şiir — Orhan Veli Kanık\n\nUyuşamayız, yollarımız ayrı;\nSen ciğercinin kedisi, ben sokak kedisi;\nSenin yiyeceğin, kalaylı kapta;\nBenimki aslan ağzında;\nSen aşk rüyası görürsün, ben kemik.\n\nAma seninki de kolay değil, kardeşim;\nKolay değil hani,\nBöyle kuyruk sallamak tanrının günü.\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Kuyruklu_%C5%9Eiir",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kedigiller",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kedigiller",
+     "selected": true
+    },
+    {
+     "title": "Büyük kediler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_kediler",
+     "selected": true
+    },
+    {
+     "title": "Panthera",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Panthera",
+     "selected": true
+    },
+    {
+     "title": "Küçük kediler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_kediler",
+     "selected": true
+    },
+    {
+     "title": "Kedimsiler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kedimsiler",
+     "selected": true
+    },
+    {
+     "title": "Bıyık (zooloji)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/B%C4%B1y%C4%B1k_%28zooloji%29",
+     "selected": true
+    },
+    {
+     "title": "Kükreme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C3%BCkreme",
+     "selected": true
+    },
+    {
+     "title": "Panter",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Panter",
+     "selected": true
+    },
+    {
+     "title": "Lösizm",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/L%C3%B6sizm",
+     "selected": true
+    },
+    {
+     "title": "Proailurus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Proailurus",
+     "selected": true
+    },
+    {
+     "title": "Kılıç dişli kaplan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C4%B1l%C4%B1%C3%A7_di%C5%9Fli_kaplan",
+     "selected": true
+    },
+    {
+     "title": "Homotherium",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Homotherium",
+     "selected": true
+    },
+    {
+     "title": "Machairodus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Machairodus",
+     "selected": true
+    },
+    {
+     "title": "Megantereon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Megantereon",
+     "selected": true
+    },
+    {
+     "title": "Dinofelis",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dinofelis",
+     "selected": true
+    },
+    {
+     "title": "Amerika aslanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amerika_aslan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Avrupa jaguarı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Avrupa_jaguar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Amerika çitası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amerika_%C3%A7itas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Liger",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Liger",
+     "selected": true
+    },
+    {
+     "title": "Leopon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Leopon",
+     "selected": true
+    },
+    {
+     "title": "Aslan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aslan",
+     "selected": true
+    },
+    {
+     "title": "Beyaz aslan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyaz_aslan",
+     "selected": true
+    },
+    {
+     "title": "Nübye aslanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/N%C3%BCbye_aslan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Asya aslanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asya_aslan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Aslan Cecil'in öldürülmesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aslan_Cecil%27in_%C3%B6ld%C3%BCr%C3%BClmesi",
+     "selected": true
+    },
+    {
+     "title": "Serengeti Millî Parkı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Serengeti_Mill%C3%AE_Park%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Masai Mara",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Masai_Mara",
+     "selected": true
+    },
+    {
+     "title": "Kaplan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kaplan",
+     "selected": true
+    },
+    {
+     "title": "Bengal kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bengal_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Sibirya kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sibirya_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Sumatra kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sumatra_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Çinhindi kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87inhindi_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Malezya kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Malezya_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Güney Çin kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C3%BCney_%C3%87in_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Cava kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cava_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Bali kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bali_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Hazar kaplanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hazar_kaplan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Beyaz kaplan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyaz_kaplan",
+     "selected": true
+    },
+    {
+     "title": "Altın kaplan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alt%C4%B1n_kaplan",
+     "selected": true
+    },
+    {
+     "title": "Sundarban",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sundarban",
+     "selected": true
+    },
+    {
+     "title": "Sundarbans Millî Parkı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sundarbans_Mill%C3%AE_Park%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kaplan Tapınağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kaplan_Tap%C4%B1na%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Pars",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pars",
+     "selected": true
+    },
+    {
+     "title": "Afrika parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Afrika_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Amur parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amur_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kuzey Çin parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kuzey_%C3%87in_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Java parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Java_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "İran parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0ran_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Arap parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Arap_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Hint parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hint_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Sri Lanka parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sri_Lanka_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Zangibar parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Zangibar_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Berberistan parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Berberistan_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kar leoparı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kar_leopar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Dumanlı pars",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dumanl%C4%B1_pars",
+     "selected": true
+    },
+    {
+     "title": "Jaguar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Jaguar",
+     "selected": true
+    },
+    {
+     "title": "Pantanal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pantanal",
+     "selected": true
+    },
+    {
+     "title": "Alan Rabinowitz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alan_Rabinowitz",
+     "selected": true
+    },
+    {
+     "title": "Anadolu parsı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anadolu_pars%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Çita",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87ita",
+     "selected": true
+    },
+    {
+     "title": "Asya çitası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Asya_%C3%A7itas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Puma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Puma",
+     "selected": true
+    },
+    {
+     "title": "Puma (cins)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Puma_%28cins%29",
+     "selected": true
+    },
+    {
+     "title": "Florida puması",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Florida_pumas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Vaşak",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Va%C5%9Fak",
+     "selected": true
+    },
+    {
+     "title": "Bayağı vaşak",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Baya%C4%9F%C4%B1_va%C5%9Fak",
+     "selected": true
+    },
+    {
+     "title": "İber vaşağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0ber_va%C5%9Fa%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kanada vaşağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kanada_va%C5%9Fa%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Doru vaşak",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Doru_va%C5%9Fak",
+     "selected": true
+    },
+    {
+     "title": "Karakulak",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Karakulak",
+     "selected": true
+    },
+    {
+     "title": "Leptailurus serval",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Leptailurus_serval",
+     "selected": true
+    },
+    {
+     "title": "Oselo",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Oselo",
+     "selected": true
+    },
+    {
+     "title": "Nesli Tehlike Altındaki Türlerin Ticaretine İlişkin Sözleşme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nesli_Tehlike_Alt%C4%B1ndaki_T%C3%BCrlerin_Ticaretine_%C4%B0li%C5%9Fkin_S%C3%B6zle%C5%9Fme",
+     "selected": true
+    },
+    {
+     "title": "African Parks",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/African_Parks",
+     "selected": true
+    },
+    {
+     "title": "Hayvan terbiyecisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hayvan_terbiyecisi",
+     "selected": true
+    },
+    {
+     "title": "Siegfried & Roy",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Siegfried_%26_Roy",
+     "selected": true
+    },
+    {
+     "title": "Clyde Beatty",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Clyde_Beatty",
+     "selected": true
+    },
+    {
+     "title": "Joe Exotic",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Joe_Exotic",
+     "selected": true
+    },
+    {
+     "title": "Menajeri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Menajeri",
+     "selected": true
+    },
+    {
+     "title": "Hayvanat bahçesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hayvanat_bah%C3%A7esi",
+     "selected": true
+    },
+    {
+     "title": "Aziz Mark aslanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aziz_Mark_aslan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Nemea aslanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nemea_aslan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Sehmet",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sehmet",
+     "selected": true
+    },
+    {
+     "title": "Narasimha",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Narasimha",
+     "selected": true
+    },
+    {
+     "title": "Durga",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Durga",
+     "selected": true
+    },
+    {
+     "title": "Leo (takımyıldız)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Leo_%28tak%C4%B1my%C4%B1ld%C4%B1z%29",
+     "selected": true
+    },
+    {
+     "title": "Shisa",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Shisa",
+     "selected": true
+    },
+    {
+     "title": "Aslan Adam",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aslan_Adam",
+     "selected": true
+    },
+    {
+     "title": "Beyaz Kaplan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyaz_Kaplan",
+     "selected": true
+    },
+    {
+     "title": "Yahuda Aslanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yahuda_Aslan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Luzern Aslanı Anıtı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Luzern_Aslan%C4%B1_An%C4%B1t%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Pire Aslanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pire_Aslan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Uyuyan Çingene",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uyuyan_%C3%87ingene",
+     "selected": true
+    },
+    {
+     "title": "Chauvet Mağarası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Chauvet_Ma%C4%9Faras%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Aslan Kral",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aslan_Kral",
+     "selected": true
+    },
+    {
+     "title": "Pi'nin Yaşamı (film)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pi%27nin_Ya%C5%9Fam%C4%B1_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Kaplan Tigger",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kaplan_Tigger",
+     "selected": true
+    },
+    {
+     "title": "Beyaz Aslan Kimba",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyaz_Aslan_Kimba",
+     "selected": true
+    },
+    {
+     "title": "Tehlikeli Bebek",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tehlikeli_Bebek",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Aile ve kökenleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:kedigiller",
+      "tr:title:büyük kediler",
+      "tr:title:panthera",
+      "tr:title:küçük kediler",
+      "tr:title:kedimsiler",
+      "tr:title:bıyık (zooloji)",
+      "tr:title:kükreme",
+      "tr:title:panter",
+      "tr:title:lösizm",
+      "tr:title:proailurus",
+      "tr:title:kılıç dişli kaplan",
+      "tr:title:homotherium",
+      "tr:title:machairodus",
+      "tr:title:megantereon",
+      "tr:title:dinofelis",
+      "tr:title:amerika aslanı",
+      "tr:title:avrupa jaguarı",
+      "tr:title:amerika çitası",
+      "tr:title:liger",
+      "tr:title:leopon"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Aslan",
+     "level": 1,
+     "article_keys": [
+      "tr:title:aslan",
+      "tr:title:beyaz aslan",
+      "tr:title:nübye aslanı",
+      "tr:title:asya aslanı",
+      "tr:title:aslan cecil'in öldürülmesi",
+      "tr:title:serengeti millî parkı",
+      "tr:title:masai mara"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Kaplan",
+     "level": 1,
+     "article_keys": [
+      "tr:title:kaplan",
+      "tr:title:bengal kaplanı",
+      "tr:title:sibirya kaplanı",
+      "tr:title:sumatra kaplanı",
+      "tr:title:çinhindi kaplanı",
+      "tr:title:malezya kaplanı",
+      "tr:title:güney çin kaplanı",
+      "tr:title:cava kaplanı",
+      "tr:title:bali kaplanı",
+      "tr:title:hazar kaplanı",
+      "tr:title:beyaz kaplan",
+      "tr:title:altın kaplan",
+      "tr:title:sundarban",
+      "tr:title:sundarbans millî parkı",
+      "tr:title:kaplan tapınağı"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Parslar, kar leoparı ve jaguar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:pars",
+      "tr:title:afrika parsı",
+      "tr:title:amur parsı",
+      "tr:title:kuzey çin parsı",
+      "tr:title:java parsı",
+      "tr:title:i̇ran parsı",
+      "tr:title:arap parsı",
+      "tr:title:hint parsı",
+      "tr:title:sri lanka parsı",
+      "tr:title:zangibar parsı",
+      "tr:title:berberistan parsı",
+      "tr:title:kar leoparı",
+      "tr:title:dumanlı pars",
+      "tr:title:jaguar",
+      "tr:title:pantanal",
+      "tr:title:alan rabinowitz",
+      "tr:title:anadolu parsı"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Çita, puma, vaşaklar ve öteki kediler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:çita",
+      "tr:title:asya çitası",
+      "tr:title:puma",
+      "tr:title:puma (cins)",
+      "tr:title:florida puması",
+      "tr:title:vaşak",
+      "tr:title:bayağı vaşak",
+      "tr:title:i̇ber vaşağı",
+      "tr:title:kanada vaşağı",
+      "tr:title:doru vaşak",
+      "tr:title:karakulak",
+      "tr:title:leptailurus serval",
+      "tr:title:oselo"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Koruma, gösteri ve hayvanat bahçeleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:nesli tehlike altındaki türlerin ticaretine i̇lişkin sözleşme",
+      "tr:title:african parks",
+      "tr:title:hayvan terbiyecisi",
+      "tr:title:siegfried & roy",
+      "tr:title:clyde beatty",
+      "tr:title:joe exotic",
+      "tr:title:menajeri",
+      "tr:title:hayvanat bahçesi"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Simgeler, mitler ve sanat yapıtları",
+     "level": 1,
+     "article_keys": [
+      "tr:title:aziz mark aslanı",
+      "tr:title:nemea aslanı",
+      "tr:title:sehmet",
+      "tr:title:narasimha",
+      "tr:title:durga",
+      "tr:title:leo (takımyıldız)",
+      "tr:title:shisa",
+      "tr:title:aslan adam",
+      "tr:title:beyaz kaplan",
+      "tr:title:yahuda aslanı",
+      "tr:title:luzern aslanı anıtı",
+      "tr:title:pire aslanı",
+      "tr:title:uyuyan çingene",
+      "tr:title:chauvet mağarası"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Kitaplar ve filmler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:aslan kral",
+      "tr:title:pi'nin yaşamı (film)",
+      "tr:title:kaplan tigger",
+      "tr:title:beyaz aslan kimba",
+      "tr:title:tehlikeli bebek"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:kedigiller",
+    "tr:title:büyük kediler",
+    "tr:title:panthera",
+    "tr:title:küçük kediler",
+    "tr:title:kedimsiler",
+    "tr:title:bıyık (zooloji)",
+    "tr:title:kükreme",
+    "tr:title:panter",
+    "tr:title:lösizm",
+    "tr:title:proailurus",
+    "tr:title:kılıç dişli kaplan",
+    "tr:title:homotherium",
+    "tr:title:machairodus",
+    "tr:title:megantereon",
+    "tr:title:dinofelis",
+    "tr:title:amerika aslanı",
+    "tr:title:avrupa jaguarı",
+    "tr:title:amerika çitası",
+    "tr:title:liger",
+    "tr:title:leopon",
+    "tr:title:aslan",
+    "tr:title:beyaz aslan",
+    "tr:title:nübye aslanı",
+    "tr:title:asya aslanı",
+    "tr:title:aslan cecil'in öldürülmesi",
+    "tr:title:serengeti millî parkı",
+    "tr:title:masai mara",
+    "tr:title:kaplan",
+    "tr:title:bengal kaplanı",
+    "tr:title:sibirya kaplanı",
+    "tr:title:sumatra kaplanı",
+    "tr:title:çinhindi kaplanı",
+    "tr:title:malezya kaplanı",
+    "tr:title:güney çin kaplanı",
+    "tr:title:cava kaplanı",
+    "tr:title:bali kaplanı",
+    "tr:title:hazar kaplanı",
+    "tr:title:beyaz kaplan",
+    "tr:title:altın kaplan",
+    "tr:title:sundarban",
+    "tr:title:sundarbans millî parkı",
+    "tr:title:kaplan tapınağı",
+    "tr:title:pars",
+    "tr:title:afrika parsı",
+    "tr:title:amur parsı",
+    "tr:title:kuzey çin parsı",
+    "tr:title:java parsı",
+    "tr:title:i̇ran parsı",
+    "tr:title:arap parsı",
+    "tr:title:hint parsı",
+    "tr:title:sri lanka parsı",
+    "tr:title:zangibar parsı",
+    "tr:title:berberistan parsı",
+    "tr:title:kar leoparı",
+    "tr:title:dumanlı pars",
+    "tr:title:jaguar",
+    "tr:title:pantanal",
+    "tr:title:alan rabinowitz",
+    "tr:title:anadolu parsı",
+    "tr:title:çita",
+    "tr:title:asya çitası",
+    "tr:title:puma",
+    "tr:title:puma (cins)",
+    "tr:title:florida puması",
+    "tr:title:vaşak",
+    "tr:title:bayağı vaşak",
+    "tr:title:i̇ber vaşağı",
+    "tr:title:kanada vaşağı",
+    "tr:title:doru vaşak",
+    "tr:title:karakulak",
+    "tr:title:leptailurus serval",
+    "tr:title:oselo",
+    "tr:title:nesli tehlike altındaki türlerin ticaretine i̇lişkin sözleşme",
+    "tr:title:african parks",
+    "tr:title:hayvan terbiyecisi",
+    "tr:title:siegfried & roy",
+    "tr:title:clyde beatty",
+    "tr:title:joe exotic",
+    "tr:title:menajeri",
+    "tr:title:hayvanat bahçesi",
+    "tr:title:aziz mark aslanı",
+    "tr:title:nemea aslanı",
+    "tr:title:sehmet",
+    "tr:title:narasimha",
+    "tr:title:durga",
+    "tr:title:leo (takımyıldız)",
+    "tr:title:shisa",
+    "tr:title:aslan adam",
+    "tr:title:beyaz kaplan",
+    "tr:title:yahuda aslanı",
+    "tr:title:luzern aslanı anıtı",
+    "tr:title:pire aslanı",
+    "tr:title:uyuyan çingene",
+    "tr:title:chauvet mağarası",
+    "tr:title:aslan kral",
+    "tr:title:pi'nin yaşamı (film)",
+    "tr:title:kaplan tigger",
+    "tr:title:beyaz aslan kimba",
+    "tr:title:tehlikeli bebek"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "title": "011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sumatran_Tiger_at_Smithsonian%27s_National_Zoo.jpg",
+    "title": "Sumatran_Tiger_at_Smithsonian's_National_Zoo.jpg"
+   }
+  }
+ ]
+}

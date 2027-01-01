@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACansan42%2FKitaplar%2F%25C4%25B0mal_Usulleri"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Heat-Treating-Furnace.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>İmal Usulleri</h4><p class="sub">Metaller ve üretim teknikleri</p><p class="note">Alaşımlar, lehimleme ve ısıl işlem üzerine ders derlemesi.</p><p class="note count">31 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Cansan42/Kitaplar/%C4%B0mal_Usulleri">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ACansan42%2FKitaplar%2F%25C4%25B0mal_Usulleri">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fkopruler.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Köprüler</h4><p class="sub">Kemerler, kablolar ve büyük geçişler</p><p class="note">Bir köprü nasıl ayakta durur, onu kim tasarlar? Roma kemerlerinden Malabadi’ye, Boğaz’daki asma köprülerden bugünün rekorlarına.</p><p class="note count">76 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fkopruler.json">Aç</a><a class="yaml" href="catalogue/tr/kopruler.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.
