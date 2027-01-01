@@ -15,6 +15,7 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 import importlib.util
+import io
 import tempfile
 import unittest
 from pathlib import Path
@@ -31,14 +32,27 @@ class HomeBooksTest(unittest.TestCase):
         books = home_books.home_books()
         self.assertEqual(len(books), 60)
         self.assertEqual(len({home_books.asset_name(book) for book in books}), 60)
-        self.assertEqual(home_books.asset_name("fr/les-ponts"), "fr-les-ponts.pdf")
+        self.assertEqual(home_books.asset_name("fr/space"), "fr-space.pdf")
+        self.assertTrue(books["fr/space"].startswith("https://fr.wikipedia.org/wiki/"))
 
     def test_only_new_or_changed_books_are_generated(self):
-        books = ["fr/les-ponts", "en/bridges", "de/mesopotamien"]
-        published = {"fr-les-ponts.pdf": (home_books.fingerprint("fr/les-ponts"), "2027-01-01T00:00:00Z"), "en-bridges.pdf": ("old", "2027-01-01T00:00:00Z")}
-        self.assertEqual(home_books.missing_books(books, published), ["en/bridges", "de/mesopotamien"])
-        self.assertEqual(home_books.missing_books(books, published, "2026-12-15T00:00:00Z"), ["en/bridges", "de/mesopotamien"])
+        books = {"fr/space": "https://fr/a", "en/space": "https://en/b", "de/cell": "https://de/c"}
+        published = {"fr-space.pdf": (home_books.fingerprint("https://fr/a"), "2027-01-01T00:00:00Z"), "en-space.pdf": ("old", "2027-01-01T00:00:00Z")}
+        changed = {book: page for book, page in books.items() if book != "fr/space"}
+        self.assertEqual(home_books.missing_books(books, published), changed)
+        self.assertEqual(home_books.missing_books(books, published, "2026-12-15T00:00:00Z"), changed)
         self.assertEqual(home_books.missing_books(books, published, "2027-02-01T00:00:00Z"), books)
+
+    def test_the_book_is_generated_from_its_wiki_page(self):
+        requests = []
+
+        def urlopen(request, timeout):
+            requests.append(request.full_url)
+            return io.BytesIO(b"%PDF-1.7 " + b"x" * 2000 + b"%%EOF\n")
+
+        with tempfile.TemporaryDirectory() as directory, patch.object(home_books, "MIN_BYTES", 10), patch.object(home_books.urllib.request, "urlopen", urlopen):
+            home_books.generate("http://test/", "fr/space", "https://fr.wikipedia.org/wiki/A%20B", Path(directory) / "book.pdf")
+        self.assertEqual(requests, ["http://test/api/pdf/from-source?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FA%2520B&language=fr"])
 
     def test_an_incomplete_pdf_is_refused(self):
         with tempfile.TemporaryDirectory() as directory, patch.object(home_books, "MIN_BYTES", 10):
@@ -54,14 +68,14 @@ class HomeBooksTest(unittest.TestCase):
     def test_a_failed_book_is_tried_again_and_does_not_stop_the_others(self):
         calls, published, waits = [], [], []
 
-        def generator(base_url, book, path):
+        def generator(base_url, book, page, path):
             calls.append(book)
             if book == "a/lost" or calls == ["a/once"]:
                 raise home_books.BookError("panne")
             path.write_bytes(b"pdf")
             return 3
 
-        failures = home_books.run("http://test", "owner/repo", ["a/once", "a/lost", "a/good"], generator, lambda repository, book, path: published.append(path.name), waits.append)
+        failures = home_books.run("http://test", "owner/repo", {"a/once": "1", "a/lost": "2", "a/good": "3"}, generator, lambda repository, book, page, path: published.append(path.name), waits.append)
         self.assertEqual(failures, ["a/lost"])
         self.assertEqual(published, ["a-once.pdf", "a-good.pdf"])
         self.assertEqual(calls, ["a/once"] * 2 + ["a/lost"] * 3 + ["a/good"])

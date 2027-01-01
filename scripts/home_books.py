@@ -26,16 +26,16 @@ import sys
 import tempfile
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TRANSLATIONS = ROOT / "app" / "static" / "i18n.js"
-CATALOGUE = ROOT / "docs" / "books" / "catalogue"
 RELEASE = "home-books"
 ATTEMPTS = 3
 RETRY_WAIT_S = 60
-MIN_BYTES = 1_000_000
+MIN_BYTES = 100_000
 
 
 class BookError(Exception):
@@ -43,22 +43,27 @@ class BookError(Exception):
 
 
 def home_books():
-    return re.findall(r'"home\.(?:bridges|prehistory|mesopotamia)File": "([^"]+)"', TRANSLATIONS.read_text(encoding="utf-8"))
+    source = TRANSLATIONS.read_text(encoding="utf-8")
+    books = {}
+    for language, block in re.findall(r"\n  (\w+): \{(.*?)\n  \},", source, re.DOTALL):
+        for page, photo in re.findall(r'"home\.book\dPage": "([^"]+)",\s*"home\.book\dPhoto": "([^"]+)"', block):
+            books[f"{language}/{photo}"] = page
+    return books
 
 
 def asset_name(book):
     return book.replace("/", "-") + ".pdf"
 
 
-def fingerprint(book):
-    return hashlib.sha256((CATALOGUE / f"{book}.json").read_bytes()).hexdigest()[:12]
+def fingerprint(page):
+    return hashlib.sha256(page.encode()).hexdigest()[:12]
 
 
 def missing_books(books, published, oldest=None):
     def current(book):
         label, updated = published.get(asset_name(book), (None, ""))
-        return label == fingerprint(book) and (oldest is None or updated >= oldest)
-    return [book for book in books if not current(book)]
+        return label == fingerprint(books[book]) and (oldest is None or updated >= oldest)
+    return {book: page for book, page in books.items() if not current(book)}
 
 
 def check_pdf(path):
@@ -72,13 +77,9 @@ def check_pdf(path):
     return size
 
 
-def generate(base_url, book, path):
-    request = urllib.request.Request(
-        f"{base_url.rstrip('/')}/api/pdf/from-json?language={book.split('/')[0]}",
-        data=(CATALOGUE / f"{book}.json").read_bytes(),
-        headers={"Content-Type": "application/json", "User-Agent": "Wikipedia2Book-home-books/1.0"},
-        method="POST",
-    )
+def generate(base_url, book, page, path):
+    query = urllib.parse.urlencode({"source": page, "language": book.split("/")[0]})
+    request = urllib.request.Request(f"{base_url.rstrip('/')}/api/pdf/from-source?{query}", headers={"User-Agent": "Wikipedia2Book-home-books/1.0"})
     try:
         with urllib.request.urlopen(request, timeout=3600) as response, path.open("wb") as file:  # nosec B310
             shutil.copyfileobj(response, file)
@@ -99,20 +100,20 @@ def published_assets(repository):
     return {asset["name"]: (asset["label"], asset["updated_at"]) for asset in map(json.loads, rows.splitlines())}
 
 
-def publish(repository, book, path):
-    gh("release", "upload", RELEASE, f"{path}#{fingerprint(book)}", "--clobber", "--repo", repository)
+def publish(repository, book, page, path):
+    gh("release", "upload", RELEASE, f"{path}#{fingerprint(page)}", "--clobber", "--repo", repository)
 
 
 def run(base_url, repository, books, generator=generate, publisher=publish, wait=time.sleep):
     failures = []
-    for index, book in enumerate(books, 1):
+    for index, (book, page) in enumerate(books.items(), 1):
         for attempt in range(1, ATTEMPTS + 1):
             start = time.monotonic()
             with tempfile.TemporaryDirectory() as directory:
                 path = Path(directory) / asset_name(book)
                 try:
-                    size = generator(base_url, book, path)
-                    publisher(repository, book, path)
+                    size = generator(base_url, book, page, path)
+                    publisher(repository, book, page, path)
                     print(f"{index}/{len(books)} {book} : {size / 1e6:.1f} Mo en {time.monotonic() - start:.0f} s", flush=True)
                     break
                 except (BookError, subprocess.CalledProcessError) as error:

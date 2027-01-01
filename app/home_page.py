@@ -28,11 +28,11 @@ STATIC = Path(__file__).parent / "static"
 HOME_PATH = "/"
 FAQ_PATH = "/faq"
 SITE_URL = APP_URL.rstrip("/")
-BOOKS_URL = "https://gmoulard.github.io/wikipedia2book/books/catalogue/"
 PDF_URL = "https://github.com/gmoulard/wikipedia2book/releases/download/home-books/"
 SHARE_IMAGE = "/static/share.png"
 TEMPLATES = {HOME_PATH: "home.html", FAQ_PATH: "faq.html"}
 HEAD_MARK = "<!-- w2b:head -->"
+HOME_BOOK = re.compile(r'(<li class="home-book" data-home-book="([^"]+)">.*?href=")[^"]*(".*?src=")[^"]*(".*?home-book-open" href=")[^"]*(".*?home-photo" href=")[^"]*("[^>]*>)[^<]*', re.DOTALL)
 ROBOTS = f"""User-agent: *
 Disallow: /api/
 Disallow: /admin
@@ -51,6 +51,20 @@ def translations() -> dict[str, dict[str, str]]:
         block = re.search(rf"\n  {language}: \{{(.*?)\n  \}},", source, re.DOTALL).group(1)
         texts[language] = {key: json.loads(value) for key, value in re.findall(r'"([\w.]+)":\s*("(?:[^"\\]|\\.)*")', block)}
     return texts
+
+
+@lru_cache(maxsize=1)
+def home_photos() -> dict[str, list[str]]:
+    source = (STATIC / "i18n.js").read_text(encoding="utf-8")
+    return json.loads(re.search(r"HOME_PHOTOS = (\{.*?\n\});", source, re.DOTALL).group(1))
+
+
+def _home_book(found: re.Match[str], language: str) -> str:
+    texts = translations()[language]
+    photo = texts[f"{found[2]}Photo"]
+    photo_page, credit = home_photos()[photo]
+    opening = f"/app?source={quote(texts[f'{found[2]}Page'], safe='')}&amp;lang={language}"
+    return f"{found[1]}{PDF_URL}{language}-{photo}.pdf{found[3]}/static/book-{photo}.jpg{found[4]}{opening}{found[5]}{escape(photo_page)}{found[6]}{escape(credit)}"
 
 
 def page_address(path: str, language: str | None) -> str:
@@ -103,8 +117,7 @@ def render_page(path: str, language: str, explicit: bool) -> str:
     html = re.sub(r'(data-i18n="([^"]+)"[^>]*>)[^<]*', lambda found: found[1] + escape(texts[found[2]], quote=False), html)
     html = re.sub(r'(data-i18n-aria-label="([^"]+)" aria-label=")[^"]*', lambda found: found[1] + escape(texts[found[2]]), html)
     html = re.sub(r'(data-i18n-content="([^"]+)" content=")[^"]*', lambda found: found[1] + escape(texts[found[2]]), html)
-    html = re.sub(r'(data-i18n-pdf="([^"]+)" href=")[^"]*', lambda found: found[1] + PDF_URL + texts[found[2]].replace("/", "-") + ".pdf", html)
-    html = re.sub(r'(data-i18n-book="([^"]+)" href=")[^"]*', lambda found: f"{found[1]}/app?json={quote(BOOKS_URL + texts[found[2]] + '.json', safe='')}&amp;lang={language}", html)
+    html = HOME_BOOK.sub(lambda found: _home_book(found, language), html)
     if explicit:
         html = re.sub(r'href="(/|/app|/faq)"', rf'href="\1?lang={language}"', html)
     return html

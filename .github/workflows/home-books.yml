@@ -27,7 +27,6 @@ on:
   push:
     branches: [main]
     paths:
-      - docs/books/catalogue/**
       - app/static/i18n.js
       - scripts/home_books.py
       - .github/workflows/home-books.yml

@@ -20,6 +20,7 @@ import types
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
@@ -34,7 +35,7 @@ from bs4 import BeautifulSoup
 from fastapi.testclient import TestClient
 
 import app.main as main
-from app.home_page import BOOKS_URL, PDF_URL, SITE_URL, page_language, translations
+from app.home_page import PDF_URL, SITE_URL, home_photos, page_language, translations
 from app.request_limits import GENERATION_PATHS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -69,27 +70,40 @@ class HomePageTest(unittest.TestCase):
                     internal = [link["href"] for link in soup.find_all("a") if link["href"].startswith("/")]
                     self.assertTrue(all(address.endswith(f"lang={language}") for address in internal), internal)
 
-    def test_sample_books_exist_in_every_language(self):
+    def test_sample_books_are_books_of_wiki_contributors_in_every_language(self):
+        contributors = "".join(path.read_text(encoding="utf-8") for path in (ROOT / "scripts" / "books").glob("*.json"))
         for language, texts in translations().items():
-            for key in ("home.bridgesFile", "home.prehistoryFile", "home.mesopotamiaFile"):
-                with self.subTest(language=language, key=key):
-                    self.assertTrue(texts[key].startswith(language + "/"))
-                    self.assertTrue((ROOT / "docs" / "books" / "catalogue" / f"{texts[key]}.json").is_file())
-        script = (ROOT / "app" / "static" / "i18n.js").read_text(encoding="utf-8")
-        self.assertIn(BOOKS_URL, script)
-        self.assertIn(PDF_URL, script)
+            photos = [texts[f"home.book{number}Photo"] for number in (1, 2, 3)]
+            self.assertEqual(len(set(photos)), 3, language)
+            for number, photo in enumerate(photos, 1):
+                with self.subTest(language=language, number=number):
+                    page = texts[f"home.book{number}Page"]
+                    self.assertRegex(page, rf"^https://{language}\.(wikipedia|wikibooks)\.org/wiki/")
+                    self.assertIn(f'"{page}"', contributors)
+                    self.assertIn(photo, home_photos())
+        for photo, (page, credit) in home_photos().items():
+            with self.subTest(photo=photo):
+                self.assertTrue(page.startswith("https://commons.wikimedia.org/wiki/File:"))
+                self.assertTrue(credit)
+                response = self.client.get(f"/static/book-{photo}.jpg")
+                self.assertEqual((response.status_code, response.headers["content-type"]), (200, "image/jpeg"))
+        self.assertEqual({path.stem.removeprefix("book-") for path in (ROOT / "app" / "static").glob("book-*.jpg")}, {*home_photos()})
+        self.assertIn(PDF_URL, (ROOT / "app" / "static" / "i18n.js").read_text(encoding="utf-8"))
 
     def test_sample_books_give_their_pdf_and_open_in_the_application(self):
         _, soup = self.page("/?lang=es")
         books = soup.select(".home-book")
+        texts = translations()["es"]
         self.assertEqual(len(books), 3)
-        self.assertEqual(books[0].select_one(".home-book-pdf")["href"], PDF_URL + "es-los-puentes.pdf")
-        for book in books:
+        for number, book in enumerate(books, 1):
+            photo = texts[f"home.book{number}Photo"]
+            self.assertEqual(book.select_one(".home-book-pdf")["href"], f"{PDF_URL}es-{photo}.pdf")
+            self.assertEqual(book.img["src"], f"/static/book-{photo}.jpg")
             opening = book.select_one(".home-book-open")
-            self.assertTrue(opening["href"].startswith("/app?json="))
-            self.assertEqual(opening.text, translations()["es"]["topbar.open"])
-            response = self.client.get(book.img["src"])
-            self.assertEqual((response.status_code, response.headers["content-type"]), (200, "image/jpeg"))
+            self.assertEqual(parse_qs(urlsplit(opening["href"]).query), {"source": [texts[f"home.book{number}Page"]], "lang": ["es"]})
+            self.assertEqual(opening.text, texts["topbar.open"])
+            credit = book.select_one(".home-photo")
+            self.assertEqual([credit["href"], credit.text], home_photos()[photo])
 
     def test_language_of_the_address_then_of_the_browser_then_english(self):
         for asked, accepted, expected in [
