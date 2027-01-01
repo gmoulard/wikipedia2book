@@ -34,7 +34,7 @@ from bs4 import BeautifulSoup
 from fastapi.testclient import TestClient
 
 import app.main as main
-from app.home_page import BOOKS_URL, SITE_URL, page_language, translations
+from app.home_page import BOOKS_URL, PDF_URL, SITE_URL, page_language, translations
 from app.request_limits import GENERATION_PATHS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,7 +75,21 @@ class HomePageTest(unittest.TestCase):
                 with self.subTest(language=language, key=key):
                     self.assertTrue(texts[key].startswith(language + "/"))
                     self.assertTrue((ROOT / "docs" / "books" / "catalogue" / f"{texts[key]}.json").is_file())
-        self.assertIn(BOOKS_URL, (ROOT / "app" / "static" / "i18n.js").read_text(encoding="utf-8"))
+        script = (ROOT / "app" / "static" / "i18n.js").read_text(encoding="utf-8")
+        self.assertIn(BOOKS_URL, script)
+        self.assertIn(PDF_URL, script)
+
+    def test_sample_books_give_their_pdf_and_open_in_the_application(self):
+        _, soup = self.page("/?lang=es")
+        books = soup.select(".home-book")
+        self.assertEqual(len(books), 3)
+        self.assertEqual(books[0].select_one(".home-book-pdf")["href"], PDF_URL + "es-los-puentes.pdf")
+        for book in books:
+            opening = book.select_one(".home-book-open")
+            self.assertTrue(opening["href"].startswith("/app?json="))
+            self.assertEqual(opening.text, translations()["es"]["topbar.open"])
+            response = self.client.get(book.img["src"])
+            self.assertEqual((response.status_code, response.headers["content-type"]), (200, "image/jpeg"))
 
     def test_language_of_the_address_then_of_the_browser_then_english(self):
         for asked, accepted, expected in [

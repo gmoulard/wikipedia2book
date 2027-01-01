@@ -119,7 +119,7 @@ wikipedia2book/
 │   ├── books/                   # Builds and checks the books of docs/books (section 1.15 of the technical specification)
 │   └── limit_check.py           # Limit test: largest book a deployment can generate (section 1.12 of the technical specification)
 ├── tests/                       # unittest suite (no network, WeasyPrint stubbed when missing)
-├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security, Android app, iOS app
+├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security, home page books, Android app, iOS app
 ├── android/twa-manifest.json    # Bubblewrap configuration of the Play Store Android app (Trusted Web Activity)
 ├── ios/                         # App Store iOS app (Swift web view, XcodeGen project.yml, built and uploaded by the "iOS app" workflow)
 ├── .github/ISSUE_TEMPLATE/bug.yml  # Bug report form (platform, severity, version, book JSON, screenshot)

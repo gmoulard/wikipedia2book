@@ -29,6 +29,7 @@ HOME_PATH = "/"
 FAQ_PATH = "/faq"
 SITE_URL = APP_URL.rstrip("/")
 BOOKS_URL = "https://gmoulard.github.io/wikipedia2book/books/catalogue/"
+PDF_URL = "https://github.com/gmoulard/wikipedia2book/releases/download/home-books/"
 SHARE_IMAGE = "/static/share.png"
 TEMPLATES = {HOME_PATH: "home.html", FAQ_PATH: "faq.html"}
 HEAD_MARK = "<!-- w2b:head -->"
@@ -102,6 +103,7 @@ def render_page(path: str, language: str, explicit: bool) -> str:
     html = re.sub(r'(data-i18n="([^"]+)"[^>]*>)[^<]*', lambda found: found[1] + escape(texts[found[2]], quote=False), html)
     html = re.sub(r'(data-i18n-aria-label="([^"]+)" aria-label=")[^"]*', lambda found: found[1] + escape(texts[found[2]]), html)
     html = re.sub(r'(data-i18n-content="([^"]+)" content=")[^"]*', lambda found: found[1] + escape(texts[found[2]]), html)
+    html = re.sub(r'(data-i18n-pdf="([^"]+)" href=")[^"]*', lambda found: found[1] + PDF_URL + texts[found[2]].replace("/", "-") + ".pdf", html)
     html = re.sub(r'(data-i18n-book="([^"]+)" href=")[^"]*', lambda found: f"{found[1]}/app?json={quote(BOOKS_URL + texts[found[2]] + '.json', safe='')}&amp;lang={language}", html)
     if explicit:
         html = re.sub(r'href="(/|/app|/faq)"', rf'href="\1?lang={language}"', html)

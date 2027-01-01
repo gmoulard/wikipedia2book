@@ -320,7 +320,7 @@ Les tags servent à retrouver le code d'une version (`git checkout v1.4.0`), à 
 
 ### 1.6 Intégration continue (GitHub Actions)
 
-Sept workflows. Le principal, `.github/workflows/deploy-toolforge.yml` (« Tests and Toolforge deploy »), a deux jobs :
+Neuf workflows. Le principal, `.github/workflows/deploy-toolforge.yml` (« Tests and Toolforge deploy »), a deux jobs :
 
 * `test` : à chaque push sur `main` ou `production-toolforge`, à chaque pull request et sur lancement manuel (`workflow_dispatch`). Installe Python 3.12 et `requirements.txt`, puis lance `python -m unittest discover -s tests -v`.
 
@@ -358,6 +358,8 @@ Le sixième, `.github/workflows/security.yml` (« Security »), se lance à chaq
 Le septième, `.github/workflows/android.yml` (« Android app »), construit à la demande l'application Android du Play Store (section 1.7, « Application Android (Play Store) »).
 
 Le huitième, `.github/workflows/ios.yml` (« iOS app »), construit à la demande l'application iOS et l'envoie sur App Store Connect (section 1.7, « Application iOS (App Store) »).
+
+Le neuvième, `.github/workflows/home-books.yml` (« Home page books »), prépare les PDF des trois livres de la page d'accueil dans les 20 langues. Il construit l'image Docker du dépôt, génère chaque livre dans l'exécuteur GitHub (jamais sur Toolforge), l'un après l'autre, avec `scripts/home_books.py`, et dépose le PDF dans la release GitHub `home-books` (`<langue>-<livre>.pdf`, adresse `https://github.com/gmoulard/wikipedia2book/releases/download/home-books/…`) : ces fichiers, souvent de plus de 100 Mo, sont trop gros pour GitHub Pages. L'étiquette de chaque fichier est l'empreinte du livre JSON : un push sur `main` ne régénère que les livres nouveaux ou changés, et tous le sont le 3 de chaque mois (ou sur lancement manuel avec `all`). Chaque livre est essayé trois fois, un PDF incomplet est refusé, et un livre en échec garde son ancien PDF. Tests : `tests/test_home_books.py`.
 
 ### 1.7 Toolforge
 
@@ -1244,6 +1246,7 @@ Wikipedia2Book/
 ├── .github/workflows/tag-check.yml
 ├── .github/workflows/benchmark.yml
 ├── .github/workflows/security.yml
+├── .github/workflows/home-books.yml   (PDF des livres de la page d'accueil)
 ├── .github/workflows/android.yml   (application Android du Play Store, lancement manuel)
 ├── android/twa-manifest.json   (configuration Bubblewrap de l'application Android ; le reste du dossier est ignoré par git)
 ├── .github/workflows/ios.yml   (application iOS de l'App Store, lancement manuel)

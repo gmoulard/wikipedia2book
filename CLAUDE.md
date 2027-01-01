@@ -166,6 +166,8 @@ Des tests automatisés existent sous `tests/` (stdlib `unittest`, lancés avec l
 
 - `test_home_page.py` : page d'accueil et FAQ rendues par le serveur dans les 20 langues (langue choisie, titre, description, `hreflang`, liens qui gardent la langue, échappement), livres d'exemple présents dans le catalogue, `/sitemap.xml`, `/robots.txt`.
 
+- `test_home_books.py` : `scripts/home_books.py` (PDF des trois livres de la page d'accueil, workflow « Home page books », release GitHub `home-books`) sans réseau : 60 livres, seuls les livres changés régénérés, PDF incomplet refusé, nouvel essai sans arrêter les autres.
+
 - `test_ios.py` : application iOS lue comme du texte (pas de Xcode ici) — même identifiant, nom et hôte que l'application Android, marqueur d'agent utilisateur lu par `home.js`, icône 1024 × 1024 sans transparence, textes `localized(…)` présents en anglais et en français, workflow `ios.yml` (version, secrets) et `ExportOptions.plist`. La compilation Swift n'est vérifiée que par le workflow « iOS app ».
 
 - `test_mcp_server.py` : `/mcp` par de vraies requêtes MCP via `TestClient` (il faut `with` ou `__enter__` : la route n'existe que pendant `_lifespan`), un outil décrit par endpoint public, lien vers le PDF (livre rendu entier, volume, lien coupé, abîmé ou trop gros, fichier refusé), SDK absent de l'import d'`app.main`.

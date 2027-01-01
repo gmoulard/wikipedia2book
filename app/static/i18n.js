@@ -8734,6 +8734,7 @@ function applyTranslations() {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
   document.querySelectorAll("[data-i18n-content]").forEach((el) => { el.content = t(el.dataset.i18nContent); });
+  document.querySelectorAll("[data-i18n-pdf]").forEach((el) => { el.href = `https://github.com/gmoulard/wikipedia2book/releases/download/home-books/${t(el.dataset.i18nPdf).replace("/", "-")}.pdf`; });
   document.querySelectorAll("[data-i18n-book]").forEach((el) => { el.href = `/app?json=${encodeURIComponent(`https://gmoulard.github.io/wikipedia2book/books/catalogue/${t(el.dataset.i18nBook)}.json`)}&lang=${state_i18n.lang}`; });
   document.querySelectorAll("a.brand").forEach((el) => { el.href = addressLanguage() ? `/?lang=${state_i18n.lang}` : "/"; });
   document.querySelectorAll("[data-i18n-title]").forEach((el) => { el.title = t(el.dataset.i18nTitle); });
