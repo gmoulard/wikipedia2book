@@ -1,0 +1,717 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-vi-dien-tu-hoc",
+   "name": "Điện tử học",
+   "book_title": "Điện tử học",
+   "book_subtitle": "Từ dòng điện đến con chip",
+   "book_author": "Tạo bởi Wikipedia2Book - MCP",
+   "description": "Điện tử học điều khiển dòng electron để khuếch đại, tính toán và truyền tin: từ bóng bán dẫn đến vi mạch.",
+   "introduction": "Các bài viết trong sách được chọn như thế nào\nCuốn sách trình bày những điều cơ bản của điện và điện tử. Danh sách bài viết dựa trên cuốn sách tiếng Pháp cùng chủ đề trong thư viện này, rồi được chọn theo những bài hiện có trên Wikipedia tiếng Việt.\n\nSách gồm bốn chương: cơ sở điện; electron và chất bán dẫn; linh kiện và mạch điện; vi mạch, nguồn điện và ứng dụng.\n\nNội dung của mỗi bài viết\nMỗi bài viết là bản PDF chính thức của Wikipedia, giữ nguyên như trong ngày bạn tạo sách, vì vậy hai bản tạo vào những ngày khác nhau có thể khác nhau. Mục lục dẫn đến trang đầu của mỗi bài viết và các trang đều được đánh số.\n\nẢnh và bài thơ\nBìa trước là các bóng bán dẫn, bìa sau là các điốt. Không có bài thơ nào về điện tử học; bài Thu ẩm của Nguyễn Khuyến được chọn vì có ánh đom đóm lập lòe trong đêm.\n\nNhững giới hạn cần biết\nTuyển chọn này không đầy đủ và các bài viết chưa được đọc từ đầu đến cuối. Wikipedia do các tình nguyện viên viết: hãy kiểm tra những thông tin quan trọng với bạn qua các nguồn được dẫn. Sách không hướng dẫn lắp ráp; khi làm việc với điện hãy giữ an toàn.\n\nChỉnh sửa cuốn sách này\nHãy mở sách trong Wikipedia2Book để bớt, thêm hoặc di chuyển bài viết, sau đó tạo tệp PDF và xuất tệp JSON để lưu lại. Văn bản của các bài viết theo giấy phép CC BY-SA 4.0; mỗi ảnh có giấy phép riêng, ghi trên trang tập tin của ảnh.",
+   "conclusion": "Thu ẩm — Nguyễn Khuyến\n\nNăm gian nhà cỏ thấp le te,\nNgõ tối đêm sâu đóm lập lòe.\nLưng giậu phất phơ màu khói nhạt,\nLàn ao lóng lánh bóng trăng loe.\nDa trời ai nhuộm mà xanh ngắt?\nMắt lão không vầy cũng đỏ hoe.\nRượu tiếng rằng hay, hay chả mấy.\nĐộ năm ba chén đã say nhè.\n\nNguồn: Wikisource, https://vi.wikisource.org/wiki/Thu_%E1%BA%A9m",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Điện tử học",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_t%E1%BB%AD_h%E1%BB%8Dc",
+     "selected": true
+    },
+    {
+     "title": "Kỹ thuật điện tử",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/K%E1%BB%B9_thu%E1%BA%ADt_%C4%91i%E1%BB%87n_t%E1%BB%AD",
+     "selected": true
+    },
+    {
+     "title": "Kỹ thuật điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/K%E1%BB%B9_thu%E1%BA%ADt_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Điện tích",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_t%C3%ADch",
+     "selected": true
+    },
+    {
+     "title": "Dòng điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/D%C3%B2ng_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Hiệu điện thế",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Hi%E1%BB%87u_%C4%91i%E1%BB%87n_th%E1%BA%BF",
+     "selected": true
+    },
+    {
+     "title": "Điện trường",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_tr%C6%B0%E1%BB%9Dng",
+     "selected": true
+    },
+    {
+     "title": "Từ trường",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/T%E1%BB%AB_tr%C6%B0%E1%BB%9Dng",
+     "selected": true
+    },
+    {
+     "title": "Điện từ học",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_t%E1%BB%AB_h%E1%BB%8Dc",
+     "selected": true
+    },
+    {
+     "title": "Điện xoay chiều",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_xoay_chi%E1%BB%81u",
+     "selected": true
+    },
+    {
+     "title": "Điện một chiều",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_m%E1%BB%99t_chi%E1%BB%81u",
+     "selected": true
+    },
+    {
+     "title": "Tần số",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/T%E1%BA%A7n_s%E1%BB%91",
+     "selected": true
+    },
+    {
+     "title": "Điện trở và điện dẫn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_tr%E1%BB%9F_v%C3%A0_%C4%91i%E1%BB%87n_d%E1%BA%ABn",
+     "selected": true
+    },
+    {
+     "title": "Định luật Ohm",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Bnh_lu%E1%BA%ADt_Ohm",
+     "selected": true
+    },
+    {
+     "title": "Định luật Kirchhoff",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Bnh_lu%E1%BA%ADt_Kirchhoff",
+     "selected": true
+    },
+    {
+     "title": "Michael Faraday",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Michael_Faraday",
+     "selected": true
+    },
+    {
+     "title": "James Clerk Maxwell",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/James_Clerk_Maxwell",
+     "selected": true
+    },
+    {
+     "title": "Electron",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Electron",
+     "selected": true
+    },
+    {
+     "title": "Cấu hình electron",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A5u_h%C3%ACnh_electron",
+     "selected": true
+    },
+    {
+     "title": "Xuyên hầm lượng tử",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Xuy%C3%AAn_h%E1%BA%A7m_l%C6%B0%E1%BB%A3ng_t%E1%BB%AD",
+     "selected": true
+    },
+    {
+     "title": "Cơ học lượng tử",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%C6%A1_h%E1%BB%8Dc_l%C6%B0%E1%BB%A3ng_t%E1%BB%AD",
+     "selected": true
+    },
+    {
+     "title": "Kim loại",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Kim_lo%E1%BA%A1i",
+     "selected": true
+    },
+    {
+     "title": "Điện cực",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_c%E1%BB%B1c",
+     "selected": true
+    },
+    {
+     "title": "Cathode",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Cathode",
+     "selected": true
+    },
+    {
+     "title": "Chất bán dẫn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ch%E1%BA%A5t_b%C3%A1n_d%E1%BA%ABn",
+     "selected": true
+    },
+    {
+     "title": "Silic",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Silic",
+     "selected": true
+    },
+    {
+     "title": "Germani",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Germani",
+     "selected": true
+    },
+    {
+     "title": "Silic dioxide",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Silic_dioxide",
+     "selected": true
+    },
+    {
+     "title": "Chất cách điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ch%E1%BA%A5t_c%C3%A1ch_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Chất dẫn điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ch%E1%BA%A5t_d%E1%BA%ABn_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Siêu dẫn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Si%C3%AAu_d%E1%BA%ABn",
+     "selected": true
+    },
+    {
+     "title": "Linh kiện điện tử",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Linh_ki%E1%BB%87n_%C4%91i%E1%BB%87n_t%E1%BB%AD",
+     "selected": true
+    },
+    {
+     "title": "Mạch điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/M%E1%BA%A1ch_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Mạch điện tử",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/M%E1%BA%A1ch_%C4%91i%E1%BB%87n_t%E1%BB%AD",
+     "selected": true
+    },
+    {
+     "title": "Điện trở (thiết bị)",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_tr%E1%BB%9F_%28thi%E1%BA%BFt_b%E1%BB%8B%29",
+     "selected": true
+    },
+    {
+     "title": "Biến trở",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Bi%E1%BA%BFn_tr%E1%BB%9F",
+     "selected": true
+    },
+    {
+     "title": "Điện trở nhiệt",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_tr%E1%BB%9F_nhi%E1%BB%87t",
+     "selected": true
+    },
+    {
+     "title": "Tụ điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/T%E1%BB%A5_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Siêu tụ điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Si%C3%AAu_t%E1%BB%A5_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Cuộn cảm",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Cu%E1%BB%99n_c%E1%BA%A3m",
+     "selected": true
+    },
+    {
+     "title": "Biến áp",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Bi%E1%BA%BFn_%C3%A1p",
+     "selected": true
+    },
+    {
+     "title": "Relay",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Relay",
+     "selected": true
+    },
+    {
+     "title": "Công tắc",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%C3%B4ng_t%E1%BA%AFc",
+     "selected": true
+    },
+    {
+     "title": "Diode",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Diode",
+     "selected": true
+    },
+    {
+     "title": "Diode Zener",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Diode_Zener",
+     "selected": true
+    },
+    {
+     "title": "LED",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/LED",
+     "selected": true
+    },
+    {
+     "title": "Transistor",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Transistor",
+     "selected": true
+    },
+    {
+     "title": "Transistor lưỡng cực",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Transistor_l%C6%B0%E1%BB%A1ng_c%E1%BB%B1c",
+     "selected": true
+    },
+    {
+     "title": "Transistor hiệu ứng trường",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Transistor_hi%E1%BB%87u_%E1%BB%A9ng_tr%C6%B0%E1%BB%9Dng",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "Thyristor",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Thyristor",
+     "selected": true
+    },
+    {
+     "title": "TRIAC",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/TRIAC",
+     "selected": true
+    },
+    {
+     "title": "Đèn điện tử chân không",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A8n_%C4%91i%E1%BB%87n_t%E1%BB%AD_ch%C3%A2n_kh%C3%B4ng",
+     "selected": true
+    },
+    {
+     "title": "William Shockley",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/William_Shockley",
+     "selected": true
+    },
+    {
+     "title": "John Bardeen",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/John_Bardeen",
+     "selected": true
+    },
+    {
+     "title": "Vi mạch",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Vi_m%E1%BA%A1ch",
+     "selected": true
+    },
+    {
+     "title": "Vi xử lý",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Vi_x%E1%BB%AD_l%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Vi điều khiển",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Vi_%C4%91i%E1%BB%81u_khi%E1%BB%83n",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Cổng logic",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BB%95ng_logic",
+     "selected": true
+    },
+    {
+     "title": "Đại số Boole",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_s%E1%BB%91_Boole",
+     "selected": true
+    },
+    {
+     "title": "Mạch in",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/M%E1%BA%A1ch_in",
+     "selected": true
+    },
+    {
+     "title": "Khuếch đại thuật toán",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Khu%E1%BA%BFch_%C4%91%E1%BA%A1i_thu%E1%BA%ADt_to%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Cảm biến",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A3m_bi%E1%BA%BFn",
+     "selected": true
+    },
+    {
+     "title": "Tế bào quang điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/T%E1%BA%BF_b%C3%A0o_quang_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Pin sạc",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Pin_s%E1%BA%A1c",
+     "selected": true
+    },
+    {
+     "title": "Pin điện",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Pin_%C4%91i%E1%BB%87n",
+     "selected": true
+    },
+    {
+     "title": "Hệ thống nhúng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_nh%C3%BAng",
+     "selected": true
+    },
+    {
+     "title": "Điều khiển tự động",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%81u_khi%E1%BB%83n_t%E1%BB%B1_%C4%91%E1%BB%99ng",
+     "selected": true
+    },
+    {
+     "title": "Định luật Moore",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Bnh_lu%E1%BA%ADt_Moore",
+     "selected": true
+    },
+    {
+     "title": "Truyền hình",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Truy%E1%BB%81n_h%C3%ACnh",
+     "selected": true
+    },
+    {
+     "title": "Máy tính",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/M%C3%A1y_t%C3%ADnh",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Cơ sở điện",
+     "level": 1,
+     "article_keys": [
+      "vi:title:điện tử học",
+      "vi:title:kỹ thuật điện tử",
+      "vi:title:kỹ thuật điện",
+      "vi:title:điện",
+      "vi:title:điện tích",
+      "vi:title:dòng điện",
+      "vi:title:hiệu điện thế",
+      "vi:title:điện trường",
+      "vi:title:từ trường",
+      "vi:title:điện từ học",
+      "vi:title:điện xoay chiều",
+      "vi:title:điện một chiều",
+      "vi:title:tần số",
+      "vi:title:điện trở và điện dẫn",
+      "vi:title:định luật ohm",
+      "vi:title:định luật kirchhoff",
+      "vi:title:michael faraday",
+      "vi:title:james clerk maxwell"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Electron và chất bán dẫn",
+     "level": 1,
+     "article_keys": [
+      "vi:title:electron",
+      "vi:title:cấu hình electron",
+      "vi:title:xuyên hầm lượng tử",
+      "vi:title:cơ học lượng tử",
+      "vi:title:kim loại",
+      "vi:title:điện cực",
+      "vi:title:cathode",
+      "vi:title:chất bán dẫn",
+      "vi:title:silic",
+      "vi:title:germani",
+      "vi:title:silic dioxide",
+      "vi:title:chất cách điện",
+      "vi:title:chất dẫn điện",
+      "vi:title:siêu dẫn"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Linh kiện và mạch điện",
+     "level": 1,
+     "article_keys": [
+      "vi:title:linh kiện điện tử",
+      "vi:title:mạch điện",
+      "vi:title:mạch điện tử",
+      "vi:title:điện trở (thiết bị)",
+      "vi:title:biến trở",
+      "vi:title:điện trở nhiệt",
+      "vi:title:tụ điện",
+      "vi:title:siêu tụ điện",
+      "vi:title:cuộn cảm",
+      "vi:title:biến áp",
+      "vi:title:relay",
+      "vi:title:công tắc",
+      "vi:title:diode",
+      "vi:title:diode zener",
+      "vi:title:led",
+      "vi:title:transistor",
+      "vi:title:transistor lưỡng cực",
+      "vi:title:transistor hiệu ứng trường",
+      "vi:title:mosfet",
+      "vi:title:thyristor",
+      "vi:title:triac",
+      "vi:title:đèn điện tử chân không",
+      "vi:title:william shockley",
+      "vi:title:john bardeen"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Vi mạch, nguồn điện và ứng dụng",
+     "level": 1,
+     "article_keys": [
+      "vi:title:vi mạch",
+      "vi:title:vi xử lý",
+      "vi:title:vi điều khiển",
+      "vi:title:cmos",
+      "vi:title:cổng logic",
+      "vi:title:đại số boole",
+      "vi:title:mạch in",
+      "vi:title:khuếch đại thuật toán",
+      "vi:title:cảm biến",
+      "vi:title:tế bào quang điện",
+      "vi:title:pin sạc",
+      "vi:title:pin điện",
+      "vi:title:hệ thống nhúng",
+      "vi:title:điều khiển tự động",
+      "vi:title:định luật moore",
+      "vi:title:truyền hình",
+      "vi:title:máy tính"
+     ]
+    }
+   ],
+   "article_order": [
+    "vi:title:điện tử học",
+    "vi:title:kỹ thuật điện tử",
+    "vi:title:kỹ thuật điện",
+    "vi:title:điện",
+    "vi:title:điện tích",
+    "vi:title:dòng điện",
+    "vi:title:hiệu điện thế",
+    "vi:title:điện trường",
+    "vi:title:từ trường",
+    "vi:title:điện từ học",
+    "vi:title:điện xoay chiều",
+    "vi:title:điện một chiều",
+    "vi:title:tần số",
+    "vi:title:điện trở và điện dẫn",
+    "vi:title:định luật ohm",
+    "vi:title:định luật kirchhoff",
+    "vi:title:michael faraday",
+    "vi:title:james clerk maxwell",
+    "vi:title:electron",
+    "vi:title:cấu hình electron",
+    "vi:title:xuyên hầm lượng tử",
+    "vi:title:cơ học lượng tử",
+    "vi:title:kim loại",
+    "vi:title:điện cực",
+    "vi:title:cathode",
+    "vi:title:chất bán dẫn",
+    "vi:title:silic",
+    "vi:title:germani",
+    "vi:title:silic dioxide",
+    "vi:title:chất cách điện",
+    "vi:title:chất dẫn điện",
+    "vi:title:siêu dẫn",
+    "vi:title:linh kiện điện tử",
+    "vi:title:mạch điện",
+    "vi:title:mạch điện tử",
+    "vi:title:điện trở (thiết bị)",
+    "vi:title:biến trở",
+    "vi:title:điện trở nhiệt",
+    "vi:title:tụ điện",
+    "vi:title:siêu tụ điện",
+    "vi:title:cuộn cảm",
+    "vi:title:biến áp",
+    "vi:title:relay",
+    "vi:title:công tắc",
+    "vi:title:diode",
+    "vi:title:diode zener",
+    "vi:title:led",
+    "vi:title:transistor",
+    "vi:title:transistor lưỡng cực",
+    "vi:title:transistor hiệu ứng trường",
+    "vi:title:mosfet",
+    "vi:title:thyristor",
+    "vi:title:triac",
+    "vi:title:đèn điện tử chân không",
+    "vi:title:william shockley",
+    "vi:title:john bardeen",
+    "vi:title:vi mạch",
+    "vi:title:vi xử lý",
+    "vi:title:vi điều khiển",
+    "vi:title:cmos",
+    "vi:title:cổng logic",
+    "vi:title:đại số boole",
+    "vi:title:mạch in",
+    "vi:title:khuếch đại thuật toán",
+    "vi:title:cảm biến",
+    "vi:title:tế bào quang điện",
+    "vi:title:pin sạc",
+    "vi:title:pin điện",
+    "vi:title:hệ thống nhúng",
+    "vi:title:điều khiển tự động",
+    "vi:title:định luật moore",
+    "vi:title:truyền hình",
+    "vi:title:máy tính"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}

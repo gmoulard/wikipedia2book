@@ -9,7 +9,7 @@ title: Boeken
 <style>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;margin:1rem 0 2rem}.card{display:flex;flex-direction:column;border:1px solid #d9dfe0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08);background:#fff;color:#1d2927}.card img,.card .nophoto{width:100%;height:130px;flex:none;object-fit:cover;display:block;background:#cfdedb}.card h4{margin:.6rem .7rem .3rem;font-size:.95rem;line-height:1.3;color:#1d2927}.card p{margin:.3rem .7rem .6rem;font-size:.8rem}.card p.sub{margin:0 .7rem .35rem;font-size:.75rem;line-height:1.35;font-style:italic;color:#4a5856}.card p.note{margin:0 .7rem .5rem;font-size:.7rem;line-height:1.4;color:#6b7775}.card p.actions{display:flex;align-items:center;gap:.7rem;margin:auto .7rem .6rem}.card p.actions a{min-width:3.2rem;text-align:center;font-size:.8rem;line-height:1.6;border:1px solid #2b6c62;border-radius:999px;padding:0 .7rem;background:#2b6c62;color:#fff}</style>
 
 <div class="stats">
-<div markdown="span">**0 boeken** gegenereerd</div>
+<div markdown="span">**10 boeken** gegenereerd</div>
 <div markdown="span">**499 boeken** van gebruikers</div>
 </div>
 
@@ -18,19 +18,19 @@ De **boeken van gebruikers** zijn samengesteld door gebruikers van Wikipedia: **
 De teksten van de artikelen vallen onder CC BY-SA 4.0 (vermeld de bron en behoud dezelfde licentie); elke foto heeft de licentie die op de bestandspagina staat. Kies een thema.
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Dieren</h4></a><p>12 boeken</p></div>
-<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Planten en tuinen</h4></a><p>16 boeken</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Dieren</h4></a><p>13 boeken</p></div>
+<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Planten en tuinen</h4></a><p>17 boeken</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Zee en water</h4></a><p>0 boeken</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Aarde en milieu</h4></a><p>20 boeken</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Ruimte</h4></a><p>11 boeken</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Wetenschap</h4></a><p>46 boeken</p></div>
-<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Gezondheid en lichaam</h4></a><p>14 boeken</p></div>
-<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Informatica en elektronica</h4></a><p>48 boeken</p></div>
-<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Techniek en bouwkunde</h4></a><p>15 boeken</p></div>
+<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Gezondheid en lichaam</h4></a><p>15 boeken</p></div>
+<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Informatica en elektronica</h4></a><p>49 boeken</p></div>
+<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Techniek en bouwkunde</h4></a><p>16 boeken</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Vervoer</h4></a><p>12 boeken</p></div>
 <div class="card"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Marine</h4></a><p>4 boeken</p></div>
-<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Oudheid en mythen</h4></a><p>12 boeken</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Geschiedenis</h4></a><p>37 boeken</p></div>
+<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Oudheid en mythen</h4></a><p>13 boeken</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Geschiedenis</h4></a><p>39 boeken</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Bekende personen</h4></a><p>6 boeken</p></div>
 <div class="card"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Regio’s van Frankrijk</h4></a><p>14 boeken</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>Wereld en volkeren</h4></a><p>54 boeken</p></div>
@@ -40,12 +40,21 @@ De teksten van de artikelen vallen onder CC BY-SA 4.0 (vermeld de bron en behoud
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Literatuur en talen</h4></a><p>43 boeken</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Kunst</h4></a><p>26 boeken</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Muziek en podiumkunsten</h4></a><p>20 boeken</p></div>
-<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Eten en drinken</h4></a><p>4 boeken</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sport en spel</h4></a><p>20 boeken</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Eten en drinken</h4></a><p>5 boeken</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sport en spel</h4></a><p>21 boeken</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Vrije tijd en verzamelingen</h4></a><p>6 boeken</p></div>
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Uitvindingen, ambachten en beroepen</h4></a><p>5 boeken</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Volwassenen (18+): seksualiteit en erotische literatuur</h4></a><p>0 boeken</p></div>
 </div>
+
+<!-- plus-de-livres -->
+## Meer boeken vinden
+
+- [Help: boeken op Wikipedia](https://nl.wikipedia.org/wiki/Help:Boeken)
+- [Categorie met Wikipedia-boeken](https://nl.wikipedia.org/wiki/Categorie:Wikipedia:Boeken)
+- [Boeken van gebruikers zoeken](https://nl.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Boeken%22&ns2=1&fulltext=1)
+- [Wikibooks](https://nl.wikibooks.org/)
+<!-- /plus-de-livres -->
 
 Maak je eigen boek: [prompts om te kopiëren](prompts.md).
 

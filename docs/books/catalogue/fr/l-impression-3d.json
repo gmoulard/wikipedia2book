@@ -1,0 +1,389 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-impression-3d",
+   "name": "L'impression 3D",
+   "book_title": "L'impression 3D",
+   "book_subtitle": "Fabrication additive",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Déposer la matière couche après couche : les procédés, les fichiers, les matériaux et les usages, de l'atelier au bloc opératoire.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre fait découvrir la fabrication additive. Les articles ont été retenus pour les procédés, les matières, les logiciels libres ou non, les usages et la communauté qui les partage. Les chapitres s'intitulent « Le principe », « Les procédés », « Les matériaux », « Machines et logiciels », « Les usages », « Une culture du faire ».\n\nIl part du principe et du fichier numérique, détaille les procédés puis les matériaux. Un chapitre traite des machines et des logiciels, un autre des applications en santé, dans le bâtiment ou les loisirs, et le dernier des ateliers partagés et des pionniers. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes images viennent des articles sur l'impression 3D et le projet RepRap. La conclusion est le poème « L'Art » de Théophile Gautier, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce domaine change très vite et certaines fumées ou résines demandent des précautions.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Art — Théophile Gautier\n\nOui, l’œuvre sort plus belle\nD’une forme au travail\nRebelle,\nVers, marbre, onyx, émail.\n\nPoint de contraintes fausses !\nMais que pour marcher droit\nTu chausses,\nMuse, un cothurne étroit !\n\nFi du rythme commode,\nComme un soulier trop grand,\nDu mode\nQue tout pied quitte et prend !\n\nStatuaire, repousse\nL’argile que pétrit\nLe pouce\nQuand flotte ailleurs l’esprit ;\n\nLutte avec le carrare,\nAvec le paros dur\nEt rare,\nGardiens du contour pur ;\n\nEmprunte à Syracuse\nSon bronze où fermement\nS’accuse\nLe trait fier et charmant ;\n\nD’une main délicate\nPoursuis dans un filon\nD’agate\nLe profil d’Apollon.\n\nPeintre, fuis l’aquarelle,\nEt fixe la couleur\nTrop frêle\nAu four de l’émailleur ;\n\nFais les sirènes bleues,\nTordant de cent façons\nLeurs queues,\nLes monstres des blasons ;\n\nDans son nimbe trilobe\nLa Vierge et son Jésus,\nLe globe\nAvec la croix dessus.\n\nTout passe. — L’art robuste\nSeul a l’éternité :\nLe buste\nSurvit à la cité,\n\nEt la médaille austère\nQue trouve un laboureur\nSous terre\nRévèle un empereur.\n\nLes dieux eux-mêmes meurent.\nMais les vers souverains\nDemeurent\nPlus forts que les airains.\n\nSculpte, lime, cisèle ;\nQue ton rêve flottant\nSe scelle\nDans le bloc résistant !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C3%89maux_et_Cam%C3%A9es/L%E2%80%99Art",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Impression 3D",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impression_3D",
+     "selected": true
+    },
+    {
+     "title": "Prototypage rapide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prototypage_rapide",
+     "selected": true
+    },
+    {
+     "title": "Conception assistée par ordinateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conception_assist%C3%A9e_par_ordinateur",
+     "selected": true
+    },
+    {
+     "title": "Dépôt de fil fondu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9p%C3%B4t_de_fil_fondu",
+     "selected": true
+    },
+    {
+     "title": "Stéréolithographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9r%C3%A9olithographie",
+     "selected": true
+    },
+    {
+     "title": "Frittage sélectif par laser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frittage_s%C3%A9lectif_par_laser",
+     "selected": true
+    },
+    {
+     "title": "Fusion sélective par laser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fusion_s%C3%A9lective_par_laser",
+     "selected": true
+    },
+    {
+     "title": "Photopolymère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photopolym%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Fusion par faisceau d'électrons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fusion_par_faisceau_d%27%C3%A9lectrons",
+     "selected": true
+    },
+    {
+     "title": "Acide polylactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_polylactique",
+     "selected": true
+    },
+    {
+     "title": "Acrylonitrile butadiène styrène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acrylonitrile_butadi%C3%A8ne_styr%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Polyamide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyamide",
+     "selected": true
+    },
+    {
+     "title": "Résine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sine",
+     "selected": true
+    },
+    {
+     "title": "Polytéréphtalate d'éthylène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyt%C3%A9r%C3%A9phtalate_d%27%C3%A9thyl%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Poudre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poudre",
+     "selected": true
+    },
+    {
+     "title": "RepRap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RepRap",
+     "selected": true
+    },
+    {
+     "title": "Arduino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arduino",
+     "selected": true
+    },
+    {
+     "title": "Moteur pas à pas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_pas_%C3%A0_pas",
+     "selected": true
+    },
+    {
+     "title": "Blender",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blender",
+     "selected": true
+    },
+    {
+     "title": "FreeCAD",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FreeCAD",
+     "selected": true
+    },
+    {
+     "title": "OpenSCAD",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/OpenSCAD",
+     "selected": true
+    },
+    {
+     "title": "Scanner tridimensionnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scanner_tridimensionnel",
+     "selected": true
+    },
+    {
+     "title": "Bioimpression",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bioimpression",
+     "selected": true
+    },
+    {
+     "title": "Prothèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proth%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Impression 3D dans la construction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impression_3D_dans_la_construction",
+     "selected": true
+    },
+    {
+     "title": "Modèle réduit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_r%C3%A9duit",
+     "selected": true
+    },
+    {
+     "title": "Orthèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orth%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Joaillerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joaillerie",
+     "selected": true
+    },
+    {
+     "title": "Fab lab",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fab_lab",
+     "selected": true
+    },
+    {
+     "title": "Makerspace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Makerspace",
+     "selected": true
+    },
+    {
+     "title": "Do it yourself",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Do_it_yourself",
+     "selected": true
+    },
+    {
+     "title": "Matériel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riel_libre",
+     "selected": true
+    },
+    {
+     "title": "Thingiverse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thingiverse",
+     "selected": true
+    },
+    {
+     "title": "Chuck Hull",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chuck_Hull",
+     "selected": true
+    },
+    {
+     "title": "Adrian Bowyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adrian_Bowyer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le principe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:impression 3d",
+      "fr:title:prototypage rapide",
+      "fr:title:conception assistée par ordinateur"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les procédés",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dépôt de fil fondu",
+      "fr:title:stéréolithographie",
+      "fr:title:frittage sélectif par laser",
+      "fr:title:fusion sélective par laser",
+      "fr:title:photopolymère",
+      "fr:title:fusion par faisceau d'électrons"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les matériaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:acide polylactique",
+      "fr:title:acrylonitrile butadiène styrène",
+      "fr:title:polyamide",
+      "fr:title:résine",
+      "fr:title:polytéréphtalate d'éthylène",
+      "fr:title:poudre"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Machines et logiciels",
+     "level": 1,
+     "article_keys": [
+      "fr:title:reprap",
+      "fr:title:arduino",
+      "fr:title:moteur pas à pas",
+      "fr:title:blender",
+      "fr:title:freecad",
+      "fr:title:openscad",
+      "fr:title:scanner tridimensionnel"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les usages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bioimpression",
+      "fr:title:prothèse",
+      "fr:title:impression 3d dans la construction",
+      "fr:title:modèle réduit",
+      "fr:title:orthèse",
+      "fr:title:joaillerie"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Une culture du faire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fab lab",
+      "fr:title:makerspace",
+      "fr:title:do it yourself",
+      "fr:title:matériel libre",
+      "fr:title:thingiverse",
+      "fr:title:chuck hull",
+      "fr:title:adrian bowyer"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:impression 3d",
+    "fr:title:prototypage rapide",
+    "fr:title:conception assistée par ordinateur",
+    "fr:title:dépôt de fil fondu",
+    "fr:title:stéréolithographie",
+    "fr:title:frittage sélectif par laser",
+    "fr:title:fusion sélective par laser",
+    "fr:title:photopolymère",
+    "fr:title:fusion par faisceau d'électrons",
+    "fr:title:acide polylactique",
+    "fr:title:acrylonitrile butadiène styrène",
+    "fr:title:polyamide",
+    "fr:title:résine",
+    "fr:title:polytéréphtalate d'éthylène",
+    "fr:title:poudre",
+    "fr:title:reprap",
+    "fr:title:arduino",
+    "fr:title:moteur pas à pas",
+    "fr:title:blender",
+    "fr:title:freecad",
+    "fr:title:openscad",
+    "fr:title:scanner tridimensionnel",
+    "fr:title:bioimpression",
+    "fr:title:prothèse",
+    "fr:title:impression 3d dans la construction",
+    "fr:title:modèle réduit",
+    "fr:title:orthèse",
+    "fr:title:joaillerie",
+    "fr:title:fab lab",
+    "fr:title:makerspace",
+    "fr:title:do it yourself",
+    "fr:title:matériel libre",
+    "fr:title:thingiverse",
+    "fr:title:chuck hull",
+    "fr:title:adrian bowyer"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ultimaker_3D_Printer_(16656068207).jpg",
+    "title": "Ultimaker_3D_Printer_(16656068207).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Reprap_Darwin.jpg",
+    "title": "Reprap_Darwin.jpg"
+   }
+  }
+ ]
+}

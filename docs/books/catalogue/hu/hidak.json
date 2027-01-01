@@ -1,0 +1,763 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-hidak",
+   "name": "Hidak",
+   "book_title": "Hidak",
+   "book_subtitle": "Boltívek, kábelek és nagy átkelők",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "Hogyan épül egy híd, kik tervezték, és melyek a leghíresebbek: a római vízvezetéktől a mai rekordokig, külön fejezettel Magyarország hídjairól.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv a hidakról szól. Alapja ugyanennek a könyvtárnak az automatikusan összeállított francia kötete; itt a szócikkeket újra kiválogattuk: kihagytuk azokat, amelyek csak távolról érintették a témát, és hozzáadtuk Magyarország hídjait, valamint Clark Ádámot, Széchenyi Istvánt és Feketeházy Jánost.\n\nA könyv nyolc fejezetből áll. Az első a hidak fajtáit különbözteti meg: ívhidat, függőhidat, ferdekábeles hidat, hajóhidat. A második az anyagokat, a híd elemeit és a rá ható erőket írja le. A harmadik mérnököket és építtetőket mutat be. A negyedik Európa régi hídjain vezet végig, az ötödik a budapesti Duna-hidakon, a hortobágyi Kilenclyukú hídon és más magyar hidakon. Az utolsó három Európa, Amerika és Ázsia nagy átkelőit gyűjti össze.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón egy metróviadukt látható Hollandiában, az utolsó oldalon a franciaországi Pont du Gard. A könyvet Tóth Árpád „A hídon” című verse zárja a Wikiforrásból: a költő egy Duna-hídról nézi a budai hegyek mögött lenyugvó napot.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. A hosszúsági és magassági rekordok gyorsan elavulnak.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "A hídon — Tóth Árpád\n\nEnnek az őszi napnak aranya\nMég a miénk; a budai hegyek,\nA hídon túl, nézd, mennybe szállanak,\nS a híd is úgy lebeg,\n\nKitártan, a két égő part fölött,\nMint végtelenbe készülő madár.\nMely a búcsúzó lendület előtt\nA fényben még megáll,\n\nAcélfőnikszként, mozdulatlanul,\nS mi, szárnyai közt, boldog utasok,\nValószínűtlen tájról álmodunk,\nHová röpítni fog.\n\nÓ, irreális, édes pillanat\nEz itt a zúgó, vén folyam felett,\nMinthogyha most először állanék\nA híd ívén veled,\n\nÉs most keresném első hangjait\nA tóduló, de ki nem mondható\nVad, ifjú szónak, melyből az dadog,\nHogy élni, élni jó,\n\nS melyet mikorra elsóhajtana\nA reszkető és forró földi száj,\nEgy egész elmúlt élet hirdeti,\nHogy élni, élni fáj.\n\nJaj, máris - látod? - húny a nap, nehéz\nTraverz-vasakká lomposúl a híd\nS döglötten veti a két partra szét\nBús főniksz-szárnyait.\n\nAz őszi napnak édes aranya\nElsáppad a hideg hegyek felett,\nS elejtjük ezt a drága percet is,\nMint ág a levelet.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/A_h%C3%ADdon",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Ívhíd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%8Dvh%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Függőhíd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%BCgg%C5%91h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Ferdekábeles híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ferdek%C3%A1beles_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Hajóhíd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Haj%C3%B3h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Akvadukt",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Akvadukt",
+     "selected": true
+    },
+    {
+     "title": "Beton",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Beton",
+     "selected": true
+    },
+    {
+     "title": "Cement",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cement",
+     "selected": true
+    },
+    {
+     "title": "Vasbeton",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vasbeton",
+     "selected": true
+    },
+    {
+     "title": "Korrózió",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Korr%C3%B3zi%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Boltív",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bolt%C3%ADv",
+     "selected": true
+    },
+    {
+     "title": "Pilon (hídépítés)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pilon_%28h%C3%ADd%C3%A9p%C3%ADt%C3%A9s%29",
+     "selected": true
+    },
+    {
+     "title": "Rezonancia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rezonancia",
+     "selected": true
+    },
+    {
+     "title": "Szélcsatorna",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A9lcsatorna",
+     "selected": true
+    },
+    {
+     "title": "Tacoma Narrows hidak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tacoma_Narrows_hidak",
+     "selected": true
+    },
+    {
+     "title": "Verancsics Faustus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Verancsics_Faustus",
+     "selected": true
+    },
+    {
+     "title": "Thomas Telford",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Thomas_Telford",
+     "selected": true
+    },
+    {
+     "title": "Claude-Louis Navier",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Claude-Louis_Navier",
+     "selected": true
+    },
+    {
+     "title": "William Tierney Clark",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/William_Tierney_Clark",
+     "selected": true
+    },
+    {
+     "title": "Clark Ádám",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Clark_%C3%81d%C3%A1m",
+     "selected": true
+    },
+    {
+     "title": "Széchenyi István",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A9chenyi_Istv%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "John Augustus Roebling",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/John_Augustus_Roebling",
+     "selected": true
+    },
+    {
+     "title": "Gustave Eiffel",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gustave_Eiffel",
+     "selected": true
+    },
+    {
+     "title": "Feketeházy János",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Feketeh%C3%A1zy_J%C3%A1nos",
+     "selected": true
+    },
+    {
+     "title": "Santiago Calatrava",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Santiago_Calatrava",
+     "selected": true
+    },
+    {
+     "title": "Pont du Gard",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pont_du_Gard",
+     "selected": true
+    },
+    {
+     "title": "Károly híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%A1roly_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Ponte Vecchio",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ponte_Vecchio",
+     "selected": true
+    },
+    {
+     "title": "Rialto híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rialto_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Pont Neuf",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pont_Neuf",
+     "selected": true
+    },
+    {
+     "title": "Tower Bridge",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tower_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Széchenyi lánchíd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A9chenyi_l%C3%A1nch%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Margit híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Margit_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Szabadság híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szabads%C3%A1g_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Petőfi híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pet%C5%91fi_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Rákóczi híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%A1k%C3%B3czi_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Megyeri híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Megyeri_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Összekötő vasúti híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%96sszek%C3%B6t%C5%91_vas%C3%BAti_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Kilenclyukú híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kilenclyuk%C3%BA_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Mária Valéria híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A1ria_Val%C3%A9ria_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Pentele híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pentele_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Kőröshegyi völgyhíd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C5%91r%C3%B6shegyi_v%C3%B6lgyh%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Tiszavirág híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tiszavir%C3%A1g_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Cize-Bolozon viadukt",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cize-Bolozon_viadukt",
+     "selected": true
+    },
+    {
+     "title": "Millau-i völgyhíd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Millau-i_v%C3%B6lgyh%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Három ország hídja",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%A1rom_orsz%C3%A1g_h%C3%ADdja",
+     "selected": true
+    },
+    {
+     "title": "Brotonne híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Brotonne_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Normandia híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Normandia_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Saint-Nazaire híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Saint-Nazaire_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Gustave Flaubert híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gustave_Flaubert_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Jacques Chaban-Delmas híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jacques_Chaban-Delmas_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "A Menai-szoros függőhídja",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/A_Menai-szoros_f%C3%BCgg%C5%91h%C3%ADdja",
+     "selected": true
+    },
+    {
+     "title": "Forth Bridge",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Forth_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Humber híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Humber_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Nagy-Bælt híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nagy-B%C3%A6lt_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Río–Andírio híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%ADo%E2%80%93And%C3%ADrio_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Øresund híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%98resund_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Brooklyn híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Brooklyn_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "George Washington híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/George_Washington_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Verrazano-Narrows híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Verrazano-Narrows_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Baluarte híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Baluarte_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Golden_Gate_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Akasi Kaikjó híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Akasi_Kaikj%C3%B3_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Tatara híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tatara_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "I Szunsin híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/I_Szunsin_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Incshon híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Incshon_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Vitéz Szelim szultán híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vit%C3%A9z_Szelim_szult%C3%A1n_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "1915 Çanakkale híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/1915_%C3%87anakkale_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Tsing-Ma-híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tsing-Ma-h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Jiangyin híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jiangyin_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Runyang híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Runyang_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Xihoumen-híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Xihoumen-h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Vanhszien híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vanhszien_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Tanjang–Kunsan vasúti híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tanjang%E2%80%93Kunsan_vas%C3%BAti_h%C3%ADd",
+     "selected": true
+    },
+    {
+     "title": "Tiencsini vasúti híd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tiencsini_vas%C3%BAti_h%C3%ADd",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "A hidak fajtái",
+     "level": 1,
+     "article_keys": [
+      "hu:title:híd",
+      "hu:title:ívhíd",
+      "hu:title:függőhíd",
+      "hu:title:ferdekábeles híd",
+      "hu:title:hajóhíd",
+      "hu:title:akvadukt"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Anyagok, elemek és erők",
+     "level": 1,
+     "article_keys": [
+      "hu:title:beton",
+      "hu:title:cement",
+      "hu:title:vasbeton",
+      "hu:title:korrózió",
+      "hu:title:boltív",
+      "hu:title:pilon (hídépítés)",
+      "hu:title:rezonancia",
+      "hu:title:szélcsatorna",
+      "hu:title:tacoma narrows hidak"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Mérnökök és építtetők",
+     "level": 1,
+     "article_keys": [
+      "hu:title:verancsics faustus",
+      "hu:title:thomas telford",
+      "hu:title:claude-louis navier",
+      "hu:title:william tierney clark",
+      "hu:title:clark ádám",
+      "hu:title:széchenyi istván",
+      "hu:title:john augustus roebling",
+      "hu:title:gustave eiffel",
+      "hu:title:feketeházy jános",
+      "hu:title:santiago calatrava"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Európa régi hídjai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:pont du gard",
+      "hu:title:károly híd",
+      "hu:title:ponte vecchio",
+      "hu:title:rialto híd",
+      "hu:title:pont neuf",
+      "hu:title:tower bridge"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Magyarország hídjai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:széchenyi lánchíd",
+      "hu:title:margit híd",
+      "hu:title:szabadság híd",
+      "hu:title:petőfi híd",
+      "hu:title:rákóczi híd",
+      "hu:title:megyeri híd",
+      "hu:title:összekötő vasúti híd",
+      "hu:title:kilenclyukú híd",
+      "hu:title:mária valéria híd",
+      "hu:title:pentele híd",
+      "hu:title:kőröshegyi völgyhíd",
+      "hu:title:tiszavirág híd"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Európa nagy hídjai és völgyhídjai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:cize-bolozon viadukt",
+      "hu:title:millau-i völgyhíd",
+      "hu:title:három ország hídja",
+      "hu:title:brotonne híd",
+      "hu:title:normandia híd",
+      "hu:title:saint-nazaire híd",
+      "hu:title:gustave flaubert híd",
+      "hu:title:jacques chaban-delmas híd",
+      "hu:title:a menai-szoros függőhídja",
+      "hu:title:forth bridge",
+      "hu:title:humber híd",
+      "hu:title:nagy-bælt híd",
+      "hu:title:río–andírio híd",
+      "hu:title:øresund híd"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Amerika hídjai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:brooklyn híd",
+      "hu:title:george washington híd",
+      "hu:title:verrazano-narrows híd",
+      "hu:title:baluarte híd",
+      "hu:title:golden gate híd"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Ázsia hídjai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:akasi kaikjó híd",
+      "hu:title:tatara híd",
+      "hu:title:i szunsin híd",
+      "hu:title:incshon híd",
+      "hu:title:vitéz szelim szultán híd",
+      "hu:title:1915 çanakkale híd",
+      "hu:title:tsing-ma-híd",
+      "hu:title:jiangyin híd",
+      "hu:title:runyang híd",
+      "hu:title:xihoumen-híd",
+      "hu:title:vanhszien híd",
+      "hu:title:tanjang–kunsan vasúti híd",
+      "hu:title:tiencsini vasúti híd"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:híd",
+    "hu:title:ívhíd",
+    "hu:title:függőhíd",
+    "hu:title:ferdekábeles híd",
+    "hu:title:hajóhíd",
+    "hu:title:akvadukt",
+    "hu:title:beton",
+    "hu:title:cement",
+    "hu:title:vasbeton",
+    "hu:title:korrózió",
+    "hu:title:boltív",
+    "hu:title:pilon (hídépítés)",
+    "hu:title:rezonancia",
+    "hu:title:szélcsatorna",
+    "hu:title:tacoma narrows hidak",
+    "hu:title:verancsics faustus",
+    "hu:title:thomas telford",
+    "hu:title:claude-louis navier",
+    "hu:title:william tierney clark",
+    "hu:title:clark ádám",
+    "hu:title:széchenyi istván",
+    "hu:title:john augustus roebling",
+    "hu:title:gustave eiffel",
+    "hu:title:feketeházy jános",
+    "hu:title:santiago calatrava",
+    "hu:title:pont du gard",
+    "hu:title:károly híd",
+    "hu:title:ponte vecchio",
+    "hu:title:rialto híd",
+    "hu:title:pont neuf",
+    "hu:title:tower bridge",
+    "hu:title:széchenyi lánchíd",
+    "hu:title:margit híd",
+    "hu:title:szabadság híd",
+    "hu:title:petőfi híd",
+    "hu:title:rákóczi híd",
+    "hu:title:megyeri híd",
+    "hu:title:összekötő vasúti híd",
+    "hu:title:kilenclyukú híd",
+    "hu:title:mária valéria híd",
+    "hu:title:pentele híd",
+    "hu:title:kőröshegyi völgyhíd",
+    "hu:title:tiszavirág híd",
+    "hu:title:cize-bolozon viadukt",
+    "hu:title:millau-i völgyhíd",
+    "hu:title:három ország hídja",
+    "hu:title:brotonne híd",
+    "hu:title:normandia híd",
+    "hu:title:saint-nazaire híd",
+    "hu:title:gustave flaubert híd",
+    "hu:title:jacques chaban-delmas híd",
+    "hu:title:a menai-szoros függőhídja",
+    "hu:title:forth bridge",
+    "hu:title:humber híd",
+    "hu:title:nagy-bælt híd",
+    "hu:title:río–andírio híd",
+    "hu:title:øresund híd",
+    "hu:title:brooklyn híd",
+    "hu:title:george washington híd",
+    "hu:title:verrazano-narrows híd",
+    "hu:title:baluarte híd",
+    "hu:title:golden gate híd",
+    "hu:title:akasi kaikjó híd",
+    "hu:title:tatara híd",
+    "hu:title:i szunsin híd",
+    "hu:title:incshon híd",
+    "hu:title:vitéz szelim szultán híd",
+    "hu:title:1915 çanakkale híd",
+    "hu:title:tsing-ma-híd",
+    "hu:title:jiangyin híd",
+    "hu:title:runyang híd",
+    "hu:title:xihoumen-híd",
+    "hu:title:vanhszien híd",
+    "hu:title:tanjang–kunsan vasúti híd",
+    "hu:title:tiencsini vasúti híd"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

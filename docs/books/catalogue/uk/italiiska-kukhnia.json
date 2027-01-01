@@ -1,0 +1,1557 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-uk-italiiska-kukhnia",
+   "name": "Італійська кухня",
+   "book_title": "Італійська кухня",
+   "book_subtitle": "Паста, піца та страви регіонів",
+   "book_author": "Створено за допомогою Wikipedia2Book - MCP",
+   "description": "Від рецептів Апіція до сьогоднішнього столу: паста й соуси, піца, сири, м’ясні вироби, десерти та вина.",
+   "introduction": "Як відібрано статті цієї книги\nКнига знайомить із кухнею Італії: стравами, продуктами, напоями, закладами та кухарями. Це добірка французької книги тієї ж бібліотеки, укладеної автоматично; українські статті знайдено за посиланнями Вікіданих. Окремих статей про кухні більшості областей українською ще немає, тож цю частину французької книги скорочено.\n\nУ книзі сім розділів. Перший розповідає про історію, від давньоримської кухні до сучасних закладів, і про кухню Сицилії. Другий описує пасту, форму за формою, третій — пасту з начинкою, соуси та рецепти. Четвертий присвячено піці, фокачі та хлібу, п’ятий — рису, поленті, супам, м’ясу й овочам. Шостий збирає сири, ковбаси та приправи. Останній подає десерти, каву, вина та лікери.\n\nЩо містить кожна стаття\nКожна стаття — це офіційний PDF Вікіпедії без змін, у тому вигляді, який вона має в день створення книги, тому два примірники з різними датами можуть відрізнятися. Зміст веде на першу сторінку кожної статті, сторінки пронумеровано.\n\nСвітлини та вірш\nНа обкладинці — піца «Маргарита», на останній сторінці — домашня паста. Завершує книгу уривок із «Енеїди» Івана Котляревського, взятий із Вікіджерел: троянці, які в поемі пливуть до Італії, сидять на бенкеті в Дідони, а стіл у них цілком український.\n\nЩо слід мати на увазі\nДобірка неповна, і статті не було прочитано від початку до кінця. Вікіпедію пишуть добровольці: перевіряйте важливі для вас відомості за вказаними джерелами. Це не збірник рецептів: статті описують страви, але не завжди подають пропорції. Надмірне вживання алкоголю шкодить здоров’ю.\n\nЯк змінити цю книгу\nВідкрийте її у Wikipedia2Book, щоб вилучити, додати або перемістити статті, потім створіть PDF і експортуйте файл JSON, щоб її зберегти. Тексти статей поширюються за ліцензією CC BY-SA 4.0; кожна світлина має власну ліцензію, зазначену на сторінці файлу.",
+   "conclusion": "Енеїда (уривок) — Іван Котляревський\n\nТут їли різнії потрави,\nІ все з поливяних мисок,\nІ самі гарнії приправи\nЗ нових кленових тарілок:\nСвинячу голову до хріну\nІ локшину на переміну,\nПотім з підливою индик;\nНа закуску куліш і кашу,\nЛемішку, зубці, путрю, квашу\nІ з маком медовий шулик.\n\nІ кубками пили сливянку,\nМед, пиво, брагу, сирівець,\nГорілку просту і калганку,\nКуривсь для духу яловець.\n\nДжерело: Wikisource, https://uk.wikisource.org/wiki/%D0%A2%D0%B2%D0%BE%D1%80%D0%B8_(%D0%9A%D0%BE%D1%82%D0%BB%D1%8F%D1%80%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%2C_1922)/%D0%A2%D0%BE%D0%BC_1/%D0%95%D0%BD%D0%B5%D1%97%D0%B4%D0%B0/%D0%A7%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B0_I",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Італійська кухня",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D1%82%D0%B0%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D1%85%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Давньоримська кухня",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B0%D0%B2%D0%BD%D1%8C%D0%BE%D1%80%D0%B8%D0%BC%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D1%85%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Apicius",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Apicius",
+     "selected": true
+    },
+    {
+     "title": "Свято семи риб",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE_%D1%81%D0%B5%D0%BC%D0%B8_%D1%80%D0%B8%D0%B1",
+     "selected": true
+    },
+    {
+     "title": "Середземноморська дієта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B5%D0%B4%D0%B7%D0%B5%D0%BC%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D0%B0_%D0%B4%D1%96%D1%94%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Слоуфуд",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D1%83%D1%84%D1%83%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Траторія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Osteria Francescana",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Osteria_Francescana",
+     "selected": true
+    },
+    {
+     "title": "Карло Кракко",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB%D0%BE_%D0%9A%D1%80%D0%B0%D0%BA%D0%BA%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Антипасто",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B8%D0%BF%D0%B0%D1%81%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Марк Ґавій Апіцій",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA_%D2%90%D0%B0%D0%B2%D1%96%D0%B9_%D0%90%D0%BF%D1%96%D1%86%D1%96%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Сицилійська кухня",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%86%D0%B8%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D1%85%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Граньяно",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BD%D1%8C%D1%8F%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Макаронні вироби",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%BD%D1%96_%D0%B2%D0%B8%D1%80%D0%BE%D0%B1%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Al dente",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Al_dente",
+     "selected": true
+    },
+    {
+     "title": "Barilla Group",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Barilla_Group",
+     "selected": true
+    },
+    {
+     "title": "Спагеті",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B0%D0%B3%D0%B5%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Лінгвіне",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%BD%D0%B3%D0%B2%D1%96%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Букатіні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%BA%D0%B0%D1%82%D1%96%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Тальятеле",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BB%D1%8C%D1%8F%D1%82%D0%B5%D0%BB%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Фетучіне",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B5%D1%82%D1%83%D1%87%D1%96%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Папарделє",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%B0%D1%80%D0%B4%D0%B5%D0%BB%D1%94",
+     "selected": true
+    },
+    {
+     "title": "Пічі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%87%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Пенне (макарони)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BD%D0%BD%D0%B5_%28%D0%BC%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%B8%29",
+     "selected": true
+    },
+    {
+     "title": "Рігатоні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B3%D0%B0%D1%82%D0%BE%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Макарони",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Фузілі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%83%D0%B7%D1%96%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Фарфале",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B0%D1%80%D1%84%D0%B0%D0%BB%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Орекієтте",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%B5%D0%BA%D1%96%D1%94%D1%82%D1%82%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Орзо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%B7%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Бузіате",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B7%D1%96%D0%B0%D1%82%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Піцокері",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%86%D0%BE%D0%BA%D0%B5%D1%80%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Равіолі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B2%D1%96%D0%BE%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Тортеліні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D1%82%D0%B5%D0%BB%D1%96%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Тортелоні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D1%82%D0%B5%D0%BB%D0%BE%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Канелоні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B5%D0%BB%D0%BE%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Лазанья",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Ньокі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D1%8C%D0%BE%D0%BA%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Карбонара",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B1%D0%BE%D0%BD%D0%B0%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Паста алла грича",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D0%B0_%D0%B0%D0%BB%D0%BB%D0%B0_%D0%B3%D1%80%D0%B8%D1%87%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Качіо е пепе",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%87%D1%96%D0%BE_%D0%B5_%D0%BF%D0%B5%D0%BF%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Аматричана",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%87%D0%B0%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Спагеті алла путтанеска",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B0%D0%B3%D0%B5%D1%82%D1%96_%D0%B0%D0%BB%D0%BB%D0%B0_%D0%BF%D1%83%D1%82%D1%82%D0%B0%D0%BD%D0%B5%D1%81%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Аррабіата",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D1%80%D0%B0%D0%B1%D1%96%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Паста алла Норма",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D0%B0_%D0%B0%D0%BB%D0%BB%D0%B0_%D0%9D%D0%BE%D1%80%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Фетучині Альфредо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B5%D1%82%D1%83%D1%87%D0%B8%D0%BD%D1%96_%D0%90%D0%BB%D1%8C%D1%84%D1%80%D0%B5%D0%B4%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Болоньєзе (соус)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D0%BE%D0%BD%D1%8C%D1%94%D0%B7%D0%B5_%28%D1%81%D0%BE%D1%83%D1%81%29",
+     "selected": true
+    },
+    {
+     "title": "Паста молліката",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D0%B0_%D0%BC%D0%BE%D0%BB%D0%BB%D1%96%D0%BA%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Паста з бобами",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D0%B0_%D0%B7_%D0%B1%D0%BE%D0%B1%D0%B0%D0%BC%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Паста аль помодоро",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D0%B0_%D0%B0%D0%BB%D1%8C_%D0%BF%D0%BE%D0%BC%D0%BE%D0%B4%D0%BE%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Томатний соус",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC%D0%B0%D1%82%D0%BD%D0%B8%D0%B9_%D1%81%D0%BE%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Неаполітанський соус",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B0%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Соус маринара",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D1%83%D1%81_%D0%BC%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Песто",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%81%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Песто алла трапанезе",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%81%D1%82%D0%BE_%D0%B0%D0%BB%D0%BB%D0%B0_%D1%82%D1%80%D0%B0%D0%BF%D0%B0%D0%BD%D0%B5%D0%B7%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Неаполітанське рагу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B0%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B5_%D1%80%D0%B0%D0%B3%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Піца",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%86%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Історія піци",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%BF%D1%96%D1%86%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Піца Маргарита",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%86%D0%B0_%D0%9C%D0%B0%D1%80%D0%B3%D0%B0%D1%80%D0%B8%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Піца чотири сири",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%86%D0%B0_%D1%87%D0%BE%D1%82%D0%B8%D1%80%D0%B8_%D1%81%D0%B8%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Кальцоне",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D1%8C%D1%86%D0%BE%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Піццетта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%86%D1%86%D0%B5%D1%82%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Панцеротті",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%86%D0%B5%D1%80%D0%BE%D1%82%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Піцерія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%86%D0%B5%D1%80%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Фокача",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BE%D0%BA%D0%B0%D1%87%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Фарината",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Чіабата",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A7%D1%96%D0%B0%D0%B1%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Брускета",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%80%D1%83%D1%81%D0%BA%D0%B5%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кростіні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D1%81%D1%82%D1%96%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Паніно",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%96%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Карасау",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D0%B0%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Таралі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D1%80%D0%B0%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Ризото",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B7%D0%BE%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Аранчині",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Полента",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B5%D0%BD%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мінестроне",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BD%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Ріболліта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B1%D0%BE%D0%BB%D0%BB%D1%96%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Паппа аль помодоро",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%BF%D0%B0_%D0%B0%D0%BB%D1%8C_%D0%BF%D0%BE%D0%BC%D0%BE%D0%B4%D0%BE%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Аквакота",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D0%B2%D0%B0%D0%BA%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Панцанела",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%86%D0%B0%D0%BD%D0%B5%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Качуко",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%87%D1%83%D0%BA%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Капоната",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D0%BE%D0%BD%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Парміджана з баклажанів",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BC%D1%96%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0_%D0%B7_%D0%B1%D0%B0%D0%BA%D0%BB%D0%B0%D0%B6%D0%B0%D0%BD%D1%96%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Капрезе",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D1%80%D0%B5%D0%B7%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Карпачо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%87%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Вітелло тоннато",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D1%82%D0%B5%D0%BB%D0%BB%D0%BE_%D1%82%D0%BE%D0%BD%D0%BD%D0%B0%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Сальтімбока",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D1%8C%D1%82%D1%96%D0%BC%D0%B1%D0%BE%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Особуко",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%81%D0%BE%D0%B1%D1%83%D0%BA%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Лампредотто",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%BC%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%82%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ботарга",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%82%D0%B0%D1%80%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Страчатела (суп)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D0%B0_%28%D1%81%D1%83%D0%BF%29",
+     "selected": true
+    },
+    {
+     "title": "Пані ка меуза",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%96_%D0%BA%D0%B0_%D0%BC%D0%B5%D1%83%D0%B7%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Васильки справжні",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%BA%D0%B8_%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B6%D0%BD%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Пармезан",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BC%D0%B5%D0%B7%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Грана падано",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B0%D0%B4%D0%B0%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Моцарела",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%86%D0%B0%D1%80%D0%B5%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Бурата",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Рикота",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B8%D0%BA%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Маскарпоне",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BA%D0%B0%D1%80%D0%BF%D0%BE%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Пекорино романо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BA%D0%BE%D1%80%D0%B8%D0%BD%D0%BE_%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Пекоріно Сардо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BA%D0%BE%D1%80%D1%96%D0%BD%D0%BE_%D0%A1%D0%B0%D1%80%D0%B4%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Пекоріно Тоскано",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BA%D0%BE%D1%80%D1%96%D0%BD%D0%BE_%D0%A2%D0%BE%D1%81%D0%BA%D0%B0%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Таледжо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BB%D0%B5%D0%B4%D0%B6%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Азіаго (сир)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%B7%D1%96%D0%B0%D0%B3%D0%BE_%28%D1%81%D0%B8%D1%80%29",
+     "selected": true
+    },
+    {
+     "title": "Фонтіна",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BE%D0%BD%D1%82%D1%96%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Качокавало",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%87%D0%BE%D0%BA%D0%B0%D0%B2%D0%B0%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Скаморца",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B0%D0%BC%D0%BE%D1%80%D1%86%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Монтазіо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B7%D1%96%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Кастельманьо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BC%D0%B0%D0%BD%D1%8C%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Касу марцу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%83_%D0%BC%D0%B0%D1%80%D1%86%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Страчатела (сир)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D0%B0_%28%D1%81%D0%B8%D1%80%29",
+     "selected": true
+    },
+    {
+     "title": "Прошуто",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%88%D1%83%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Пармська шинка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BC%D1%81%D1%8C%D0%BA%D0%B0_%D1%88%D0%B8%D0%BD%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Брезаола",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%80%D0%B5%D0%B7%D0%B0%D0%BE%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Панчета",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%87%D0%B5%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гуанчале",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%83%D0%B0%D0%BD%D1%87%D0%B0%D0%BB%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Мортадела",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Салямі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D1%8F%D0%BC%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Ндуя",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B4%D1%83%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Котекіно",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D0%B5%D0%BA%D1%96%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Фінокіона",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BD%D0%BE%D0%BA%D1%96%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Сопресата",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BF%D1%80%D0%B5%D1%81%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Бальзамічний оцет",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%8C%D0%B7%D0%B0%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BE%D1%86%D0%B5%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Оливкова олія",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%B2%D0%BA%D0%BE%D0%B2%D0%B0_%D0%BE%D0%BB%D1%96%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Горгондзола",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%B3%D0%BE%D0%BD%D0%B4%D0%B7%D0%BE%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Крещенца",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D1%89%D0%B5%D0%BD%D1%86%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Джелато",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BB%D0%B0%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Граніта",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BD%D1%96%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Тирамісу",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B8%D1%80%D0%B0%D0%BC%D1%96%D1%81%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Каннолі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%BD%D0%BE%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Касата",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D0%B0%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Панетоне",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%B5%D1%82%D0%BE%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Пандоро",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%B4%D0%BE%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Панфорте",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%84%D0%BE%D1%80%D1%82%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Амареті (печиво)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BC%D0%B0%D1%80%D0%B5%D1%82%D1%96_%28%D0%BF%D0%B5%D1%87%D0%B8%D0%B2%D0%BE%29",
+     "selected": true
+    },
+    {
+     "title": "Біскотті",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%96%D1%81%D0%BA%D0%BE%D1%82%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Сабайон",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B1%D0%B0%D0%B9%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Сфольятелла",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%84%D0%BE%D0%BB%D1%8C%D1%8F%D1%82%D0%B5%D0%BB%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Струффолі",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D1%83%D1%84%D1%84%D0%BE%D0%BB%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Турро",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Nutella",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Nutella",
+     "selected": true
+    },
+    {
+     "title": "Ferrero SpA",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/Ferrero_SpA",
+     "selected": true
+    },
+    {
+     "title": "Капрезе (торт)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D1%80%D0%B5%D0%B7%D0%B5_%28%D1%82%D0%BE%D1%80%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Зеппола",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B5%D0%BF%D0%BF%D0%BE%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мока (кавоварка)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BA%D0%B0_%28%D0%BA%D0%B0%D0%B2%D0%BE%D0%B2%D0%B0%D1%80%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Лімончело",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%BC%D0%BE%D0%BD%D1%87%D0%B5%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Грапа",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BF%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Амарето",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BC%D0%B0%D1%80%D0%B5%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Апероль",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BF%D0%B5%D1%80%D0%BE%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Венеційський спритц",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%86%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BF%D1%80%D0%B8%D1%82%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Белліні (коктейль)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BB%D1%96%D0%BD%D1%96_%28%D0%BA%D0%BE%D0%BA%D1%82%D0%B5%D0%B9%D0%BB%D1%8C%29",
+     "selected": true
+    },
+    {
+     "title": "Вермут",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%BC%D1%83%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Самбука",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Просекко",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%B5%D0%BA%D0%BA%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ламбруско",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B0%D0%BC%D0%B1%D1%80%D1%83%D1%81%D0%BA%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Марсала (вино)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%81%D0%B0%D0%BB%D0%B0_%28%D0%B2%D0%B8%D0%BD%D0%BE%29",
+     "selected": true
+    },
+    {
+     "title": "Італійське вино",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%86%D1%82%D0%B0%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B5_%D0%B2%D0%B8%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Великодня голубка",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B4%D0%BD%D1%8F_%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Дзуккотто",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B7%D1%83%D0%BA%D0%BA%D0%BE%D1%82%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Еспресо",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%95%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Капучино",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D1%83%D1%87%D0%B8%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Бароло (вино)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%BE%D0%BB%D0%BE_%28%D0%B2%D0%B8%D0%BD%D0%BE%29",
+     "selected": true
+    },
+    {
+     "title": "К'янті",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%9A%27%D1%8F%D0%BD%D1%82%D1%96",
+     "selected": true
+    },
+    {
+     "title": "Асті (вино)",
+     "language": "uk",
+     "site": "wikipedia",
+     "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%81%D1%82%D1%96_%28%D0%B2%D0%B8%D0%BD%D0%BE%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Історія, заклади та кухарі",
+     "level": 1,
+     "article_keys": [
+      "uk:title:італійська кухня",
+      "uk:title:давньоримська кухня",
+      "uk:title:apicius",
+      "uk:title:свято семи риб",
+      "uk:title:середземноморська дієта",
+      "uk:title:слоуфуд",
+      "uk:title:траторія",
+      "uk:title:osteria francescana",
+      "uk:title:карло кракко",
+      "uk:title:антипасто",
+      "uk:title:марк ґавій апіцій",
+      "uk:title:сицилійська кухня",
+      "uk:title:граньяно"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Паста, форма за формою",
+     "level": 1,
+     "article_keys": [
+      "uk:title:макаронні вироби",
+      "uk:title:al dente",
+      "uk:title:barilla group",
+      "uk:title:спагеті",
+      "uk:title:лінгвіне",
+      "uk:title:букатіні",
+      "uk:title:тальятеле",
+      "uk:title:фетучіне",
+      "uk:title:папарделє",
+      "uk:title:пічі",
+      "uk:title:пенне (макарони)",
+      "uk:title:рігатоні",
+      "uk:title:макарони",
+      "uk:title:фузілі",
+      "uk:title:фарфале",
+      "uk:title:орекієтте",
+      "uk:title:орзо",
+      "uk:title:бузіате",
+      "uk:title:піцокері"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Паста з начинкою, соуси та рецепти",
+     "level": 1,
+     "article_keys": [
+      "uk:title:равіолі",
+      "uk:title:тортеліні",
+      "uk:title:тортелоні",
+      "uk:title:канелоні",
+      "uk:title:лазанья",
+      "uk:title:ньокі",
+      "uk:title:карбонара",
+      "uk:title:паста алла грича",
+      "uk:title:качіо е пепе",
+      "uk:title:аматричана",
+      "uk:title:спагеті алла путтанеска",
+      "uk:title:аррабіата",
+      "uk:title:паста алла норма",
+      "uk:title:фетучині альфредо",
+      "uk:title:болоньєзе (соус)",
+      "uk:title:паста молліката",
+      "uk:title:паста з бобами",
+      "uk:title:паста аль помодоро",
+      "uk:title:томатний соус",
+      "uk:title:неаполітанський соус",
+      "uk:title:соус маринара",
+      "uk:title:песто",
+      "uk:title:песто алла трапанезе",
+      "uk:title:неаполітанське рагу"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Піца, фокача та хліб",
+     "level": 1,
+     "article_keys": [
+      "uk:title:піца",
+      "uk:title:історія піци",
+      "uk:title:піца маргарита",
+      "uk:title:піца чотири сири",
+      "uk:title:кальцоне",
+      "uk:title:піццетта",
+      "uk:title:панцеротті",
+      "uk:title:піцерія",
+      "uk:title:фокача",
+      "uk:title:фарината",
+      "uk:title:чіабата",
+      "uk:title:брускета",
+      "uk:title:кростіні",
+      "uk:title:паніно",
+      "uk:title:карасау",
+      "uk:title:таралі"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Рис, полента, супи, м'ясо та овочі",
+     "level": 1,
+     "article_keys": [
+      "uk:title:ризото",
+      "uk:title:аранчині",
+      "uk:title:полента",
+      "uk:title:мінестроне",
+      "uk:title:ріболліта",
+      "uk:title:паппа аль помодоро",
+      "uk:title:аквакота",
+      "uk:title:панцанела",
+      "uk:title:качуко",
+      "uk:title:капоната",
+      "uk:title:парміджана з баклажанів",
+      "uk:title:капрезе",
+      "uk:title:карпачо",
+      "uk:title:вітелло тоннато",
+      "uk:title:сальтімбока",
+      "uk:title:особуко",
+      "uk:title:лампредотто",
+      "uk:title:ботарга",
+      "uk:title:страчатела (суп)",
+      "uk:title:пані ка меуза",
+      "uk:title:васильки справжні"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Сири, ковбаси та приправи",
+     "level": 1,
+     "article_keys": [
+      "uk:title:пармезан",
+      "uk:title:грана падано",
+      "uk:title:моцарела",
+      "uk:title:бурата",
+      "uk:title:рикота",
+      "uk:title:маскарпоне",
+      "uk:title:пекорино романо",
+      "uk:title:пекоріно сардо",
+      "uk:title:пекоріно тоскано",
+      "uk:title:таледжо",
+      "uk:title:азіаго (сир)",
+      "uk:title:фонтіна",
+      "uk:title:качокавало",
+      "uk:title:скаморца",
+      "uk:title:монтазіо",
+      "uk:title:кастельманьо",
+      "uk:title:касу марцу",
+      "uk:title:страчатела (сир)",
+      "uk:title:прошуто",
+      "uk:title:пармська шинка",
+      "uk:title:брезаола",
+      "uk:title:панчета",
+      "uk:title:гуанчале",
+      "uk:title:мортадела",
+      "uk:title:салямі",
+      "uk:title:ндуя",
+      "uk:title:котекіно",
+      "uk:title:фінокіона",
+      "uk:title:сопресата",
+      "uk:title:бальзамічний оцет",
+      "uk:title:оливкова олія",
+      "uk:title:горгондзола",
+      "uk:title:крещенца"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Десерти, кава, вина та лікери",
+     "level": 1,
+     "article_keys": [
+      "uk:title:джелато",
+      "uk:title:граніта",
+      "uk:title:тирамісу",
+      "uk:title:каннолі",
+      "uk:title:касата",
+      "uk:title:панетоне",
+      "uk:title:пандоро",
+      "uk:title:панфорте",
+      "uk:title:амареті (печиво)",
+      "uk:title:біскотті",
+      "uk:title:сабайон",
+      "uk:title:сфольятелла",
+      "uk:title:струффолі",
+      "uk:title:турро",
+      "uk:title:nutella",
+      "uk:title:ferrero spa",
+      "uk:title:капрезе (торт)",
+      "uk:title:зеппола",
+      "uk:title:мока (кавоварка)",
+      "uk:title:лімончело",
+      "uk:title:грапа",
+      "uk:title:амарето",
+      "uk:title:апероль",
+      "uk:title:венеційський спритц",
+      "uk:title:белліні (коктейль)",
+      "uk:title:вермут",
+      "uk:title:самбука",
+      "uk:title:просекко",
+      "uk:title:ламбруско",
+      "uk:title:марсала (вино)",
+      "uk:title:італійське вино",
+      "uk:title:великодня голубка",
+      "uk:title:дзуккотто",
+      "uk:title:еспресо",
+      "uk:title:капучино",
+      "uk:title:бароло (вино)",
+      "uk:title:к'янті",
+      "uk:title:асті (вино)"
+     ]
+    }
+   ],
+   "article_order": [
+    "uk:title:італійська кухня",
+    "uk:title:давньоримська кухня",
+    "uk:title:apicius",
+    "uk:title:свято семи риб",
+    "uk:title:середземноморська дієта",
+    "uk:title:слоуфуд",
+    "uk:title:траторія",
+    "uk:title:osteria francescana",
+    "uk:title:карло кракко",
+    "uk:title:антипасто",
+    "uk:title:марк ґавій апіцій",
+    "uk:title:сицилійська кухня",
+    "uk:title:граньяно",
+    "uk:title:макаронні вироби",
+    "uk:title:al dente",
+    "uk:title:barilla group",
+    "uk:title:спагеті",
+    "uk:title:лінгвіне",
+    "uk:title:букатіні",
+    "uk:title:тальятеле",
+    "uk:title:фетучіне",
+    "uk:title:папарделє",
+    "uk:title:пічі",
+    "uk:title:пенне (макарони)",
+    "uk:title:рігатоні",
+    "uk:title:макарони",
+    "uk:title:фузілі",
+    "uk:title:фарфале",
+    "uk:title:орекієтте",
+    "uk:title:орзо",
+    "uk:title:бузіате",
+    "uk:title:піцокері",
+    "uk:title:равіолі",
+    "uk:title:тортеліні",
+    "uk:title:тортелоні",
+    "uk:title:канелоні",
+    "uk:title:лазанья",
+    "uk:title:ньокі",
+    "uk:title:карбонара",
+    "uk:title:паста алла грича",
+    "uk:title:качіо е пепе",
+    "uk:title:аматричана",
+    "uk:title:спагеті алла путтанеска",
+    "uk:title:аррабіата",
+    "uk:title:паста алла норма",
+    "uk:title:фетучині альфредо",
+    "uk:title:болоньєзе (соус)",
+    "uk:title:паста молліката",
+    "uk:title:паста з бобами",
+    "uk:title:паста аль помодоро",
+    "uk:title:томатний соус",
+    "uk:title:неаполітанський соус",
+    "uk:title:соус маринара",
+    "uk:title:песто",
+    "uk:title:песто алла трапанезе",
+    "uk:title:неаполітанське рагу",
+    "uk:title:піца",
+    "uk:title:історія піци",
+    "uk:title:піца маргарита",
+    "uk:title:піца чотири сири",
+    "uk:title:кальцоне",
+    "uk:title:піццетта",
+    "uk:title:панцеротті",
+    "uk:title:піцерія",
+    "uk:title:фокача",
+    "uk:title:фарината",
+    "uk:title:чіабата",
+    "uk:title:брускета",
+    "uk:title:кростіні",
+    "uk:title:паніно",
+    "uk:title:карасау",
+    "uk:title:таралі",
+    "uk:title:ризото",
+    "uk:title:аранчині",
+    "uk:title:полента",
+    "uk:title:мінестроне",
+    "uk:title:ріболліта",
+    "uk:title:паппа аль помодоро",
+    "uk:title:аквакота",
+    "uk:title:панцанела",
+    "uk:title:качуко",
+    "uk:title:капоната",
+    "uk:title:парміджана з баклажанів",
+    "uk:title:капрезе",
+    "uk:title:карпачо",
+    "uk:title:вітелло тоннато",
+    "uk:title:сальтімбока",
+    "uk:title:особуко",
+    "uk:title:лампредотто",
+    "uk:title:ботарга",
+    "uk:title:страчатела (суп)",
+    "uk:title:пані ка меуза",
+    "uk:title:васильки справжні",
+    "uk:title:пармезан",
+    "uk:title:грана падано",
+    "uk:title:моцарела",
+    "uk:title:бурата",
+    "uk:title:рикота",
+    "uk:title:маскарпоне",
+    "uk:title:пекорино романо",
+    "uk:title:пекоріно сардо",
+    "uk:title:пекоріно тоскано",
+    "uk:title:таледжо",
+    "uk:title:азіаго (сир)",
+    "uk:title:фонтіна",
+    "uk:title:качокавало",
+    "uk:title:скаморца",
+    "uk:title:монтазіо",
+    "uk:title:кастельманьо",
+    "uk:title:касу марцу",
+    "uk:title:страчатела (сир)",
+    "uk:title:прошуто",
+    "uk:title:пармська шинка",
+    "uk:title:брезаола",
+    "uk:title:панчета",
+    "uk:title:гуанчале",
+    "uk:title:мортадела",
+    "uk:title:салямі",
+    "uk:title:ндуя",
+    "uk:title:котекіно",
+    "uk:title:фінокіона",
+    "uk:title:сопресата",
+    "uk:title:бальзамічний оцет",
+    "uk:title:оливкова олія",
+    "uk:title:горгондзола",
+    "uk:title:крещенца",
+    "uk:title:джелато",
+    "uk:title:граніта",
+    "uk:title:тирамісу",
+    "uk:title:каннолі",
+    "uk:title:касата",
+    "uk:title:панетоне",
+    "uk:title:пандоро",
+    "uk:title:панфорте",
+    "uk:title:амареті (печиво)",
+    "uk:title:біскотті",
+    "uk:title:сабайон",
+    "uk:title:сфольятелла",
+    "uk:title:струффолі",
+    "uk:title:турро",
+    "uk:title:nutella",
+    "uk:title:ferrero spa",
+    "uk:title:капрезе (торт)",
+    "uk:title:зеппола",
+    "uk:title:мока (кавоварка)",
+    "uk:title:лімончело",
+    "uk:title:грапа",
+    "uk:title:амарето",
+    "uk:title:апероль",
+    "uk:title:венеційський спритц",
+    "uk:title:белліні (коктейль)",
+    "uk:title:вермут",
+    "uk:title:самбука",
+    "uk:title:просекко",
+    "uk:title:ламбруско",
+    "uk:title:марсала (вино)",
+    "uk:title:італійське вино",
+    "uk:title:великодня голубка",
+    "uk:title:дзуккотто",
+    "uk:title:еспресо",
+    "uk:title:капучино",
+    "uk:title:бароло (вино)",
+    "uk:title:к'янті",
+    "uk:title:асті (вино)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}

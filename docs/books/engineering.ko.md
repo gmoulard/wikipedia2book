@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%259C%2584%25ED%2582%25A4%25EB%25B0%25B1%25EA%25B3%25BC%3A%25EC%25B1%2585%2F%25EC%2588%2598%25EB%25A6%25AC%25EC%2588%2598%25EB%25AC%25B8%25ED%2595%2599"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">위키백과</span><h4>수리수문학</h4><p class="sub">토목공학의 수리학</p><p class="note">부력, 베르누이 방정식, 다르시의 법칙 등 물의 흐름을 다룹니다.</p><p class="note count">5 개 문서</p><p class="note"><a href="https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%B1%85/%EC%88%98%EB%A6%AC%EC%88%98%EB%AC%B8%ED%95%99">원본 문서와 기여자 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%259C%2584%25ED%2582%25A4%25EB%25B0%25B1%25EA%25B3%25BC%3A%25EC%25B1%2585%2F%25EC%2588%2598%25EB%25A6%25AC%25EC%2588%2598%25EB%25AC%25B8%25ED%2595%2599">열기</a></p></div>
 </div>
 
+## 생성된 책
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdari.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>다리</h4><p class="sub">공학과 기술: 홍예교, 현수교, 이순신대교…</p><p class="note">다리는 강과 바다를 건너 사람과 사람을 잇습니다. 고대 로마의 가르교에서 인천대교까지, 이름난 다리와 그것을 세운 기술을 살펴봅니다.</p><p class="note count">62 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdari.json">열기</a><a class="yaml" href="catalogue/ko/dari.yaml">YAML</a></p></div>
+</div>
+
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.

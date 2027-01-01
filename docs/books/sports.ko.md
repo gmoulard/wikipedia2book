@@ -16,7 +16,13 @@ nav_exclude: true
 
 <div class="grid contrib">
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3ALhs1219%2F%25EC%25B1%2585%2F%25EC%2595%25BC%25EA%25B5%25AC"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">위키백과</span><h4>야구</h4><p class="sub">야구와 그 친척들</p><p class="note">야구, 소프트볼, 크리켓 등 방망이로 하는 경기를 폭넓게 다룹니다.</p><p class="note count">98 개 문서</p><p class="note"><a href="https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:Lhs1219/%EC%B1%85/%EC%95%BC%EA%B5%AC">원본 문서와 기여자 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3ALhs1219%2F%25EC%25B1%2585%2F%25EC%2595%25BC%25EA%25B5%25AC">열기</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikibooks.org%2Fwiki%2F%25EC%25B2%25B4%25EC%258A%25A4"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">위키책</span><h4>체스</h4><p class="sub">체스 규칙과 기보</p><p class="note">말의 배치와 행마법, 경기 규칙, 기호 표기를 배웁니다.</p><p class="note count">8 쪽</p><p class="note"><a href="https://ko.wikibooks.org/wiki/%EC%B2%B4%EC%8A%A4">원본 문서와 기여자 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikibooks.org%2Fwiki%2F%25EC%25B2%25B4%25EC%258A%25A4">열기</a></p></div>
 </div>
 
+## 생성된 책
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fnonggu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>농구</h4><p class="sub">스포츠와 게임: 포지션, NBA, 전설의 선수들…</p><p class="note">1891년 미국의 한 체육관에서 태어나 세계로 퍼진 운동. 경기의 기본, NBA, 뛰어난 선수들과 국제 대회를 소개합니다.</p><p class="note count">70 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fnonggu.json">열기</a><a class="yaml" href="catalogue/ko/nonggu.yaml">YAML</a></p></div>
+</div>
+
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.

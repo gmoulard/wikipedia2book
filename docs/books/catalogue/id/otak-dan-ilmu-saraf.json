@@ -1,0 +1,1816 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-id-otak-dan-ilmu-saraf",
+   "name": "Otak dan Ilmu Saraf",
+   "book_title": "Otak dan Ilmu Saraf",
+   "book_subtitle": "Sel saraf, ingatan, penyakit, dan penemuan",
+   "book_author": "Dibuat oleh Wikipedia2Book - MCP",
+   "description": "Susunan otak, cara sel saraf berkirim pesan, ingatan dan kesadaran, penyakit, serta para ilmuwan dan pasien yang membuka rahasianya.",
+   "introduction": "Cara memilih artikel dalam buku ini\nBuku ini memperkenalkan otak dan penelitiannya melalui 192 artikel Wikipedia bahasa Indonesia. Titik tolaknya adalah sebuah buku berbahasa Prancis dari perpustakaan yang sama, yang disusun secara otomatis; artikel bahasa Indonesianya dicari melalui tautan Wikidata.\n\nBuku dimulai dari bagian-bagian otak, lalu sel saraf, sinapsis, dan zat yang membawa pesan di antaranya. Bab ketiga yang singkat membahas pertumbuhan dan kelenturan sistem saraf, bab keempat ingatan, tidur, persepsi, dan kesadaran. Kemudian datang cara mengamati otak dan berbagai penyakitnya. Bab terpanjang memuat para ilmuwan dan pasien yang menjadi pelajaran bagi kedokteran. Bab terakhir membahas anggapan keliru, buku, dan film.\n\nIsi setiap artikel\nSetiap artikel adalah PDF resmi Wikipedia, apa adanya pada hari Anda membuat buku ini, sehingga dua salinan dari tanggal yang berbeda dapat berbeda isinya. Daftar isi mengarah ke halaman pertama setiap artikel, dan halaman-halamannya diberi nomor.\n\nFoto dan puisi\nSampul depan menampilkan sel Purkinje otak kecil di bawah mikroskop konfokal, dan halaman terakhir potret Santiago Ramón y Cajal. Penutupnya adalah «Kesabaran» karya Chairil Anwar, sajak seseorang yang tidak bisa tidur.\n\nBatasan yang perlu diketahui\nPilihan ini tidak lengkap dan artikelnya belum dibaca dari awal sampai akhir. Wikipedia ditulis oleh sukarelawan: periksalah informasi yang penting bagi Anda pada rujukan yang dicantumkan. Buku ini tidak menggantikan nasihat dokter.\n\nMengubah buku ini\nBukalah di Wikipedia2Book untuk menghapus, menambah, atau memindahkan artikel, lalu buat PDF Anda dan ekspor berkas JSON untuk menyimpannya. Teks artikel berada di bawah lisensi CC BY-SA 4.0; setiap foto memiliki lisensi sendiri yang tercantum di halaman berkasnya.",
+   "conclusion": "Kesabaran — Chairil Anwar\n\nAku tak bisa tidur\nOrang ngomong, anjing menggonggong\nDunia jauh — mengabur\nKelam mendinding batu\nDihantam suara bertalu-talu\nDi sebelahnya api dan abu\n\nAku hendak berbicara\nSuaraku hilang, tenagaku terbang\nSudah! Tidak jadi apa-apa:\nIni dunia enggan disapa, ambil peduli\nKeras-membeku air kali\nDan hidup bukan hidup lagi.\n\nKuulangi yang dulu kembali\nSambil bertutup telinga, berpicing mata\n\nMenunggu reda yang musti tiba\n\nSumber: Wikisource, https://id.wikisource.org/wiki/Kesabaran",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Otak",
+     "selected": true
+    },
+    {
+     "title": "Otak manusia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Otak_manusia",
+     "selected": true
+    },
+    {
+     "title": "Sistem saraf",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sistem_saraf",
+     "selected": true
+    },
+    {
+     "title": "Sistem saraf pusat",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sistem_saraf_pusat",
+     "selected": true
+    },
+    {
+     "title": "Korteks otak besar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Korteks_otak_besar",
+     "selected": true
+    },
+    {
+     "title": "Neokorteks",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neokorteks",
+     "selected": true
+    },
+    {
+     "title": "Lobus frontal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lobus_frontal",
+     "selected": true
+    },
+    {
+     "title": "Lobus parietal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lobus_parietal",
+     "selected": true
+    },
+    {
+     "title": "Lobus temporalis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lobus_temporalis",
+     "selected": true
+    },
+    {
+     "title": "Lobus oksipitalis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lobus_oksipitalis",
+     "selected": true
+    },
+    {
+     "title": "Korteks prefrontal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Korteks_prefrontal",
+     "selected": true
+    },
+    {
+     "title": "Korteks visual",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Korteks_visual",
+     "selected": true
+    },
+    {
+     "title": "Korteks insular",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Korteks_insular",
+     "selected": true
+    },
+    {
+     "title": "Hipokampus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Hipokampus",
+     "selected": true
+    },
+    {
+     "title": "Amigdala",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Amigdala",
+     "selected": true
+    },
+    {
+     "title": "Korpus kalosum",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Korpus_kalosum",
+     "selected": true
+    },
+    {
+     "title": "Talamus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Talamus",
+     "selected": true
+    },
+    {
+     "title": "Hipotalamus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Hipotalamus",
+     "selected": true
+    },
+    {
+     "title": "Striatum",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Striatum",
+     "selected": true
+    },
+    {
+     "title": "Otak kecil",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Otak_kecil",
+     "selected": true
+    },
+    {
+     "title": "Batang otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Batang_otak",
+     "selected": true
+    },
+    {
+     "title": "Medula oblongata",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Medula_oblongata",
+     "selected": true
+    },
+    {
+     "title": "Otak tengah",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Otak_tengah",
+     "selected": true
+    },
+    {
+     "title": "Sumsum tulang belakang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sumsum_tulang_belakang",
+     "selected": true
+    },
+    {
+     "title": "Kelenjar pituitari",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kelenjar_pituitari",
+     "selected": true
+    },
+    {
+     "title": "Kelenjar pineal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kelenjar_pineal",
+     "selected": true
+    },
+    {
+     "title": "Selaput otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Selaput_otak",
+     "selected": true
+    },
+    {
+     "title": "Cairan serebrospinal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Cairan_serebrospinal",
+     "selected": true
+    },
+    {
+     "title": "Sawar darah otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sawar_darah_otak",
+     "selected": true
+    },
+    {
+     "title": "Saraf kranial",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Saraf_kranial",
+     "selected": true
+    },
+    {
+     "title": "Bulbus olfaktorius",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Bulbus_olfaktorius",
+     "selected": true
+    },
+    {
+     "title": "Area Broca",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Area_Broca",
+     "selected": true
+    },
+    {
+     "title": "Area Brodmann",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Area_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Belahan otak besar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Belahan_otak_besar",
+     "selected": true
+    },
+    {
+     "title": "Sel saraf",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sel_saraf",
+     "selected": true
+    },
+    {
+     "title": "Sinapsis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sinapsis",
+     "selected": true
+    },
+    {
+     "title": "Akson",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Akson",
+     "selected": true
+    },
+    {
+     "title": "Dendrit",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dendrit",
+     "selected": true
+    },
+    {
+     "title": "Nodus Ranvier",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nodus_Ranvier",
+     "selected": true
+    },
+    {
+     "title": "Neuroglia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neuroglia",
+     "selected": true
+    },
+    {
+     "title": "Astrosit",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Astrosit",
+     "selected": true
+    },
+    {
+     "title": "Oligodendrosit",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Oligodendrosit",
+     "selected": true
+    },
+    {
+     "title": "Mikroglia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Mikroglia",
+     "selected": true
+    },
+    {
+     "title": "Sel Schwann",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sel_Schwann",
+     "selected": true
+    },
+    {
+     "title": "Interneuron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Interneuron",
+     "selected": true
+    },
+    {
+     "title": "Sel saraf cermin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sel_saraf_cermin",
+     "selected": true
+    },
+    {
+     "title": "Neuron motorik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neuron_motorik",
+     "selected": true
+    },
+    {
+     "title": "Potensial aksi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Potensial_aksi",
+     "selected": true
+    },
+    {
+     "title": "Saluran ion",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Saluran_ion",
+     "selected": true
+    },
+    {
+     "title": "Saluran kalsium",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Saluran_kalsium",
+     "selected": true
+    },
+    {
+     "title": "Neurotransmiter",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neurotransmiter",
+     "selected": true
+    },
+    {
+     "title": "Dopamin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Dopamin",
+     "selected": true
+    },
+    {
+     "title": "Serotonin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Serotonin",
+     "selected": true
+    },
+    {
+     "title": "Asam glutamat",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Asam_glutamat",
+     "selected": true
+    },
+    {
+     "title": "Asam aminobutirat gamma",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Asam_aminobutirat_gamma",
+     "selected": true
+    },
+    {
+     "title": "Asetilkolina",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Asetilkolina",
+     "selected": true
+    },
+    {
+     "title": "Noradrenalin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Noradrenalin",
+     "selected": true
+    },
+    {
+     "title": "Endorfin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Endorfin",
+     "selected": true
+    },
+    {
+     "title": "Oksitosin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Oksitosin",
+     "selected": true
+    },
+    {
+     "title": "Sambungan neuromuskular",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sambungan_neuromuskular",
+     "selected": true
+    },
+    {
+     "title": "Refleks",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Refleks",
+     "selected": true
+    },
+    {
+     "title": "Neurogenesis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neurogenesis",
+     "selected": true
+    },
+    {
+     "title": "Neuroplastisitas",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neuroplastisitas",
+     "selected": true
+    },
+    {
+     "title": "Encephalization Quotient",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Encephalization_Quotient",
+     "selected": true
+    },
+    {
+     "title": "Konektom",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Konektom",
+     "selected": true
+    },
+    {
+     "title": "Ingatan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ingatan",
+     "selected": true
+    },
+    {
+     "title": "Memori jangka pendek",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Memori_jangka_pendek",
+     "selected": true
+    },
+    {
+     "title": "Proses lupa",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proses_lupa",
+     "selected": true
+    },
+    {
+     "title": "Pembiasaan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pembiasaan",
+     "selected": true
+    },
+    {
+     "title": "Perhatian",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Perhatian",
+     "selected": true
+    },
+    {
+     "title": "Kesadaran",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kesadaran",
+     "selected": true
+    },
+    {
+     "title": "Masalah sukar kesadaran",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Masalah_sukar_kesadaran",
+     "selected": true
+    },
+    {
+     "title": "Emosi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Emosi",
+     "selected": true
+    },
+    {
+     "title": "Neurolinguistik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neurolinguistik",
+     "selected": true
+    },
+    {
+     "title": "Persepsi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Persepsi",
+     "selected": true
+    },
+    {
+     "title": "Sistem somatosensori",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sistem_somatosensori",
+     "selected": true
+    },
+    {
+     "title": "Propriosepsi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Propriosepsi",
+     "selected": true
+    },
+    {
+     "title": "Nyeri",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nyeri",
+     "selected": true
+    },
+    {
+     "title": "Nosisepsi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nosisepsi",
+     "selected": true
+    },
+    {
+     "title": "Sinestesia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sinestesia",
+     "selected": true
+    },
+    {
+     "title": "Empati",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Empati",
+     "selected": true
+    },
+    {
+     "title": "Teori pikiran",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Teori_pikiran",
+     "selected": true
+    },
+    {
+     "title": "Tidur",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tidur",
+     "selected": true
+    },
+    {
+     "title": "Ritme sirkadian",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ritme_sirkadian",
+     "selected": true
+    },
+    {
+     "title": "Sindrom hipertimesia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sindrom_hipertimesia",
+     "selected": true
+    },
+    {
+     "title": "Ilmu saraf kognitif",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ilmu_saraf_kognitif",
+     "selected": true
+    },
+    {
+     "title": "Ilmu saraf",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ilmu_saraf",
+     "selected": true
+    },
+    {
+     "title": "Neurologi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neurologi",
+     "selected": true
+    },
+    {
+     "title": "Neuropsikologi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Neuropsikologi",
+     "selected": true
+    },
+    {
+     "title": "Elektroensefalografi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektroensefalografi",
+     "selected": true
+    },
+    {
+     "title": "Pencitraan resonansi magnetik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pencitraan_resonansi_magnetik",
+     "selected": true
+    },
+    {
+     "title": "FMRI",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/FMRI",
+     "selected": true
+    },
+    {
+     "title": "Tomografi emisi positron",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tomografi_emisi_positron",
+     "selected": true
+    },
+    {
+     "title": "Stimulasi magnetik transkranial",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Stimulasi_magnetik_transkranial",
+     "selected": true
+    },
+    {
+     "title": "Elektrofisiologi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Elektrofisiologi",
+     "selected": true
+    },
+    {
+     "title": "Human Brain Project",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Human_Brain_Project",
+     "selected": true
+    },
+    {
+     "title": "Proyek Blue Brain",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Proyek_Blue_Brain",
+     "selected": true
+    },
+    {
+     "title": "Antarmuka otak-komputer",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Antarmuka_otak-komputer",
+     "selected": true
+    },
+    {
+     "title": "Penyakit Alzheimer",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penyakit_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "Penyakit Parkinson",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penyakit_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "Penyakit Huntington",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penyakit_Huntington",
+     "selected": true
+    },
+    {
+     "title": "Sklerosis multipel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sklerosis_multipel",
+     "selected": true
+    },
+    {
+     "title": "Sklerosis lateral amiotrofik",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sklerosis_lateral_amiotrofik",
+     "selected": true
+    },
+    {
+     "title": "Strok",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Strok",
+     "selected": true
+    },
+    {
+     "title": "Epilepsi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Epilepsi",
+     "selected": true
+    },
+    {
+     "title": "Migrain",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Migrain",
+     "selected": true
+    },
+    {
+     "title": "Cedera otak traumatis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Cedera_otak_traumatis",
+     "selected": true
+    },
+    {
+     "title": "Gegar otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Gegar_otak",
+     "selected": true
+    },
+    {
+     "title": "Koma (medis)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Koma_%28medis%29",
+     "selected": true
+    },
+    {
+     "title": "Kematian otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kematian_otak",
+     "selected": true
+    },
+    {
+     "title": "Afasia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Afasia",
+     "selected": true
+    },
+    {
+     "title": "Apraksia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Apraksia",
+     "selected": true
+    },
+    {
+     "title": "Agnosia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Agnosia",
+     "selected": true
+    },
+    {
+     "title": "Prosopagnosia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Prosopagnosia",
+     "selected": true
+    },
+    {
+     "title": "Amnesia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Amnesia",
+     "selected": true
+    },
+    {
+     "title": "Sindrom Korsakoff",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sindrom_Korsakoff",
+     "selected": true
+    },
+    {
+     "title": "Demensia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Demensia",
+     "selected": true
+    },
+    {
+     "title": "Demensia dengan badan Lewy",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Demensia_dengan_badan_Lewy",
+     "selected": true
+    },
+    {
+     "title": "Anosognosia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Anosognosia",
+     "selected": true
+    },
+    {
+     "title": "Sindrom tangan alien",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sindrom_tangan_alien",
+     "selected": true
+    },
+    {
+     "title": "Ataksia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ataksia",
+     "selected": true
+    },
+    {
+     "title": "Sindrom Tourette",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sindrom_Tourette",
+     "selected": true
+    },
+    {
+     "title": "Disleksia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Disleksia",
+     "selected": true
+    },
+    {
+     "title": "Gangguan pemusatan perhatian dan hiperaktivitas",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Gangguan_pemusatan_perhatian_dan_hiperaktivitas",
+     "selected": true
+    },
+    {
+     "title": "Gangguan spektrum autisme",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Gangguan_spektrum_autisme",
+     "selected": true
+    },
+    {
+     "title": "Radang otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Radang_otak",
+     "selected": true
+    },
+    {
+     "title": "Meningitis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Meningitis",
+     "selected": true
+    },
+    {
+     "title": "Penyakit Creutzfeldt–Jakob",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Penyakit_Creutzfeldt%E2%80%93Jakob",
+     "selected": true
+    },
+    {
+     "title": "Prion",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Prion",
+     "selected": true
+    },
+    {
+     "title": "Hidrosefalus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Hidrosefalus",
+     "selected": true
+    },
+    {
+     "title": "Tumor otak",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tumor_otak",
+     "selected": true
+    },
+    {
+     "title": "Glioblastoma",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Glioblastoma",
+     "selected": true
+    },
+    {
+     "title": "Narkolepsi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Narkolepsi",
+     "selected": true
+    },
+    {
+     "title": "Protein tau",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Protein_tau",
+     "selected": true
+    },
+    {
+     "title": "Lobotomi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lobotomi",
+     "selected": true
+    },
+    {
+     "title": "Santiago Ramón y Cajal",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+     "selected": true
+    },
+    {
+     "title": "Camillo Golgi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Camillo_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Paul Broca",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Paul_Broca",
+     "selected": true
+    },
+    {
+     "title": "Karl Wernicke",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Karl_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Charcot",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jean-Martin_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Charles Scott Sherrington",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Charles_Scott_Sherrington",
+     "selected": true
+    },
+    {
+     "title": "Edgar Adrian, 1st Baron Adrian",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Edgar_Adrian%2C_1st_Baron_Adrian",
+     "selected": true
+    },
+    {
+     "title": "Otto Loewi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Otto_Loewi",
+     "selected": true
+    },
+    {
+     "title": "Henry Hallett Dale",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Henry_Hallett_Dale",
+     "selected": true
+    },
+    {
+     "title": "Alan Hodgkin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Alan_Hodgkin",
+     "selected": true
+    },
+    {
+     "title": "Andrew Huxley",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Andrew_Huxley",
+     "selected": true
+    },
+    {
+     "title": "John Carew Eccles",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/John_Carew_Eccles",
+     "selected": true
+    },
+    {
+     "title": "Bernard Katz",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Bernard_Katz",
+     "selected": true
+    },
+    {
+     "title": "Arvid Carlsson",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Arvid_Carlsson",
+     "selected": true
+    },
+    {
+     "title": "Paul Greengard",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Paul_Greengard",
+     "selected": true
+    },
+    {
+     "title": "Eric Kandel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Eric_Kandel",
+     "selected": true
+    },
+    {
+     "title": "Roger Wolcott Sperry",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Roger_Wolcott_Sperry",
+     "selected": true
+    },
+    {
+     "title": "David Hunter Hubel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/David_Hunter_Hubel",
+     "selected": true
+    },
+    {
+     "title": "Torsten Nils Wiesel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Torsten_Nils_Wiesel",
+     "selected": true
+    },
+    {
+     "title": "Wilder Penfield",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Wilder_Penfield",
+     "selected": true
+    },
+    {
+     "title": "Brenda Milner",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Brenda_Milner",
+     "selected": true
+    },
+    {
+     "title": "Donald O. Hebb",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Donald_O._Hebb",
+     "selected": true
+    },
+    {
+     "title": "Alexander Luria",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Alexander_Luria",
+     "selected": true
+    },
+    {
+     "title": "Oliver Sacks",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Oliver_Sacks",
+     "selected": true
+    },
+    {
+     "title": "Vilayanur S. Ramachandran",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Vilayanur_S._Ramachandran",
+     "selected": true
+    },
+    {
+     "title": "John O'Keefe",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/John_O%27Keefe",
+     "selected": true
+    },
+    {
+     "title": "Edvard Moser",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Edvard_Moser",
+     "selected": true
+    },
+    {
+     "title": "May-Britt Moser",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/May-Britt_Moser",
+     "selected": true
+    },
+    {
+     "title": "Rita Levi-Montalcini",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Rita_Levi-Montalcini",
+     "selected": true
+    },
+    {
+     "title": "Stanley B. Prusiner",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Stanley_B._Prusiner",
+     "selected": true
+    },
+    {
+     "title": "Frenologi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Frenologi",
+     "selected": true
+    },
+    {
+     "title": "Luigi Galvani",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Luigi_Galvani",
+     "selected": true
+    },
+    {
+     "title": "Hermann von Helmholtz",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Hermann_von_Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "Korbinian Brodmann",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Korbinian_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Alois Alzheimer",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Alois_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "John Hughlings Jackson",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/John_Hughlings_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Duchenne de Boulogne",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Duchenne_de_Boulogne",
+     "selected": true
+    },
+    {
+     "title": "António Egas Moniz",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ant%C3%B3nio_Egas_Moniz",
+     "selected": true
+    },
+    {
+     "title": "Andreas Vesalius",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Andreas_Vesalius",
+     "selected": true
+    },
+    {
+     "title": "Galenus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Galenus",
+     "selected": true
+    },
+    {
+     "title": "Herofilos",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Herofilos",
+     "selected": true
+    },
+    {
+     "title": "Papirus Edwin Smith",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Papirus_Edwin_Smith",
+     "selected": true
+    },
+    {
+     "title": "Phineas Gage",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Phineas_Gage",
+     "selected": true
+    },
+    {
+     "title": "Otak Albert Einstein",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Otak_Albert_Einstein",
+     "selected": true
+    },
+    {
+     "title": "Christine Petit",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Christine_Petit",
+     "selected": true
+    },
+    {
+     "title": "Karl Deisseroth",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Karl_Deisseroth",
+     "selected": true
+    },
+    {
+     "title": "Mitos otak 10%",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Mitos_otak_10%25",
+     "selected": true
+    },
+    {
+     "title": "Awakenings",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Awakenings",
+     "selected": true
+    },
+    {
+     "title": "Otak di dalam wadah",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Otak_di_dalam_wadah",
+     "selected": true
+    },
+    {
+     "title": "Masalah budi–tubuh",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Masalah_budi%E2%80%93tubuh",
+     "selected": true
+    },
+    {
+     "title": "The Diving Bell and the Butterfly",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/The_Diving_Bell_and_the_Butterfly",
+     "selected": true
+    },
+    {
+     "title": "Jean-Dominique Bauby",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jean-Dominique_Bauby",
+     "selected": true
+    },
+    {
+     "title": "Inside Out",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Inside_Out",
+     "selected": true
+    },
+    {
+     "title": "Nootropika",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nootropika",
+     "selected": true
+    },
+    {
+     "title": "Psikobedah",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Psikobedah",
+     "selected": true
+    },
+    {
+     "title": "Trepanasi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Trepanasi",
+     "selected": true
+    },
+    {
+     "title": "Metode loci",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Metode_loci",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Anatomi otak",
+     "level": 1,
+     "article_keys": [
+      "id:title:otak",
+      "id:title:otak manusia",
+      "id:title:sistem saraf",
+      "id:title:sistem saraf pusat",
+      "id:title:korteks otak besar",
+      "id:title:neokorteks",
+      "id:title:lobus frontal",
+      "id:title:lobus parietal",
+      "id:title:lobus temporalis",
+      "id:title:lobus oksipitalis",
+      "id:title:korteks prefrontal",
+      "id:title:korteks visual",
+      "id:title:korteks insular",
+      "id:title:hipokampus",
+      "id:title:amigdala",
+      "id:title:korpus kalosum",
+      "id:title:talamus",
+      "id:title:hipotalamus",
+      "id:title:striatum",
+      "id:title:otak kecil",
+      "id:title:batang otak",
+      "id:title:medula oblongata",
+      "id:title:otak tengah",
+      "id:title:sumsum tulang belakang",
+      "id:title:kelenjar pituitari",
+      "id:title:kelenjar pineal",
+      "id:title:selaput otak",
+      "id:title:cairan serebrospinal",
+      "id:title:sawar darah otak",
+      "id:title:saraf kranial",
+      "id:title:bulbus olfaktorius",
+      "id:title:area broca",
+      "id:title:area brodmann",
+      "id:title:belahan otak besar"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sel saraf dan pesannya",
+     "level": 1,
+     "article_keys": [
+      "id:title:sel saraf",
+      "id:title:sinapsis",
+      "id:title:akson",
+      "id:title:dendrit",
+      "id:title:nodus ranvier",
+      "id:title:neuroglia",
+      "id:title:astrosit",
+      "id:title:oligodendrosit",
+      "id:title:mikroglia",
+      "id:title:sel schwann",
+      "id:title:interneuron",
+      "id:title:sel saraf cermin",
+      "id:title:neuron motorik",
+      "id:title:potensial aksi",
+      "id:title:saluran ion",
+      "id:title:saluran kalsium",
+      "id:title:neurotransmiter",
+      "id:title:dopamin",
+      "id:title:serotonin",
+      "id:title:asam glutamat",
+      "id:title:asam aminobutirat gamma",
+      "id:title:asetilkolina",
+      "id:title:noradrenalin",
+      "id:title:endorfin",
+      "id:title:oksitosin",
+      "id:title:sambungan neuromuskular",
+      "id:title:refleks"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pertumbuhan dan perubahan sistem saraf",
+     "level": 1,
+     "article_keys": [
+      "id:title:neurogenesis",
+      "id:title:neuroplastisitas",
+      "id:title:encephalization quotient",
+      "id:title:konektom"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Ingatan, indra, dan pikiran",
+     "level": 1,
+     "article_keys": [
+      "id:title:ingatan",
+      "id:title:memori jangka pendek",
+      "id:title:proses lupa",
+      "id:title:pembiasaan",
+      "id:title:perhatian",
+      "id:title:kesadaran",
+      "id:title:masalah sukar kesadaran",
+      "id:title:emosi",
+      "id:title:neurolinguistik",
+      "id:title:persepsi",
+      "id:title:sistem somatosensori",
+      "id:title:propriosepsi",
+      "id:title:nyeri",
+      "id:title:nosisepsi",
+      "id:title:sinestesia",
+      "id:title:empati",
+      "id:title:teori pikiran",
+      "id:title:tidur",
+      "id:title:ritme sirkadian",
+      "id:title:sindrom hipertimesia",
+      "id:title:ilmu saraf kognitif"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Mengamati dan mengukur otak",
+     "level": 1,
+     "article_keys": [
+      "id:title:ilmu saraf",
+      "id:title:neurologi",
+      "id:title:neuropsikologi",
+      "id:title:elektroensefalografi",
+      "id:title:pencitraan resonansi magnetik",
+      "id:title:fmri",
+      "id:title:tomografi emisi positron",
+      "id:title:stimulasi magnetik transkranial",
+      "id:title:elektrofisiologi",
+      "id:title:human brain project",
+      "id:title:proyek blue brain",
+      "id:title:antarmuka otak-komputer"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Penyakit dan gangguan",
+     "level": 1,
+     "article_keys": [
+      "id:title:penyakit alzheimer",
+      "id:title:penyakit parkinson",
+      "id:title:penyakit huntington",
+      "id:title:sklerosis multipel",
+      "id:title:sklerosis lateral amiotrofik",
+      "id:title:strok",
+      "id:title:epilepsi",
+      "id:title:migrain",
+      "id:title:cedera otak traumatis",
+      "id:title:gegar otak",
+      "id:title:koma (medis)",
+      "id:title:kematian otak",
+      "id:title:afasia",
+      "id:title:apraksia",
+      "id:title:agnosia",
+      "id:title:prosopagnosia",
+      "id:title:amnesia",
+      "id:title:sindrom korsakoff",
+      "id:title:demensia",
+      "id:title:demensia dengan badan lewy",
+      "id:title:anosognosia",
+      "id:title:sindrom tangan alien",
+      "id:title:ataksia",
+      "id:title:sindrom tourette",
+      "id:title:disleksia",
+      "id:title:gangguan pemusatan perhatian dan hiperaktivitas",
+      "id:title:gangguan spektrum autisme",
+      "id:title:radang otak",
+      "id:title:meningitis",
+      "id:title:penyakit creutzfeldt–jakob",
+      "id:title:prion",
+      "id:title:hidrosefalus",
+      "id:title:tumor otak",
+      "id:title:glioblastoma",
+      "id:title:narkolepsi",
+      "id:title:protein tau",
+      "id:title:lobotomi"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Ilmuwan dan pasien terkenal",
+     "level": 1,
+     "article_keys": [
+      "id:title:santiago ramón y cajal",
+      "id:title:camillo golgi",
+      "id:title:paul broca",
+      "id:title:karl wernicke",
+      "id:title:jean-martin charcot",
+      "id:title:charles scott sherrington",
+      "id:title:edgar adrian, 1st baron adrian",
+      "id:title:otto loewi",
+      "id:title:henry hallett dale",
+      "id:title:alan hodgkin",
+      "id:title:andrew huxley",
+      "id:title:john carew eccles",
+      "id:title:bernard katz",
+      "id:title:arvid carlsson",
+      "id:title:paul greengard",
+      "id:title:eric kandel",
+      "id:title:roger wolcott sperry",
+      "id:title:david hunter hubel",
+      "id:title:torsten nils wiesel",
+      "id:title:wilder penfield",
+      "id:title:brenda milner",
+      "id:title:donald o. hebb",
+      "id:title:alexander luria",
+      "id:title:oliver sacks",
+      "id:title:vilayanur s. ramachandran",
+      "id:title:john o'keefe",
+      "id:title:edvard moser",
+      "id:title:may-britt moser",
+      "id:title:rita levi-montalcini",
+      "id:title:stanley b. prusiner",
+      "id:title:frenologi",
+      "id:title:luigi galvani",
+      "id:title:hermann von helmholtz",
+      "id:title:korbinian brodmann",
+      "id:title:alois alzheimer",
+      "id:title:john hughlings jackson",
+      "id:title:duchenne de boulogne",
+      "id:title:antónio egas moniz",
+      "id:title:andreas vesalius",
+      "id:title:galenus",
+      "id:title:herofilos",
+      "id:title:papirus edwin smith",
+      "id:title:phineas gage",
+      "id:title:otak albert einstein",
+      "id:title:christine petit",
+      "id:title:karl deisseroth"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Mitos, buku, dan film",
+     "level": 1,
+     "article_keys": [
+      "id:title:mitos otak 10%",
+      "id:title:awakenings",
+      "id:title:otak di dalam wadah",
+      "id:title:masalah budi–tubuh",
+      "id:title:the diving bell and the butterfly",
+      "id:title:jean-dominique bauby",
+      "id:title:inside out",
+      "id:title:nootropika",
+      "id:title:psikobedah",
+      "id:title:trepanasi",
+      "id:title:metode loci"
+     ]
+    }
+   ],
+   "article_order": [
+    "id:title:otak",
+    "id:title:otak manusia",
+    "id:title:sistem saraf",
+    "id:title:sistem saraf pusat",
+    "id:title:korteks otak besar",
+    "id:title:neokorteks",
+    "id:title:lobus frontal",
+    "id:title:lobus parietal",
+    "id:title:lobus temporalis",
+    "id:title:lobus oksipitalis",
+    "id:title:korteks prefrontal",
+    "id:title:korteks visual",
+    "id:title:korteks insular",
+    "id:title:hipokampus",
+    "id:title:amigdala",
+    "id:title:korpus kalosum",
+    "id:title:talamus",
+    "id:title:hipotalamus",
+    "id:title:striatum",
+    "id:title:otak kecil",
+    "id:title:batang otak",
+    "id:title:medula oblongata",
+    "id:title:otak tengah",
+    "id:title:sumsum tulang belakang",
+    "id:title:kelenjar pituitari",
+    "id:title:kelenjar pineal",
+    "id:title:selaput otak",
+    "id:title:cairan serebrospinal",
+    "id:title:sawar darah otak",
+    "id:title:saraf kranial",
+    "id:title:bulbus olfaktorius",
+    "id:title:area broca",
+    "id:title:area brodmann",
+    "id:title:belahan otak besar",
+    "id:title:sel saraf",
+    "id:title:sinapsis",
+    "id:title:akson",
+    "id:title:dendrit",
+    "id:title:nodus ranvier",
+    "id:title:neuroglia",
+    "id:title:astrosit",
+    "id:title:oligodendrosit",
+    "id:title:mikroglia",
+    "id:title:sel schwann",
+    "id:title:interneuron",
+    "id:title:sel saraf cermin",
+    "id:title:neuron motorik",
+    "id:title:potensial aksi",
+    "id:title:saluran ion",
+    "id:title:saluran kalsium",
+    "id:title:neurotransmiter",
+    "id:title:dopamin",
+    "id:title:serotonin",
+    "id:title:asam glutamat",
+    "id:title:asam aminobutirat gamma",
+    "id:title:asetilkolina",
+    "id:title:noradrenalin",
+    "id:title:endorfin",
+    "id:title:oksitosin",
+    "id:title:sambungan neuromuskular",
+    "id:title:refleks",
+    "id:title:neurogenesis",
+    "id:title:neuroplastisitas",
+    "id:title:encephalization quotient",
+    "id:title:konektom",
+    "id:title:ingatan",
+    "id:title:memori jangka pendek",
+    "id:title:proses lupa",
+    "id:title:pembiasaan",
+    "id:title:perhatian",
+    "id:title:kesadaran",
+    "id:title:masalah sukar kesadaran",
+    "id:title:emosi",
+    "id:title:neurolinguistik",
+    "id:title:persepsi",
+    "id:title:sistem somatosensori",
+    "id:title:propriosepsi",
+    "id:title:nyeri",
+    "id:title:nosisepsi",
+    "id:title:sinestesia",
+    "id:title:empati",
+    "id:title:teori pikiran",
+    "id:title:tidur",
+    "id:title:ritme sirkadian",
+    "id:title:sindrom hipertimesia",
+    "id:title:ilmu saraf kognitif",
+    "id:title:ilmu saraf",
+    "id:title:neurologi",
+    "id:title:neuropsikologi",
+    "id:title:elektroensefalografi",
+    "id:title:pencitraan resonansi magnetik",
+    "id:title:fmri",
+    "id:title:tomografi emisi positron",
+    "id:title:stimulasi magnetik transkranial",
+    "id:title:elektrofisiologi",
+    "id:title:human brain project",
+    "id:title:proyek blue brain",
+    "id:title:antarmuka otak-komputer",
+    "id:title:penyakit alzheimer",
+    "id:title:penyakit parkinson",
+    "id:title:penyakit huntington",
+    "id:title:sklerosis multipel",
+    "id:title:sklerosis lateral amiotrofik",
+    "id:title:strok",
+    "id:title:epilepsi",
+    "id:title:migrain",
+    "id:title:cedera otak traumatis",
+    "id:title:gegar otak",
+    "id:title:koma (medis)",
+    "id:title:kematian otak",
+    "id:title:afasia",
+    "id:title:apraksia",
+    "id:title:agnosia",
+    "id:title:prosopagnosia",
+    "id:title:amnesia",
+    "id:title:sindrom korsakoff",
+    "id:title:demensia",
+    "id:title:demensia dengan badan lewy",
+    "id:title:anosognosia",
+    "id:title:sindrom tangan alien",
+    "id:title:ataksia",
+    "id:title:sindrom tourette",
+    "id:title:disleksia",
+    "id:title:gangguan pemusatan perhatian dan hiperaktivitas",
+    "id:title:gangguan spektrum autisme",
+    "id:title:radang otak",
+    "id:title:meningitis",
+    "id:title:penyakit creutzfeldt–jakob",
+    "id:title:prion",
+    "id:title:hidrosefalus",
+    "id:title:tumor otak",
+    "id:title:glioblastoma",
+    "id:title:narkolepsi",
+    "id:title:protein tau",
+    "id:title:lobotomi",
+    "id:title:santiago ramón y cajal",
+    "id:title:camillo golgi",
+    "id:title:paul broca",
+    "id:title:karl wernicke",
+    "id:title:jean-martin charcot",
+    "id:title:charles scott sherrington",
+    "id:title:edgar adrian, 1st baron adrian",
+    "id:title:otto loewi",
+    "id:title:henry hallett dale",
+    "id:title:alan hodgkin",
+    "id:title:andrew huxley",
+    "id:title:john carew eccles",
+    "id:title:bernard katz",
+    "id:title:arvid carlsson",
+    "id:title:paul greengard",
+    "id:title:eric kandel",
+    "id:title:roger wolcott sperry",
+    "id:title:david hunter hubel",
+    "id:title:torsten nils wiesel",
+    "id:title:wilder penfield",
+    "id:title:brenda milner",
+    "id:title:donald o. hebb",
+    "id:title:alexander luria",
+    "id:title:oliver sacks",
+    "id:title:vilayanur s. ramachandran",
+    "id:title:john o'keefe",
+    "id:title:edvard moser",
+    "id:title:may-britt moser",
+    "id:title:rita levi-montalcini",
+    "id:title:stanley b. prusiner",
+    "id:title:frenologi",
+    "id:title:luigi galvani",
+    "id:title:hermann von helmholtz",
+    "id:title:korbinian brodmann",
+    "id:title:alois alzheimer",
+    "id:title:john hughlings jackson",
+    "id:title:duchenne de boulogne",
+    "id:title:antónio egas moniz",
+    "id:title:andreas vesalius",
+    "id:title:galenus",
+    "id:title:herofilos",
+    "id:title:papirus edwin smith",
+    "id:title:phineas gage",
+    "id:title:otak albert einstein",
+    "id:title:christine petit",
+    "id:title:karl deisseroth",
+    "id:title:mitos otak 10%",
+    "id:title:awakenings",
+    "id:title:otak di dalam wadah",
+    "id:title:masalah budi–tubuh",
+    "id:title:the diving bell and the butterfly",
+    "id:title:jean-dominique bauby",
+    "id:title:inside out",
+    "id:title:nootropika",
+    "id:title:psikobedah",
+    "id:title:trepanasi",
+    "id:title:metode loci"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-kartografie",
+   "name": "Kartografie",
+   "book_title": "Kartografie",
+   "book_subtitle": "Mapy, glóbusy a zobrazení světa",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Jak se svět převádí na mapu: od hliněné tabulky přes Ptolemaia a Mercatora po satelity, s kapitolou o mapách českých zemí.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha představuje kartografii na 64 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat. Vyřazeny byly stránky mimo téma a přibyla kapitola o mapách českých zemí.\n\nPrvní kapitola vysvětluje, co je mapa, atlas a glóbus. Druhá vede od nejstarších představ o Zemi přes Ptolemaia ke Gerhardu Mercatorovi. Třetí je věnována starým mapám Čech a Moravy a Křovákovu zobrazení. Pak přicházejí zeměpisné souřadnice, způsoby, jak kulatou Zemi převést na rovinu, a druhy map. Poslední kapitola se týká družic, navigace a geografických informačních systémů.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce je kresba mapy z hliněné tabulky z Ga-Suru s francouzskými popisky, na poslední straně mapa světa v Mercatorově zobrazení. Báseň o mapách jsme na Wikizdrojích nenašli; knihu uzavírají Jiskry na moři Josefa Václava Sládka, noční plavba pod hvězdami.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Řada zobrazení a historických map zatím český článek nemá.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "Jiskry na moři — Josef Václav Sládek\n\nJe noc a loď má na moři,\nté pláni černosklenné;\njen hloub’ když boky zaoří,\nna tisíc jisker zahoří\npo vodě rozperlené;\nty hasnou — zas je temno.\n\nLoď letí — ticho; po boku\nto sýká jenom v hluboku.\nTo nesýká, to vyptává\nse na mne vlna zvědavá,\nto vlna lodi šepce v sluch:\n„Jaký to jede divný druh?“ —\n\n„Já nejsem žádný divný druh,\nmnohý jen bol mi dal pán bůh\na jaký, loď ti nemůž’ dít,\nto musíš zpět mi domů jít\na domov můj tak v dáli je —\njak, má panenko, tam ti je?“\n\nMá milá sedí v komoře\na myslí dálné na moře;\na hledí v nebes pokraji,\njak hvězdy tam až padají.\nA když se hvězda svíří v pád,\nmne pozdravuje na stokrát\na při každičkém pozdravě\nzatřpytí v hvězdy záplavě\nse slza v černém oku.\n\nA tak co večer sedí tu,\nco posléz v hvězdném zákmitu\npo jejím dlel jsem boku,\na tomu již dvé roků. —\nA neví oko nižádné,\nco hvězd do moře zapadne,\na neví nikdo ve světě,\njak dvé se očí uhněte\nza takových dvé roků.\n\nNapadlo hvězdic do moře,\nmá loď tak mnohou vyoře,\njá hledím, jak to prýská;\na když se hvězda zatřpytí,\nna tisíc slzí osvítí,\npak hloub’ je na vždy shasí\na loď má dál jde v temno.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/B%C3%A1sn%C4%9B_(Sl%C3%A1dek)/Jiskry_na_mo%C5%99i",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kartografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kartografie",
+     "selected": true
+    },
+    {
+     "title": "Mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mapa",
+     "selected": true
+    },
+    {
+     "title": "Atlas (kartografie)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Atlas_%28kartografie%29",
+     "selected": true
+    },
+    {
+     "title": "Glóbus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gl%C3%B3bus",
+     "selected": true
+    },
+    {
+     "title": "Mapa světa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mapa_sv%C4%9Bta",
+     "selected": true
+    },
+    {
+     "title": "Větrná růžice",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/V%C4%9Btrn%C3%A1_r%C5%AF%C5%BEice",
+     "selected": true
+    },
+    {
+     "title": "Mapová legenda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mapov%C3%A1_legenda",
+     "selected": true
+    },
+    {
+     "title": "Sever",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sever",
+     "selected": true
+    },
+    {
+     "title": "Jih",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jih",
+     "selected": true
+    },
+    {
+     "title": "Západní polokoule",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Z%C3%A1padn%C3%AD_polokoule",
+     "selected": true
+    },
+    {
+     "title": "Geografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Geografie",
+     "selected": true
+    },
+    {
+     "title": "Fantasy kartografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fantasy_kartografie",
+     "selected": true
+    },
+    {
+     "title": "Dějiny kartografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/D%C4%9Bjiny_kartografie",
+     "selected": true
+    },
+    {
+     "title": "T mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/T_mapa",
+     "selected": true
+    },
+    {
+     "title": "Al-Idrísí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Al-Idr%C3%ADs%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Portolánová mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Portol%C3%A1nov%C3%A1_mapa",
+     "selected": true
+    },
+    {
+     "title": "Eudoxos z Knidu",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Eudoxos_z_Knidu",
+     "selected": true
+    },
+    {
+     "title": "Plochá Země",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ploch%C3%A1_Zem%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Klaudios Ptolemaios",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Klaudios_Ptolemaios",
+     "selected": true
+    },
+    {
+     "title": "Gerhard Mercator",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gerhard_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Klaudiánova mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Klaudi%C3%A1nova_mapa",
+     "selected": true
+    },
+    {
+     "title": "Komenského mapa Moravy",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Komensk%C3%A9ho_mapa_Moravy",
+     "selected": true
+    },
+    {
+     "title": "Müllerova mapa Čech",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/M%C3%BCllerova_mapa_%C4%8Cech",
+     "selected": true
+    },
+    {
+     "title": "Josef Křovák",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Josef_K%C5%99ov%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Křovákovo zobrazení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/K%C5%99ov%C3%A1kovo_zobrazen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Systém jednotné trigonometrické sítě katastrální",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Syst%C3%A9m_jednotn%C3%A9_trigonometrick%C3%A9_s%C3%ADt%C4%9B_katastr%C3%A1ln%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Zeměpisné souřadnice",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zem%C4%9Bpisn%C3%A9_sou%C5%99adnice",
+     "selected": true
+    },
+    {
+     "title": "Zeměpisná šířka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zem%C4%9Bpisn%C3%A1_%C5%A1%C3%AD%C5%99ka",
+     "selected": true
+    },
+    {
+     "title": "Rovnoběžka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rovnob%C4%9B%C5%BEka",
+     "selected": true
+    },
+    {
+     "title": "Zeměpisná délka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zem%C4%9Bpisn%C3%A1_d%C3%A9lka",
+     "selected": true
+    },
+    {
+     "title": "Poledník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Poledn%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Zeměpisný pól",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zem%C4%9Bpisn%C3%BD_p%C3%B3l",
+     "selected": true
+    },
+    {
+     "title": "Základní poledník",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Z%C3%A1kladn%C3%AD_poledn%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Polární kruh",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pol%C3%A1rn%C3%AD_kruh",
+     "selected": true
+    },
+    {
+     "title": "Jižní pól",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ji%C5%BEn%C3%AD_p%C3%B3l",
+     "selected": true
+    },
+    {
+     "title": "Hlavní kružnice",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hlavn%C3%AD_kru%C5%BEnice",
+     "selected": true
+    },
+    {
+     "title": "Loxodroma",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Loxodroma",
+     "selected": true
+    },
+    {
+     "title": "Mapové zobrazení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mapov%C3%A9_zobrazen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Ortografická projekce",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ortografick%C3%A1_projekce",
+     "selected": true
+    },
+    {
+     "title": "Mercatorovo zobrazení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mercatorovo_zobrazen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "UTM",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/UTM",
+     "selected": true
+    },
+    {
+     "title": "Ekvidistantní válcová projekce",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ekvidistantn%C3%AD_v%C3%A1lcov%C3%A1_projekce",
+     "selected": true
+    },
+    {
+     "title": "Gnómonická projekce",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gn%C3%B3monick%C3%A1_projekce",
+     "selected": true
+    },
+    {
+     "title": "Mollweidovo zobrazení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mollweidovo_zobrazen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Zobrazení Equal Earth",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zobrazen%C3%AD_Equal_Earth",
+     "selected": true
+    },
+    {
+     "title": "Topografická mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Topografick%C3%A1_mapa",
+     "selected": true
+    },
+    {
+     "title": "Barevná hypsometrie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Barevn%C3%A1_hypsometrie",
+     "selected": true
+    },
+    {
+     "title": "Geologická mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Geologick%C3%A1_mapa",
+     "selected": true
+    },
+    {
+     "title": "Námořní mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/N%C3%A1mo%C5%99n%C3%AD_mapa",
+     "selected": true
+    },
+    {
+     "title": "Degree Confluence Project",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Degree_Confluence_Project",
+     "selected": true
+    },
+    {
+     "title": "Tematická mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tematick%C3%A1_mapa",
+     "selected": true
+    },
+    {
+     "title": "Anamorfóza (kartografie)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Anamorf%C3%B3za_%28kartografie%29",
+     "selected": true
+    },
+    {
+     "title": "Meteorologická mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Meteorologick%C3%A1_mapa",
+     "selected": true
+    },
+    {
+     "title": "Historická mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Historick%C3%A1_mapa",
+     "selected": true
+    },
+    {
+     "title": "Turistická mapa",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Turistick%C3%A1_mapa",
+     "selected": true
+    },
+    {
+     "title": "Infrastructure for Spatial Information in the European Community",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Infrastructure_for_Spatial_Information_in_the_European_Community",
+     "selected": true
+    },
+    {
+     "title": "Geolokace",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Geolokace",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "Efemeridy",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Efemeridy",
+     "selected": true
+    },
+    {
+     "title": "Mars Global Surveyor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mars_Global_Surveyor",
+     "selected": true
+    },
+    {
+     "title": "Geografický informační systém",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Geografick%C3%BD_informa%C4%8Dn%C3%AD_syst%C3%A9m",
+     "selected": true
+    },
+    {
+     "title": "Geomatika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Geomatika",
+     "selected": true
+    },
+    {
+     "title": "Google Earth",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Google_Earth",
+     "selected": true
+    },
+    {
+     "title": "Landsat",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Landsat",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Co je mapa",
+     "level": 1,
+     "article_keys": [
+      "cs:title:kartografie",
+      "cs:title:mapa",
+      "cs:title:atlas (kartografie)",
+      "cs:title:glóbus",
+      "cs:title:mapa světa",
+      "cs:title:větrná růžice",
+      "cs:title:mapová legenda",
+      "cs:title:sever",
+      "cs:title:jih",
+      "cs:title:západní polokoule",
+      "cs:title:geografie",
+      "cs:title:fantasy kartografie"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Od prvních map k Mercatorovi",
+     "level": 1,
+     "article_keys": [
+      "cs:title:dějiny kartografie",
+      "cs:title:t mapa",
+      "cs:title:al-idrísí",
+      "cs:title:portolánová mapa",
+      "cs:title:eudoxos z knidu",
+      "cs:title:plochá země",
+      "cs:title:klaudios ptolemaios",
+      "cs:title:gerhard mercator"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Mapy českých zemí",
+     "level": 1,
+     "article_keys": [
+      "cs:title:klaudiánova mapa",
+      "cs:title:komenského mapa moravy",
+      "cs:title:müllerova mapa čech",
+      "cs:title:josef křovák",
+      "cs:title:křovákovo zobrazení",
+      "cs:title:systém jednotné trigonometrické sítě katastrální"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Zeměpisná šířka, délka a poloha",
+     "level": 1,
+     "article_keys": [
+      "cs:title:zeměpisné souřadnice",
+      "cs:title:zeměpisná šířka",
+      "cs:title:rovnoběžka",
+      "cs:title:zeměpisná délka",
+      "cs:title:poledník",
+      "cs:title:zeměpisný pól",
+      "cs:title:základní poledník",
+      "cs:title:polární kruh",
+      "cs:title:jižní pól",
+      "cs:title:hlavní kružnice",
+      "cs:title:loxodroma"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Kartografická zobrazení",
+     "level": 1,
+     "article_keys": [
+      "cs:title:mapové zobrazení",
+      "cs:title:ortografická projekce",
+      "cs:title:mercatorovo zobrazení",
+      "cs:title:utm",
+      "cs:title:ekvidistantní válcová projekce",
+      "cs:title:gnómonická projekce",
+      "cs:title:mollweidovo zobrazení",
+      "cs:title:zobrazení equal earth"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Topografické, námořní a tematické mapy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:topografická mapa",
+      "cs:title:barevná hypsometrie",
+      "cs:title:geologická mapa",
+      "cs:title:námořní mapa",
+      "cs:title:degree confluence project",
+      "cs:title:tematická mapa",
+      "cs:title:anamorfóza (kartografie)",
+      "cs:title:meteorologická mapa",
+      "cs:title:historická mapa",
+      "cs:title:turistická mapa"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Digitální mapy a geoinformace",
+     "level": 1,
+     "article_keys": [
+      "cs:title:infrastructure for spatial information in the european community",
+      "cs:title:geolokace",
+      "cs:title:gps",
+      "cs:title:efemeridy",
+      "cs:title:mars global surveyor",
+      "cs:title:geografický informační systém",
+      "cs:title:geomatika",
+      "cs:title:google earth",
+      "cs:title:landsat"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:kartografie",
+    "cs:title:mapa",
+    "cs:title:atlas (kartografie)",
+    "cs:title:glóbus",
+    "cs:title:mapa světa",
+    "cs:title:větrná růžice",
+    "cs:title:mapová legenda",
+    "cs:title:sever",
+    "cs:title:jih",
+    "cs:title:západní polokoule",
+    "cs:title:geografie",
+    "cs:title:fantasy kartografie",
+    "cs:title:dějiny kartografie",
+    "cs:title:t mapa",
+    "cs:title:al-idrísí",
+    "cs:title:portolánová mapa",
+    "cs:title:eudoxos z knidu",
+    "cs:title:plochá země",
+    "cs:title:klaudios ptolemaios",
+    "cs:title:gerhard mercator",
+    "cs:title:klaudiánova mapa",
+    "cs:title:komenského mapa moravy",
+    "cs:title:müllerova mapa čech",
+    "cs:title:josef křovák",
+    "cs:title:křovákovo zobrazení",
+    "cs:title:systém jednotné trigonometrické sítě katastrální",
+    "cs:title:zeměpisné souřadnice",
+    "cs:title:zeměpisná šířka",
+    "cs:title:rovnoběžka",
+    "cs:title:zeměpisná délka",
+    "cs:title:poledník",
+    "cs:title:zeměpisný pól",
+    "cs:title:základní poledník",
+    "cs:title:polární kruh",
+    "cs:title:jižní pól",
+    "cs:title:hlavní kružnice",
+    "cs:title:loxodroma",
+    "cs:title:mapové zobrazení",
+    "cs:title:ortografická projekce",
+    "cs:title:mercatorovo zobrazení",
+    "cs:title:utm",
+    "cs:title:ekvidistantní válcová projekce",
+    "cs:title:gnómonická projekce",
+    "cs:title:mollweidovo zobrazení",
+    "cs:title:zobrazení equal earth",
+    "cs:title:topografická mapa",
+    "cs:title:barevná hypsometrie",
+    "cs:title:geologická mapa",
+    "cs:title:námořní mapa",
+    "cs:title:degree confluence project",
+    "cs:title:tematická mapa",
+    "cs:title:anamorfóza (kartografie)",
+    "cs:title:meteorologická mapa",
+    "cs:title:historická mapa",
+    "cs:title:turistická mapa",
+    "cs:title:infrastructure for spatial information in the european community",
+    "cs:title:geolokace",
+    "cs:title:gps",
+    "cs:title:efemeridy",
+    "cs:title:mars global surveyor",
+    "cs:title:geografický informační systém",
+    "cs:title:geomatika",
+    "cs:title:google earth",
+    "cs:title:landsat"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}

@@ -23,5 +23,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FPokladnice_her"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Dodentocht_Bornem%2C_de_laatste_kilometer.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>Pokladnice her</h4><p class="sub">Hry pro každého</p><p class="note">Sbírka her a jejich pravidel.</p><p class="note count">11 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/Pokladnice_her">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FPokladnice_her">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fbasketbal.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Basketbal</h4><p class="sub">Od Jamese Naismithe k NBA a českým hráčům</p><p class="note">Pravidla a posty, kluby NBA, legendy, velké turnaje, český a francouzský basketbal i další podoby hry.</p><p class="note count">68 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fbasketbal.json">Otevřít</a><a class="yaml" href="catalogue/cs/basketbal.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

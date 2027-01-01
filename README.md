@@ -84,6 +84,7 @@ wikipedia2book/
 │   ├── admin.py                 # Administration page: Wikimedia sign-in of administrators
 │   ├── explorer.py              # Breadth-first exploration of internal links
 │   ├── json_source.py           # Downloads a JSON book from a URL for /api/pdf/from-json
+│   ├── home_page.py             # Home page and FAQ sent in the language of the address, sitemap.xml, robots.txt
 │   ├── book_link.py             # A whole book in a link, for /api/pdf/link and /api/pdf/from-link
 │   ├── mcp_server.py            # MCP server for AI assistants, at /mcp
 │   ├── book_builder.py          # HTML for cover, table of contents, chapters, license and conclusion
@@ -111,6 +112,7 @@ wikipedia2book/
 │   ├── toolviews_stats.py       # Daily Toolviews usage statistics (not part of the app)
 │   ├── toolforge-hourly.sh, toolforge_hourly.py  # Hits per hour from the Toolforge webservice logs
 │   ├── update-stats.sh          # Statistics update run by GitHub Actions (daily and before each deployment)
+│   ├── pages_front_matter.py    # Front matter of translated pages for the site
 │   ├── toolviews_chart.py       # Usage charts page for GitHub Pages
 │   ├── benchmark.py, benchmark/     # Benchmark run before each production release
 │   ├── benchmark_table.py       # Builds the benchmark results table of the specifications from docs/benchmark-results.csv

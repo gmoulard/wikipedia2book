@@ -1,0 +1,596 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-magie-et-l-illusion",
+   "name": "La magie et l'illusion",
+   "book_title": "La magie et l'illusion",
+   "book_subtitle": "Grands prestidigitateurs",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Une carte disparaît, une femme flotte, une pensée se devine. L'art de tromper les yeux pour le plaisir a ses maîtres, ses secrets gardés et son histoire.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre fait le tour de la magie de spectacle : les disciplines, les grands effets et les artistes qui les ont portés. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier distingue les spécialités, des cartes au mentalisme. Le deuxième évoque des tours célèbres et les images projetées. Le troisième remonte aux fondateurs, dont Robert-Houdin et Méliès. Le quatrième suit Houdini et ses contemporains, le cinquième les vedettes de la scène et de la télévision. Le dernier demande pourquoi nos sens se laissent tromper.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un escamoteur peint dans l'atelier de Jérôme Bosch, et la dernière page Harry Houdini en 1899. La conclusion est « Kaléidoscope », de Paul Verlaine, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le livre ne révèle pas les secrets de métier : il raconte un art et ceux qui le pratiquent. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Kaléidoscope — Paul Verlaine\n\nDans une rue, au cœur d’une ville de rêve,\nCe sera comme quand on a déjà vécu :\nUn instant à la fois très vague et très aigu…\nÔ ce soleil parmi la brume qui se lève !\n\nÔ ce cri sur la mer, cette voix dans les bois !\nCe sera comme quand on ignore des causes :\nUn lent réveil après bien des métempsycoses :\nLes choses seront plus les mêmes qu’autrefois\n\nDans cette rue, au cœur de la ville magique\nOù des orgues moudront des gigues dans les soirs,\nOù les cafés auront des chats sur les dressoirs,\nEt que traverseront des bandes de musique.\n\nCe sera si fatal qu’on en croira mourir :\nDes larmes ruisselant douces le long des joues,\nDes rires sanglotés dans le fracas des roues,\nDes invocations à la mort de venir,\n\nDes mots anciens comme des bouquets de fleurs fanées !\nLes bruits aigres des bals publics arriveront,\nEt des veuves avec du cuivre après leur front,\nPaysannes, fendront la foule des traînées\n\nQui flânent là, causant avec d’affreux moutards\nEt des vieux sans sourcils que la dartre enfarine,\nCependant qu’à deux pas, dans des senteurs d’urine,\nQuelque fête publique enverra des pétards.\n\nCe sera comme quand on rêve et qu’on s’éveille !\nEt que l’on se rendort et que l’on rêve encor\nDe la même féerie et du même décor,\nL’été, dans l’herbe, au bruit moiré d’un vol d’abeille.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_(1902)/Kal%C3%A9idoscope",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Illusionnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Illusionnisme",
+     "selected": true
+    },
+    {
+     "title": "Magie Nouvelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magie_Nouvelle",
+     "selected": true
+    },
+    {
+     "title": "Cartomagie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cartomagie",
+     "selected": true
+    },
+    {
+     "title": "Mentalisme (illusionnisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mentalisme_%28illusionnisme%29",
+     "selected": true
+    },
+    {
+     "title": "Ventriloque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventriloque",
+     "selected": true
+    },
+    {
+     "title": "Art de l'évasion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_de_l%27%C3%A9vasion",
+     "selected": true
+    },
+    {
+     "title": "Hypnose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnose",
+     "selected": true
+    },
+    {
+     "title": "Magie rapprochée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magie_rapproch%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Femme coupée en deux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Femme_coup%C3%A9e_en_deux",
+     "selected": true
+    },
+    {
+     "title": "Lévitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9vitation",
+     "selected": true
+    },
+    {
+     "title": "Bonneteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonneteau",
+     "selected": true
+    },
+    {
+     "title": "Gobelet (prestidigitation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gobelet_%28prestidigitation%29",
+     "selected": true
+    },
+    {
+     "title": "Fantasmagorie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fantasmagorie",
+     "selected": true
+    },
+    {
+     "title": "Fantôme de Pepper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fant%C3%B4me_de_Pepper",
+     "selected": true
+    },
+    {
+     "title": "Lanterne magique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lanterne_magique",
+     "selected": true
+    },
+    {
+     "title": "Baguette magique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baguette_magique",
+     "selected": true
+    },
+    {
+     "title": "Automate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Automate",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes",
+     "selected": true
+    },
+    {
+     "title": "Jean-Eugène Robert-Houdin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Eug%C3%A8ne_Robert-Houdin",
+     "selected": true
+    },
+    {
+     "title": "Giuseppe Pinetti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giuseppe_Pinetti",
+     "selected": true
+    },
+    {
+     "title": "Étienne-Gaspard Robert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne-Gaspard_Robert",
+     "selected": true
+    },
+    {
+     "title": "John Nevil Maskelyne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Nevil_Maskelyne",
+     "selected": true
+    },
+    {
+     "title": "Georges Méliès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Buatier de Kolta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buatier_de_Kolta",
+     "selected": true
+    },
+    {
+     "title": "Théâtre Robert-Houdin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Robert-Houdin",
+     "selected": true
+    },
+    {
+     "title": "Harry Houdini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harry_Houdini",
+     "selected": true
+    },
+    {
+     "title": "Harry Kellar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harry_Kellar",
+     "selected": true
+    },
+    {
+     "title": "Dai Vernon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dai_Vernon",
+     "selected": true
+    },
+    {
+     "title": "Harry Blackstone, Sr.",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harry_Blackstone%2C_Sr.",
+     "selected": true
+    },
+    {
+     "title": "David Copperfield (illusionniste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Copperfield_%28illusionniste%29",
+     "selected": true
+    },
+    {
+     "title": "Siegfried et Roy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siegfried_et_Roy",
+     "selected": true
+    },
+    {
+     "title": "Penn et Teller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Penn_et_Teller",
+     "selected": true
+    },
+    {
+     "title": "David Blaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Blaine",
+     "selected": true
+    },
+    {
+     "title": "Criss Angel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criss_Angel",
+     "selected": true
+    },
+    {
+     "title": "Dynamo (magicien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynamo_%28magicien%29",
+     "selected": true
+    },
+    {
+     "title": "Gérard Majax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Majax",
+     "selected": true
+    },
+    {
+     "title": "Sylvain Mirouf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylvain_Mirouf",
+     "selected": true
+    },
+    {
+     "title": "Arturo Brachetti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arturo_Brachetti",
+     "selected": true
+    },
+    {
+     "title": "James Randi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Randi",
+     "selected": true
+    },
+    {
+     "title": "Derren Brown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Derren_Brown",
+     "selected": true
+    },
+    {
+     "title": "Dani Lary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dani_Lary",
+     "selected": true
+    },
+    {
+     "title": "Bernard Bilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Bilis",
+     "selected": true
+    },
+    {
+     "title": "Henri Kassagi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Kassagi",
+     "selected": true
+    },
+    {
+     "title": "Shin Lim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shin_Lim",
+     "selected": true
+    },
+    {
+     "title": "Lance Burton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lance_Burton",
+     "selected": true
+    },
+    {
+     "title": "Ricky Jay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ricky_Jay",
+     "selected": true
+    },
+    {
+     "title": "Illusion d'optique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Illusion_d%27optique",
+     "selected": true
+    },
+    {
+     "title": "Paréidolie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Par%C3%A9idolie",
+     "selected": true
+    },
+    {
+     "title": "Perception humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perception_humaine",
+     "selected": true
+    },
+    {
+     "title": "Attention",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attention",
+     "selected": true
+    },
+    {
+     "title": "Détournement d'attention",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9tournement_d%27attention",
+     "selected": true
+    },
+    {
+     "title": "Zététique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9t%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Effet Barnum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_Barnum",
+     "selected": true
+    },
+    {
+     "title": "Fédération internationale des sociétés magiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_internationale_des_soci%C3%A9t%C3%A9s_magiques",
+     "selected": true
+    },
+    {
+     "title": "Musée de la Magie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_Magie",
+     "selected": true
+    },
+    {
+     "title": "Illusion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Illusion",
+     "selected": true
+    },
+    {
+     "title": "Télépathie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9pathie",
+     "selected": true
+    },
+    {
+     "title": "Scepticisme scientifique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scepticisme_scientifique",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'art de l'illusion",
+     "level": 1,
+     "article_keys": [
+      "fr:title:illusionnisme",
+      "fr:title:magie nouvelle",
+      "fr:title:cartomagie",
+      "fr:title:mentalisme (illusionnisme)",
+      "fr:title:ventriloque",
+      "fr:title:art de l'évasion",
+      "fr:title:hypnose",
+      "fr:title:magie rapprochée"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les tours célèbres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:femme coupée en deux",
+      "fr:title:lévitation",
+      "fr:title:bonneteau",
+      "fr:title:gobelet (prestidigitation)",
+      "fr:title:fantasmagorie",
+      "fr:title:fantôme de pepper",
+      "fr:title:lanterne magique",
+      "fr:title:baguette magique",
+      "fr:title:automate",
+      "fr:title:jeu de cartes"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les fondateurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jean-eugène robert-houdin",
+      "fr:title:giuseppe pinetti",
+      "fr:title:étienne-gaspard robert",
+      "fr:title:john nevil maskelyne",
+      "fr:title:georges méliès",
+      "fr:title:buatier de kolta",
+      "fr:title:théâtre robert-houdin"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "L'âge d'or",
+     "level": 1,
+     "article_keys": [
+      "fr:title:harry houdini",
+      "fr:title:harry kellar",
+      "fr:title:dai vernon",
+      "fr:title:harry blackstone, sr."
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les vedettes modernes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:david copperfield (illusionniste)",
+      "fr:title:siegfried et roy",
+      "fr:title:penn et teller",
+      "fr:title:david blaine",
+      "fr:title:criss angel",
+      "fr:title:dynamo (magicien)",
+      "fr:title:gérard majax",
+      "fr:title:sylvain mirouf",
+      "fr:title:arturo brachetti",
+      "fr:title:james randi",
+      "fr:title:derren brown",
+      "fr:title:dani lary",
+      "fr:title:bernard bilis",
+      "fr:title:henri kassagi",
+      "fr:title:shin lim",
+      "fr:title:lance burton",
+      "fr:title:ricky jay"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Voir et croire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:illusion d'optique",
+      "fr:title:paréidolie",
+      "fr:title:perception humaine",
+      "fr:title:attention",
+      "fr:title:détournement d'attention",
+      "fr:title:zététique",
+      "fr:title:effet barnum",
+      "fr:title:fédération internationale des sociétés magiques",
+      "fr:title:musée de la magie",
+      "fr:title:illusion",
+      "fr:title:télépathie",
+      "fr:title:scepticisme scientifique"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:illusionnisme",
+    "fr:title:magie nouvelle",
+    "fr:title:cartomagie",
+    "fr:title:mentalisme (illusionnisme)",
+    "fr:title:ventriloque",
+    "fr:title:art de l'évasion",
+    "fr:title:hypnose",
+    "fr:title:magie rapprochée",
+    "fr:title:femme coupée en deux",
+    "fr:title:lévitation",
+    "fr:title:bonneteau",
+    "fr:title:gobelet (prestidigitation)",
+    "fr:title:fantasmagorie",
+    "fr:title:fantôme de pepper",
+    "fr:title:lanterne magique",
+    "fr:title:baguette magique",
+    "fr:title:automate",
+    "fr:title:jeu de cartes",
+    "fr:title:jean-eugène robert-houdin",
+    "fr:title:giuseppe pinetti",
+    "fr:title:étienne-gaspard robert",
+    "fr:title:john nevil maskelyne",
+    "fr:title:georges méliès",
+    "fr:title:buatier de kolta",
+    "fr:title:théâtre robert-houdin",
+    "fr:title:harry houdini",
+    "fr:title:harry kellar",
+    "fr:title:dai vernon",
+    "fr:title:harry blackstone, sr.",
+    "fr:title:david copperfield (illusionniste)",
+    "fr:title:siegfried et roy",
+    "fr:title:penn et teller",
+    "fr:title:david blaine",
+    "fr:title:criss angel",
+    "fr:title:dynamo (magicien)",
+    "fr:title:gérard majax",
+    "fr:title:sylvain mirouf",
+    "fr:title:arturo brachetti",
+    "fr:title:james randi",
+    "fr:title:derren brown",
+    "fr:title:dani lary",
+    "fr:title:bernard bilis",
+    "fr:title:henri kassagi",
+    "fr:title:shin lim",
+    "fr:title:lance burton",
+    "fr:title:ricky jay",
+    "fr:title:illusion d'optique",
+    "fr:title:paréidolie",
+    "fr:title:perception humaine",
+    "fr:title:attention",
+    "fr:title:détournement d'attention",
+    "fr:title:zététique",
+    "fr:title:effet barnum",
+    "fr:title:fédération internationale des sociétés magiques",
+    "fr:title:musée de la magie",
+    "fr:title:illusion",
+    "fr:title:télépathie",
+    "fr:title:scepticisme scientifique"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hieronymus_Bosch_051.jpg",
+    "title": "Hieronymus_Bosch_051.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:HarryHoudini1899.jpg",
+    "title": "HarryHoudini1899.jpg"
+   }
+  }
+ ]
+}

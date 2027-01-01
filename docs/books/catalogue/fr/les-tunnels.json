@@ -1,0 +1,434 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-tunnels",
+   "name": "Les tunnels",
+   "book_title": "Les tunnels",
+   "book_subtitle": "Percer montagnes et mers",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Sous les Alpes ou sous la Manche, il a fallu creuser, soutenir et ventiler. Les méthodes, les machines et les grands ouvrages souterrains.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte comment on fait passer une route, une voie ferrée ou de l'eau à travers une montagne ou sous la mer. Les pages ont été choisies une par une pour les méthodes, les ouvrages et les dangers du travail souterrain. Les chapitres s'intitulent « Creuser sous terre », « Les méthodes et les machines », « Les tunnels des Alpes », « Sous la mer et les fleuves », « Risques et exploitation », « Les pionniers ».\n\nOn commence par le sous-sol et les mots du métier, puis viennent les engins et les explosifs. Deux chapitres visitent les grands tunnels des Alpes et les traversées sous l'eau. Les deux derniers traitent des risques, de l'exploitation et des ingénieurs qui ont ouvert la voie. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page et la dernière montrent des images tirées des articles du livre. La conclusion est le poème « La Montagne », pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les longueurs et les chantiers en cours évoluent vite.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Montagne\n\nFils de mon hôte, âme rêveuse et franche,\nUn homme en vous grandit sous l’écolier.\nVous souvient-il qu’on nous vit un dimanche\nGravir le roc comme un grand escalier ?\nPrintemps, congé, votre âge et la campagne\nVous font oiseau, je grimpe, vous sautez ;\nPour vous l’étude est une autre montagne !\nMontez gaîment, mon jeune ami, montez !\n\nLa pierre aiguë obstruait le voyage\nEt les buissons dardant leurs ongles secs,\nD’autres buissons vous barrent le passage :\nÉquations, vers latins, thèmes grecs.\nPour enjamber que d’efforts il en coûte ;\nMais regardez la cime aux reflets d’or ;\nUn cœur vaillant ne peut rester en route,\nMon jeune ami, montez, montez encor !\n\nVous accrochant aux pousses du mélèze,\nDans les zigzags que le sentier décrit,\nVous me disiez : Comme on respire à l’aise !\nPour qu’il respire, élevons notre esprit\nLoin des bas-fonds où l’erreur se promène ;\nLa vérité ne se prend qu’à l’assaut ;\nC’est le grand air pour la pensée humaine,\nMon jeune ami, montez, montez plus haut !\n\nVoyez ces troncs disposés en arcades,\nCes blocs taillés par un sculpteur brutal :\nAu crâne nu d’un rocher, la cascade\nMet en tombant des cheveux de cristal.\nPar notre soif la source en fut bénie,\nCe filet d’eau sera fleuve en son cours.\nPour aller boire aux sources du génie,\nMon jeune ami, montez, montez toujours !\n\nAutour de vous que d’ici votre œil plonge,\nTout fasciné d’espace et de soleil.\nLes eaux, les bois, les lointains, c’est un songe,\nAs-tu, féerie, un spectacle pareil ?\nL’homme grandit pour l’infini qu’il sonde,\nSur ses hauteurs la Science l’admet.\nLà, face à face, il contemple le monde,\nMon jeune ami, montez jusqu’au sommet !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Montagne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Tunnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel",
+     "selected": true
+    },
+    {
+     "title": "Excavation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Excavation",
+     "selected": true
+    },
+    {
+     "title": "Génie civil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9nie_civil",
+     "selected": true
+    },
+    {
+     "title": "Géotechnique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9otechnique",
+     "selected": true
+    },
+    {
+     "title": "Mécanique des roches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_des_roches",
+     "selected": true
+    },
+    {
+     "title": "Souterrain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souterrain",
+     "selected": true
+    },
+    {
+     "title": "Puits de mine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puits_de_mine",
+     "selected": true
+    },
+    {
+     "title": "Tunnelier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnelier",
+     "selected": true
+    },
+    {
+     "title": "Perforatrice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perforatrice",
+     "selected": true
+    },
+    {
+     "title": "Marteau-piqueur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marteau-piqueur",
+     "selected": true
+    },
+    {
+     "title": "Explosif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Explosif",
+     "selected": true
+    },
+    {
+     "title": "Dynamite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynamite",
+     "selected": true
+    },
+    {
+     "title": "Béton projeté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_projet%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Boulon à roche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulon_%C3%A0_roche",
+     "selected": true
+    },
+    {
+     "title": "Tunnel ferroviaire du Saint-Gothard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_ferroviaire_du_Saint-Gothard",
+     "selected": true
+    },
+    {
+     "title": "Tunnel de base du Saint-Gothard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_de_base_du_Saint-Gothard",
+     "selected": true
+    },
+    {
+     "title": "Tunnel ferroviaire du Fréjus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_ferroviaire_du_Fr%C3%A9jus",
+     "selected": true
+    },
+    {
+     "title": "Tunnel du Mont-Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_du_Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Tunnel du Simplon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_du_Simplon",
+     "selected": true
+    },
+    {
+     "title": "Tunnel de base du Lötschberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_de_base_du_L%C3%B6tschberg",
+     "selected": true
+    },
+    {
+     "title": "Tunnel de base du Brenner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_de_base_du_Brenner",
+     "selected": true
+    },
+    {
+     "title": "Liaison ferroviaire transalpine Lyon - Turin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liaison_ferroviaire_transalpine_Lyon_-_Turin",
+     "selected": true
+    },
+    {
+     "title": "Tunnel sous la Manche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche",
+     "selected": true
+    },
+    {
+     "title": "Tunnel du Seikan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_du_Seikan",
+     "selected": true
+    },
+    {
+     "title": "Marmaray",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marmaray",
+     "selected": true
+    },
+    {
+     "title": "Tunnel sous la Tamise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Tamise",
+     "selected": true
+    },
+    {
+     "title": "Tunnel immergé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_immerg%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Tunnel de Lærdal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_de_L%C3%A6rdal",
+     "selected": true
+    },
+    {
+     "title": "Grisou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grisou",
+     "selected": true
+    },
+    {
+     "title": "Ventilation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventilation",
+     "selected": true
+    },
+    {
+     "title": "Silicose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Silicose",
+     "selected": true
+    },
+    {
+     "title": "Incendie du tunnel du Mont-Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incendie_du_tunnel_du_Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Tunnel du Rove",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_du_Rove",
+     "selected": true
+    },
+    {
+     "title": "Métro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro",
+     "selected": true
+    },
+    {
+     "title": "Égout",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89gout",
+     "selected": true
+    },
+    {
+     "title": "Marc Isambart Brunel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_Isambart_Brunel",
+     "selected": true
+    },
+    {
+     "title": "Isambard Kingdom Brunel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+     "selected": true
+    },
+    {
+     "title": "Germain Sommeiller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germain_Sommeiller",
+     "selected": true
+    },
+    {
+     "title": "Louis Favre (ingénieur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Favre_%28ing%C3%A9nieur%29",
+     "selected": true
+    },
+    {
+     "title": "Alfred Nobel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Nobel",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Creuser sous terre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tunnel",
+      "fr:title:excavation",
+      "fr:title:génie civil",
+      "fr:title:géotechnique",
+      "fr:title:mécanique des roches",
+      "fr:title:souterrain",
+      "fr:title:puits de mine"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les méthodes et les machines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tunnelier",
+      "fr:title:perforatrice",
+      "fr:title:marteau-piqueur",
+      "fr:title:explosif",
+      "fr:title:dynamite",
+      "fr:title:béton projeté",
+      "fr:title:boulon à roche"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les tunnels des Alpes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tunnel ferroviaire du saint-gothard",
+      "fr:title:tunnel de base du saint-gothard",
+      "fr:title:tunnel ferroviaire du fréjus",
+      "fr:title:tunnel du mont-blanc",
+      "fr:title:tunnel du simplon",
+      "fr:title:tunnel de base du lötschberg",
+      "fr:title:tunnel de base du brenner",
+      "fr:title:liaison ferroviaire transalpine lyon - turin"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Sous la mer et les fleuves",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tunnel sous la manche",
+      "fr:title:tunnel du seikan",
+      "fr:title:marmaray",
+      "fr:title:tunnel sous la tamise",
+      "fr:title:tunnel immergé",
+      "fr:title:tunnel de lærdal"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Risques et exploitation",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grisou",
+      "fr:title:ventilation",
+      "fr:title:silicose",
+      "fr:title:incendie du tunnel du mont-blanc",
+      "fr:title:tunnel du rove",
+      "fr:title:métro",
+      "fr:title:égout"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les pionniers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:marc isambart brunel",
+      "fr:title:isambard kingdom brunel",
+      "fr:title:germain sommeiller",
+      "fr:title:louis favre (ingénieur)",
+      "fr:title:alfred nobel"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:tunnel",
+    "fr:title:excavation",
+    "fr:title:génie civil",
+    "fr:title:géotechnique",
+    "fr:title:mécanique des roches",
+    "fr:title:souterrain",
+    "fr:title:puits de mine",
+    "fr:title:tunnelier",
+    "fr:title:perforatrice",
+    "fr:title:marteau-piqueur",
+    "fr:title:explosif",
+    "fr:title:dynamite",
+    "fr:title:béton projeté",
+    "fr:title:boulon à roche",
+    "fr:title:tunnel ferroviaire du saint-gothard",
+    "fr:title:tunnel de base du saint-gothard",
+    "fr:title:tunnel ferroviaire du fréjus",
+    "fr:title:tunnel du mont-blanc",
+    "fr:title:tunnel du simplon",
+    "fr:title:tunnel de base du lötschberg",
+    "fr:title:tunnel de base du brenner",
+    "fr:title:liaison ferroviaire transalpine lyon - turin",
+    "fr:title:tunnel sous la manche",
+    "fr:title:tunnel du seikan",
+    "fr:title:marmaray",
+    "fr:title:tunnel sous la tamise",
+    "fr:title:tunnel immergé",
+    "fr:title:tunnel de lærdal",
+    "fr:title:grisou",
+    "fr:title:ventilation",
+    "fr:title:silicose",
+    "fr:title:incendie du tunnel du mont-blanc",
+    "fr:title:tunnel du rove",
+    "fr:title:métro",
+    "fr:title:égout",
+    "fr:title:marc isambart brunel",
+    "fr:title:isambard kingdom brunel",
+    "fr:title:germain sommeiller",
+    "fr:title:louis favre (ingénieur)",
+    "fr:title:alfred nobel"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tunnel_Boring_Machine_(Yucca_Mt).jpg",
+    "title": "Tunnel_Boring_Machine_(Yucca_Mt).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Gotthard_Base_Tunnel.jpg",
+    "title": "Gotthard_Base_Tunnel.jpg"
+   }
+  }
+ ]
+}

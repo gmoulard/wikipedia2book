@@ -1,0 +1,693 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-id-tumbuhan-karnivora",
+   "name": "Tumbuhan Karnivora",
+   "book_title": "Tumbuhan Karnivora",
+   "book_subtitle": "Kantong semar, Drosera, dan perangkap lainnya",
+   "book_author": "Dibuat oleh Wikipedia2Book - MCP",
+   "description": "Tumbuhan yang menangkap mangsa dengan daun lengket, daun yang mengatup, kantong, atau gelembung pengisap, termasuk banyak kantong semar.",
+   "introduction": "Cara memilih artikel dalam buku ini\nBuku ini memperkenalkan tumbuhan karnivora melalui 68 artikel Wikipedia bahasa Indonesia. Titik tolaknya adalah sebuah buku berbahasa Prancis dari perpustakaan yang sama, yang disusun secara otomatis; artikel bahasa Indonesianya dicari melalui tautan Wikidata.\n\nBab pertama menjelaskan apa itu tumbuhan karnivora, gerakannya, rawa gambut tempat sebagian jenis hidup, dan ilmuwan yang mempelajarinya. Bab-bab berikutnya disusun menurut kelompok dan jenis perangkap: Drosera yang berdaun lengket dan perangkap lalat Venus, kantong semar, Sarracenia dan kerabatnya, Pinguicula, lalu Utricularia yang mengisap mangsanya. Bab terakhir memuat marga lain serta tumbuhan yang sifat karnivoranya hanya sebagian atau masih diperdebatkan.\n\nIsi setiap artikel\nSetiap artikel adalah PDF resmi Wikipedia, apa adanya pada hari Anda membuat buku ini, sehingga dua salinan dari tanggal yang berbeda dapat berbeda isinya. Daftar isi mengarah ke halaman pertama setiap artikel, dan halaman-halamannya diberi nomor.\n\nFoto dan puisi\nSampul depan menampilkan kantong Nepenthes rafflesiana dengan seekor semut di bibirnya, dan halaman terakhir daun Drosera capensis dengan tentakel lengketnya. Kami tidak menemukan puisi tentang tumbuhan karnivora di Wikisource; penutupnya adalah «Taman» karya Chairil Anwar, tentang kembang dan kumbang.\n\nBatasan yang perlu diketahui\nPilihan ini tidak lengkap dan artikelnya belum dibaca dari awal sampai akhir. Wikipedia ditulis oleh sukarelawan: periksalah informasi yang penting bagi Anda pada rujukan yang dicantumkan. Banyak jenis kantong semar dan Utricularia belum dimuat.\n\nMengubah buku ini\nBukalah di Wikipedia2Book untuk menghapus, menambah, atau memindahkan artikel, lalu buat PDF Anda dan ekspor berkas JSON untuk menyimpannya. Teks artikel berada di bawah lisensi CC BY-SA 4.0; setiap foto memiliki lisensi sendiri yang tercantum di halaman berkasnya.",
+   "conclusion": "Taman — Chairil Anwar\n\nTaman punya kita berdua\nTak lebar luas, kecil saja\nSatu tak kehilangan lain dalamnya.\nBagi kau dan aku cukuplah\nTaman kembangnya tak berpuluh warna\nPadang rumputnya tak berbanding permadani\nHalus lembut dipijak kaki.\nBagi kita bukan halangan.\nKarena\nDalam taman punya berdua\nKau kembang, aku kumbang\nAku kumbang, kau kembang.\nKecil, penuh surya taman kita\nTempat merenggut dari dunia dan 'nusia\n\nSumber: Wikisource, https://id.wikisource.org/wiki/Taman_(Chairil_Anwar)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Tumbuhan karnivora",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tumbuhan_karnivora",
+     "selected": true
+    },
+    {
+     "title": "Tumbuhan protokarnivora",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tumbuhan_protokarnivora",
+     "selected": true
+    },
+    {
+     "title": "Charles Darwin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Charles_Darwin",
+     "selected": true
+    },
+    {
+     "title": "Joseph Dalton Hooker",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Joseph_Dalton_Hooker",
+     "selected": true
+    },
+    {
+     "title": "Nektar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nektar",
+     "selected": true
+    },
+    {
+     "title": "Enzim",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Enzim",
+     "selected": true
+    },
+    {
+     "title": "Rawa gambut",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Rawa_gambut",
+     "selected": true
+    },
+    {
+     "title": "Sphagnum",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sphagnum",
+     "selected": true
+    },
+    {
+     "title": "Tigmonasti",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tigmonasti",
+     "selected": true
+    },
+    {
+     "title": "Nasti",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nasti",
+     "selected": true
+    },
+    {
+     "title": "CITES",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/CITES",
+     "selected": true
+    },
+    {
+     "title": "Droseraceae",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Droseraceae",
+     "selected": true
+    },
+    {
+     "title": "Perangkap lalat Venus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Perangkap_lalat_Venus",
+     "selected": true
+    },
+    {
+     "title": "Aldrovanda",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Aldrovanda",
+     "selected": true
+    },
+    {
+     "title": "Tanaman kincir air",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tanaman_kincir_air",
+     "selected": true
+    },
+    {
+     "title": "Drosera",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera",
+     "selected": true
+    },
+    {
+     "title": "Drosera rotundifolia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_rotundifolia",
+     "selected": true
+    },
+    {
+     "title": "Drosera alba",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_alba",
+     "selected": true
+    },
+    {
+     "title": "Drosera anglica",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_anglica",
+     "selected": true
+    },
+    {
+     "title": "Drosera linearis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_linearis",
+     "selected": true
+    },
+    {
+     "title": "Drosera brevifolia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_brevifolia",
+     "selected": true
+    },
+    {
+     "title": "Drosera indica",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_indica",
+     "selected": true
+    },
+    {
+     "title": "Drosera roraimae",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_roraimae",
+     "selected": true
+    },
+    {
+     "title": "Drosera glanduligera",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_glanduligera",
+     "selected": true
+    },
+    {
+     "title": "Drosera macrantha",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_macrantha",
+     "selected": true
+    },
+    {
+     "title": "Drosera hartmeyerorum",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_hartmeyerorum",
+     "selected": true
+    },
+    {
+     "title": "Drosera cistiflora",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Drosera_cistiflora",
+     "selected": true
+    },
+    {
+     "title": "Nepenthaceae",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthaceae",
+     "selected": true
+    },
+    {
+     "title": "Kantong semar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kantong_semar",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes alata",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_alata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes albomarginata",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_albomarginata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes ampullaria",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_ampullaria",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes aristolochioides",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_aristolochioides",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes attenboroughii",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_attenboroughii",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes bicalcarata",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_bicalcarata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes edwardsiana",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_edwardsiana",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes lowii",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_lowii",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes pervillei",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_pervillei",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes rafflesiana",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_rafflesiana",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes rajah",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_rajah",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes reinwardtiana",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_reinwardtiana",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes truncata",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_truncata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes ventricosa",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_ventricosa",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes vieillardii",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_vieillardii",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes villosa",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_villosa",
+     "selected": true
+    },
+    {
+     "title": "Kantong semar menggala",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Kantong_semar_menggala",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes gymnamphora",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Nepenthes_gymnamphora",
+     "selected": true
+    },
+    {
+     "title": "Sarraceniaceae",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sarraceniaceae",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia purpurea",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sarracenia_purpurea",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia minor",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Sarracenia_minor",
+     "selected": true
+    },
+    {
+     "title": "Lili kobra",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Lili_kobra",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Heliamphora",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pinguicula",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula vulgaris",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pinguicula_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula alpina",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pinguicula_alpina",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula longifolia",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pinguicula_longifolia",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula moranensis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pinguicula_moranensis",
+     "selected": true
+    },
+    {
+     "title": "Rumpai kempung",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Rumpai_kempung",
+     "selected": true
+    },
+    {
+     "title": "Utricularia vulgaris",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Utricularia_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Utricularia australis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Utricularia_australis",
+     "selected": true
+    },
+    {
+     "title": "Utricularia gibba",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Utricularia_gibba",
+     "selected": true
+    },
+    {
+     "title": "Byblis",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Byblis",
+     "selected": true
+    },
+    {
+     "title": "Byblis liniflora",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Byblis_liniflora",
+     "selected": true
+    },
+    {
+     "title": "Ibicella lutea",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Ibicella_lutea",
+     "selected": true
+    },
+    {
+     "title": "Brocchinia reducta",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Brocchinia_reducta",
+     "selected": true
+    },
+    {
+     "title": "Catopsis berteroniana",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Catopsis_berteroniana",
+     "selected": true
+    },
+    {
+     "title": "Paepalanthus",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Paepalanthus",
+     "selected": true
+    },
+    {
+     "title": "Capsella bursa-pastoris",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Capsella_bursa-pastoris",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Hidup dari mangsa",
+     "level": 1,
+     "article_keys": [
+      "id:title:tumbuhan karnivora",
+      "id:title:tumbuhan protokarnivora",
+      "id:title:charles darwin",
+      "id:title:joseph dalton hooker",
+      "id:title:nektar",
+      "id:title:enzim",
+      "id:title:rawa gambut",
+      "id:title:sphagnum",
+      "id:title:tigmonasti",
+      "id:title:nasti",
+      "id:title:cites"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Drosera, perangkap lalat Venus, dan Aldrovanda",
+     "level": 1,
+     "article_keys": [
+      "id:title:droseraceae",
+      "id:title:perangkap lalat venus",
+      "id:title:aldrovanda",
+      "id:title:tanaman kincir air",
+      "id:title:drosera",
+      "id:title:drosera rotundifolia",
+      "id:title:drosera alba",
+      "id:title:drosera anglica",
+      "id:title:drosera linearis",
+      "id:title:drosera brevifolia",
+      "id:title:drosera indica",
+      "id:title:drosera roraimae",
+      "id:title:drosera glanduligera",
+      "id:title:drosera macrantha",
+      "id:title:drosera hartmeyerorum",
+      "id:title:drosera cistiflora"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Kantong semar",
+     "level": 1,
+     "article_keys": [
+      "id:title:nepenthaceae",
+      "id:title:kantong semar",
+      "id:title:nepenthes alata",
+      "id:title:nepenthes albomarginata",
+      "id:title:nepenthes ampullaria",
+      "id:title:nepenthes aristolochioides",
+      "id:title:nepenthes attenboroughii",
+      "id:title:nepenthes bicalcarata",
+      "id:title:nepenthes edwardsiana",
+      "id:title:nepenthes lowii",
+      "id:title:nepenthes pervillei",
+      "id:title:nepenthes rafflesiana",
+      "id:title:nepenthes rajah",
+      "id:title:nepenthes reinwardtiana",
+      "id:title:nepenthes truncata",
+      "id:title:nepenthes ventricosa",
+      "id:title:nepenthes vieillardii",
+      "id:title:nepenthes villosa",
+      "id:title:kantong semar menggala",
+      "id:title:nepenthes gymnamphora"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Sarracenia, lili kobra, dan Heliamphora",
+     "level": 1,
+     "article_keys": [
+      "id:title:sarraceniaceae",
+      "id:title:sarracenia purpurea",
+      "id:title:sarracenia minor",
+      "id:title:lili kobra",
+      "id:title:heliamphora"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Pinguicula",
+     "level": 1,
+     "article_keys": [
+      "id:title:pinguicula",
+      "id:title:pinguicula vulgaris",
+      "id:title:pinguicula alpina",
+      "id:title:pinguicula longifolia",
+      "id:title:pinguicula moranensis"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Utricularia, perangkap pengisap",
+     "level": 1,
+     "article_keys": [
+      "id:title:rumpai kempung",
+      "id:title:utricularia vulgaris",
+      "id:title:utricularia australis",
+      "id:title:utricularia gibba"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Karnivora lain dan kasus perbatasan",
+     "level": 1,
+     "article_keys": [
+      "id:title:byblis",
+      "id:title:byblis liniflora",
+      "id:title:ibicella lutea",
+      "id:title:brocchinia reducta",
+      "id:title:catopsis berteroniana",
+      "id:title:paepalanthus",
+      "id:title:capsella bursa-pastoris"
+     ]
+    }
+   ],
+   "article_order": [
+    "id:title:tumbuhan karnivora",
+    "id:title:tumbuhan protokarnivora",
+    "id:title:charles darwin",
+    "id:title:joseph dalton hooker",
+    "id:title:nektar",
+    "id:title:enzim",
+    "id:title:rawa gambut",
+    "id:title:sphagnum",
+    "id:title:tigmonasti",
+    "id:title:nasti",
+    "id:title:cites",
+    "id:title:droseraceae",
+    "id:title:perangkap lalat venus",
+    "id:title:aldrovanda",
+    "id:title:tanaman kincir air",
+    "id:title:drosera",
+    "id:title:drosera rotundifolia",
+    "id:title:drosera alba",
+    "id:title:drosera anglica",
+    "id:title:drosera linearis",
+    "id:title:drosera brevifolia",
+    "id:title:drosera indica",
+    "id:title:drosera roraimae",
+    "id:title:drosera glanduligera",
+    "id:title:drosera macrantha",
+    "id:title:drosera hartmeyerorum",
+    "id:title:drosera cistiflora",
+    "id:title:nepenthaceae",
+    "id:title:kantong semar",
+    "id:title:nepenthes alata",
+    "id:title:nepenthes albomarginata",
+    "id:title:nepenthes ampullaria",
+    "id:title:nepenthes aristolochioides",
+    "id:title:nepenthes attenboroughii",
+    "id:title:nepenthes bicalcarata",
+    "id:title:nepenthes edwardsiana",
+    "id:title:nepenthes lowii",
+    "id:title:nepenthes pervillei",
+    "id:title:nepenthes rafflesiana",
+    "id:title:nepenthes rajah",
+    "id:title:nepenthes reinwardtiana",
+    "id:title:nepenthes truncata",
+    "id:title:nepenthes ventricosa",
+    "id:title:nepenthes vieillardii",
+    "id:title:nepenthes villosa",
+    "id:title:kantong semar menggala",
+    "id:title:nepenthes gymnamphora",
+    "id:title:sarraceniaceae",
+    "id:title:sarracenia purpurea",
+    "id:title:sarracenia minor",
+    "id:title:lili kobra",
+    "id:title:heliamphora",
+    "id:title:pinguicula",
+    "id:title:pinguicula vulgaris",
+    "id:title:pinguicula alpina",
+    "id:title:pinguicula longifolia",
+    "id:title:pinguicula moranensis",
+    "id:title:rumpai kempung",
+    "id:title:utricularia vulgaris",
+    "id:title:utricularia australis",
+    "id:title:utricularia gibba",
+    "id:title:byblis",
+    "id:title:byblis liniflora",
+    "id:title:ibicella lutea",
+    "id:title:brocchinia reducta",
+    "id:title:catopsis berteroniana",
+    "id:title:paepalanthus",
+    "id:title:capsella bursa-pastoris"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Nepenthes_rafflesiana_ant.jpg",
+    "title": "Nepenthes_rafflesiana_ant.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Drosera_capensis_Luc_Viatour.jpg",
+    "title": "Drosera_capensis_Luc_Viatour.jpg"
+   }
+  }
+ ]
+}

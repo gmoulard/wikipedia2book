@@ -22,7 +22,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title data-i18n="home.pageTitle">Wikipedia2Book · Créez un livre PDF à partir de Wikipédia</title>
+  <title data-i18n="home.pageTitle">Créez un livre PDF à partir de Wikipédia, gratuit | Wikipedia2Book</title>
+  <meta name="description" data-i18n-content="home.description" content="">
+  <!-- w2b:head -->
   <link rel="icon" href="/static/Wikipedia2bookLogo.png">
   <link rel="manifest" href="/static/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
@@ -45,8 +47,9 @@
   <main class="home-main">
     <section class="home-hero">
       <img class="home-logo" src="/static/Wikipedia2bookLogo.png" width="140" height="140" alt="Wikipedia2Book">
-      <h1>Wikipedia<span class="brand-light">2Book</span></h1>
-      <p class="home-tagline" data-i18n="home.tagline">Transformez des pages Wikipédia en un livre PDF prêt à imprimer.</p>
+      <p class="home-name">Wikipedia<span class="brand-light">2Book</span></p>
+      <h1 data-i18n="home.heading">Créez un livre PDF à partir de Wikipédia</h1>
+      <p class="home-tagline" data-i18n="home.description">Réunissez des articles Wikipédia en un seul livre PDF prêt à imprimer.</p>
     </section>
     <ol class="home-steps">
       <li class="home-step">
@@ -102,6 +105,24 @@
       </div>
       <button class="text-button home-install" id="installButton" type="button" data-i18n="home.install" hidden>Wikipedia2Book sur mobile</button>
       <p class="home-install-hint" id="installHint" role="status" hidden></p>
+    </section>
+    <section class="home-more">
+      <p class="home-about" data-i18n="home.about">Pour un cours, une bibliothèque, un voyage ou une passion.</p>
+      <h2 data-i18n="home.booksTitle">Quelques livres à ouvrir</h2>
+      <ul class="home-books">
+        <li class="home-book">
+          <a data-i18n-book="home.bridgesFile" href="/app"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=500" alt="" loading="lazy" width="320" height="180"><span data-i18n="home.bridges">Les ponts</span></a>
+          <a class="home-photo" href="https://commons.wikimedia.org/wiki/File:Metrobaan_Duikerlaan_-_panoramio.jpg" target="_blank" rel="noopener">Peter Dorsman, CC BY 3.0</a>
+        </li>
+        <li class="home-book">
+          <a data-i18n-book="home.prehistoryFile" href="/app"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=500" alt="" loading="lazy" width="320" height="180"><span data-i18n="home.prehistory">La préhistoire</span></a>
+          <a class="home-photo" href="https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg" target="_blank" rel="noopener">Museo de Altamira y D. Rodríguez, CC BY-SA 3.0</a>
+        </li>
+        <li class="home-book">
+          <a data-i18n-book="home.mesopotamiaFile" href="/app"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=500" alt="" loading="lazy" width="320" height="180"><span data-i18n="home.mesopotamia">La Mésopotamie</span></a>
+          <a class="home-photo" href="https://commons.wikimedia.org/wiki/File:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg" target="_blank" rel="noopener">LBM1948, CC BY-SA 4.0</a>
+        </li>
+      </ul>
     </section>
   </main>
   <footer class="app-footer">

@@ -1,0 +1,519 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-vi-ban-do-hoc",
+   "name": "Bản đồ học",
+   "book_title": "Bản đồ học",
+   "book_subtitle": "Từ Ptolemy đến GPS",
+   "book_author": "Tạo bởi Wikipedia2Book - MCP",
+   "description": "Vẽ bản đồ là để hiểu mình đang ở đâu: lịch sử bản đồ, tọa độ, phép chiếu và định vị vệ tinh.",
+   "introduction": "Các bài viết trong sách được chọn như thế nào\nCuốn sách kể cách con người biểu diễn Trái Đất trên mặt phẳng. Danh sách bài viết dựa trên cuốn sách tiếng Pháp cùng chủ đề trong thư viện này, rồi được chọn theo những bài hiện có trên Wikipedia tiếng Việt.\n\nSách gồm bốn chương: bản đồ là gì và lịch sử của nó; tọa độ và phương hướng; phép chiếu bản đồ; định vị vệ tinh và bản đồ số.\n\nNội dung của mỗi bài viết\nMỗi bài viết là bản PDF chính thức của Wikipedia, giữ nguyên như trong ngày bạn tạo sách, vì vậy hai bản tạo vào những ngày khác nhau có thể khác nhau. Mục lục dẫn đến trang đầu của mỗi bài viết và các trang đều được đánh số.\n\nẢnh và bài thơ\nBìa trước là tấm bản đồ khắc trên đất sét ở Ga-Sur, bìa sau là bản đồ theo phép chiếu Mercator. Bài Cảnh thu của Hồ Xuân Hương vẽ phong cảnh bằng lời.\n\nNhững giới hạn cần biết\nTuyển chọn này không đầy đủ và các bài viết chưa được đọc từ đầu đến cuối. Wikipedia do các tình nguyện viên viết: hãy kiểm tra những thông tin quan trọng với bạn qua các nguồn được dẫn. Nhiều phép chiếu chưa có bài riêng bằng tiếng Việt.\n\nChỉnh sửa cuốn sách này\nHãy mở sách trong Wikipedia2Book để bớt, thêm hoặc di chuyển bài viết, sau đó tạo tệp PDF và xuất tệp JSON để lưu lại. Văn bản của các bài viết theo giấy phép CC BY-SA 4.0; mỗi ảnh có giấy phép riêng, ghi trên trang tập tin của ảnh.",
+   "conclusion": "Cảnh thu — Hồ Xuân Hương\n\nThánh thót tầu tiêu mấy giọt mưa,\nKhen ai khéo vẽ cảnh tiêu sơ,\nXanh um cổ thụ tròn xoe tán,\nTrắng xóa tràng giang phẳng lặng tờ.\nBầu giốc giang sơn say chấp rượu,\nTúi lưng phong nguyệt nặng vì thơ\nCho hay cảnh cũng ưa người nhỉ,\nThấy cảnh ai mà chẳng ngẩn ngơ.\n\nNguồn: Wikisource, https://vi.wikisource.org/wiki/C%E1%BA%A3nh_thu",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Bản đồ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_%C4%91%E1%BB%93",
+     "selected": true
+    },
+    {
+     "title": "Bản đồ học",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_%C4%91%E1%BB%93_h%E1%BB%8Dc",
+     "selected": true
+    },
+    {
+     "title": "Địa lý",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Ba_l%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Atlat",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Atlat",
+     "selected": true
+    },
+    {
+     "title": "Quả địa cầu",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A3_%C4%91%E1%BB%8Ba_c%E1%BA%A7u",
+     "selected": true
+    },
+    {
+     "title": "Bản đồ thế giới",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_%C4%91%E1%BB%93_th%E1%BA%BF_gi%E1%BB%9Bi",
+     "selected": true
+    },
+    {
+     "title": "Claudius Ptolemaeus",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Claudius_Ptolemaeus",
+     "selected": true
+    },
+    {
+     "title": "Eratosthenes",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Eratosthenes",
+     "selected": true
+    },
+    {
+     "title": "Anaximandros",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Anaximandros",
+     "selected": true
+    },
+    {
+     "title": "Gerardus Mercator",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Gerardus_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Abraham Ortelius",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Abraham_Ortelius",
+     "selected": true
+    },
+    {
+     "title": "Bản đồ Piri Reis",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_%C4%91%E1%BB%93_Piri_Reis",
+     "selected": true
+    },
+    {
+     "title": "Thời đại Khám phá",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_%C4%91%E1%BA%A1i_Kh%C3%A1m_ph%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Đại Nam nhất thống toàn đồ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Nam_nh%E1%BA%A5t_th%E1%BB%91ng_to%C3%A0n_%C4%91%E1%BB%93",
+     "selected": true
+    },
+    {
+     "title": "Hệ tọa độ địa lý",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/H%E1%BB%87_t%E1%BB%8Da_%C4%91%E1%BB%99_%C4%91%E1%BB%8Ba_l%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Vĩ độ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/V%C4%A9_%C4%91%E1%BB%99",
+     "selected": true
+    },
+    {
+     "title": "Kinh độ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Kinh_%C4%91%E1%BB%99",
+     "selected": true
+    },
+    {
+     "title": "Vĩ tuyến",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/V%C4%A9_tuy%E1%BA%BFn",
+     "selected": true
+    },
+    {
+     "title": "Kinh tuyến",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Kinh_tuy%E1%BA%BFn",
+     "selected": true
+    },
+    {
+     "title": "Kinh tuyến gốc",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Kinh_tuy%E1%BA%BFn_g%E1%BB%91c",
+     "selected": true
+    },
+    {
+     "title": "Xích đạo",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/X%C3%ADch_%C4%91%E1%BA%A1o",
+     "selected": true
+    },
+    {
+     "title": "Chí tuyến Bắc",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ch%C3%AD_tuy%E1%BA%BFn_B%E1%BA%AFc",
+     "selected": true
+    },
+    {
+     "title": "Chí tuyến Nam",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ch%C3%AD_tuy%E1%BA%BFn_Nam",
+     "selected": true
+    },
+    {
+     "title": "Vòng Bắc Cực",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_B%E1%BA%AFc_C%E1%BB%B1c",
+     "selected": true
+    },
+    {
+     "title": "Bắc Cực",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%E1%BA%AFc_C%E1%BB%B1c",
+     "selected": true
+    },
+    {
+     "title": "Nam Cực",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Nam_C%E1%BB%B1c",
+     "selected": true
+    },
+    {
+     "title": "La bàn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/La_b%C3%A0n",
+     "selected": true
+    },
+    {
+     "title": "Phương hướng",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ph%C6%B0%C6%A1ng_h%C6%B0%E1%BB%9Bng",
+     "selected": true
+    },
+    {
+     "title": "Kính lục phân",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/K%C3%ADnh_l%E1%BB%A5c_ph%C3%A2n",
+     "selected": true
+    },
+    {
+     "title": "John Harrison",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/John_Harrison",
+     "selected": true
+    },
+    {
+     "title": "Đường tròn lớn",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_tr%C3%B2n_l%E1%BB%9Bn",
+     "selected": true
+    },
+    {
+     "title": "Múi giờ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/M%C3%BAi_gi%E1%BB%9D",
+     "selected": true
+    },
+    {
+     "title": "Phép chiếu bản đồ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ph%C3%A9p_chi%E1%BA%BFu_b%E1%BA%A3n_%C4%91%E1%BB%93",
+     "selected": true
+    },
+    {
+     "title": "Phép chiếu lập thể",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Ph%C3%A9p_chi%E1%BA%BFu_l%E1%BA%ADp_th%E1%BB%83",
+     "selected": true
+    },
+    {
+     "title": "Trái Đất",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Tr%C3%A1i_%C4%90%E1%BA%A5t",
+     "selected": true
+    },
+    {
+     "title": "Trắc địa",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%AFc_%C4%91%E1%BB%8Ba",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "GLONASS",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/GLONASS",
+     "selected": true
+    },
+    {
+     "title": "Hệ thống định vị Galileo",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_%C4%91%E1%BB%8Bnh_v%E1%BB%8B_Galileo",
+     "selected": true
+    },
+    {
+     "title": "Hệ thống định vị Bắc Đẩu",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_%C4%91%E1%BB%8Bnh_v%E1%BB%8B_B%E1%BA%AFc_%C4%90%E1%BA%A9u",
+     "selected": true
+    },
+    {
+     "title": "Vệ tinh",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/V%E1%BB%87_tinh",
+     "selected": true
+    },
+    {
+     "title": "Hệ thống thông tin địa lý",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_th%C3%B4ng_tin_%C4%91%E1%BB%8Ba_l%C3%BD",
+     "selected": true
+    },
+    {
+     "title": "Viễn thám",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Vi%E1%BB%85n_th%C3%A1m",
+     "selected": true
+    },
+    {
+     "title": "Google Maps",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Google_Maps",
+     "selected": true
+    },
+    {
+     "title": "Google Earth",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/Google_Earth",
+     "selected": true
+    },
+    {
+     "title": "OpenStreetMap",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/OpenStreetMap",
+     "selected": true
+    },
+    {
+     "title": "Bản đồ địa hình",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_%C4%91%E1%BB%93_%C4%91%E1%BB%8Ba_h%C3%ACnh",
+     "selected": true
+    },
+    {
+     "title": "Đường đồng mức",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_%C4%91%E1%BB%93ng_m%E1%BB%A9c",
+     "selected": true
+    },
+    {
+     "title": "Bản đồ địa chất",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_%C4%91%E1%BB%93_%C4%91%E1%BB%8Ba_ch%E1%BA%A5t",
+     "selected": true
+    },
+    {
+     "title": "Hải đồ",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/H%E1%BA%A3i_%C4%91%E1%BB%93",
+     "selected": true
+    },
+    {
+     "title": "Mực nước biển",
+     "language": "vi",
+     "site": "wikipedia",
+     "url": "https://vi.wikipedia.org/wiki/M%E1%BB%B1c_n%C6%B0%E1%BB%9Bc_bi%E1%BB%83n",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Bản đồ và lịch sử",
+     "level": 1,
+     "article_keys": [
+      "vi:title:bản đồ",
+      "vi:title:bản đồ học",
+      "vi:title:địa lý",
+      "vi:title:atlat",
+      "vi:title:quả địa cầu",
+      "vi:title:bản đồ thế giới",
+      "vi:title:claudius ptolemaeus",
+      "vi:title:eratosthenes",
+      "vi:title:anaximandros",
+      "vi:title:gerardus mercator",
+      "vi:title:abraham ortelius",
+      "vi:title:bản đồ piri reis",
+      "vi:title:thời đại khám phá",
+      "vi:title:đại nam nhất thống toàn đồ"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Tọa độ và phương hướng",
+     "level": 1,
+     "article_keys": [
+      "vi:title:hệ tọa độ địa lý",
+      "vi:title:vĩ độ",
+      "vi:title:kinh độ",
+      "vi:title:vĩ tuyến",
+      "vi:title:kinh tuyến",
+      "vi:title:kinh tuyến gốc",
+      "vi:title:xích đạo",
+      "vi:title:chí tuyến bắc",
+      "vi:title:chí tuyến nam",
+      "vi:title:vòng bắc cực",
+      "vi:title:bắc cực",
+      "vi:title:nam cực",
+      "vi:title:la bàn",
+      "vi:title:phương hướng",
+      "vi:title:kính lục phân",
+      "vi:title:john harrison",
+      "vi:title:đường tròn lớn",
+      "vi:title:múi giờ"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Phép chiếu bản đồ",
+     "level": 1,
+     "article_keys": [
+      "vi:title:phép chiếu bản đồ",
+      "vi:title:phép chiếu lập thể",
+      "vi:title:trái đất",
+      "vi:title:trắc địa"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Định vị vệ tinh và bản đồ số",
+     "level": 1,
+     "article_keys": [
+      "vi:title:gps",
+      "vi:title:glonass",
+      "vi:title:hệ thống định vị galileo",
+      "vi:title:hệ thống định vị bắc đẩu",
+      "vi:title:vệ tinh",
+      "vi:title:hệ thống thông tin địa lý",
+      "vi:title:viễn thám",
+      "vi:title:google maps",
+      "vi:title:google earth",
+      "vi:title:openstreetmap",
+      "vi:title:bản đồ địa hình",
+      "vi:title:đường đồng mức",
+      "vi:title:bản đồ địa chất",
+      "vi:title:hải đồ",
+      "vi:title:mực nước biển"
+     ]
+    }
+   ],
+   "article_order": [
+    "vi:title:bản đồ",
+    "vi:title:bản đồ học",
+    "vi:title:địa lý",
+    "vi:title:atlat",
+    "vi:title:quả địa cầu",
+    "vi:title:bản đồ thế giới",
+    "vi:title:claudius ptolemaeus",
+    "vi:title:eratosthenes",
+    "vi:title:anaximandros",
+    "vi:title:gerardus mercator",
+    "vi:title:abraham ortelius",
+    "vi:title:bản đồ piri reis",
+    "vi:title:thời đại khám phá",
+    "vi:title:đại nam nhất thống toàn đồ",
+    "vi:title:hệ tọa độ địa lý",
+    "vi:title:vĩ độ",
+    "vi:title:kinh độ",
+    "vi:title:vĩ tuyến",
+    "vi:title:kinh tuyến",
+    "vi:title:kinh tuyến gốc",
+    "vi:title:xích đạo",
+    "vi:title:chí tuyến bắc",
+    "vi:title:chí tuyến nam",
+    "vi:title:vòng bắc cực",
+    "vi:title:bắc cực",
+    "vi:title:nam cực",
+    "vi:title:la bàn",
+    "vi:title:phương hướng",
+    "vi:title:kính lục phân",
+    "vi:title:john harrison",
+    "vi:title:đường tròn lớn",
+    "vi:title:múi giờ",
+    "vi:title:phép chiếu bản đồ",
+    "vi:title:phép chiếu lập thể",
+    "vi:title:trái đất",
+    "vi:title:trắc địa",
+    "vi:title:gps",
+    "vi:title:glonass",
+    "vi:title:hệ thống định vị galileo",
+    "vi:title:hệ thống định vị bắc đẩu",
+    "vi:title:vệ tinh",
+    "vi:title:hệ thống thông tin địa lý",
+    "vi:title:viễn thám",
+    "vi:title:google maps",
+    "vi:title:google earth",
+    "vi:title:openstreetmap",
+    "vi:title:bản đồ địa hình",
+    "vi:title:đường đồng mức",
+    "vi:title:bản đồ địa chất",
+    "vi:title:hải đồ",
+    "vi:title:mực nước biển"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}

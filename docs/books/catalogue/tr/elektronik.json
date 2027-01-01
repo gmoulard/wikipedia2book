@@ -1,0 +1,1938 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-elektronik",
+   "name": "Elektronik",
+   "book_title": "Elektronik",
+   "book_subtitle": "Elektrondan tümleşik devreye",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Elektronik; yükseltmek, hesaplamak ve iletişim kurmak için elektronların akışını yönetir. Vakum tüpünden transistöre ve tümleşik devreye.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap elektroniği anlatır. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; maddeler burada yeniden seçildi: kentler, internet hizmetleri ve başka uzak konular çıkarıldı; ölçü aletleri, Nikola Tesla ve Claude Shannon gibi öncüler ile ASELSAN, Vestel ve Arçelik eklendi.\n\nKitap on bölümden oluşur. Birinci bölüm elektriğin ve sinyallerin temel kavramlarını verir, ikincisi elektronları ve yarı iletkenleri anlatır. Üçüncü ve dördüncü bölümler dirençten vakum tüpüne, transistöre ve tristöre devre elemanlarını tanıtır. Beşincisi yükseltmeyi, dönüştürmeyi ve ölçmeyi, altıncısı mantık kapılarını ve tümleşik devreleri, yedincisi işlemcileri ve belleği ele alır. Sekizinci bölüm uygulamalara, dokuzuncusu mucitlere, sonuncusu şirketlere ayrılmıştır.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta transistörler, son sayfada diyotlar görülür. Kitap, Tevfik Fikret’in Vikikaynak’ta yer alan “Promete” şiiriyle biter: şair, geleceğin “meçhul elektrikçisi”ne seslenir ve ona gökten ateşi çalan kahramanı örnek gösterir.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Teknik hızla değişir; işlemciler ve şirketlerle ilgili bilgiler eskiyebilir. Şebeke gerilimiyle çalışmak tehlikelidir.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Promete — Tevfik Fikret\n\nKalbinde her dakîka şu ulvî tahassürün\nMinkâr-ı âteşini duy, dâimâ düşün:\nOnlar niçin semâda, niçin ben çukurdayım?\nGülsün neden cihan bana, ben yalnız ağlayım? ...\nYükselmek âsmâna ve gülmek ne tatlı şey!\n\nBir gün şu hastalıklı vatan canlanırsa... Ey\nMüştâk-ı feyz ü nûr olan âtî milletin\nMeçhul elektrikçisi, aktâr-ı fikretin\nYüklen, getir -ne varsa- biraz meskenet-fiken,\nBir parça rûhu, benliği, idrâki besleyen\nEsmar-ı bünye-hîzini; boş durmasın elin.\nGör dâimâ önünde esâtîr-i evvelin\nGökten dehâ-yı nârı çalan kahramânını...\n\nVarsın bulunmasın bilecek nâm-ü şanını.\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Promete",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Elektronik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik",
+     "selected": true
+    },
+    {
+     "title": "Elektronik mühendisliği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_m%C3%BChendisli%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Elektrik mühendisliği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrik_m%C3%BChendisli%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Dijital elektronik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dijital_elektronik",
+     "selected": true
+    },
+    {
+     "title": "Mikroelektronik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mikroelektronik",
+     "selected": true
+    },
+    {
+     "title": "Güç elektroniği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C3%BC%C3%A7_elektroni%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Tüketici elektroniği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/T%C3%BCketici_elektroni%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Gömülü sistem",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C3%B6m%C3%BCl%C3%BC_sistem",
+     "selected": true
+    },
+    {
+     "title": "Kontrol mühendisliği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kontrol_m%C3%BChendisli%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Bilgisayar bilimi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bilgisayar_bilimi",
+     "selected": true
+    },
+    {
+     "title": "Dijital veri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Dijital_veri",
+     "selected": true
+    },
+    {
+     "title": "Analog veri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Analog_veri",
+     "selected": true
+    },
+    {
+     "title": "Elektrik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrik",
+     "selected": true
+    },
+    {
+     "title": "Elektromanyetizma teorisi tarihi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektromanyetizma_teorisi_tarihi",
+     "selected": true
+    },
+    {
+     "title": "Elektrik akımı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrik_ak%C4%B1m%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Gerilim (elektrik)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gerilim_%28elektrik%29",
+     "selected": true
+    },
+    {
+     "title": "Elektrik alanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrik_alan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Elektromanyetizma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektromanyetizma",
+     "selected": true
+    },
+    {
+     "title": "Alternatif akım",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alternatif_ak%C4%B1m",
+     "selected": true
+    },
+    {
+     "title": "Frekans",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Frekans",
+     "selected": true
+    },
+    {
+     "title": "İletkenlik (elektrik)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0letkenlik_%28elektrik%29",
+     "selected": true
+    },
+    {
+     "title": "Elektriksel iletken",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektriksel_iletken",
+     "selected": true
+    },
+    {
+     "title": "Yalıtkan (elektrik)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yal%C4%B1tkan_%28elektrik%29",
+     "selected": true
+    },
+    {
+     "title": "Kapasite (elektrik)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kapasite_%28elektrik%29",
+     "selected": true
+    },
+    {
+     "title": "Öz empedans",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%96z_empedans",
+     "selected": true
+    },
+    {
+     "title": "Admittans",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Admittans",
+     "selected": true
+    },
+    {
+     "title": "İndüktans",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0nd%C3%BCktans",
+     "selected": true
+    },
+    {
+     "title": "Volt",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volt",
+     "selected": true
+    },
+    {
+     "title": "Hertz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hertz",
+     "selected": true
+    },
+    {
+     "title": "Kısa devre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C4%B1sa_devre",
+     "selected": true
+    },
+    {
+     "title": "Ohm kanunu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ohm_kanunu",
+     "selected": true
+    },
+    {
+     "title": "Elektron",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektron",
+     "selected": true
+    },
+    {
+     "title": "Elektron kabuğu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektron_kabu%C4%9Fu",
+     "selected": true
+    },
+    {
+     "title": "Elektron dağılımı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektron_da%C4%9F%C4%B1l%C4%B1m%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Elektronik sembol",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_sembol",
+     "selected": true
+    },
+    {
+     "title": "Elektron ilgisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektron_ilgisi",
+     "selected": true
+    },
+    {
+     "title": "Elektron deliği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektron_deli%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Elektron yakalama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektron_yakalama",
+     "selected": true
+    },
+    {
+     "title": "Kuantum tünelleme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kuantum_t%C3%BCnelleme",
+     "selected": true
+    },
+    {
+     "title": "Kuantum mekaniği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Elektrokimya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrokimya",
+     "selected": true
+    },
+    {
+     "title": "Elektrot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrot",
+     "selected": true
+    },
+    {
+     "title": "Katot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Katot",
+     "selected": true
+    },
+    {
+     "title": "Yarı iletken",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken",
+     "selected": true
+    },
+    {
+     "title": "Doping (yarı iletken)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Doping_%28yar%C4%B1_iletken%29",
+     "selected": true
+    },
+    {
+     "title": "Silisyum",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Silisyum",
+     "selected": true
+    },
+    {
+     "title": "Germanyum",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Germanyum",
+     "selected": true
+    },
+    {
+     "title": "Silisyum dioksit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Silisyum_dioksit",
+     "selected": true
+    },
+    {
+     "title": "Silisyum karbür",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Silisyum_karb%C3%BCr",
+     "selected": true
+    },
+    {
+     "title": "Bakır",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bak%C4%B1r",
+     "selected": true
+    },
+    {
+     "title": "RC devresi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/RC_devresi",
+     "selected": true
+    },
+    {
+     "title": "RLC devresi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/RLC_devresi",
+     "selected": true
+    },
+    {
+     "title": "Elektronik devre elemanları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_devre_elemanlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Direnç (devre elemanı)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Diren%C3%A7_%28devre_eleman%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Elektronik renk kodları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_renk_kodlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Potansiyometre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Potansiyometre",
+     "selected": true
+    },
+    {
+     "title": "Termistör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Termist%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Kondansatör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kondansat%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Süper kapasitör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C3%BCper_kapasit%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "İndüktör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0nd%C3%BCkt%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Baskılı devre kartı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bask%C4%B1l%C4%B1_devre_kart%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Elektrik konnektörü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektrik_konnekt%C3%B6r%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Röle",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/R%C3%B6le",
+     "selected": true
+    },
+    {
+     "title": "Transformatör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Transformat%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Lehimleme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lehimleme",
+     "selected": true
+    },
+    {
+     "title": "Kablo",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kablo",
+     "selected": true
+    },
+    {
+     "title": "Güç kaynağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C3%BC%C3%A7_kayna%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Pil",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pil",
+     "selected": true
+    },
+    {
+     "title": "Şarj edilebilir pil",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C5%9Earj_edilebilir_pil",
+     "selected": true
+    },
+    {
+     "title": "Pil paketi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pil_paketi",
+     "selected": true
+    },
+    {
+     "title": "Vakum tüpü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vakum_t%C3%BCp%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Katot ışını tüpü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Katot_%C4%B1%C5%9F%C4%B1n%C4%B1_t%C3%BCp%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Diyot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Diyot",
+     "selected": true
+    },
+    {
+     "title": "Schottky diyot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Schottky_diyot",
+     "selected": true
+    },
+    {
+     "title": "Zener diyot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Zener_diyot",
+     "selected": true
+    },
+    {
+     "title": "Varaktör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Varakt%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Avalanş diyot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Avalan%C5%9F_diyot",
+     "selected": true
+    },
+    {
+     "title": "ASIC",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/ASIC",
+     "selected": true
+    },
+    {
+     "title": "Gunn diyot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gunn_diyot",
+     "selected": true
+    },
+    {
+     "title": "Transistör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Transist%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Bipolar bağlantı transistörü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bipolar_ba%C4%9Flant%C4%B1_transist%C3%B6r%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Alan etkili transistör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alan_etkili_transist%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Junction Field Effect Transistor",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Junction_Field_Effect_Transistor",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "Transistörlerde darlington bağlantı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Transist%C3%B6rlerde_darlington_ba%C4%9Flant%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "UJT transistorü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/UJT_transistor%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "IGBT",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/IGBT",
+     "selected": true
+    },
+    {
+     "title": "Tristör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Trist%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Triyak",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Triyak",
+     "selected": true
+    },
+    {
+     "title": "Amplifikatör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amplifikat%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "İşlemsel kuvvetlendirici",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9Flemsel_kuvvetlendirici",
+     "selected": true
+    },
+    {
+     "title": "Osilatör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Osilat%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Elektronik filtre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_filtre",
+     "selected": true
+    },
+    {
+     "title": "Sinyal",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinyal",
+     "selected": true
+    },
+    {
+     "title": "Sinyal işleme",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sinyal_i%C5%9Fleme",
+     "selected": true
+    },
+    {
+     "title": "Beyaz gürültü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Beyaz_g%C3%BCr%C3%BClt%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Analog dijital dönüştürücü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Analog_dijital_d%C3%B6n%C3%BC%C5%9Ft%C3%BCr%C3%BCc%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "D.A.C.",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/D.A.C.",
+     "selected": true
+    },
+    {
+     "title": "Sensör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sens%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Ampermetre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ampermetre",
+     "selected": true
+    },
+    {
+     "title": "Voltmetre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Voltmetre",
+     "selected": true
+    },
+    {
+     "title": "Ölçü aleti (elektrik)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%96l%C3%A7%C3%BC_aleti_%28elektrik%29",
+     "selected": true
+    },
+    {
+     "title": "Pens ampermetre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pens_ampermetre",
+     "selected": true
+    },
+    {
+     "title": "Osiloskop",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Osiloskop",
+     "selected": true
+    },
+    {
+     "title": "Avometre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Avometre",
+     "selected": true
+    },
+    {
+     "title": "Boole cebri",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Boole_cebri",
+     "selected": true
+    },
+    {
+     "title": "Mantık kapısı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mant%C4%B1k_kap%C4%B1s%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Diyot-transistör mantığı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Diyot-transist%C3%B6r_mant%C4%B1%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Flip flop",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Flip_flop",
+     "selected": true
+    },
+    {
+     "title": "Tümleşik devre",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/T%C3%BCmle%C5%9Fik_devre",
+     "selected": true
+    },
+    {
+     "title": "Moore yasası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Moore_yasas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Mikro elektro-mekanik sistemler",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mikro_elektro-mekanik_sistemler",
+     "selected": true
+    },
+    {
+     "title": "Elektronik tasarım otomasyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_tasar%C4%B1m_otomasyonu",
+     "selected": true
+    },
+    {
+     "title": "Alanda programlanabilir kapı dizisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alanda_programlanabilir_kap%C4%B1_dizisi",
+     "selected": true
+    },
+    {
+     "title": "Yarı iletken aygıt üretimi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken_ayg%C4%B1t_%C3%BCretimi",
+     "selected": true
+    },
+    {
+     "title": "Wafer",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Wafer",
+     "selected": true
+    },
+    {
+     "title": "Fotolitografi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fotolitografi",
+     "selected": true
+    },
+    {
+     "title": "Mikroişlemci",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci",
+     "selected": true
+    },
+    {
+     "title": "Mikrodenetleyici",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mikrodenetleyici",
+     "selected": true
+    },
+    {
+     "title": "Buyruk kümesi mimarisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Buyruk_k%C3%BCmesi_mimarisi",
+     "selected": true
+    },
+    {
+     "title": "Bilgisayar donanımı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bilgisayar_donan%C4%B1m%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Aritmetik mantık birimi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Aritmetik_mant%C4%B1k_birimi",
+     "selected": true
+    },
+    {
+     "title": "Paralel hesaplama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Paralel_hesaplama",
+     "selected": true
+    },
+    {
+     "title": "Çoklu kullanım",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87oklu_kullan%C4%B1m",
+     "selected": true
+    },
+    {
+     "title": "Çok çekirdekli işlemci",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87ok_%C3%A7ekirdekli_i%C5%9Flemci",
+     "selected": true
+    },
+    {
+     "title": "Dağıtık hesaplama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1t%C4%B1k_hesaplama",
+     "selected": true
+    },
+    {
+     "title": "Grafik işlem birimi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Grafik_i%C5%9Flem_birimi",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "İ386",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0386",
+     "selected": true
+    },
+    {
+     "title": "İ486",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0486",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Intel Core 2",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Intel_Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "Ölçeklenebilir İşlemci Mimarisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%96l%C3%A7eklenebilir_%C4%B0%C5%9Flemci_Mimarisi",
+     "selected": true
+    },
+    {
+     "title": "Bilgisayar veri depolama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bilgisayar_veri_depolama",
+     "selected": true
+    },
+    {
+     "title": "RAM",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/RAM",
+     "selected": true
+    },
+    {
+     "title": "Bilgisayar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bilgisayar",
+     "selected": true
+    },
+    {
+     "title": "Dizüstü bilgisayar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Diz%C3%BCst%C3%BC_bilgisayar",
+     "selected": true
+    },
+    {
+     "title": "Çevresel cihaz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87evresel_cihaz",
+     "selected": true
+    },
+    {
+     "title": "Arduino",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Arduino",
+     "selected": true
+    },
+    {
+     "title": "Raspberry Pi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Raspberry_Pi",
+     "selected": true
+    },
+    {
+     "title": "LED",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/LED",
+     "selected": true
+    },
+    {
+     "title": "LED lamba",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/LED_lamba",
+     "selected": true
+    },
+    {
+     "title": "OLED",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/OLED",
+     "selected": true
+    },
+    {
+     "title": "Lazer diyot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lazer_diyot",
+     "selected": true
+    },
+    {
+     "title": "Optokuplör",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Optokupl%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Fotodiyot",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fotodiyot",
+     "selected": true
+    },
+    {
+     "title": "Güneş pili",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_pili",
+     "selected": true
+    },
+    {
+     "title": "Telekomünikasyon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon",
+     "selected": true
+    },
+    {
+     "title": "Radyo",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Radyo",
+     "selected": true
+    },
+    {
+     "title": "Anten (elektronik)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anten_%28elektronik%29",
+     "selected": true
+    },
+    {
+     "title": "Akıllı telefon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon",
+     "selected": true
+    },
+    {
+     "title": "Elektronik müzik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_m%C3%BCzik",
+     "selected": true
+    },
+    {
+     "title": "Radyo alıcısı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Radyo_al%C4%B1c%C4%B1s%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Televizyon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Televizyon",
+     "selected": true
+    },
+    {
+     "title": "Sıvı kristal ekran",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1_kristal_ekran",
+     "selected": true
+    },
+    {
+     "title": "Robotik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Robotik",
+     "selected": true
+    },
+    {
+     "title": "Elektronik harp",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elektronik_harp",
+     "selected": true
+    },
+    {
+     "title": "Organik elektronik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Organik_elektronik",
+     "selected": true
+    },
+    {
+     "title": "Alessandro Volta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Alessandro_Volta",
+     "selected": true
+    },
+    {
+     "title": "Georg Ohm",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Georg_Ohm",
+     "selected": true
+    },
+    {
+     "title": "Michael Faraday",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Michael_Faraday",
+     "selected": true
+    },
+    {
+     "title": "James Clerk Maxwell",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/James_Clerk_Maxwell",
+     "selected": true
+    },
+    {
+     "title": "Heinrich Hertz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Heinrich_Hertz",
+     "selected": true
+    },
+    {
+     "title": "J. J. Thomson",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/J._J._Thomson",
+     "selected": true
+    },
+    {
+     "title": "Thomas Edison",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Thomas_Edison",
+     "selected": true
+    },
+    {
+     "title": "Nikola Tesla",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nikola_Tesla",
+     "selected": true
+    },
+    {
+     "title": "Guglielmo Marconi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Guglielmo_Marconi",
+     "selected": true
+    },
+    {
+     "title": "Lee de Forest",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lee_de_Forest",
+     "selected": true
+    },
+    {
+     "title": "John Bardeen",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/John_Bardeen",
+     "selected": true
+    },
+    {
+     "title": "Walter Brattain",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Walter_Brattain",
+     "selected": true
+    },
+    {
+     "title": "William Shockley",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/William_Shockley",
+     "selected": true
+    },
+    {
+     "title": "Claude Shannon",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Claude_Shannon",
+     "selected": true
+    },
+    {
+     "title": "Jack Kilby",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Jack_Kilby",
+     "selected": true
+    },
+    {
+     "title": "Robert Noyce",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Robert_Noyce",
+     "selected": true
+    },
+    {
+     "title": "Gordon Earle Moore",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gordon_Earle_Moore",
+     "selected": true
+    },
+    {
+     "title": "Leo Esaki",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Leo_Esaki",
+     "selected": true
+    },
+    {
+     "title": "Bell Labs",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bell_Labs",
+     "selected": true
+    },
+    {
+     "title": "Fairchild Semiconductor",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fairchild_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "AMD",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/AMD",
+     "selected": true
+    },
+    {
+     "title": "Atmel",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Atmel",
+     "selected": true
+    },
+    {
+     "title": "Freescale Semiconductor",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Freescale_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Infineon Technologies",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Infineon_Technologies",
+     "selected": true
+    },
+    {
+     "title": "Micron Technology",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Micron_Technology",
+     "selected": true
+    },
+    {
+     "title": "Motorola",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Motorola",
+     "selected": true
+    },
+    {
+     "title": "National Semiconductor",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/National_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Nvidia",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nvidia",
+     "selected": true
+    },
+    {
+     "title": "NXP Semiconductors",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/NXP_Semiconductors",
+     "selected": true
+    },
+    {
+     "title": "Philips",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Philips",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Renesas Electronics",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Renesas_Electronics",
+     "selected": true
+    },
+    {
+     "title": "Samsung Electronics",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Samsung_Electronics",
+     "selected": true
+    },
+    {
+     "title": "SK Hynix",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/SK_Hynix",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    },
+    {
+     "title": "ASELSAN",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/ASELSAN",
+     "selected": true
+    },
+    {
+     "title": "Vestel",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vestel",
+     "selected": true
+    },
+    {
+     "title": "Arçelik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ar%C3%A7elik",
+     "selected": true
+    },
+    {
+     "title": "Uluslararası Elektroteknik Komisyonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Elektroteknik_Komisyonu",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Elektroniğin ve elektriğin temelleri",
+     "level": 1,
+     "article_keys": [
+      "tr:title:elektronik",
+      "tr:title:elektronik mühendisliği",
+      "tr:title:elektrik mühendisliği",
+      "tr:title:dijital elektronik",
+      "tr:title:mikroelektronik",
+      "tr:title:güç elektroniği",
+      "tr:title:tüketici elektroniği",
+      "tr:title:gömülü sistem",
+      "tr:title:kontrol mühendisliği",
+      "tr:title:bilgisayar bilimi",
+      "tr:title:dijital veri",
+      "tr:title:analog veri",
+      "tr:title:elektrik",
+      "tr:title:elektromanyetizma teorisi tarihi",
+      "tr:title:elektrik akımı",
+      "tr:title:gerilim (elektrik)",
+      "tr:title:elektrik alanı",
+      "tr:title:elektromanyetizma",
+      "tr:title:alternatif akım",
+      "tr:title:frekans",
+      "tr:title:i̇letkenlik (elektrik)",
+      "tr:title:elektriksel iletken",
+      "tr:title:yalıtkan (elektrik)",
+      "tr:title:kapasite (elektrik)",
+      "tr:title:öz empedans",
+      "tr:title:admittans",
+      "tr:title:i̇ndüktans",
+      "tr:title:volt",
+      "tr:title:hertz",
+      "tr:title:kısa devre",
+      "tr:title:ohm kanunu"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Elektronlar ve yarı iletkenler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:elektron",
+      "tr:title:elektron kabuğu",
+      "tr:title:elektron dağılımı",
+      "tr:title:elektronik sembol",
+      "tr:title:elektron ilgisi",
+      "tr:title:elektron deliği",
+      "tr:title:elektron yakalama",
+      "tr:title:kuantum tünelleme",
+      "tr:title:kuantum mekaniği",
+      "tr:title:elektrokimya",
+      "tr:title:elektrot",
+      "tr:title:katot",
+      "tr:title:yarı iletken",
+      "tr:title:doping (yarı iletken)",
+      "tr:title:silisyum",
+      "tr:title:germanyum",
+      "tr:title:silisyum dioksit",
+      "tr:title:silisyum karbür",
+      "tr:title:bakır"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Devreler, elemanlar ve kartlar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:rc devresi",
+      "tr:title:rlc devresi",
+      "tr:title:elektronik devre elemanları",
+      "tr:title:direnç (devre elemanı)",
+      "tr:title:elektronik renk kodları",
+      "tr:title:potansiyometre",
+      "tr:title:termistör",
+      "tr:title:kondansatör",
+      "tr:title:süper kapasitör",
+      "tr:title:i̇ndüktör",
+      "tr:title:baskılı devre kartı",
+      "tr:title:elektrik konnektörü",
+      "tr:title:röle",
+      "tr:title:transformatör",
+      "tr:title:lehimleme",
+      "tr:title:kablo",
+      "tr:title:güç kaynağı",
+      "tr:title:pil",
+      "tr:title:şarj edilebilir pil",
+      "tr:title:pil paketi"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Tüpler, diyotlar, transistörler ve tristörler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:vakum tüpü",
+      "tr:title:katot ışını tüpü",
+      "tr:title:diyot",
+      "tr:title:schottky diyot",
+      "tr:title:zener diyot",
+      "tr:title:varaktör",
+      "tr:title:avalanş diyot",
+      "tr:title:asic",
+      "tr:title:gunn diyot",
+      "tr:title:transistör",
+      "tr:title:bipolar bağlantı transistörü",
+      "tr:title:alan etkili transistör",
+      "tr:title:junction field effect transistor",
+      "tr:title:mosfet",
+      "tr:title:transistörlerde darlington bağlantı",
+      "tr:title:ujt transistorü",
+      "tr:title:igbt",
+      "tr:title:tristör",
+      "tr:title:triyak"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Yükseltmek, dönüştürmek, ölçmek",
+     "level": 1,
+     "article_keys": [
+      "tr:title:amplifikatör",
+      "tr:title:i̇şlemsel kuvvetlendirici",
+      "tr:title:osilatör",
+      "tr:title:elektronik filtre",
+      "tr:title:sinyal",
+      "tr:title:sinyal işleme",
+      "tr:title:beyaz gürültü",
+      "tr:title:analog dijital dönüştürücü",
+      "tr:title:d.a.c.",
+      "tr:title:sensör",
+      "tr:title:ampermetre",
+      "tr:title:voltmetre",
+      "tr:title:ölçü aleti (elektrik)",
+      "tr:title:pens ampermetre",
+      "tr:title:osiloskop",
+      "tr:title:avometre"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Mantık ve tümleşik devreler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:boole cebri",
+      "tr:title:mantık kapısı",
+      "tr:title:diyot-transistör mantığı",
+      "tr:title:cmos",
+      "tr:title:flip flop",
+      "tr:title:tümleşik devre",
+      "tr:title:moore yasası",
+      "tr:title:mikro elektro-mekanik sistemler",
+      "tr:title:elektronik tasarım otomasyonu",
+      "tr:title:alanda programlanabilir kapı dizisi",
+      "tr:title:yarı iletken aygıt üretimi",
+      "tr:title:wafer",
+      "tr:title:fotolitografi"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "İşlemciler, bellek ve bilgisayarlar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:mikroişlemci",
+      "tr:title:mikrodenetleyici",
+      "tr:title:buyruk kümesi mimarisi",
+      "tr:title:bilgisayar donanımı",
+      "tr:title:aritmetik mantık birimi",
+      "tr:title:paralel hesaplama",
+      "tr:title:çoklu kullanım",
+      "tr:title:çok çekirdekli işlemci",
+      "tr:title:dağıtık hesaplama",
+      "tr:title:grafik işlem birimi",
+      "tr:title:intel 4004",
+      "tr:title:i̇386",
+      "tr:title:i̇486",
+      "tr:title:pentium 4",
+      "tr:title:intel core 2",
+      "tr:title:athlon",
+      "tr:title:ölçeklenebilir i̇şlemci mimarisi",
+      "tr:title:bilgisayar veri depolama",
+      "tr:title:ram",
+      "tr:title:bilgisayar",
+      "tr:title:dizüstü bilgisayar",
+      "tr:title:çevresel cihaz",
+      "tr:title:arduino",
+      "tr:title:raspberry pi"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Işık, iletişim ve uygulamalar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:led",
+      "tr:title:led lamba",
+      "tr:title:oled",
+      "tr:title:lazer diyot",
+      "tr:title:optokuplör",
+      "tr:title:fotodiyot",
+      "tr:title:güneş pili",
+      "tr:title:telekomünikasyon",
+      "tr:title:radyo",
+      "tr:title:anten (elektronik)",
+      "tr:title:akıllı telefon",
+      "tr:title:elektronik müzik",
+      "tr:title:radyo alıcısı",
+      "tr:title:televizyon",
+      "tr:title:sıvı kristal ekran",
+      "tr:title:robotik",
+      "tr:title:elektronik harp",
+      "tr:title:organik elektronik"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Mucitler ve bilim insanları",
+     "level": 1,
+     "article_keys": [
+      "tr:title:alessandro volta",
+      "tr:title:georg ohm",
+      "tr:title:michael faraday",
+      "tr:title:james clerk maxwell",
+      "tr:title:heinrich hertz",
+      "tr:title:j. j. thomson",
+      "tr:title:thomas edison",
+      "tr:title:nikola tesla",
+      "tr:title:guglielmo marconi",
+      "tr:title:lee de forest",
+      "tr:title:john bardeen",
+      "tr:title:walter brattain",
+      "tr:title:william shockley",
+      "tr:title:claude shannon",
+      "tr:title:jack kilby",
+      "tr:title:robert noyce",
+      "tr:title:gordon earle moore",
+      "tr:title:leo esaki"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Şirketler ve kurumlar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:bell labs",
+      "tr:title:fairchild semiconductor",
+      "tr:title:ibm",
+      "tr:title:intel",
+      "tr:title:amd",
+      "tr:title:atmel",
+      "tr:title:freescale semiconductor",
+      "tr:title:infineon technologies",
+      "tr:title:micron technology",
+      "tr:title:motorola",
+      "tr:title:national semiconductor",
+      "tr:title:nvidia",
+      "tr:title:nxp semiconductors",
+      "tr:title:philips",
+      "tr:title:qualcomm",
+      "tr:title:renesas electronics",
+      "tr:title:samsung electronics",
+      "tr:title:sk hynix",
+      "tr:title:sony",
+      "tr:title:stmicroelectronics",
+      "tr:title:texas instruments",
+      "tr:title:toshiba",
+      "tr:title:aselsan",
+      "tr:title:vestel",
+      "tr:title:arçelik",
+      "tr:title:uluslararası elektroteknik komisyonu"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:elektronik",
+    "tr:title:elektronik mühendisliği",
+    "tr:title:elektrik mühendisliği",
+    "tr:title:dijital elektronik",
+    "tr:title:mikroelektronik",
+    "tr:title:güç elektroniği",
+    "tr:title:tüketici elektroniği",
+    "tr:title:gömülü sistem",
+    "tr:title:kontrol mühendisliği",
+    "tr:title:bilgisayar bilimi",
+    "tr:title:dijital veri",
+    "tr:title:analog veri",
+    "tr:title:elektrik",
+    "tr:title:elektromanyetizma teorisi tarihi",
+    "tr:title:elektrik akımı",
+    "tr:title:gerilim (elektrik)",
+    "tr:title:elektrik alanı",
+    "tr:title:elektromanyetizma",
+    "tr:title:alternatif akım",
+    "tr:title:frekans",
+    "tr:title:i̇letkenlik (elektrik)",
+    "tr:title:elektriksel iletken",
+    "tr:title:yalıtkan (elektrik)",
+    "tr:title:kapasite (elektrik)",
+    "tr:title:öz empedans",
+    "tr:title:admittans",
+    "tr:title:i̇ndüktans",
+    "tr:title:volt",
+    "tr:title:hertz",
+    "tr:title:kısa devre",
+    "tr:title:ohm kanunu",
+    "tr:title:elektron",
+    "tr:title:elektron kabuğu",
+    "tr:title:elektron dağılımı",
+    "tr:title:elektronik sembol",
+    "tr:title:elektron ilgisi",
+    "tr:title:elektron deliği",
+    "tr:title:elektron yakalama",
+    "tr:title:kuantum tünelleme",
+    "tr:title:kuantum mekaniği",
+    "tr:title:elektrokimya",
+    "tr:title:elektrot",
+    "tr:title:katot",
+    "tr:title:yarı iletken",
+    "tr:title:doping (yarı iletken)",
+    "tr:title:silisyum",
+    "tr:title:germanyum",
+    "tr:title:silisyum dioksit",
+    "tr:title:silisyum karbür",
+    "tr:title:bakır",
+    "tr:title:rc devresi",
+    "tr:title:rlc devresi",
+    "tr:title:elektronik devre elemanları",
+    "tr:title:direnç (devre elemanı)",
+    "tr:title:elektronik renk kodları",
+    "tr:title:potansiyometre",
+    "tr:title:termistör",
+    "tr:title:kondansatör",
+    "tr:title:süper kapasitör",
+    "tr:title:i̇ndüktör",
+    "tr:title:baskılı devre kartı",
+    "tr:title:elektrik konnektörü",
+    "tr:title:röle",
+    "tr:title:transformatör",
+    "tr:title:lehimleme",
+    "tr:title:kablo",
+    "tr:title:güç kaynağı",
+    "tr:title:pil",
+    "tr:title:şarj edilebilir pil",
+    "tr:title:pil paketi",
+    "tr:title:vakum tüpü",
+    "tr:title:katot ışını tüpü",
+    "tr:title:diyot",
+    "tr:title:schottky diyot",
+    "tr:title:zener diyot",
+    "tr:title:varaktör",
+    "tr:title:avalanş diyot",
+    "tr:title:asic",
+    "tr:title:gunn diyot",
+    "tr:title:transistör",
+    "tr:title:bipolar bağlantı transistörü",
+    "tr:title:alan etkili transistör",
+    "tr:title:junction field effect transistor",
+    "tr:title:mosfet",
+    "tr:title:transistörlerde darlington bağlantı",
+    "tr:title:ujt transistorü",
+    "tr:title:igbt",
+    "tr:title:tristör",
+    "tr:title:triyak",
+    "tr:title:amplifikatör",
+    "tr:title:i̇şlemsel kuvvetlendirici",
+    "tr:title:osilatör",
+    "tr:title:elektronik filtre",
+    "tr:title:sinyal",
+    "tr:title:sinyal işleme",
+    "tr:title:beyaz gürültü",
+    "tr:title:analog dijital dönüştürücü",
+    "tr:title:d.a.c.",
+    "tr:title:sensör",
+    "tr:title:ampermetre",
+    "tr:title:voltmetre",
+    "tr:title:ölçü aleti (elektrik)",
+    "tr:title:pens ampermetre",
+    "tr:title:osiloskop",
+    "tr:title:avometre",
+    "tr:title:boole cebri",
+    "tr:title:mantık kapısı",
+    "tr:title:diyot-transistör mantığı",
+    "tr:title:cmos",
+    "tr:title:flip flop",
+    "tr:title:tümleşik devre",
+    "tr:title:moore yasası",
+    "tr:title:mikro elektro-mekanik sistemler",
+    "tr:title:elektronik tasarım otomasyonu",
+    "tr:title:alanda programlanabilir kapı dizisi",
+    "tr:title:yarı iletken aygıt üretimi",
+    "tr:title:wafer",
+    "tr:title:fotolitografi",
+    "tr:title:mikroişlemci",
+    "tr:title:mikrodenetleyici",
+    "tr:title:buyruk kümesi mimarisi",
+    "tr:title:bilgisayar donanımı",
+    "tr:title:aritmetik mantık birimi",
+    "tr:title:paralel hesaplama",
+    "tr:title:çoklu kullanım",
+    "tr:title:çok çekirdekli işlemci",
+    "tr:title:dağıtık hesaplama",
+    "tr:title:grafik işlem birimi",
+    "tr:title:intel 4004",
+    "tr:title:i̇386",
+    "tr:title:i̇486",
+    "tr:title:pentium 4",
+    "tr:title:intel core 2",
+    "tr:title:athlon",
+    "tr:title:ölçeklenebilir i̇şlemci mimarisi",
+    "tr:title:bilgisayar veri depolama",
+    "tr:title:ram",
+    "tr:title:bilgisayar",
+    "tr:title:dizüstü bilgisayar",
+    "tr:title:çevresel cihaz",
+    "tr:title:arduino",
+    "tr:title:raspberry pi",
+    "tr:title:led",
+    "tr:title:led lamba",
+    "tr:title:oled",
+    "tr:title:lazer diyot",
+    "tr:title:optokuplör",
+    "tr:title:fotodiyot",
+    "tr:title:güneş pili",
+    "tr:title:telekomünikasyon",
+    "tr:title:radyo",
+    "tr:title:anten (elektronik)",
+    "tr:title:akıllı telefon",
+    "tr:title:elektronik müzik",
+    "tr:title:radyo alıcısı",
+    "tr:title:televizyon",
+    "tr:title:sıvı kristal ekran",
+    "tr:title:robotik",
+    "tr:title:elektronik harp",
+    "tr:title:organik elektronik",
+    "tr:title:alessandro volta",
+    "tr:title:georg ohm",
+    "tr:title:michael faraday",
+    "tr:title:james clerk maxwell",
+    "tr:title:heinrich hertz",
+    "tr:title:j. j. thomson",
+    "tr:title:thomas edison",
+    "tr:title:nikola tesla",
+    "tr:title:guglielmo marconi",
+    "tr:title:lee de forest",
+    "tr:title:john bardeen",
+    "tr:title:walter brattain",
+    "tr:title:william shockley",
+    "tr:title:claude shannon",
+    "tr:title:jack kilby",
+    "tr:title:robert noyce",
+    "tr:title:gordon earle moore",
+    "tr:title:leo esaki",
+    "tr:title:bell labs",
+    "tr:title:fairchild semiconductor",
+    "tr:title:ibm",
+    "tr:title:intel",
+    "tr:title:amd",
+    "tr:title:atmel",
+    "tr:title:freescale semiconductor",
+    "tr:title:infineon technologies",
+    "tr:title:micron technology",
+    "tr:title:motorola",
+    "tr:title:national semiconductor",
+    "tr:title:nvidia",
+    "tr:title:nxp semiconductors",
+    "tr:title:philips",
+    "tr:title:qualcomm",
+    "tr:title:renesas electronics",
+    "tr:title:samsung electronics",
+    "tr:title:sk hynix",
+    "tr:title:sony",
+    "tr:title:stmicroelectronics",
+    "tr:title:texas instruments",
+    "tr:title:toshiba",
+    "tr:title:aselsan",
+    "tr:title:vestel",
+    "tr:title:arçelik",
+    "tr:title:uluslararası elektroteknik komisyonu"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}

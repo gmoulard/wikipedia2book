@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3ATomcsy%2FK%25C3%25B6nyvek%2FT%25C3%25A9li_Olimpia"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/St_Moritz_Muottas.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Téli Olimpia</h4><p class="sub">Sportágak és érmesek</p><p class="note">A téli olimpiai játékok, olimpiáról olimpiára.</p><p class="note count">200 szócikk</p><p class="note"><a href="https://hu.wikipedia.org/wiki/Szerkeszt%C5%91:Tomcsy/K%C3%B6nyvek/T%C3%A9li_Olimpia">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3ATomcsy%2FK%25C3%25B6nyvek%2FT%25C3%25A9li_Olimpia">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fkosarlabda.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Kosárlabda</h4><p class="sub">A szabályoktól az NBA-ig és a nagy tornákig</p><p class="note">A kosárlabda 1891-ben született egy amerikai tornateremben, és világsporttá vált. A játék, az NBA, a nagy játékosok, a tornák és a magyar kosárlabda.</p><p class="note count">73 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fkosarlabda.json">Megnyitás</a><a class="yaml" href="catalogue/hu/kosarlabda.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.

@@ -1,0 +1,704 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-rock",
+   "name": "Le rock",
+   "book_title": "Le rock",
+   "book_subtitle": "Des pionniers au métal",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Né dans l'Amérique des années 1950, le rock a changé la musique, la mode et la jeunesse. Des pionniers aux groupes de métal, voici ses courants et ses figures.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte le rock, de ses sources noires et blanches aux formes les plus lourdes, à travers des courants, des groupes et des artistes. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent dans le temps. Le premier présente les racines et les instruments. Le deuxième réunit les pionniers américains. Le troisième traverse les années 1960, avec les Beatles, Dylan et Woodstock. Le quatrième suit le rock progressif, le hard rock et le punk. Le cinquième est consacré au métal, et le dernier aux vagues suivantes, jusqu'à la France.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la scène du festival de Woodstock, et la dernière page Chuck Berry en 1957. La conclusion est « À la musique », d’Arthur Rimbaud, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le rock anglo-saxon domine ce choix, et de très nombreux groupes importants manquent. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "À la musique — Arthur Rimbaud\n\nSur la place taillée en mesquines pelouses,\nSquare où tout est correct, les arbres et les fleurs,\nTous les bourgeois poussifs qu’étranglent les chaleurs\nPortent, les jeudis soirs, leurs bêtises jalouses.\n\nUn orchestre guerrier, au milieu du jardin,\nBalance ses schakos dans la Valse des fifres :\nOn voit, aux premiers rangs, parader le gandin,\nLes notaires montrent leurs breloques à chiffres :\n\nDes rentiers à lorgnons soulignent tous les couacs ;\nLes gros bureaux bouffis traînent leurs grosses dames,\nAuprès desquelles vont, officieux cornacs,\nCelles dont les volants ont des airs de réclames ;\n\nSur les bancs verts, des clubs d’épiciers retraités\nQui tisonnent le sable avec leur canne à pomme,\nFort sérieusement discutent des traités,\nPuis prisent en argent, mieux que monsieur Prud’homme !\n\nÉtalant sur un banc les rondeurs de ses reins,\nUn bourgeois bienheureux, à bedaine flamande,\nSavoure, s’abîmant en des rêves divins,\nLa musique française et la pipe allemande !\n\nAu bord des gazons frais ricanent les voyous ;\nEt, rendus amoureux par le chant des trombones,\nTrès naïfs, et fumant des roses, des pioupious\nCaressent les bébés pour enjôler les bonnes…\n\n— Moi, je suis, débraillé comme un étudiant,\nSous les marronniers verts, les alertes fillettes :\nElles le savent bien, et tournent en riant,\nVers moi, leurs yeux tout pleins de choses indiscrètes.\n\nJe ne dis pas un mot : je regarde toujours\nLa chair de leurs cous blancs brodés de mèches folles ;\nJe suis, sous le corsage et les frêles atours,\nLe dos divin après la courbe des épaules…\n\nJe cherche la bottine… et je vais jusqu’aux bas ;\nJe reconstruis le corps, brûlé de belles fièvres.\nElles me trouvent drôle et se parlent tout bas…\n— Et je sens les baisers qui me viennent aux lèvres…\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_(Rimbaud)/%C3%A9d._Vanier%2C_1895/%C3%80_la_musique",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Rock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rock",
+     "selected": true
+    },
+    {
+     "title": "Rock 'n' roll",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rock_%27n%27_roll",
+     "selected": true
+    },
+    {
+     "title": "Blues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blues",
+     "selected": true
+    },
+    {
+     "title": "Rhythm and blues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhythm_and_blues",
+     "selected": true
+    },
+    {
+     "title": "Musique country",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_country",
+     "selected": true
+    },
+    {
+     "title": "Rockabilly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rockabilly",
+     "selected": true
+    },
+    {
+     "title": "Guitare électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Amplificateur pour guitare électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amplificateur_pour_guitare_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Groupe musical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_musical",
+     "selected": true
+    },
+    {
+     "title": "Chuck Berry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chuck_Berry",
+     "selected": true
+    },
+    {
+     "title": "Little Richard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Little_Richard",
+     "selected": true
+    },
+    {
+     "title": "Elvis Presley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elvis_Presley",
+     "selected": true
+    },
+    {
+     "title": "Buddy Holly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buddy_Holly",
+     "selected": true
+    },
+    {
+     "title": "Jerry Lee Lewis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jerry_Lee_Lewis",
+     "selected": true
+    },
+    {
+     "title": "Bill Haley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bill_Haley",
+     "selected": true
+    },
+    {
+     "title": "Fats Domino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fats_Domino",
+     "selected": true
+    },
+    {
+     "title": "Gene Vincent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gene_Vincent",
+     "selected": true
+    },
+    {
+     "title": "Bo Diddley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bo_Diddley",
+     "selected": true
+    },
+    {
+     "title": "British Invasion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/British_Invasion",
+     "selected": true
+    },
+    {
+     "title": "The Beatles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Beatles",
+     "selected": true
+    },
+    {
+     "title": "The Rolling Stones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Rolling_Stones",
+     "selected": true
+    },
+    {
+     "title": "The Who",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Who",
+     "selected": true
+    },
+    {
+     "title": "The Kinks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Kinks",
+     "selected": true
+    },
+    {
+     "title": "Bob Dylan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bob_Dylan",
+     "selected": true
+    },
+    {
+     "title": "The Beach Boys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Beach_Boys",
+     "selected": true
+    },
+    {
+     "title": "The Doors",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Doors",
+     "selected": true
+    },
+    {
+     "title": "Jimi Hendrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jimi_Hendrix",
+     "selected": true
+    },
+    {
+     "title": "Janis Joplin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Janis_Joplin",
+     "selected": true
+    },
+    {
+     "title": "Rock psychédélique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rock_psych%C3%A9d%C3%A9lique",
+     "selected": true
+    },
+    {
+     "title": "Festival de Woodstock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_de_Woodstock",
+     "selected": true
+    },
+    {
+     "title": "Rock progressif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rock_progressif",
+     "selected": true
+    },
+    {
+     "title": "Pink Floyd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pink_Floyd",
+     "selected": true
+    },
+    {
+     "title": "Genesis (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Genesis_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Hard rock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hard_rock",
+     "selected": true
+    },
+    {
+     "title": "Led Zeppelin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Led_Zeppelin",
+     "selected": true
+    },
+    {
+     "title": "Deep Purple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deep_Purple",
+     "selected": true
+    },
+    {
+     "title": "AC/DC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/AC/DC",
+     "selected": true
+    },
+    {
+     "title": "Queen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queen",
+     "selected": true
+    },
+    {
+     "title": "David Bowie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Bowie",
+     "selected": true
+    },
+    {
+     "title": "Glam rock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glam_rock",
+     "selected": true
+    },
+    {
+     "title": "Punk rock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Punk_rock",
+     "selected": true
+    },
+    {
+     "title": "Sex Pistols",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sex_Pistols",
+     "selected": true
+    },
+    {
+     "title": "The Clash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Clash",
+     "selected": true
+    },
+    {
+     "title": "Ramones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ramones",
+     "selected": true
+    },
+    {
+     "title": "Metal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Metal",
+     "selected": true
+    },
+    {
+     "title": "Black Sabbath",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Black_Sabbath",
+     "selected": true
+    },
+    {
+     "title": "Judas Priest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Judas_Priest",
+     "selected": true
+    },
+    {
+     "title": "Iron Maiden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iron_Maiden",
+     "selected": true
+    },
+    {
+     "title": "Motörhead",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mot%C3%B6rhead",
+     "selected": true
+    },
+    {
+     "title": "Thrash metal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thrash_metal",
+     "selected": true
+    },
+    {
+     "title": "Metallica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Metallica",
+     "selected": true
+    },
+    {
+     "title": "Slayer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Slayer",
+     "selected": true
+    },
+    {
+     "title": "Death metal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Death_metal",
+     "selected": true
+    },
+    {
+     "title": "Black metal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Black_metal",
+     "selected": true
+    },
+    {
+     "title": "Scorpions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scorpions",
+     "selected": true
+    },
+    {
+     "title": "New wave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/New_wave",
+     "selected": true
+    },
+    {
+     "title": "The Police",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Police",
+     "selected": true
+    },
+    {
+     "title": "U2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/U2",
+     "selected": true
+    },
+    {
+     "title": "The Cure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Cure",
+     "selected": true
+    },
+    {
+     "title": "Rock alternatif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rock_alternatif",
+     "selected": true
+    },
+    {
+     "title": "Grunge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grunge",
+     "selected": true
+    },
+    {
+     "title": "Nirvana (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nirvana_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Pearl Jam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pearl_Jam",
+     "selected": true
+    },
+    {
+     "title": "Radiohead",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiohead",
+     "selected": true
+    },
+    {
+     "title": "Oasis (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oasis_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Rock français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rock_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Téléphone (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Johnny Hallyday",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johnny_Hallyday",
+     "selected": true
+    },
+    {
+     "title": "Trust (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trust_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Noir Désir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noir_D%C3%A9sir",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les racines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rock",
+      "fr:title:rock 'n' roll",
+      "fr:title:blues",
+      "fr:title:rhythm and blues",
+      "fr:title:musique country",
+      "fr:title:rockabilly",
+      "fr:title:guitare électrique",
+      "fr:title:amplificateur pour guitare électrique",
+      "fr:title:groupe musical"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les pionniers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chuck berry",
+      "fr:title:little richard",
+      "fr:title:elvis presley",
+      "fr:title:buddy holly",
+      "fr:title:jerry lee lewis",
+      "fr:title:bill haley",
+      "fr:title:fats domino",
+      "fr:title:gene vincent",
+      "fr:title:bo diddley"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les années 1960",
+     "level": 1,
+     "article_keys": [
+      "fr:title:british invasion",
+      "fr:title:the beatles",
+      "fr:title:the rolling stones",
+      "fr:title:the who",
+      "fr:title:the kinks",
+      "fr:title:bob dylan",
+      "fr:title:the beach boys",
+      "fr:title:the doors",
+      "fr:title:jimi hendrix",
+      "fr:title:janis joplin",
+      "fr:title:rock psychédélique",
+      "fr:title:festival de woodstock"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les années 1970",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rock progressif",
+      "fr:title:pink floyd",
+      "fr:title:genesis (groupe)",
+      "fr:title:hard rock",
+      "fr:title:led zeppelin",
+      "fr:title:deep purple",
+      "fr:title:ac/dc",
+      "fr:title:queen",
+      "fr:title:david bowie",
+      "fr:title:glam rock",
+      "fr:title:punk rock",
+      "fr:title:sex pistols",
+      "fr:title:the clash",
+      "fr:title:ramones"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Le métal",
+     "level": 1,
+     "article_keys": [
+      "fr:title:metal",
+      "fr:title:black sabbath",
+      "fr:title:judas priest",
+      "fr:title:iron maiden",
+      "fr:title:motörhead",
+      "fr:title:thrash metal",
+      "fr:title:metallica",
+      "fr:title:slayer",
+      "fr:title:death metal",
+      "fr:title:black metal",
+      "fr:title:scorpions"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Nouvelles vagues et héritiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:new wave",
+      "fr:title:the police",
+      "fr:title:u2",
+      "fr:title:the cure",
+      "fr:title:rock alternatif",
+      "fr:title:grunge",
+      "fr:title:nirvana (groupe)",
+      "fr:title:pearl jam",
+      "fr:title:radiohead",
+      "fr:title:oasis (groupe)",
+      "fr:title:rock français",
+      "fr:title:téléphone (groupe)",
+      "fr:title:johnny hallyday",
+      "fr:title:trust (groupe)",
+      "fr:title:noir désir"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:rock",
+    "fr:title:rock 'n' roll",
+    "fr:title:blues",
+    "fr:title:rhythm and blues",
+    "fr:title:musique country",
+    "fr:title:rockabilly",
+    "fr:title:guitare électrique",
+    "fr:title:amplificateur pour guitare électrique",
+    "fr:title:groupe musical",
+    "fr:title:chuck berry",
+    "fr:title:little richard",
+    "fr:title:elvis presley",
+    "fr:title:buddy holly",
+    "fr:title:jerry lee lewis",
+    "fr:title:bill haley",
+    "fr:title:fats domino",
+    "fr:title:gene vincent",
+    "fr:title:bo diddley",
+    "fr:title:british invasion",
+    "fr:title:the beatles",
+    "fr:title:the rolling stones",
+    "fr:title:the who",
+    "fr:title:the kinks",
+    "fr:title:bob dylan",
+    "fr:title:the beach boys",
+    "fr:title:the doors",
+    "fr:title:jimi hendrix",
+    "fr:title:janis joplin",
+    "fr:title:rock psychédélique",
+    "fr:title:festival de woodstock",
+    "fr:title:rock progressif",
+    "fr:title:pink floyd",
+    "fr:title:genesis (groupe)",
+    "fr:title:hard rock",
+    "fr:title:led zeppelin",
+    "fr:title:deep purple",
+    "fr:title:ac/dc",
+    "fr:title:queen",
+    "fr:title:david bowie",
+    "fr:title:glam rock",
+    "fr:title:punk rock",
+    "fr:title:sex pistols",
+    "fr:title:the clash",
+    "fr:title:ramones",
+    "fr:title:metal",
+    "fr:title:black sabbath",
+    "fr:title:judas priest",
+    "fr:title:iron maiden",
+    "fr:title:motörhead",
+    "fr:title:thrash metal",
+    "fr:title:metallica",
+    "fr:title:slayer",
+    "fr:title:death metal",
+    "fr:title:black metal",
+    "fr:title:scorpions",
+    "fr:title:new wave",
+    "fr:title:the police",
+    "fr:title:u2",
+    "fr:title:the cure",
+    "fr:title:rock alternatif",
+    "fr:title:grunge",
+    "fr:title:nirvana (groupe)",
+    "fr:title:pearl jam",
+    "fr:title:radiohead",
+    "fr:title:oasis (groupe)",
+    "fr:title:rock français",
+    "fr:title:téléphone (groupe)",
+    "fr:title:johnny hallyday",
+    "fr:title:trust (groupe)",
+    "fr:title:noir désir"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Woodstock_redmond_stage.JPG",
+    "title": "Woodstock_redmond_stage.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chuck_Berry_1957.jpg",
+    "title": "Chuck_Berry_1957.jpg"
+   }
+  }
+ ]
+}

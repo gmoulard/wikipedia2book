@@ -140,5 +140,6 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.30.0  | 2026-12-30 | GMoulard  | Editing step: the "Simple / Extended" switch is next to the "Prepare the book" title, on the same line, phones included. "Extended" shows all the settings at once, with no collapsed block; settings that have no effect with the current choices stay displayed, greyed out (TODO-22dec26-04:40-940). |
 | 1.30.1  | 2026-12-30 | GMoulard  | Top bar: it no longer overflows nor grows taller on tablets and narrow windows; up to 960 px wide, "Open" and "Save" show only their icon. |
 | 1.31.0  | 2026-12-31 | GMoulard  | A link to a PDF opened in a browser or in the Android application shows a page with the generation steps, then downloads the PDF, instead of a blank page or the start screen; `progress=1` gives the same steps to API clients. |
+| 1.32.0  | 2027-01-01 | GMoulard  | Home page easier to find with a search engine: one address per language (`/?lang=es`), a clear title, a description, who the service is for, three books to open, and a preview when the link is shared. New `/sitemap.xml` and `/robots.txt`. |
 
 End of the document

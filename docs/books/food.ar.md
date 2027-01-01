@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D9%2583%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25A7%25D9%2584%25D8%25B7%25D8%25A8%25D8%25AE"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ويكي الكتب</span><h4>كتاب الطبخ</h4><p class="sub">وصفات عربية ومتنوعة</p><p class="note">وصفات من الحلويات والأطباق الرئيسية والمخللات.</p><p class="note count">59 صفحةً</p><p class="note"><a href="https://ar.wikibooks.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%B7%D8%A8%D8%AE">الصفحة الأصلية والمؤلفون ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D9%2583%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25A7%25D9%2584%25D8%25B7%25D8%25A8%25D8%25AE">فتح</a></p></div>
 </div>
 
+## الكتب المولَّدة
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Far%2Fal-matbakh-al-itali.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">مولَّد (MCP)</span><h4>المطبخ الإيطالي</h4><p class="sub">الأطعمة والمشروبات: المعكرونة والبيتزا والجبن والتيراميسو…</p><p class="note">من موائد روما القديمة إلى مطاعم البيتزا اليوم: المعكرونة وصلصاتها، والخبز، والأجبان، ونكهات الأقاليم، والحلويات والقهوة.</p><p class="note count">159 مقالةً · 1 مجلد</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Far%2Fal-matbakh-al-itali.json">فتح</a><a class="yaml" href="catalogue/ar/al-matbakh-al-itali.yaml">YAML</a></p></div>
+</div>
+
 الصور: ويكيميديا كومنز وويكيبيديا؛ راجع صفحة كل ملف لمعرفة المؤلف والترخيص. نصوص المقالات: CC BY-SA 4.0.

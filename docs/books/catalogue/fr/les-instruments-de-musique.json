@@ -1,0 +1,650 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-instruments-de-musique",
+   "name": "Les instruments de musique",
+   "book_title": "Les instruments de musique",
+   "book_subtitle": "Cordes, vents et percussions",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Frapper, souffler, pincer ou frotter : toutes les cultures ont fabriqué des objets qui chantent. Voici les grandes familles d'instruments et leurs représentants.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre passe en revue des instruments très différents, rangés selon la manière dont ils produisent le son. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier explique les familles, la fabrication et l'acoustique. Le deuxième réunit les cordes, frottées ou pincées, le troisième les claviers. Le quatrième présente les bois et d'autres instruments à souffle, le cinquième les cuivres. Le dernier fait entendre les percussions, de la timbale au gamelan.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des détails d'un violon, et la dernière page un quatuor de saxophones. La conclusion est « Chanson d’automne », de Paul Verlaine, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Des milliers d'instruments traditionnels existent : seuls quelques-uns sont ici, surtout ceux que l'on rencontre en Europe. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins. Vous pouvez aussi n'en garder qu'un chapitre, pour un livre plus court.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Chanson d’automne — Paul Verlaine\n\nLes sanglots longs\nDes violons\nDe l’automne\nBlessent mon cœur\nD’une langueur\nMonotone.\n\nTout suffocant\nEt blême, quand\nSonne l’heure,\nJe me souviens\nDes jours anciens\nEt je pleure ;\n\nEt je m’en vais\nAu vent mauvais\nQui m’emporte\nDeçà, delà,\nPareil à la\nFeuille morte.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A8mes_saturniens/Chanson_d%E2%80%99automne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Instrument de musique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instrument_de_musique",
+     "selected": true
+    },
+    {
+     "title": "Organologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organologie",
+     "selected": true
+    },
+    {
+     "title": "Système Hornbostel-Sachs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_Hornbostel-Sachs",
+     "selected": true
+    },
+    {
+     "title": "Instrument à cordes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instrument_%C3%A0_cordes",
+     "selected": true
+    },
+    {
+     "title": "Instrument à vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instrument_%C3%A0_vent",
+     "selected": true
+    },
+    {
+     "title": "Instrument de percussion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instrument_de_percussion",
+     "selected": true
+    },
+    {
+     "title": "Lutherie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutherie",
+     "selected": true
+    },
+    {
+     "title": "Acoustique musicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acoustique_musicale",
+     "selected": true
+    },
+    {
+     "title": "Orchestre symphonique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orchestre_symphonique",
+     "selected": true
+    },
+    {
+     "title": "Diapason",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diapason",
+     "selected": true
+    },
+    {
+     "title": "Violon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violon",
+     "selected": true
+    },
+    {
+     "title": "Alto (instrument à cordes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alto_%28instrument_%C3%A0_cordes%29",
+     "selected": true
+    },
+    {
+     "title": "Violoncelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violoncelle",
+     "selected": true
+    },
+    {
+     "title": "Contrebasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contrebasse",
+     "selected": true
+    },
+    {
+     "title": "Guitare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare",
+     "selected": true
+    },
+    {
+     "title": "Harpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpe",
+     "selected": true
+    },
+    {
+     "title": "Luth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luth",
+     "selected": true
+    },
+    {
+     "title": "Mandoline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandoline",
+     "selected": true
+    },
+    {
+     "title": "Banjo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banjo",
+     "selected": true
+    },
+    {
+     "title": "Sitar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sitar",
+     "selected": true
+    },
+    {
+     "title": "Erhu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erhu",
+     "selected": true
+    },
+    {
+     "title": "Vielle à roue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vielle_%C3%A0_roue",
+     "selected": true
+    },
+    {
+     "title": "Cithare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cithare",
+     "selected": true
+    },
+    {
+     "title": "Piano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano",
+     "selected": true
+    },
+    {
+     "title": "Orgue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orgue",
+     "selected": true
+    },
+    {
+     "title": "Clavecin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clavecin",
+     "selected": true
+    },
+    {
+     "title": "Accordéon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accord%C3%A9on",
+     "selected": true
+    },
+    {
+     "title": "Célesta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9lesta",
+     "selected": true
+    },
+    {
+     "title": "Harmonium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harmonium",
+     "selected": true
+    },
+    {
+     "title": "Flûte traversière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fl%C3%BBte_traversi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Flûte à bec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fl%C3%BBte_%C3%A0_bec",
+     "selected": true
+    },
+    {
+     "title": "Hautbois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hautbois",
+     "selected": true
+    },
+    {
+     "title": "Clarinette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clarinette",
+     "selected": true
+    },
+    {
+     "title": "Basson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basson",
+     "selected": true
+    },
+    {
+     "title": "Saxophone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saxophone",
+     "selected": true
+    },
+    {
+     "title": "Cornemuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornemuse",
+     "selected": true
+    },
+    {
+     "title": "Flûte de Pan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fl%C3%BBte_de_Pan",
+     "selected": true
+    },
+    {
+     "title": "Harmonica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harmonica",
+     "selected": true
+    },
+    {
+     "title": "Didjeridoo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Didjeridoo",
+     "selected": true
+    },
+    {
+     "title": "Cuivres (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuivres_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Trompette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trompette",
+     "selected": true
+    },
+    {
+     "title": "Cor (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cor_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Trombone (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trombone_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Tuba (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tuba_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Cornet à pistons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornet_%C3%A0_pistons",
+     "selected": true
+    },
+    {
+     "title": "Clairon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clairon",
+     "selected": true
+    },
+    {
+     "title": "Soubassophone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soubassophone",
+     "selected": true
+    },
+    {
+     "title": "Cor des Alpes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cor_des_Alpes",
+     "selected": true
+    },
+    {
+     "title": "Timbales (musique classique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Timbales_%28musique_classique%29",
+     "selected": true
+    },
+    {
+     "title": "Tambour (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tambour_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Caisse claire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caisse_claire",
+     "selected": true
+    },
+    {
+     "title": "Grosse caisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grosse_caisse",
+     "selected": true
+    },
+    {
+     "title": "Batterie (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batterie_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Cymbale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cymbale",
+     "selected": true
+    },
+    {
+     "title": "Xylophone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xylophone",
+     "selected": true
+    },
+    {
+     "title": "Marimba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marimba",
+     "selected": true
+    },
+    {
+     "title": "Vibraphone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vibraphone",
+     "selected": true
+    },
+    {
+     "title": "Triangle (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triangle_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Gong (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gong_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Djembé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Djemb%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Tabla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tabla",
+     "selected": true
+    },
+    {
+     "title": "Castagnettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castagnettes",
+     "selected": true
+    },
+    {
+     "title": "Gamelan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gamelan",
+     "selected": true
+    },
+    {
+     "title": "Cloche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cloche",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les familles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:instrument de musique",
+      "fr:title:organologie",
+      "fr:title:système hornbostel-sachs",
+      "fr:title:instrument à cordes",
+      "fr:title:instrument à vent",
+      "fr:title:instrument de percussion",
+      "fr:title:lutherie",
+      "fr:title:acoustique musicale",
+      "fr:title:orchestre symphonique",
+      "fr:title:diapason"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Cordes frottées et pincées",
+     "level": 1,
+     "article_keys": [
+      "fr:title:violon",
+      "fr:title:alto (instrument à cordes)",
+      "fr:title:violoncelle",
+      "fr:title:contrebasse",
+      "fr:title:guitare",
+      "fr:title:harpe",
+      "fr:title:luth",
+      "fr:title:mandoline",
+      "fr:title:banjo",
+      "fr:title:sitar",
+      "fr:title:erhu",
+      "fr:title:vielle à roue",
+      "fr:title:cithare"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Claviers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:piano",
+      "fr:title:orgue",
+      "fr:title:clavecin",
+      "fr:title:accordéon",
+      "fr:title:célesta",
+      "fr:title:harmonium"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les bois",
+     "level": 1,
+     "article_keys": [
+      "fr:title:flûte traversière",
+      "fr:title:flûte à bec",
+      "fr:title:hautbois",
+      "fr:title:clarinette",
+      "fr:title:basson",
+      "fr:title:saxophone",
+      "fr:title:cornemuse",
+      "fr:title:flûte de pan",
+      "fr:title:harmonica",
+      "fr:title:didjeridoo"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les cuivres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuivres (musique)",
+      "fr:title:trompette",
+      "fr:title:cor (instrument)",
+      "fr:title:trombone (instrument)",
+      "fr:title:tuba (instrument)",
+      "fr:title:cornet à pistons",
+      "fr:title:clairon",
+      "fr:title:soubassophone",
+      "fr:title:cor des alpes"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Percussions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:timbales (musique classique)",
+      "fr:title:tambour (instrument)",
+      "fr:title:caisse claire",
+      "fr:title:grosse caisse",
+      "fr:title:batterie (instrument)",
+      "fr:title:cymbale",
+      "fr:title:xylophone",
+      "fr:title:marimba",
+      "fr:title:vibraphone",
+      "fr:title:triangle (instrument)",
+      "fr:title:gong (instrument)",
+      "fr:title:djembé",
+      "fr:title:tabla",
+      "fr:title:castagnettes",
+      "fr:title:gamelan",
+      "fr:title:cloche"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:instrument de musique",
+    "fr:title:organologie",
+    "fr:title:système hornbostel-sachs",
+    "fr:title:instrument à cordes",
+    "fr:title:instrument à vent",
+    "fr:title:instrument de percussion",
+    "fr:title:lutherie",
+    "fr:title:acoustique musicale",
+    "fr:title:orchestre symphonique",
+    "fr:title:diapason",
+    "fr:title:violon",
+    "fr:title:alto (instrument à cordes)",
+    "fr:title:violoncelle",
+    "fr:title:contrebasse",
+    "fr:title:guitare",
+    "fr:title:harpe",
+    "fr:title:luth",
+    "fr:title:mandoline",
+    "fr:title:banjo",
+    "fr:title:sitar",
+    "fr:title:erhu",
+    "fr:title:vielle à roue",
+    "fr:title:cithare",
+    "fr:title:piano",
+    "fr:title:orgue",
+    "fr:title:clavecin",
+    "fr:title:accordéon",
+    "fr:title:célesta",
+    "fr:title:harmonium",
+    "fr:title:flûte traversière",
+    "fr:title:flûte à bec",
+    "fr:title:hautbois",
+    "fr:title:clarinette",
+    "fr:title:basson",
+    "fr:title:saxophone",
+    "fr:title:cornemuse",
+    "fr:title:flûte de pan",
+    "fr:title:harmonica",
+    "fr:title:didjeridoo",
+    "fr:title:cuivres (musique)",
+    "fr:title:trompette",
+    "fr:title:cor (instrument)",
+    "fr:title:trombone (instrument)",
+    "fr:title:tuba (instrument)",
+    "fr:title:cornet à pistons",
+    "fr:title:clairon",
+    "fr:title:soubassophone",
+    "fr:title:cor des alpes",
+    "fr:title:timbales (musique classique)",
+    "fr:title:tambour (instrument)",
+    "fr:title:caisse claire",
+    "fr:title:grosse caisse",
+    "fr:title:batterie (instrument)",
+    "fr:title:cymbale",
+    "fr:title:xylophone",
+    "fr:title:marimba",
+    "fr:title:vibraphone",
+    "fr:title:triangle (instrument)",
+    "fr:title:gong (instrument)",
+    "fr:title:djembé",
+    "fr:title:tabla",
+    "fr:title:castagnettes",
+    "fr:title:gamelan",
+    "fr:title:cloche"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Violin_Details.jpg",
+    "title": "Violin_Details.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Saxophone_quartet.jpg",
+    "title": "Saxophone_quartet.jpg"
+   }
+  }
+ ]
+}

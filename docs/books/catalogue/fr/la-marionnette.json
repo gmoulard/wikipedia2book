@@ -1,0 +1,497 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-marionnette",
+   "name": "La marionnette",
+   "book_title": "La marionnette",
+   "book_subtitle": "Traditions du monde",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Au bout d'un fil, d'une tige ou d'une main, un morceau de bois prend vie. De Guignol au Bunraku, voici les poupées qui jouent sur les scènes du monde.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les marionnettes, des figures anciennes de la rue aux créatures de la télévision. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier explique les techniques de manipulation. Le deuxième rencontre Guignol et ses voisins de Wallonie et de Bruxelles, puis la capitale française de la marionnette. Le troisième parcourt l'Europe, le quatrième l'Asie. Le cinquième montre des créateurs qui en ont fait un art de la scène, et le dernier les marionnettes à l'écran.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre Guignol à Lyon, et la dernière page une marionnette japonaise de Sanbaso. La conclusion est « Fantoches », de Paul Verlaine, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les traditions africaines et américaines sont très peu représentées. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins. Vous pouvez aussi n'en garder qu'un chapitre, pour un livre plus court. Bonne lecture à toutes et à tous.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Fantoches — Paul Verlaine\n\nScaramouche et Pulcinella,\nQu’un mauvais dessein rassembla,\nGesticulent, noirs sur la lune.\n\nCependant l’excellent docteur\nBolonais cueille avec lenteur\nDes simples parmi l’herbe brune.\n\nLors sa fille, piquant minois,\nSous la charmille en tapinois\nSe glisse demi-nue, en quête\n\nDe son beau pirate espagnol,\nDont un langoureux rossignol\nClame la détresse à tue-tête.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/F%C3%AAtes_galantes_(1902)/Fantoches",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Marionnette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marionnette",
+     "selected": true
+    },
+    {
+     "title": "Marionnette à gaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marionnette_%C3%A0_gaine",
+     "selected": true
+    },
+    {
+     "title": "Marionnette à fils",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marionnette_%C3%A0_fils",
+     "selected": true
+    },
+    {
+     "title": "Marionnette à tringle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marionnette_%C3%A0_tringle",
+     "selected": true
+    },
+    {
+     "title": "Théâtre d'ombres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_d%27ombres",
+     "selected": true
+    },
+    {
+     "title": "Théâtre d'objets",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_d%27objets",
+     "selected": true
+    },
+    {
+     "title": "Castelet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castelet",
+     "selected": true
+    },
+    {
+     "title": "Automate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Automate",
+     "selected": true
+    },
+    {
+     "title": "Ventriloque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventriloque",
+     "selected": true
+    },
+    {
+     "title": "Guignol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guignol",
+     "selected": true
+    },
+    {
+     "title": "Laurent Mourguet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_Mourguet",
+     "selected": true
+    },
+    {
+     "title": "Gnafron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gnafron",
+     "selected": true
+    },
+    {
+     "title": "Lafleur (marionnette)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lafleur_%28marionnette%29",
+     "selected": true
+    },
+    {
+     "title": "Tchantchès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tchantch%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Théâtre royal de Toone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_royal_de_Toone",
+     "selected": true
+    },
+    {
+     "title": "Charleville-Mézières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charleville-M%C3%A9zi%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Festival mondial des théâtres de marionnettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_mondial_des_th%C3%A9%C3%A2tres_de_marionnettes",
+     "selected": true
+    },
+    {
+     "title": "Institut international de la marionnette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_international_de_la_marionnette",
+     "selected": true
+    },
+    {
+     "title": "Pulcinella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pulcinella",
+     "selected": true
+    },
+    {
+     "title": "Polichinelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polichinelle",
+     "selected": true
+    },
+    {
+     "title": "Punch et Judy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Punch_et_Judy",
+     "selected": true
+    },
+    {
+     "title": "Petrouchka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petrouchka",
+     "selected": true
+    },
+    {
+     "title": "Théâtre de marionnettes sicilien Opera dei Pupi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_de_marionnettes_sicilien_Opera_dei_Pupi",
+     "selected": true
+    },
+    {
+     "title": "Kasperle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kasperle",
+     "selected": true
+    },
+    {
+     "title": "Josef Skupa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Josef_Skupa",
+     "selected": true
+    },
+    {
+     "title": "Bunraku",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bunraku",
+     "selected": true
+    },
+    {
+     "title": "Wayang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wayang",
+     "selected": true
+    },
+    {
+     "title": "Múa rối nước",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BAa_r%E1%BB%91i_n%C6%B0%E1%BB%9Bc",
+     "selected": true
+    },
+    {
+     "title": "Karagöz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karag%C3%B6z",
+     "selected": true
+    },
+    {
+     "title": "Kathputli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kathputli",
+     "selected": true
+    },
+    {
+     "title": "Edward Gordon Craig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Gordon_Craig",
+     "selected": true
+    },
+    {
+     "title": "George Sand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Sand",
+     "selected": true
+    },
+    {
+     "title": "Alfred Jarry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Jarry",
+     "selected": true
+    },
+    {
+     "title": "Sergueï Obraztsov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Obraztsov",
+     "selected": true
+    },
+    {
+     "title": "Bread and Puppet Theatre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bread_and_Puppet_Theatre",
+     "selected": true
+    },
+    {
+     "title": "Royal de luxe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royal_de_luxe",
+     "selected": true
+    },
+    {
+     "title": "Philippe Genty",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Genty",
+     "selected": true
+    },
+    {
+     "title": "Pinocchio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinocchio",
+     "selected": true
+    },
+    {
+     "title": "Jim Henson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jim_Henson",
+     "selected": true
+    },
+    {
+     "title": "Le Muppet Show",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Muppet_Show",
+     "selected": true
+    },
+    {
+     "title": "1, rue Sésame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/1%2C_rue_S%C3%A9same",
+     "selected": true
+    },
+    {
+     "title": "Les Guignols de l'info",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Guignols_de_l%27info",
+     "selected": true
+    },
+    {
+     "title": "Les Sentinelles de l'air",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Sentinelles_de_l%27air",
+     "selected": true
+    },
+    {
+     "title": "Jiří Trnka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ji%C5%99%C3%AD_Trnka",
+     "selected": true
+    },
+    {
+     "title": "Animation en volume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Animation_en_volume",
+     "selected": true
+    },
+    {
+     "title": "L'Île aux enfants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%8Ele_aux_enfants",
+     "selected": true
+    },
+    {
+     "title": "Téléchat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9chat",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Animer une figure",
+     "level": 1,
+     "article_keys": [
+      "fr:title:marionnette",
+      "fr:title:marionnette à gaine",
+      "fr:title:marionnette à fils",
+      "fr:title:marionnette à tringle",
+      "fr:title:théâtre d'ombres",
+      "fr:title:théâtre d'objets",
+      "fr:title:castelet",
+      "fr:title:automate",
+      "fr:title:ventriloque"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "En France et en Belgique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:guignol",
+      "fr:title:laurent mourguet",
+      "fr:title:gnafron",
+      "fr:title:lafleur (marionnette)",
+      "fr:title:tchantchès",
+      "fr:title:théâtre royal de toone",
+      "fr:title:charleville-mézières",
+      "fr:title:festival mondial des théâtres de marionnettes",
+      "fr:title:institut international de la marionnette"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Ailleurs en Europe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pulcinella",
+      "fr:title:polichinelle",
+      "fr:title:punch et judy",
+      "fr:title:petrouchka",
+      "fr:title:théâtre de marionnettes sicilien opera dei pupi",
+      "fr:title:kasperle",
+      "fr:title:josef skupa"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "L'Asie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bunraku",
+      "fr:title:wayang",
+      "fr:title:múa rối nước",
+      "fr:title:karagöz",
+      "fr:title:kathputli"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Scène et poésie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:edward gordon craig",
+      "fr:title:george sand",
+      "fr:title:alfred jarry",
+      "fr:title:sergueï obraztsov",
+      "fr:title:bread and puppet theatre",
+      "fr:title:royal de luxe",
+      "fr:title:philippe genty",
+      "fr:title:pinocchio"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "À l'écran",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jim henson",
+      "fr:title:le muppet show",
+      "fr:title:1, rue sésame",
+      "fr:title:les guignols de l'info",
+      "fr:title:les sentinelles de l'air",
+      "fr:title:jiří trnka",
+      "fr:title:animation en volume",
+      "fr:title:l'île aux enfants",
+      "fr:title:téléchat"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:marionnette",
+    "fr:title:marionnette à gaine",
+    "fr:title:marionnette à fils",
+    "fr:title:marionnette à tringle",
+    "fr:title:théâtre d'ombres",
+    "fr:title:théâtre d'objets",
+    "fr:title:castelet",
+    "fr:title:automate",
+    "fr:title:ventriloque",
+    "fr:title:guignol",
+    "fr:title:laurent mourguet",
+    "fr:title:gnafron",
+    "fr:title:lafleur (marionnette)",
+    "fr:title:tchantchès",
+    "fr:title:théâtre royal de toone",
+    "fr:title:charleville-mézières",
+    "fr:title:festival mondial des théâtres de marionnettes",
+    "fr:title:institut international de la marionnette",
+    "fr:title:pulcinella",
+    "fr:title:polichinelle",
+    "fr:title:punch et judy",
+    "fr:title:petrouchka",
+    "fr:title:théâtre de marionnettes sicilien opera dei pupi",
+    "fr:title:kasperle",
+    "fr:title:josef skupa",
+    "fr:title:bunraku",
+    "fr:title:wayang",
+    "fr:title:múa rối nước",
+    "fr:title:karagöz",
+    "fr:title:kathputli",
+    "fr:title:edward gordon craig",
+    "fr:title:george sand",
+    "fr:title:alfred jarry",
+    "fr:title:sergueï obraztsov",
+    "fr:title:bread and puppet theatre",
+    "fr:title:royal de luxe",
+    "fr:title:philippe genty",
+    "fr:title:pinocchio",
+    "fr:title:jim henson",
+    "fr:title:le muppet show",
+    "fr:title:1, rue sésame",
+    "fr:title:les guignols de l'info",
+    "fr:title:les sentinelles de l'air",
+    "fr:title:jiří trnka",
+    "fr:title:animation en volume",
+    "fr:title:l'île aux enfants",
+    "fr:title:téléchat"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Guignol_in_Lyon_1.jpg",
+    "title": "Guignol_in_Lyon_1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sanbasopuppet.jpg",
+    "title": "Sanbasopuppet.jpg"
+   }
+  }
+ ]
+}

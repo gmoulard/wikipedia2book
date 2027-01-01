@@ -1,0 +1,2095 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ko-noe-wa-singyeong-gwahak",
+   "name": "뇌와 신경과학",
+   "book_title": "뇌와 신경과학",
+   "book_subtitle": "건강과 몸: 신경 세포, 기억, 알츠하이머병…",
+   "book_author": "Wikipedia2Book - MCP로 생성",
+   "description": "뇌의 구조와 신경 세포, 기억과 의식, 영상 검사, 질병, 연구자와 이름난 환자들. 뇌가 어떻게 생겼고 사람들이 그것을 어떻게 알아냈는지 살펴봅니다.",
+   "introduction": "이 책의 문서를 고른 방법\n프랑스어 위키백과로 만든 책을 바탕으로 했습니다. 프랑스어 문서마다 위키데이터에서 같은 주제의 한국어 문서를 찾고, 한국어판이 없거나 너무 짧거나 겹치는 것은 뺐습니다. 이렇게 남은 문서는 223개입니다.\n\n처음 세 장에서는 뇌의 여러 부분, 신경 세포가 신호를 주고받는 방법, 신경계의 발생과 변화를 다룹니다. 넷째 장은 기억, 주의, 의식, 잠 같은 기능을, 다섯째 장은 뇌전도와 자기공명영상 등 뇌를 조사하는 방법을 소개합니다. 여섯째 장에는 주요 질병과 장애를 모았습니다. 일곱째 장에는 갈레노스에서 카할과 에릭 캔들까지의 연구자와, 피니어스 게이지 같은 환자가 나옵니다. 마지막 장은 책과 영화, 그리고 마음에 관한 질문입니다. 전문 지식이 없다면 넷째 장이나 일곱째 장부터 읽으시면 편합니다.\n\n각 문서의 내용\n각 문서는 책을 만든 날의 위키백과 공식 PDF를 그대로 담은 것입니다. 따라서 서로 다른 날짜에 만든 두 권은 내용이 다를 수 있습니다. 차례는 각 문서의 첫 쪽으로 연결되며, 쪽마다 번호가 매겨져 있습니다.\n\n사진과 시\n앞표지는 형광 물질로 드러낸 소뇌의 조롱박 세포이고, 뒤표지는 신경과학자 산티아고 라몬 이 카할의 초상입니다. 맺음말로는 김소월의 시 「먼 후일」을 골랐습니다. 잊었노라 하면서도 잊지 못하는 마음을 그린 시입니다.\n\n알아 둘 한계\n이 선집은 완전하지 않으며, 문서를 처음부터 끝까지 검토하지 않았습니다. 위키백과는 자원봉사자가 작성합니다. 중요한 정보는 문서에 제시된 출처에서 확인하십시오. 이 책은 의사의 진단이나 조언을 대신하지 않습니다. 신경과학은 빠르게 발전하므로 질병과 치료에 관한 문서가 최신 연구를 담지 못했을 수 있습니다.\n\n이 책 고치기\nWikipedia2Book에서 책을 열어 문서를 빼거나 더하거나 옮긴 뒤 PDF를 만들고, 보관하려면 JSON 파일을 내보내십시오. 문서의 글은 CC BY-SA 4.0 라이선스를 따르며, 사진마다 파일 문서에 표시된 별도의 라이선스가 있습니다.",
+   "conclusion": "먼 후일 — 김소월\n\n먼 훗날 당신이 찾으시면\n그때에 내 말이 `잊었노라'\n\n당신이 속으로 나무라면\n`무척 그리다가 잊었노라'\n\n그래도 당신이 나무라면\n`믿기지 않아서 잊었노라'\n\n오늘도 어제도 아니 잊고\n먼 훗날 그때에 `잊었노라'\n\n출처: Wikisource, https://ko.wikisource.org/wiki/%EC%A7%84%EB%8B%AC%EB%9E%98%EA%BD%83_(%EC%8B%9C%EC%A7%91)/%EB%A8%BC_%ED%9B%84%EC%9D%BC",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "뇌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C",
+     "selected": true
+    },
+    {
+     "title": "인간의 뇌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B0%84%EC%9D%98_%EB%87%8C",
+     "selected": true
+    },
+    {
+     "title": "신경계",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EA%B3%84",
+     "selected": true
+    },
+    {
+     "title": "중추신경계",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EC%B6%94%EC%8B%A0%EA%B2%BD%EA%B3%84",
+     "selected": true
+    },
+    {
+     "title": "대뇌 피질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EB%87%8C_%ED%94%BC%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "신피질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%94%BC%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "전두엽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EB%91%90%EC%97%BD",
+     "selected": true
+    },
+    {
+     "title": "두정엽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%91%90%EC%A0%95%EC%97%BD",
+     "selected": true
+    },
+    {
+     "title": "측두엽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EB%91%90%EC%97%BD",
+     "selected": true
+    },
+    {
+     "title": "후두엽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9B%84%EB%91%90%EC%97%BD",
+     "selected": true
+    },
+    {
+     "title": "전전두피질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A0%84%EB%91%90%ED%94%BC%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "운동피질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B4%EB%8F%99%ED%94%BC%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "시각 겉질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EA%B0%81_%EA%B2%89%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "해마체",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%A7%88%EC%B2%B4",
+     "selected": true
+    },
+    {
+     "title": "편도체",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%B8%EB%8F%84%EC%B2%B4",
+     "selected": true
+    },
+    {
+     "title": "뇌량",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EB%9F%89",
+     "selected": true
+    },
+    {
+     "title": "시상",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EC%83%81",
+     "selected": true
+    },
+    {
+     "title": "시상하부",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EC%83%81%ED%95%98%EB%B6%80",
+     "selected": true
+    },
+    {
+     "title": "줄무늬체",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A4%84%EB%AC%B4%EB%8A%AC%EC%B2%B4",
+     "selected": true
+    },
+    {
+     "title": "꼬리핵",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%BC%AC%EB%A6%AC%ED%95%B5",
+     "selected": true
+    },
+    {
+     "title": "흑색질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%91%EC%83%89%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "측좌핵",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%A2%8C%ED%95%B5",
+     "selected": true
+    },
+    {
+     "title": "소뇌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%86%8C%EB%87%8C",
+     "selected": true
+    },
+    {
+     "title": "뇌줄기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%A4%84%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "숨뇌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%A8%EB%87%8C",
+     "selected": true
+    },
+    {
+     "title": "중간뇌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EA%B0%84%EB%87%8C",
+     "selected": true
+    },
+    {
+     "title": "척수",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B2%99%EC%88%98",
+     "selected": true
+    },
+    {
+     "title": "뇌하수체",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%ED%95%98%EC%88%98%EC%B2%B4",
+     "selected": true
+    },
+    {
+     "title": "송과선",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%86%A1%EA%B3%BC%EC%84%A0",
+     "selected": true
+    },
+    {
+     "title": "뇌척수막",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%B2%99%EC%88%98%EB%A7%89",
+     "selected": true
+    },
+    {
+     "title": "뇌척수액",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%B2%99%EC%88%98%EC%95%A1",
+     "selected": true
+    },
+    {
+     "title": "뇌실계",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%8B%A4%EA%B3%84",
+     "selected": true
+    },
+    {
+     "title": "혈액뇌장벽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%98%88%EC%95%A1%EB%87%8C%EC%9E%A5%EB%B2%BD",
+     "selected": true
+    },
+    {
+     "title": "뇌신경",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%8B%A0%EA%B2%BD",
+     "selected": true
+    },
+    {
+     "title": "브로카 영역",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A1%9C%EC%B9%B4_%EC%98%81%EC%97%AD",
+     "selected": true
+    },
+    {
+     "title": "베르니케 영역",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%A5%B4%EB%8B%88%EC%BC%80_%EC%98%81%EC%97%AD",
+     "selected": true
+    },
+    {
+     "title": "브로드만 영역",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A1%9C%EB%93%9C%EB%A7%8C_%EC%98%81%EC%97%AD",
+     "selected": true
+    },
+    {
+     "title": "대뇌 반구",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EB%87%8C_%EB%B0%98%EA%B5%AC",
+     "selected": true
+    },
+    {
+     "title": "시교차 상핵",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EA%B5%90%EC%B0%A8_%EC%83%81%ED%95%B5",
+     "selected": true
+    },
+    {
+     "title": "청색반점",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EC%83%89%EB%B0%98%EC%A0%90",
+     "selected": true
+    },
+    {
+     "title": "신경 세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD_%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "시냅스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%83%85%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "축삭돌기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B6%95%EC%82%AD%EB%8F%8C%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "가지돌기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%A7%80%EB%8F%8C%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "신경아교세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EC%95%84%EA%B5%90%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "별아교세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B3%84%EC%95%84%EA%B5%90%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "희소돌기아교세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%EC%86%8C%EB%8F%8C%EA%B8%B0%EC%95%84%EA%B5%90%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "슈반세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%88%EB%B0%98%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "피라미드 세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EB%9D%BC%EB%AF%B8%EB%93%9C_%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "조롱박 세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EB%A1%B1%EB%B0%95_%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "연합 신경 세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9_%EC%8B%A0%EA%B2%BD_%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "거울 신경 세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B1%B0%EC%9A%B8_%EC%8B%A0%EA%B2%BD_%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "운동 신경세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B4%EB%8F%99_%EC%8B%A0%EA%B2%BD%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "격자 세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B2%A9%EC%9E%90_%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "활동전위",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%9C%EB%8F%99%EC%A0%84%EC%9C%84",
+     "selected": true
+    },
+    {
+     "title": "휴지 전위",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9C%B4%EC%A7%80_%EC%A0%84%EC%9C%84",
+     "selected": true
+    },
+    {
+     "title": "이온 통로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%98%A8_%ED%86%B5%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "칼슘 통로",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%BC%EC%8A%98_%ED%86%B5%EB%A1%9C",
+     "selected": true
+    },
+    {
+     "title": "신경전달물질",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EC%A0%84%EB%8B%AC%EB%AC%BC%EC%A7%88",
+     "selected": true
+    },
+    {
+     "title": "도파민",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%ED%8C%8C%EB%AF%BC",
+     "selected": true
+    },
+    {
+     "title": "세로토닌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EB%A1%9C%ED%86%A0%EB%8B%8C",
+     "selected": true
+    },
+    {
+     "title": "글루탐산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%80%EB%A3%A8%ED%83%90%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "감마 아미노뷰티르산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%90%EB%A7%88_%EC%95%84%EB%AF%B8%EB%85%B8%EB%B7%B0%ED%8B%B0%EB%A5%B4%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "아세틸콜린",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%84%B8%ED%8B%B8%EC%BD%9C%EB%A6%B0",
+     "selected": true
+    },
+    {
+     "title": "노르에피네프린",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%A5%B4%EC%97%90%ED%94%BC%EB%84%A4%ED%94%84%EB%A6%B0",
+     "selected": true
+    },
+    {
+     "title": "엔도르핀",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%94%EB%8F%84%EB%A5%B4%ED%95%80",
+     "selected": true
+    },
+    {
+     "title": "옥시토신",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A5%EC%8B%9C%ED%86%A0%EC%8B%A0",
+     "selected": true
+    },
+    {
+     "title": "NMDA 수용체",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/NMDA_%EC%88%98%EC%9A%A9%EC%B2%B4",
+     "selected": true
+    },
+    {
+     "title": "신경근 접합부",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EA%B7%BC_%EC%A0%91%ED%95%A9%EB%B6%80",
+     "selected": true
+    },
+    {
+     "title": "반사 (생리학)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%98%EC%82%AC_%28%EC%83%9D%EB%A6%AC%ED%95%99%29",
+     "selected": true
+    },
+    {
+     "title": "뇌유래신경영양인자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%9C%A0%EB%9E%98%EC%8B%A0%EA%B2%BD%EC%98%81%EC%96%91%EC%9D%B8%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "신경생성",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EC%83%9D%EC%84%B1",
+     "selected": true
+    },
+    {
+     "title": "신경관",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EA%B4%80",
+     "selected": true
+    },
+    {
+     "title": "시냅스 가지치기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%83%85%EC%8A%A4_%EA%B0%80%EC%A7%80%EC%B9%98%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "신경가소성",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EA%B0%80%EC%86%8C%EC%84%B1",
+     "selected": true
+    },
+    {
+     "title": "장기강화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EA%B8%B0%EA%B0%95%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "헵 이론",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%B5_%EC%9D%B4%EB%A1%A0",
+     "selected": true
+    },
+    {
+     "title": "신경줄기세포",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EC%A4%84%EA%B8%B0%EC%84%B8%ED%8F%AC",
+     "selected": true
+    },
+    {
+     "title": "대뇌화 지수",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EB%87%8C%ED%99%94_%EC%A7%80%EC%88%98",
+     "selected": true
+    },
+    {
+     "title": "뇌의 진화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%9D%98_%EC%A7%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "삼위일체뇌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%9C%84%EC%9D%BC%EC%B2%B4%EB%87%8C",
+     "selected": true
+    },
+    {
+     "title": "커넥톰",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%EB%84%A5%ED%86%B0",
+     "selected": true
+    },
+    {
+     "title": "기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "단기 기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%A8%EA%B8%B0_%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "작업 기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%91%EC%97%85_%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "장기 기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EA%B8%B0_%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "일화 기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%ED%99%94_%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "의미 기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%98%EB%AF%B8_%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "절차 기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%88%EC%B0%A8_%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "망각",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%9D%EA%B0%81",
+     "selected": true
+    },
+    {
+     "title": "망각 곡선",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%9D%EA%B0%81_%EA%B3%A1%EC%84%A0",
+     "selected": true
+    },
+    {
+     "title": "습관화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%B5%EA%B4%80%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "주의",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%9D%98",
+     "selected": true
+    },
+    {
+     "title": "의식 (심리철학)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%98%EC%8B%9D_%28%EC%8B%AC%EB%A6%AC%EC%B2%A0%ED%95%99%29",
+     "selected": true
+    },
+    {
+     "title": "의식의 어려운 문제",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%98%EC%8B%9D%EC%9D%98_%EC%96%B4%EB%A0%A4%EC%9A%B4_%EB%AC%B8%EC%A0%9C",
+     "selected": true
+    },
+    {
+     "title": "집행 기능",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%91%ED%96%89_%EA%B8%B0%EB%8A%A5",
+     "selected": true
+    },
+    {
+     "title": "정서",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%84%9C",
+     "selected": true
+    },
+    {
+     "title": "보상시스템",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%83%81%EC%8B%9C%EC%8A%A4%ED%85%9C",
+     "selected": true
+    },
+    {
+     "title": "신경언어학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EC%96%B8%EC%96%B4%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "지각 (심리학)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EA%B0%81_%28%EC%8B%AC%EB%A6%AC%ED%95%99%29",
+     "selected": true
+    },
+    {
+     "title": "몸감각계",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AA%B8%EA%B0%90%EA%B0%81%EA%B3%84",
+     "selected": true
+    },
+    {
+     "title": "고유감각",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%9C%A0%EA%B0%90%EA%B0%81",
+     "selected": true
+    },
+    {
+     "title": "통증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%B5%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "통각",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%B5%EA%B0%81",
+     "selected": true
+    },
+    {
+     "title": "공감각",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EA%B0%90%EA%B0%81",
+     "selected": true
+    },
+    {
+     "title": "뇌 기능의 편측화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C_%EA%B8%B0%EB%8A%A5%EC%9D%98_%ED%8E%B8%EC%B8%A1%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "공감",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EA%B0%90",
+     "selected": true
+    },
+    {
+     "title": "마음 이론",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9D%8C_%EC%9D%B4%EB%A1%A0",
+     "selected": true
+    },
+    {
+     "title": "잠",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A0",
+     "selected": true
+    },
+    {
+     "title": "활동일 주기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%9C%EB%8F%99%EC%9D%BC_%EC%A3%BC%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "헛팔다리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%9B%ED%8C%94%EB%8B%A4%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "직관 기억",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%81%EA%B4%80_%EA%B8%B0%EC%96%B5",
+     "selected": true
+    },
+    {
+     "title": "인지신경과학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%A7%80%EC%8B%A0%EA%B2%BD%EA%B3%BC%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "계산신경과학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%84%EC%82%B0%EC%8B%A0%EA%B2%BD%EA%B3%BC%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "신경과학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EA%B3%BC%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "신경과",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EA%B3%BC",
+     "selected": true
+    },
+    {
+     "title": "신경영상",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EC%98%81%EC%83%81",
+     "selected": true
+    },
+    {
+     "title": "뇌전도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%A0%84%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "뇌자도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%9E%90%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "자기공명영상",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EA%B8%B0%EA%B3%B5%EB%AA%85%EC%98%81%EC%83%81",
+     "selected": true
+    },
+    {
+     "title": "기능자기공명영상법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EB%8A%A5%EC%9E%90%EA%B8%B0%EA%B3%B5%EB%AA%85%EC%98%81%EC%83%81%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "확산강조 MRI",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%95%EC%82%B0%EA%B0%95%EC%A1%B0_MRI",
+     "selected": true
+    },
+    {
+     "title": "양전자 방출 단층촬영",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%96%91%EC%A0%84%EC%9E%90_%EB%B0%A9%EC%B6%9C_%EB%8B%A8%EC%B8%B5%EC%B4%AC%EC%98%81",
+     "selected": true
+    },
+    {
+     "title": "경두개 자기 자극술",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%91%90%EA%B0%9C_%EC%9E%90%EA%B8%B0_%EC%9E%90%EA%B7%B9%EC%88%A0",
+     "selected": true
+    },
+    {
+     "title": "뇌심부자극술",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%8B%AC%EB%B6%80%EC%9E%90%EA%B7%B9%EC%88%A0",
+     "selected": true
+    },
+    {
+     "title": "세포막 빨기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%ED%8F%AC%EB%A7%89_%EB%B9%A8%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "광유전학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%9C%A0%EC%A0%84%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "블루 브레인 프로젝트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B8%94%EB%A3%A8_%EB%B8%8C%EB%A0%88%EC%9D%B8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "뇌-컴퓨터 인터페이스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C-%EC%BB%B4%ED%93%A8%ED%84%B0_%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "인공 뉴런",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5_%EB%89%B4%EB%9F%B0",
+     "selected": true
+    },
+    {
+     "title": "뇌 유사장기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C_%EC%9C%A0%EC%82%AC%EC%9E%A5%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "알츠하이머병",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EC%B8%A0%ED%95%98%EC%9D%B4%EB%A8%B8%EB%B3%91",
+     "selected": true
+    },
+    {
+     "title": "파킨슨병",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%ED%82%A8%EC%8A%A8%EB%B3%91",
+     "selected": true
+    },
+    {
+     "title": "헌팅턴병",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%8C%ED%8C%85%ED%84%B4%EB%B3%91",
+     "selected": true
+    },
+    {
+     "title": "다발성 경화증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%A4%EB%B0%9C%EC%84%B1_%EA%B2%BD%ED%99%94%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "근위축성 측삭경화증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B7%BC%EC%9C%84%EC%B6%95%EC%84%B1_%EC%B8%A1%EC%82%AD%EA%B2%BD%ED%99%94%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "뇌졸중",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%A1%B8%EC%A4%91",
+     "selected": true
+    },
+    {
+     "title": "뇌전증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%A0%84%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "편두통",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%B8%EB%91%90%ED%86%B5",
+     "selected": true
+    },
+    {
+     "title": "뇌진탕",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%A7%84%ED%83%95",
+     "selected": true
+    },
+    {
+     "title": "혼수상태",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%98%BC%EC%88%98%EC%83%81%ED%83%9C",
+     "selected": true
+    },
+    {
+     "title": "락트인 증후군",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BD%ED%8A%B8%EC%9D%B8_%EC%A6%9D%ED%9B%84%EA%B5%B0",
+     "selected": true
+    },
+    {
+     "title": "뇌사",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%82%AC",
+     "selected": true
+    },
+    {
+     "title": "실어증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A4%EC%96%B4%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "실행증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A4%ED%96%89%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "안면인식장애",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%A9%B4%EC%9D%B8%EC%8B%9D%EC%9E%A5%EC%95%A0",
+     "selected": true
+    },
+    {
+     "title": "기억상실",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%96%B5%EC%83%81%EC%8B%A4",
+     "selected": true
+    },
+    {
+     "title": "코르사코프 증후군",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%A5%B4%EC%82%AC%EC%BD%94%ED%94%84_%EC%A6%9D%ED%9B%84%EA%B5%B0",
+     "selected": true
+    },
+    {
+     "title": "치매",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%98%EB%A7%A4",
+     "selected": true
+    },
+    {
+     "title": "편측 무시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%B8%EC%B8%A1_%EB%AC%B4%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "질병인식불능증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%88%EB%B3%91%EC%9D%B8%EC%8B%9D%EB%B6%88%EB%8A%A5%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "외계인 손 증후군",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%99%B8%EA%B3%84%EC%9D%B8_%EC%86%90_%EC%A6%9D%ED%9B%84%EA%B5%B0",
+     "selected": true
+    },
+    {
+     "title": "운동실조",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B4%EB%8F%99%EC%8B%A4%EC%A1%B0",
+     "selected": true
+    },
+    {
+     "title": "투렛 증후군",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%88%AC%EB%A0%9B_%EC%A6%9D%ED%9B%84%EA%B5%B0",
+     "selected": true
+    },
+    {
+     "title": "난독증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%9C%EB%8F%85%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "주의력결핍 과잉행동장애",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%9D%98%EB%A0%A5%EA%B2%B0%ED%95%8D_%EA%B3%BC%EC%9E%89%ED%96%89%EB%8F%99%EC%9E%A5%EC%95%A0",
+     "selected": true
+    },
+    {
+     "title": "자폐 스펙트럼",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%ED%8F%90_%EC%8A%A4%ED%8E%99%ED%8A%B8%EB%9F%BC",
+     "selected": true
+    },
+    {
+     "title": "뇌염",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%97%BC",
+     "selected": true
+    },
+    {
+     "title": "수막염",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%A7%89%EC%97%BC",
+     "selected": true
+    },
+    {
+     "title": "기면성 뇌염",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EB%A9%B4%EC%84%B1_%EB%87%8C%EC%97%BC",
+     "selected": true
+    },
+    {
+     "title": "크로이츠펠트-야코프병",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A1%9C%EC%9D%B4%EC%B8%A0%ED%8E%A0%ED%8A%B8-%EC%95%BC%EC%BD%94%ED%94%84%EB%B3%91",
+     "selected": true
+    },
+    {
+     "title": "프리온",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A6%AC%EC%98%A8",
+     "selected": true
+    },
+    {
+     "title": "수두증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%91%90%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "뇌종양",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%A2%85%EC%96%91",
+     "selected": true
+    },
+    {
+     "title": "교모세포종",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%90%EB%AA%A8%EC%84%B8%ED%8F%AC%EC%A2%85",
+     "selected": true
+    },
+    {
+     "title": "뇌동맥류",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EB%8F%99%EB%A7%A5%EB%A5%98",
+     "selected": true
+    },
+    {
+     "title": "기면증",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EB%A9%B4%EC%A6%9D",
+     "selected": true
+    },
+    {
+     "title": "뇌엽 절제술",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%87%8C%EC%97%BD_%EC%A0%88%EC%A0%9C%EC%88%A0",
+     "selected": true
+    },
+    {
+     "title": "산티아고 라몬 이 카할",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%B0%ED%8B%B0%EC%95%84%EA%B3%A0_%EB%9D%BC%EB%AA%AC_%EC%9D%B4_%EC%B9%B4%ED%95%A0",
+     "selected": true
+    },
+    {
+     "title": "카밀로 골지",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%B0%80%EB%A1%9C_%EA%B3%A8%EC%A7%80",
+     "selected": true
+    },
+    {
+     "title": "폴 브로카",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%B4_%EB%B8%8C%EB%A1%9C%EC%B9%B4",
+     "selected": true
+    },
+    {
+     "title": "카를 베르니케",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%A5%BC_%EB%B2%A0%EB%A5%B4%EB%8B%88%EC%BC%80",
+     "selected": true
+    },
+    {
+     "title": "장마르탱 샤르코",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%A7%88%EB%A5%B4%ED%83%B1_%EC%83%A4%EB%A5%B4%EC%BD%94",
+     "selected": true
+    },
+    {
+     "title": "찰스 스콧 셰링턴",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B0%B0%EC%8A%A4_%EC%8A%A4%EC%BD%A7_%EC%85%B0%EB%A7%81%ED%84%B4",
+     "selected": true
+    },
+    {
+     "title": "에드거 에이드리언",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%93%9C%EA%B1%B0_%EC%97%90%EC%9D%B4%EB%93%9C%EB%A6%AC%EC%96%B8",
+     "selected": true
+    },
+    {
+     "title": "오토 뢰비",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%ED%86%A0_%EB%A2%B0%EB%B9%84",
+     "selected": true
+    },
+    {
+     "title": "헨리 핼릿 데일",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%A8%EB%A6%AC_%ED%95%BC%EB%A6%BF_%EB%8D%B0%EC%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "앨런 호지킨",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%A8%EB%9F%B0_%ED%98%B8%EC%A7%80%ED%82%A8",
+     "selected": true
+    },
+    {
+     "title": "앤드루 헉슬리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%A4%EB%93%9C%EB%A3%A8_%ED%97%89%EC%8A%AC%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "존 에클스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B4_%EC%97%90%ED%81%B4%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "버나드 카츠",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%84%EB%82%98%EB%93%9C_%EC%B9%B4%EC%B8%A0",
+     "selected": true
+    },
+    {
+     "title": "아르비드 칼손",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EB%B9%84%EB%93%9C_%EC%B9%BC%EC%86%90",
+     "selected": true
+    },
+    {
+     "title": "폴 그린가드",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%B4_%EA%B7%B8%EB%A6%B0%EA%B0%80%EB%93%9C",
+     "selected": true
+    },
+    {
+     "title": "에릭 캔들",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%A6%AD_%EC%BA%94%EB%93%A4",
+     "selected": true
+    },
+    {
+     "title": "로저 울컷 스페리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EC%A0%80_%EC%9A%B8%EC%BB%B7_%EC%8A%A4%ED%8E%98%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "데이비드 H. 허블",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C_H._%ED%97%88%EB%B8%94",
+     "selected": true
+    },
+    {
+     "title": "토르스텐 비셀",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A5%B4%EC%8A%A4%ED%85%90_%EB%B9%84%EC%85%80",
+     "selected": true
+    },
+    {
+     "title": "와일더 펜필드",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%99%80%EC%9D%BC%EB%8D%94_%ED%8E%9C%ED%95%84%EB%93%9C",
+     "selected": true
+    },
+    {
+     "title": "브렌다 밀너",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%8C%EB%8B%A4_%EB%B0%80%EB%84%88",
+     "selected": true
+    },
+    {
+     "title": "도널드 올딩 헤브",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%84%90%EB%93%9C_%EC%98%AC%EB%94%A9_%ED%97%A4%EB%B8%8C",
+     "selected": true
+    },
+    {
+     "title": "알렉산드르 루리야",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A0%89%EC%82%B0%EB%93%9C%EB%A5%B4_%EB%A3%A8%EB%A6%AC%EC%95%BC",
+     "selected": true
+    },
+    {
+     "title": "올리버 색스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B2%84_%EC%83%89%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "안토니오 다마지오",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%ED%86%A0%EB%8B%88%EC%98%A4_%EB%8B%A4%EB%A7%88%EC%A7%80%EC%98%A4",
+     "selected": true
+    },
+    {
+     "title": "조셉 르두",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%85%89_%EB%A5%B4%EB%91%90",
+     "selected": true
+    },
+    {
+     "title": "V. S. 라마찬드란",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/V._S._%EB%9D%BC%EB%A7%88%EC%B0%AC%EB%93%9C%EB%9E%80",
+     "selected": true
+    },
+    {
+     "title": "존 오키프",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B4_%EC%98%A4%ED%82%A4%ED%94%84",
+     "selected": true
+    },
+    {
+     "title": "에드바르 모세르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%93%9C%EB%B0%94%EB%A5%B4_%EB%AA%A8%EC%84%B8%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "마이브리트 모세르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9D%B4%EB%B8%8C%EB%A6%AC%ED%8A%B8_%EB%AA%A8%EC%84%B8%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "리타 레비몬탈치니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%83%80_%EB%A0%88%EB%B9%84%EB%AA%AC%ED%83%88%EC%B9%98%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "스탠리 B. 프루시너",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%A0%EB%A6%AC_B._%ED%94%84%EB%A3%A8%EC%8B%9C%EB%84%88",
+     "selected": true
+    },
+    {
+     "title": "골상학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A8%EC%83%81%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "루이지 갈바니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A3%A8%EC%9D%B4%EC%A7%80_%EA%B0%88%EB%B0%94%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "헤르만 폰 헬름홀츠",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%A4%EB%A5%B4%EB%A7%8C_%ED%8F%B0_%ED%97%AC%EB%A6%84%ED%99%80%EC%B8%A0",
+     "selected": true
+    },
+    {
+     "title": "코르비니안 브로드만",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%A5%B4%EB%B9%84%EB%8B%88%EC%95%88_%EB%B8%8C%EB%A1%9C%EB%93%9C%EB%A7%8C",
+     "selected": true
+    },
+    {
+     "title": "알로이스 알츠하이머",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A1%9C%EC%9D%B4%EC%8A%A4_%EC%95%8C%EC%B8%A0%ED%95%98%EC%9D%B4%EB%A8%B8",
+     "selected": true
+    },
+    {
+     "title": "안토니우 에가스 모니스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%ED%86%A0%EB%8B%88%EC%9A%B0_%EC%97%90%EA%B0%80%EC%8A%A4_%EB%AA%A8%EB%8B%88%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "토머스 윌리스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A8%B8%EC%8A%A4_%EC%9C%8C%EB%A6%AC%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "안드레아스 베살리우스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%93%9C%EB%A0%88%EC%95%84%EC%8A%A4_%EB%B2%A0%EC%82%B4%EB%A6%AC%EC%9A%B0%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "갈레노스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%88%EB%A0%88%EB%85%B8%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "헤로필로스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%A4%EB%A1%9C%ED%95%84%EB%A1%9C%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "피니어스 게이지",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EB%8B%88%EC%96%B4%EC%8A%A4_%EA%B2%8C%EC%9D%B4%EC%A7%80",
+     "selected": true
+    },
+    {
+     "title": "헨리 몰래슨",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%A8%EB%A6%AC_%EB%AA%B0%EB%9E%98%EC%8A%A8",
+     "selected": true
+    },
+    {
+     "title": "킴 픽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%82%B4_%ED%94%BD",
+     "selected": true
+    },
+    {
+     "title": "칼 다이서로스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%BC_%EB%8B%A4%EC%9D%B4%EC%84%9C%EB%A1%9C%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "사랑의 기적 (영화)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%9E%91%EC%9D%98_%EA%B8%B0%EC%A0%81_%28%EC%98%81%ED%99%94%29",
+     "selected": true
+    },
+    {
+     "title": "통 속의 뇌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%B5_%EC%86%8D%EC%9D%98_%EB%87%8C",
+     "selected": true
+    },
+    {
+     "title": "심신 문제",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%AC%EC%8B%A0_%EB%AC%B8%EC%A0%9C",
+     "selected": true
+    },
+    {
+     "title": "신경교육학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B2%BD%EA%B5%90%EC%9C%A1%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "장 도미니크 보비",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5_%EB%8F%84%EB%AF%B8%EB%8B%88%ED%81%AC_%EB%B3%B4%EB%B9%84",
+     "selected": true
+    },
+    {
+     "title": "인사이드 아웃 (2015년 영화)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%95%84%EC%9B%83_%282015%EB%85%84_%EC%98%81%ED%99%94%29",
+     "selected": true
+    },
+    {
+     "title": "누트로픽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%88%84%ED%8A%B8%EB%A1%9C%ED%94%BD",
+     "selected": true
+    },
+    {
+     "title": "천두",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EB%91%90",
+     "selected": true
+    },
+    {
+     "title": "장소법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%86%8C%EB%B2%95",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "뇌의 구조",
+     "level": 1,
+     "article_keys": [
+      "ko:title:뇌",
+      "ko:title:인간의 뇌",
+      "ko:title:신경계",
+      "ko:title:중추신경계",
+      "ko:title:대뇌 피질",
+      "ko:title:신피질",
+      "ko:title:전두엽",
+      "ko:title:두정엽",
+      "ko:title:측두엽",
+      "ko:title:후두엽",
+      "ko:title:전전두피질",
+      "ko:title:운동피질",
+      "ko:title:시각 겉질",
+      "ko:title:해마체",
+      "ko:title:편도체",
+      "ko:title:뇌량",
+      "ko:title:시상",
+      "ko:title:시상하부",
+      "ko:title:줄무늬체",
+      "ko:title:꼬리핵",
+      "ko:title:흑색질",
+      "ko:title:측좌핵",
+      "ko:title:소뇌",
+      "ko:title:뇌줄기",
+      "ko:title:숨뇌",
+      "ko:title:중간뇌",
+      "ko:title:척수",
+      "ko:title:뇌하수체",
+      "ko:title:송과선",
+      "ko:title:뇌척수막",
+      "ko:title:뇌척수액",
+      "ko:title:뇌실계",
+      "ko:title:혈액뇌장벽",
+      "ko:title:뇌신경",
+      "ko:title:브로카 영역",
+      "ko:title:베르니케 영역",
+      "ko:title:브로드만 영역",
+      "ko:title:대뇌 반구",
+      "ko:title:시교차 상핵",
+      "ko:title:청색반점"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "신경 세포와 신호",
+     "level": 1,
+     "article_keys": [
+      "ko:title:신경 세포",
+      "ko:title:시냅스",
+      "ko:title:축삭돌기",
+      "ko:title:가지돌기",
+      "ko:title:신경아교세포",
+      "ko:title:별아교세포",
+      "ko:title:희소돌기아교세포",
+      "ko:title:슈반세포",
+      "ko:title:피라미드 세포",
+      "ko:title:조롱박 세포",
+      "ko:title:연합 신경 세포",
+      "ko:title:거울 신경 세포",
+      "ko:title:운동 신경세포",
+      "ko:title:격자 세포",
+      "ko:title:활동전위",
+      "ko:title:휴지 전위",
+      "ko:title:이온 통로",
+      "ko:title:칼슘 통로",
+      "ko:title:신경전달물질",
+      "ko:title:도파민",
+      "ko:title:세로토닌",
+      "ko:title:글루탐산",
+      "ko:title:감마 아미노뷰티르산",
+      "ko:title:아세틸콜린",
+      "ko:title:노르에피네프린",
+      "ko:title:엔도르핀",
+      "ko:title:옥시토신",
+      "ko:title:nmda 수용체",
+      "ko:title:신경근 접합부",
+      "ko:title:반사 (생리학)",
+      "ko:title:뇌유래신경영양인자"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "신경계의 발생과 변화",
+     "level": 1,
+     "article_keys": [
+      "ko:title:신경생성",
+      "ko:title:신경관",
+      "ko:title:시냅스 가지치기",
+      "ko:title:신경가소성",
+      "ko:title:장기강화",
+      "ko:title:헵 이론",
+      "ko:title:신경줄기세포",
+      "ko:title:대뇌화 지수",
+      "ko:title:뇌의 진화",
+      "ko:title:삼위일체뇌",
+      "ko:title:커넥톰"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "기억, 감각, 생각",
+     "level": 1,
+     "article_keys": [
+      "ko:title:기억",
+      "ko:title:단기 기억",
+      "ko:title:작업 기억",
+      "ko:title:장기 기억",
+      "ko:title:일화 기억",
+      "ko:title:의미 기억",
+      "ko:title:절차 기억",
+      "ko:title:망각",
+      "ko:title:망각 곡선",
+      "ko:title:습관화",
+      "ko:title:주의",
+      "ko:title:의식 (심리철학)",
+      "ko:title:의식의 어려운 문제",
+      "ko:title:집행 기능",
+      "ko:title:정서",
+      "ko:title:보상시스템",
+      "ko:title:신경언어학",
+      "ko:title:지각 (심리학)",
+      "ko:title:몸감각계",
+      "ko:title:고유감각",
+      "ko:title:통증",
+      "ko:title:통각",
+      "ko:title:공감각",
+      "ko:title:뇌 기능의 편측화",
+      "ko:title:공감",
+      "ko:title:마음 이론",
+      "ko:title:잠",
+      "ko:title:활동일 주기",
+      "ko:title:헛팔다리",
+      "ko:title:직관 기억",
+      "ko:title:인지신경과학",
+      "ko:title:계산신경과학"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "뇌를 보고 재는 법",
+     "level": 1,
+     "article_keys": [
+      "ko:title:신경과학",
+      "ko:title:신경과",
+      "ko:title:신경영상",
+      "ko:title:뇌전도",
+      "ko:title:뇌자도",
+      "ko:title:자기공명영상",
+      "ko:title:기능자기공명영상법",
+      "ko:title:확산강조 mri",
+      "ko:title:양전자 방출 단층촬영",
+      "ko:title:경두개 자기 자극술",
+      "ko:title:뇌심부자극술",
+      "ko:title:세포막 빨기",
+      "ko:title:광유전학",
+      "ko:title:블루 브레인 프로젝트",
+      "ko:title:뇌-컴퓨터 인터페이스",
+      "ko:title:인공 뉴런",
+      "ko:title:뇌 유사장기"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "질병과 장애",
+     "level": 1,
+     "article_keys": [
+      "ko:title:알츠하이머병",
+      "ko:title:파킨슨병",
+      "ko:title:헌팅턴병",
+      "ko:title:다발성 경화증",
+      "ko:title:근위축성 측삭경화증",
+      "ko:title:뇌졸중",
+      "ko:title:뇌전증",
+      "ko:title:편두통",
+      "ko:title:뇌진탕",
+      "ko:title:혼수상태",
+      "ko:title:락트인 증후군",
+      "ko:title:뇌사",
+      "ko:title:실어증",
+      "ko:title:실행증",
+      "ko:title:안면인식장애",
+      "ko:title:기억상실",
+      "ko:title:코르사코프 증후군",
+      "ko:title:치매",
+      "ko:title:편측 무시",
+      "ko:title:질병인식불능증",
+      "ko:title:외계인 손 증후군",
+      "ko:title:운동실조",
+      "ko:title:투렛 증후군",
+      "ko:title:난독증",
+      "ko:title:주의력결핍 과잉행동장애",
+      "ko:title:자폐 스펙트럼",
+      "ko:title:뇌염",
+      "ko:title:수막염",
+      "ko:title:기면성 뇌염",
+      "ko:title:크로이츠펠트-야코프병",
+      "ko:title:프리온",
+      "ko:title:수두증",
+      "ko:title:뇌종양",
+      "ko:title:교모세포종",
+      "ko:title:뇌동맥류",
+      "ko:title:기면증",
+      "ko:title:뇌엽 절제술"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "연구자와 이름난 환자",
+     "level": 1,
+     "article_keys": [
+      "ko:title:산티아고 라몬 이 카할",
+      "ko:title:카밀로 골지",
+      "ko:title:폴 브로카",
+      "ko:title:카를 베르니케",
+      "ko:title:장마르탱 샤르코",
+      "ko:title:찰스 스콧 셰링턴",
+      "ko:title:에드거 에이드리언",
+      "ko:title:오토 뢰비",
+      "ko:title:헨리 핼릿 데일",
+      "ko:title:앨런 호지킨",
+      "ko:title:앤드루 헉슬리",
+      "ko:title:존 에클스",
+      "ko:title:버나드 카츠",
+      "ko:title:아르비드 칼손",
+      "ko:title:폴 그린가드",
+      "ko:title:에릭 캔들",
+      "ko:title:로저 울컷 스페리",
+      "ko:title:데이비드 h. 허블",
+      "ko:title:토르스텐 비셀",
+      "ko:title:와일더 펜필드",
+      "ko:title:브렌다 밀너",
+      "ko:title:도널드 올딩 헤브",
+      "ko:title:알렉산드르 루리야",
+      "ko:title:올리버 색스",
+      "ko:title:안토니오 다마지오",
+      "ko:title:조셉 르두",
+      "ko:title:v. s. 라마찬드란",
+      "ko:title:존 오키프",
+      "ko:title:에드바르 모세르",
+      "ko:title:마이브리트 모세르",
+      "ko:title:리타 레비몬탈치니",
+      "ko:title:스탠리 b. 프루시너",
+      "ko:title:골상학",
+      "ko:title:루이지 갈바니",
+      "ko:title:헤르만 폰 헬름홀츠",
+      "ko:title:코르비니안 브로드만",
+      "ko:title:알로이스 알츠하이머",
+      "ko:title:안토니우 에가스 모니스",
+      "ko:title:토머스 윌리스",
+      "ko:title:안드레아스 베살리우스",
+      "ko:title:갈레노스",
+      "ko:title:헤로필로스",
+      "ko:title:피니어스 게이지",
+      "ko:title:헨리 몰래슨",
+      "ko:title:킴 픽",
+      "ko:title:칼 다이서로스"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "통념, 책, 영화",
+     "level": 1,
+     "article_keys": [
+      "ko:title:사랑의 기적 (영화)",
+      "ko:title:통 속의 뇌",
+      "ko:title:심신 문제",
+      "ko:title:신경교육학",
+      "ko:title:장 도미니크 보비",
+      "ko:title:인사이드 아웃 (2015년 영화)",
+      "ko:title:누트로픽",
+      "ko:title:천두",
+      "ko:title:장소법"
+     ]
+    }
+   ],
+   "article_order": [
+    "ko:title:뇌",
+    "ko:title:인간의 뇌",
+    "ko:title:신경계",
+    "ko:title:중추신경계",
+    "ko:title:대뇌 피질",
+    "ko:title:신피질",
+    "ko:title:전두엽",
+    "ko:title:두정엽",
+    "ko:title:측두엽",
+    "ko:title:후두엽",
+    "ko:title:전전두피질",
+    "ko:title:운동피질",
+    "ko:title:시각 겉질",
+    "ko:title:해마체",
+    "ko:title:편도체",
+    "ko:title:뇌량",
+    "ko:title:시상",
+    "ko:title:시상하부",
+    "ko:title:줄무늬체",
+    "ko:title:꼬리핵",
+    "ko:title:흑색질",
+    "ko:title:측좌핵",
+    "ko:title:소뇌",
+    "ko:title:뇌줄기",
+    "ko:title:숨뇌",
+    "ko:title:중간뇌",
+    "ko:title:척수",
+    "ko:title:뇌하수체",
+    "ko:title:송과선",
+    "ko:title:뇌척수막",
+    "ko:title:뇌척수액",
+    "ko:title:뇌실계",
+    "ko:title:혈액뇌장벽",
+    "ko:title:뇌신경",
+    "ko:title:브로카 영역",
+    "ko:title:베르니케 영역",
+    "ko:title:브로드만 영역",
+    "ko:title:대뇌 반구",
+    "ko:title:시교차 상핵",
+    "ko:title:청색반점",
+    "ko:title:신경 세포",
+    "ko:title:시냅스",
+    "ko:title:축삭돌기",
+    "ko:title:가지돌기",
+    "ko:title:신경아교세포",
+    "ko:title:별아교세포",
+    "ko:title:희소돌기아교세포",
+    "ko:title:슈반세포",
+    "ko:title:피라미드 세포",
+    "ko:title:조롱박 세포",
+    "ko:title:연합 신경 세포",
+    "ko:title:거울 신경 세포",
+    "ko:title:운동 신경세포",
+    "ko:title:격자 세포",
+    "ko:title:활동전위",
+    "ko:title:휴지 전위",
+    "ko:title:이온 통로",
+    "ko:title:칼슘 통로",
+    "ko:title:신경전달물질",
+    "ko:title:도파민",
+    "ko:title:세로토닌",
+    "ko:title:글루탐산",
+    "ko:title:감마 아미노뷰티르산",
+    "ko:title:아세틸콜린",
+    "ko:title:노르에피네프린",
+    "ko:title:엔도르핀",
+    "ko:title:옥시토신",
+    "ko:title:nmda 수용체",
+    "ko:title:신경근 접합부",
+    "ko:title:반사 (생리학)",
+    "ko:title:뇌유래신경영양인자",
+    "ko:title:신경생성",
+    "ko:title:신경관",
+    "ko:title:시냅스 가지치기",
+    "ko:title:신경가소성",
+    "ko:title:장기강화",
+    "ko:title:헵 이론",
+    "ko:title:신경줄기세포",
+    "ko:title:대뇌화 지수",
+    "ko:title:뇌의 진화",
+    "ko:title:삼위일체뇌",
+    "ko:title:커넥톰",
+    "ko:title:기억",
+    "ko:title:단기 기억",
+    "ko:title:작업 기억",
+    "ko:title:장기 기억",
+    "ko:title:일화 기억",
+    "ko:title:의미 기억",
+    "ko:title:절차 기억",
+    "ko:title:망각",
+    "ko:title:망각 곡선",
+    "ko:title:습관화",
+    "ko:title:주의",
+    "ko:title:의식 (심리철학)",
+    "ko:title:의식의 어려운 문제",
+    "ko:title:집행 기능",
+    "ko:title:정서",
+    "ko:title:보상시스템",
+    "ko:title:신경언어학",
+    "ko:title:지각 (심리학)",
+    "ko:title:몸감각계",
+    "ko:title:고유감각",
+    "ko:title:통증",
+    "ko:title:통각",
+    "ko:title:공감각",
+    "ko:title:뇌 기능의 편측화",
+    "ko:title:공감",
+    "ko:title:마음 이론",
+    "ko:title:잠",
+    "ko:title:활동일 주기",
+    "ko:title:헛팔다리",
+    "ko:title:직관 기억",
+    "ko:title:인지신경과학",
+    "ko:title:계산신경과학",
+    "ko:title:신경과학",
+    "ko:title:신경과",
+    "ko:title:신경영상",
+    "ko:title:뇌전도",
+    "ko:title:뇌자도",
+    "ko:title:자기공명영상",
+    "ko:title:기능자기공명영상법",
+    "ko:title:확산강조 mri",
+    "ko:title:양전자 방출 단층촬영",
+    "ko:title:경두개 자기 자극술",
+    "ko:title:뇌심부자극술",
+    "ko:title:세포막 빨기",
+    "ko:title:광유전학",
+    "ko:title:블루 브레인 프로젝트",
+    "ko:title:뇌-컴퓨터 인터페이스",
+    "ko:title:인공 뉴런",
+    "ko:title:뇌 유사장기",
+    "ko:title:알츠하이머병",
+    "ko:title:파킨슨병",
+    "ko:title:헌팅턴병",
+    "ko:title:다발성 경화증",
+    "ko:title:근위축성 측삭경화증",
+    "ko:title:뇌졸중",
+    "ko:title:뇌전증",
+    "ko:title:편두통",
+    "ko:title:뇌진탕",
+    "ko:title:혼수상태",
+    "ko:title:락트인 증후군",
+    "ko:title:뇌사",
+    "ko:title:실어증",
+    "ko:title:실행증",
+    "ko:title:안면인식장애",
+    "ko:title:기억상실",
+    "ko:title:코르사코프 증후군",
+    "ko:title:치매",
+    "ko:title:편측 무시",
+    "ko:title:질병인식불능증",
+    "ko:title:외계인 손 증후군",
+    "ko:title:운동실조",
+    "ko:title:투렛 증후군",
+    "ko:title:난독증",
+    "ko:title:주의력결핍 과잉행동장애",
+    "ko:title:자폐 스펙트럼",
+    "ko:title:뇌염",
+    "ko:title:수막염",
+    "ko:title:기면성 뇌염",
+    "ko:title:크로이츠펠트-야코프병",
+    "ko:title:프리온",
+    "ko:title:수두증",
+    "ko:title:뇌종양",
+    "ko:title:교모세포종",
+    "ko:title:뇌동맥류",
+    "ko:title:기면증",
+    "ko:title:뇌엽 절제술",
+    "ko:title:산티아고 라몬 이 카할",
+    "ko:title:카밀로 골지",
+    "ko:title:폴 브로카",
+    "ko:title:카를 베르니케",
+    "ko:title:장마르탱 샤르코",
+    "ko:title:찰스 스콧 셰링턴",
+    "ko:title:에드거 에이드리언",
+    "ko:title:오토 뢰비",
+    "ko:title:헨리 핼릿 데일",
+    "ko:title:앨런 호지킨",
+    "ko:title:앤드루 헉슬리",
+    "ko:title:존 에클스",
+    "ko:title:버나드 카츠",
+    "ko:title:아르비드 칼손",
+    "ko:title:폴 그린가드",
+    "ko:title:에릭 캔들",
+    "ko:title:로저 울컷 스페리",
+    "ko:title:데이비드 h. 허블",
+    "ko:title:토르스텐 비셀",
+    "ko:title:와일더 펜필드",
+    "ko:title:브렌다 밀너",
+    "ko:title:도널드 올딩 헤브",
+    "ko:title:알렉산드르 루리야",
+    "ko:title:올리버 색스",
+    "ko:title:안토니오 다마지오",
+    "ko:title:조셉 르두",
+    "ko:title:v. s. 라마찬드란",
+    "ko:title:존 오키프",
+    "ko:title:에드바르 모세르",
+    "ko:title:마이브리트 모세르",
+    "ko:title:리타 레비몬탈치니",
+    "ko:title:스탠리 b. 프루시너",
+    "ko:title:골상학",
+    "ko:title:루이지 갈바니",
+    "ko:title:헤르만 폰 헬름홀츠",
+    "ko:title:코르비니안 브로드만",
+    "ko:title:알로이스 알츠하이머",
+    "ko:title:안토니우 에가스 모니스",
+    "ko:title:토머스 윌리스",
+    "ko:title:안드레아스 베살리우스",
+    "ko:title:갈레노스",
+    "ko:title:헤로필로스",
+    "ko:title:피니어스 게이지",
+    "ko:title:헨리 몰래슨",
+    "ko:title:킴 픽",
+    "ko:title:칼 다이서로스",
+    "ko:title:사랑의 기적 (영화)",
+    "ko:title:통 속의 뇌",
+    "ko:title:심신 문제",
+    "ko:title:신경교육학",
+    "ko:title:장 도미니크 보비",
+    "ko:title:인사이드 아웃 (2015년 영화)",
+    "ko:title:누트로픽",
+    "ko:title:천두",
+    "ko:title:장소법"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}

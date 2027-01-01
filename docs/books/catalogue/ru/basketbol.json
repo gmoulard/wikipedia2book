@@ -1,0 +1,954 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-basketbol",
+   "name": "Баскетбол",
+   "book_title": "Баскетбол",
+   "book_subtitle": "От Джеймса Нейсмита до НБА и больших турниров",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Баскетбол родился в 1891 году в американском спортзале и стал мировым спортом. Правила, НБА, великие игроки и турниры.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает о баскетболе, от первых правил Джеймса Нейсмита до сегодняшних турниров. Это подборка французской книги той же библиотеки, составленной автоматически; русские статьи найдены по ссылкам Викиданных, а затем добавлена глава о баскетболе в СССР и России.\n\nВ книге семь глав. Первая объясняет игру, площадку, позиции и броски. Вторая представляет НБА и её клубы, третья — великих игроков и тренеров. Четвёртая посвящена чемпионатам мира и Европы, Олимпийским играм и клубным турнирам. Пятая рассказывает о сборных, клубах, тренерах и игроках СССР и России. Шестая ведёт во Францию, откуда пришла исходная книга. Последняя показывает женский баскетбол, игру три на три, стритбол и баскетбол на колясках.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — Майкл Джордан, на последней странице — Джеймс Нейсмит с мячом. Подходящих стихов о баскетболе в Викитеке мы не нашли, поэтому книгу завершает стихотворение Осипа Мандельштама о другой игре с мячом — «Футбол» 1913 года.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Составы, рекорды и титулы меняются каждый сезон.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "Футбол — Осип Мандельштам\n\nТелохранитель был отравлен.\nВ неравной битве изнемог,\nОбезображен, обесславлен\nФутбола толстокожий бог.\n\nИ с легкостью тяжеловеса\nУдары отбивал боксер:\nО, беззащитная завеса,\nНеохраняемый шатер!\n\nДолжно быть, так толпа сгрудилась,\nКогда, мучительно-жива,\nНе допив кубка, покатилась\nК ногам тупая голова.\n\nНеизъяснимо лицемерно\nНе так ли кончиком ноги\nНад теплым трупом Олоферна\nЮдифь глумилась...\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB_(%D0%9C%D0%B0%D0%BD%D0%B4%D0%B5%D0%BB%D1%8C%D1%88%D1%82%D0%B0%D0%BC)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Баскетбол",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Нейсмит, Джеймс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%81%D0%BC%D0%B8%D1%82%2C_%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Баскетбольная площадка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Баскетбольный мяч",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D1%8F%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Позиции в баскетболе",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D0%B8_%D0%B2_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Разыгрывающий защитник",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B7%D1%8B%D0%B3%D1%80%D1%8B%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Атакующий защитник",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BA%D1%83%D1%8E%D1%89%D0%B8%D0%B9_%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Лёгкий форвард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%91%D0%B3%D0%BA%D0%B8%D0%B9_%D1%84%D0%BE%D1%80%D0%B2%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Тяжёлый форвард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%8F%D0%B6%D1%91%D0%BB%D1%8B%D0%B9_%D1%84%D0%BE%D1%80%D0%B2%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Центровой",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Бросок сверху",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D1%81%D0%BE%D0%BA_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Трёхочковый бросок",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D1%91%D1%85%D0%BE%D1%87%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B1%D1%80%D0%BE%D1%81%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Подбор (баскетбол)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%B1%D0%BE%D1%80_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%29",
+     "selected": true
+    },
+    {
+     "title": "Передача (баскетбол)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B0_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%29",
+     "selected": true
+    },
+    {
+     "title": "Блок-шот",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%BE%D0%BA-%D1%88%D0%BE%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Перехват (баскетбол)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%B2%D0%B0%D1%82_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%29",
+     "selected": true
+    },
+    {
+     "title": "Тренер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D0%BD%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Национальная баскетбольная ассоциация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Драфт НБА",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B0%D1%84%D1%82_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Финал НБА",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Матч всех звёзд НБА",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D1%87_%D0%B2%D1%81%D0%B5%D1%85_%D0%B7%D0%B2%D1%91%D0%B7%D0%B4_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Самый ценный игрок НБА",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%8B%D0%B9_%D1%86%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%B3%D1%80%D0%BE%D0%BA_%D0%9D%D0%91%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Американская баскетбольная ассоциация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Бостон Селтикс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%81%D1%82%D0%BE%D0%BD_%D0%A1%D0%B5%D0%BB%D1%82%D0%B8%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Лос-Анджелес Лейкерс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D1%81-%D0%90%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%B5%D1%81_%D0%9B%D0%B5%D0%B9%D0%BA%D0%B5%D1%80%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Чикаго Буллз",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D0%BA%D0%B0%D0%B3%D0%BE_%D0%91%D1%83%D0%BB%D0%BB%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Голден Стэйт Уорриорз",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%B4%D0%B5%D0%BD_%D0%A1%D1%82%D1%8D%D0%B9%D1%82_%D0%A3%D0%BE%D1%80%D1%80%D0%B8%D0%BE%D1%80%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Сан-Антонио Спёрс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%D0%BE_%D0%A1%D0%BF%D1%91%D1%80%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Нью-Йорк Никс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D1%8C%D1%8E-%D0%99%D0%BE%D1%80%D0%BA_%D0%9D%D0%B8%D0%BA%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Майами Хит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D0%B0%D0%BC%D0%B8_%D0%A5%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Противостояние «Селтикс» — «Лейкерс»",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B5_%C2%AB%D0%A1%D0%B5%D0%BB%D1%82%D0%B8%D0%BA%D1%81%C2%BB_%E2%80%94_%C2%AB%D0%9B%D0%B5%D0%B9%D0%BA%D0%B5%D1%80%D1%81%C2%BB",
+     "selected": true
+    },
+    {
+     "title": "Майкен, Джордж",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D0%BA%D0%B5%D0%BD%2C_%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Расселл, Билл",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%81%D0%B5%D0%BB%D0%BB%2C_%D0%91%D0%B8%D0%BB%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Чемберлен, Уилт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%B1%D0%B5%D1%80%D0%BB%D0%B5%D0%BD%2C_%D0%A3%D0%B8%D0%BB%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Уэст, Джерри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%8D%D1%81%D1%82%2C_%D0%94%D0%B6%D0%B5%D1%80%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Робертсон, Оскар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82%D1%81%D0%BE%D0%BD%2C_%D0%9E%D1%81%D0%BA%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Абдул-Джаббар, Карим",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B4%D1%83%D0%BB-%D0%94%D0%B6%D0%B0%D0%B1%D0%B1%D0%B0%D1%80%2C_%D0%9A%D0%B0%D1%80%D0%B8%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Ирвинг, Джулиус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%B2%D0%B8%D0%BD%D0%B3%2C_%D0%94%D0%B6%D1%83%D0%BB%D0%B8%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Джонсон, Мэджик",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BD%D1%81%D0%BE%D0%BD%2C_%D0%9C%D1%8D%D0%B4%D0%B6%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Бёрд, Ларри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%91%D1%80%D0%B4%2C_%D0%9B%D0%B0%D1%80%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Джордан, Майкл",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%2C_%D0%9C%D0%B0%D0%B9%D0%BA%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Оладжьювон, Хаким",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B0%D0%B4%D0%B6%D1%8C%D1%8E%D0%B2%D0%BE%D0%BD%2C_%D0%A5%D0%B0%D0%BA%D0%B8%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "О’Нил, Шакил",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%E2%80%99%D0%9D%D0%B8%D0%BB%2C_%D0%A8%D0%B0%D0%BA%D0%B8%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Данкан, Тим",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BD%D0%BA%D0%B0%D0%BD%2C_%D0%A2%D0%B8%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Брайант, Коби",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%B9%D0%B0%D0%BD%D1%82%2C_%D0%9A%D0%BE%D0%B1%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Джеймс, Леброн",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81%2C_%D0%9B%D0%B5%D0%B1%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Карри, Стефен",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%80%D0%B8%2C_%D0%A1%D1%82%D0%B5%D1%84%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Дюрант, Кевин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D1%80%D0%B0%D0%BD%D1%82%2C_%D0%9A%D0%B5%D0%B2%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Новицки, Дирк",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B8%D1%86%D0%BA%D0%B8%2C_%D0%94%D0%B8%D1%80%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Адетокунбо, Яннис",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B5%D1%82%D0%BE%D0%BA%D1%83%D0%BD%D0%B1%D0%BE%2C_%D0%AF%D0%BD%D0%BD%D0%B8%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Йокич, Никола",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%99%D0%BE%D0%BA%D0%B8%D1%87%2C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Райли, Пэт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B9%D0%BB%D0%B8%2C_%D0%9F%D1%8D%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Джексон, Фил",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BA%D1%81%D0%BE%D0%BD%2C_%D0%A4%D0%B8%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Ауэрбах, Ред",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%83%D1%8D%D1%80%D0%B1%D0%B0%D1%85%2C_%D0%A0%D0%B5%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Международная федерация баскетбола",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D1%84%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Чемпионат мира по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%BC%D0%B8%D1%80%D0%B0_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Чемпионат мира по баскетболу среди женщин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%BC%D0%B8%D1%80%D0%B0_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83_%D1%81%D1%80%D0%B5%D0%B4%D0%B8_%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол на Олимпийских играх",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_%D0%BD%D0%B0_%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D1%85_%D0%B8%D0%B3%D1%80%D0%B0%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Чемпионат Европы по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Евролига (баскетбол)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%BE%D0%BB%D0%B8%D0%B3%D0%B0_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%29",
+     "selected": true
+    },
+    {
+     "title": "Кубок Европы по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B1%D0%BE%D0%BA_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Мужской баскетбольный турнир первого дивизиона NCAA",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B9_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%82%D1%83%D1%80%D0%BD%D0%B8%D1%80_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D0%BE%D0%BD%D0%B0_NCAA",
+     "selected": true
+    },
+    {
+     "title": "Мужская сборная США по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%A1%D0%A8%D0%90_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол на летних Олимпийских играх 1992",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_%D0%BD%D0%B0_%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%85_%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D1%85_%D0%B8%D0%B3%D1%80%D0%B0%D1%85_1992",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол на летних Олимпийских играх 1972",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_%D0%BD%D0%B0_%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%85_%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D1%85_%D0%B8%D0%B3%D1%80%D0%B0%D1%85_1972",
+     "selected": true
+    },
+    {
+     "title": "Мужская сборная СССР по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Женская сборная СССР по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Чемпионат СССР по баскетболу среди мужчин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83_%D1%81%D1%80%D0%B5%D0%B4%D0%B8_%D0%BC%D1%83%D0%B6%D1%87%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Мужская сборная России по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "ЦСКА (баскетбольный клуб, Москва)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%A1%D0%9A%D0%90_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Единая лига ВТБ",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%92%D0%A2%D0%91",
+     "selected": true
+    },
+    {
+     "title": "Гомельский, Александр Яковлевич",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Кондрашин, Владимир Петрович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%B4%D1%80%D0%B0%D1%88%D0%B8%D0%BD%2C_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Белов, Сергей Александрович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D0%B2%2C_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Белов, Александр Александрович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D0%B2%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Семёнова, Ульяна Ларионовна",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B0%2C_%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%B0_%D0%9B%D0%B0%D1%80%D0%B8%D0%BE%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Сабонис, Арвидас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B1%D0%BE%D0%BD%D0%B8%D1%81%2C_%D0%90%D1%80%D0%B2%D0%B8%D0%B4%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Кириленко, Андрей Геннадьевич",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE%2C_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Движение вверх",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B2%D0%B5%D1%80%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Чемпионат Франции по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Женская сборная Франции по баскетболу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Паркер, Тони",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA%D0%B5%D1%80%2C_%D0%A2%D0%BE%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Дьяо, Борис",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8C%D1%8F%D0%BE%2C_%D0%91%D0%BE%D1%80%D0%B8%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Батюм, Николя",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%82%D1%8E%D0%BC%2C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Гобер, Руди",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B1%D0%B5%D1%80%2C_%D0%A0%D1%83%D0%B4%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Вембаньяма, Виктор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BC%D0%B1%D0%B0%D0%BD%D1%8C%D1%8F%D0%BC%D0%B0%2C_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "АСВЕЛ",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%A1%D0%92%D0%95%D0%9B",
+     "selected": true
+    },
+    {
+     "title": "Элан Беарне",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B0%D0%BD_%D0%91%D0%B5%D0%B0%D1%80%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Лимож (баскетбольный клуб)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BC%D0%BE%D0%B6_%28%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Женская национальная баскетбольная ассоциация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол 3×3",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_3%C3%973",
+     "selected": true
+    },
+    {
+     "title": "Баскетбол на колясках",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB_%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BB%D1%8F%D1%81%D0%BA%D0%B0%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Стритбол",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B8%D1%82%D0%B1%D0%BE%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Гарлем Глобтроттерс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D0%BB%D0%B5%D0%BC_%D0%93%D0%BB%D0%BE%D0%B1%D1%82%D1%80%D0%BE%D1%82%D1%82%D0%B5%D1%80%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Свупс, Шерил",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D1%83%D0%BF%D1%81%2C_%D0%A8%D0%B5%D1%80%D0%B8%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Лесли, Лиза",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%81%D0%BB%D0%B8%2C_%D0%9B%D0%B8%D0%B7%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Таурази, Дайана",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%83%D1%80%D0%B0%D0%B7%D0%B8%2C_%D0%94%D0%B0%D0%B9%D0%B0%D0%BD%D0%B0",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Игра и её правила",
+     "level": 1,
+     "article_keys": [
+      "ru:title:баскетбол",
+      "ru:title:нейсмит, джеймс",
+      "ru:title:баскетбольная площадка",
+      "ru:title:баскетбольный мяч",
+      "ru:title:позиции в баскетболе",
+      "ru:title:разыгрывающий защитник",
+      "ru:title:атакующий защитник",
+      "ru:title:лёгкий форвард",
+      "ru:title:тяжёлый форвард",
+      "ru:title:центровой",
+      "ru:title:бросок сверху",
+      "ru:title:трёхочковый бросок",
+      "ru:title:подбор (баскетбол)",
+      "ru:title:передача (баскетбол)",
+      "ru:title:блок-шот",
+      "ru:title:перехват (баскетбол)",
+      "ru:title:тренер"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "НБА",
+     "level": 1,
+     "article_keys": [
+      "ru:title:национальная баскетбольная ассоциация",
+      "ru:title:драфт нба",
+      "ru:title:финал нба",
+      "ru:title:матч всех звёзд нба",
+      "ru:title:самый ценный игрок нба",
+      "ru:title:американская баскетбольная ассоциация",
+      "ru:title:бостон селтикс",
+      "ru:title:лос-анджелес лейкерс",
+      "ru:title:чикаго буллз",
+      "ru:title:голден стэйт уорриорз",
+      "ru:title:сан-антонио спёрс",
+      "ru:title:нью-йорк никс",
+      "ru:title:майами хит",
+      "ru:title:противостояние «селтикс» — «лейкерс»"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Легенды",
+     "level": 1,
+     "article_keys": [
+      "ru:title:майкен, джордж",
+      "ru:title:расселл, билл",
+      "ru:title:чемберлен, уилт",
+      "ru:title:уэст, джерри",
+      "ru:title:робертсон, оскар",
+      "ru:title:абдул-джаббар, карим",
+      "ru:title:ирвинг, джулиус",
+      "ru:title:джонсон, мэджик",
+      "ru:title:бёрд, ларри",
+      "ru:title:джордан, майкл",
+      "ru:title:оладжьювон, хаким",
+      "ru:title:о’нил, шакил",
+      "ru:title:данкан, тим",
+      "ru:title:брайант, коби",
+      "ru:title:джеймс, леброн",
+      "ru:title:карри, стефен",
+      "ru:title:дюрант, кевин",
+      "ru:title:новицки, дирк",
+      "ru:title:адетокунбо, яннис",
+      "ru:title:йокич, никола",
+      "ru:title:райли, пэт",
+      "ru:title:джексон, фил",
+      "ru:title:ауэрбах, ред"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Международные турниры",
+     "level": 1,
+     "article_keys": [
+      "ru:title:международная федерация баскетбола",
+      "ru:title:чемпионат мира по баскетболу",
+      "ru:title:чемпионат мира по баскетболу среди женщин",
+      "ru:title:баскетбол на олимпийских играх",
+      "ru:title:чемпионат европы по баскетболу",
+      "ru:title:евролига (баскетбол)",
+      "ru:title:кубок европы по баскетболу",
+      "ru:title:мужской баскетбольный турнир первого дивизиона ncaa",
+      "ru:title:мужская сборная сша по баскетболу",
+      "ru:title:баскетбол на летних олимпийских играх 1992",
+      "ru:title:баскетбол на летних олимпийских играх 1972"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Баскетбол в СССР и России",
+     "level": 1,
+     "article_keys": [
+      "ru:title:мужская сборная ссср по баскетболу",
+      "ru:title:женская сборная ссср по баскетболу",
+      "ru:title:чемпионат ссср по баскетболу среди мужчин",
+      "ru:title:мужская сборная россии по баскетболу",
+      "ru:title:цска (баскетбольный клуб, москва)",
+      "ru:title:единая лига втб",
+      "ru:title:гомельский, александр яковлевич",
+      "ru:title:кондрашин, владимир петрович",
+      "ru:title:белов, сергей александрович",
+      "ru:title:белов, александр александрович",
+      "ru:title:семёнова, ульяна ларионовна",
+      "ru:title:сабонис, арвидас",
+      "ru:title:кириленко, андрей геннадьевич",
+      "ru:title:движение вверх"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Баскетбол во Франции",
+     "level": 1,
+     "article_keys": [
+      "ru:title:чемпионат франции по баскетболу",
+      "ru:title:женская сборная франции по баскетболу",
+      "ru:title:паркер, тони",
+      "ru:title:дьяо, борис",
+      "ru:title:батюм, николя",
+      "ru:title:гобер, руди",
+      "ru:title:вембаньяма, виктор",
+      "ru:title:асвел",
+      "ru:title:элан беарне",
+      "ru:title:лимож (баскетбольный клуб)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Другие виды игры",
+     "level": 1,
+     "article_keys": [
+      "ru:title:женская национальная баскетбольная ассоциация",
+      "ru:title:баскетбол 3×3",
+      "ru:title:баскетбол на колясках",
+      "ru:title:стритбол",
+      "ru:title:гарлем глобтроттерс",
+      "ru:title:свупс, шерил",
+      "ru:title:лесли, лиза",
+      "ru:title:таурази, дайана"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:баскетбол",
+    "ru:title:нейсмит, джеймс",
+    "ru:title:баскетбольная площадка",
+    "ru:title:баскетбольный мяч",
+    "ru:title:позиции в баскетболе",
+    "ru:title:разыгрывающий защитник",
+    "ru:title:атакующий защитник",
+    "ru:title:лёгкий форвард",
+    "ru:title:тяжёлый форвард",
+    "ru:title:центровой",
+    "ru:title:бросок сверху",
+    "ru:title:трёхочковый бросок",
+    "ru:title:подбор (баскетбол)",
+    "ru:title:передача (баскетбол)",
+    "ru:title:блок-шот",
+    "ru:title:перехват (баскетбол)",
+    "ru:title:тренер",
+    "ru:title:национальная баскетбольная ассоциация",
+    "ru:title:драфт нба",
+    "ru:title:финал нба",
+    "ru:title:матч всех звёзд нба",
+    "ru:title:самый ценный игрок нба",
+    "ru:title:американская баскетбольная ассоциация",
+    "ru:title:бостон селтикс",
+    "ru:title:лос-анджелес лейкерс",
+    "ru:title:чикаго буллз",
+    "ru:title:голден стэйт уорриорз",
+    "ru:title:сан-антонио спёрс",
+    "ru:title:нью-йорк никс",
+    "ru:title:майами хит",
+    "ru:title:противостояние «селтикс» — «лейкерс»",
+    "ru:title:майкен, джордж",
+    "ru:title:расселл, билл",
+    "ru:title:чемберлен, уилт",
+    "ru:title:уэст, джерри",
+    "ru:title:робертсон, оскар",
+    "ru:title:абдул-джаббар, карим",
+    "ru:title:ирвинг, джулиус",
+    "ru:title:джонсон, мэджик",
+    "ru:title:бёрд, ларри",
+    "ru:title:джордан, майкл",
+    "ru:title:оладжьювон, хаким",
+    "ru:title:о’нил, шакил",
+    "ru:title:данкан, тим",
+    "ru:title:брайант, коби",
+    "ru:title:джеймс, леброн",
+    "ru:title:карри, стефен",
+    "ru:title:дюрант, кевин",
+    "ru:title:новицки, дирк",
+    "ru:title:адетокунбо, яннис",
+    "ru:title:йокич, никола",
+    "ru:title:райли, пэт",
+    "ru:title:джексон, фил",
+    "ru:title:ауэрбах, ред",
+    "ru:title:международная федерация баскетбола",
+    "ru:title:чемпионат мира по баскетболу",
+    "ru:title:чемпионат мира по баскетболу среди женщин",
+    "ru:title:баскетбол на олимпийских играх",
+    "ru:title:чемпионат европы по баскетболу",
+    "ru:title:евролига (баскетбол)",
+    "ru:title:кубок европы по баскетболу",
+    "ru:title:мужской баскетбольный турнир первого дивизиона ncaa",
+    "ru:title:мужская сборная сша по баскетболу",
+    "ru:title:баскетбол на летних олимпийских играх 1992",
+    "ru:title:баскетбол на летних олимпийских играх 1972",
+    "ru:title:мужская сборная ссср по баскетболу",
+    "ru:title:женская сборная ссср по баскетболу",
+    "ru:title:чемпионат ссср по баскетболу среди мужчин",
+    "ru:title:мужская сборная россии по баскетболу",
+    "ru:title:цска (баскетбольный клуб, москва)",
+    "ru:title:единая лига втб",
+    "ru:title:гомельский, александр яковлевич",
+    "ru:title:кондрашин, владимир петрович",
+    "ru:title:белов, сергей александрович",
+    "ru:title:белов, александр александрович",
+    "ru:title:семёнова, ульяна ларионовна",
+    "ru:title:сабонис, арвидас",
+    "ru:title:кириленко, андрей геннадьевич",
+    "ru:title:движение вверх",
+    "ru:title:чемпионат франции по баскетболу",
+    "ru:title:женская сборная франции по баскетболу",
+    "ru:title:паркер, тони",
+    "ru:title:дьяо, борис",
+    "ru:title:батюм, николя",
+    "ru:title:гобер, руди",
+    "ru:title:вембаньяма, виктор",
+    "ru:title:асвел",
+    "ru:title:элан беарне",
+    "ru:title:лимож (баскетбольный клуб)",
+    "ru:title:женская национальная баскетбольная ассоциация",
+    "ru:title:баскетбол 3×3",
+    "ru:title:баскетбол на колясках",
+    "ru:title:стритбол",
+    "ru:title:гарлем глобтроттерс",
+    "ru:title:свупс, шерил",
+    "ru:title:лесли, лиза",
+    "ru:title:таурази, дайана"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}

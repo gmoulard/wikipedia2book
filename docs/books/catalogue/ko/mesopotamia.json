@@ -1,0 +1,1366 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ko-mesopotamia",
+   "name": "메소포타미아",
+   "book_title": "메소포타미아",
+   "book_subtitle": "고대와 신화: 수메르, 바빌론, 아시리아…",
+   "book_author": "Wikipedia2Book - MCP로 생성",
+   "description": "티그리스강과 유프라테스강 사이에서 도시와 문자, 법전과 제국이 태어났습니다. 점토에 새겨진 역사를 따라갑니다.",
+   "introduction": "이 책의 문서를 고른 방법\n프랑스어 위키백과로 만든 책을 바탕으로 했습니다. 프랑스어 문서마다 위키데이터에서 같은 주제의 한국어 문서를 찾고, 한국어판이 없거나 너무 짧거나 겹치는 것은 뺐습니다. 이렇게 남은 문서는 142개입니다.\n\n첫 장은 두 강이 흐르는 땅과 가장 오래된 문화를 소개합니다. 둘째 장부터 다섯째 장까지는 시대순입니다. 수메르의 도시와 아카드 제국, 함무라비의 바빌론, 아시리아의 왕들, 그리고 신바빌로니아에서 페르시아와 알렉산드로스까지 이어집니다. 여섯째 장은 신들과 길가메시 서사시를, 일곱째 장은 쐐기 문자와 수학, 놀이판까지 일상의 물건을 다룹니다. 마지막 장은 비문의 해독과 박물관 이야기입니다. 낯선 이름이 많으니 「메소포타미아」, 「수메르」, 「바빌론」, 「아시리아」를 먼저 읽으시기를 권합니다.\n\n각 문서의 내용\n각 문서는 책을 만든 날의 위키백과 공식 PDF를 그대로 담은 것입니다. 따라서 서로 다른 날짜에 만든 두 권은 내용이 다를 수 있습니다. 차례는 각 문서의 첫 쪽으로 연결되며, 쪽마다 번호가 매겨져 있습니다.\n\n사진과 시\n앞표지는 베를린 페르가몬 박물관의 이슈타르의 문이고, 뒤표지는 우르의 지구라트입니다. 맺음말로는 김소월의 시 「초혼」을 골랐습니다. 벗을 잃은 길가메시처럼, 떠난 이의 이름을 목 놓아 부르는 시입니다.\n\n알아 둘 한계\n이 선집은 완전하지 않으며, 문서를 처음부터 끝까지 검토하지 않았습니다. 위키백과는 자원봉사자가 작성합니다. 중요한 정보는 문서에 제시된 출처에서 확인하십시오. 고대 왕들의 연대를 세는 방법은 여러 가지여서 문서마다 다를 수 있습니다. 신과 사람의 이름을 적는 방법도 하나가 아니며, 이 책은 각 문서의 제목을 그대로 따랐습니다.\n\n이 책 고치기\nWikipedia2Book에서 책을 열어 문서를 빼거나 더하거나 옮긴 뒤 PDF를 만들고, 보관하려면 JSON 파일을 내보내십시오. 문서의 글은 CC BY-SA 4.0 라이선스를 따르며, 사진마다 파일 문서에 표시된 별도의 라이선스가 있습니다.",
+   "conclusion": "초혼 — 김소월\n\n산산이 부서진 이름이어!\n허공중(虛空中)에 헤어진 이름이어!\n불러도 주인(主人)없는 이름이어!\n부르다가 내가 죽을 이름이어!\n\n심중(心中)에 남아있는 말 한마디는\n끝끝내 마저하지 못하였구나.\n사랑하던 그 사람이어!\n사랑하던 그 사람이어!\n\n붉은 해는 서산(西山) 마루에 걸리었다.\n사슴이의 무리도 슬피 운다.\n떨어져 나가앉은 산 위에서\n나는 그대의 이름을 부르노라.\n\n설움에 겹도록 부르노라.\n설움에 겹도록 부르노라.\n부르는 소리는 비껴가지만\n하늘과 땅 사이가 너무 넓구나.\n\n선 채로 이 자리에 돌이 되어도\n부르다가 내가 죽을 이름이어!\n사랑하던 그 사람이어!\n사랑하던 그 사람이어!\n\n출처: Wikisource, https://ko.wikisource.org/wiki/%EC%A7%84%EB%8B%AC%EB%9E%98%EA%BD%83_(%EC%8B%9C%EC%A7%91)/%EC%B4%88%ED%98%BC",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "메소포타미아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A9%94%EC%86%8C%ED%8F%AC%ED%83%80%EB%AF%B8%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "티그리스강",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8B%B0%EA%B7%B8%EB%A6%AC%EC%8A%A4%EA%B0%95",
+     "selected": true
+    },
+    {
+     "title": "유프라테스강",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%ED%94%84%EB%9D%BC%ED%85%8C%EC%8A%A4%EA%B0%95",
+     "selected": true
+    },
+    {
+     "title": "비옥한 초승달 지대",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EC%98%A5%ED%95%9C_%EC%B4%88%EC%8A%B9%EB%8B%AC_%EC%A7%80%EB%8C%80",
+     "selected": true
+    },
+    {
+     "title": "알자지라 (지명)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EC%9E%90%EC%A7%80%EB%9D%BC_%28%EC%A7%80%EB%AA%85%29",
+     "selected": true
+    },
+    {
+     "title": "고대 근동",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%8C%80_%EA%B7%BC%EB%8F%99",
+     "selected": true
+    },
+    {
+     "title": "관개",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EA%B0%9C",
+     "selected": true
+    },
+    {
+     "title": "텔",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%85%94",
+     "selected": true
+    },
+    {
+     "title": "우루크 기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A3%A8%ED%81%AC_%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "수메르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%A9%94%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "우루크",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A3%A8%ED%81%AC",
+     "selected": true
+    },
+    {
+     "title": "에리두",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%A6%AC%EB%91%90",
+     "selected": true
+    },
+    {
+     "title": "우르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "라가시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EA%B0%80%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "기르수",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EB%A5%B4%EC%88%98",
+     "selected": true
+    },
+    {
+     "title": "움마 (수메르)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%80%EB%A7%88_%28%EC%88%98%EB%A9%94%EB%A5%B4%29",
+     "selected": true
+    },
+    {
+     "title": "니푸르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%88%ED%91%B8%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "키시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%82%A4%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "슈루팍",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%88%EB%A3%A8%ED%8C%8D",
+     "selected": true
+    },
+    {
+     "title": "시파르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%ED%8C%8C%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "수메르 왕명표",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%A9%94%EB%A5%B4_%EC%99%95%EB%AA%85%ED%91%9C",
+     "selected": true
+    },
+    {
+     "title": "에안나툼",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%95%88%EB%82%98%ED%88%BC",
+     "selected": true
+    },
+    {
+     "title": "루갈자게시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A3%A8%EA%B0%88%EC%9E%90%EA%B2%8C%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "우르의 왕릉",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4%EC%9D%98_%EC%99%95%EB%A6%89",
+     "selected": true
+    },
+    {
+     "title": "푸아비",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%91%B8%EC%95%84%EB%B9%84",
+     "selected": true
+    },
+    {
+     "title": "우르의 깃발",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4%EC%9D%98_%EA%B9%83%EB%B0%9C",
+     "selected": true
+    },
+    {
+     "title": "아카드 제국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%B9%B4%EB%93%9C_%EC%A0%9C%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "아카드",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%B9%B4%EB%93%9C",
+     "selected": true
+    },
+    {
+     "title": "사르곤",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%A5%B4%EA%B3%A4",
+     "selected": true
+    },
+    {
+     "title": "엔헤두안나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%94%ED%97%A4%EB%91%90%EC%95%88%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "나람신",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%9E%8C%EC%8B%A0",
+     "selected": true
+    },
+    {
+     "title": "구티족",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%ED%8B%B0%EC%A1%B1",
+     "selected": true
+    },
+    {
+     "title": "우르 제3왕조",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4_%EC%A0%9C3%EC%99%95%EC%A1%B0",
+     "selected": true
+    },
+    {
+     "title": "우르남무",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4%EB%82%A8%EB%AC%B4",
+     "selected": true
+    },
+    {
+     "title": "우르의 지구라트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4%EC%9D%98_%EC%A7%80%EA%B5%AC%EB%9D%BC%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "바빌로니아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%9C%EB%8B%88%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "바빌론",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%A0",
+     "selected": true
+    },
+    {
+     "title": "아모리인",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%AA%A8%EB%A6%AC%EC%9D%B8",
+     "selected": true
+    },
+    {
+     "title": "이신 (메소포타미아)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%8B%A0_%28%EB%A9%94%EC%86%8C%ED%8F%AC%ED%83%80%EB%AF%B8%EC%95%84%29",
+     "selected": true
+    },
+    {
+     "title": "라르사",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%A5%B4%EC%82%AC",
+     "selected": true
+    },
+    {
+     "title": "에쉬눈나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%89%AC%EB%88%88%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "마리 (시리아)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A6%AC_%28%EC%8B%9C%EB%A6%AC%EC%95%84%29",
+     "selected": true
+    },
+    {
+     "title": "짐리-림",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%90%EB%A6%AC-%EB%A6%BC",
+     "selected": true
+    },
+    {
+     "title": "고바빌로니아 제국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%B0%94%EB%B9%8C%EB%A1%9C%EB%8B%88%EC%95%84_%EC%A0%9C%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "함무라비",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%A8%EB%AC%B4%EB%9D%BC%EB%B9%84",
+     "selected": true
+    },
+    {
+     "title": "함무라비 법전",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%A8%EB%AC%B4%EB%9D%BC%EB%B9%84_%EB%B2%95%EC%A0%84",
+     "selected": true
+    },
+    {
+     "title": "삼수 일루나",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%88%98_%EC%9D%BC%EB%A3%A8%EB%82%98",
+     "selected": true
+    },
+    {
+     "title": "히타이트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9E%88%ED%83%80%EC%9D%B4%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "카시트인",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%8B%9C%ED%8A%B8%EC%9D%B8",
+     "selected": true
+    },
+    {
+     "title": "미탄니",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%ED%83%84%EB%8B%88",
+     "selected": true
+    },
+    {
+     "title": "후르리인",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9B%84%EB%A5%B4%EB%A6%AC%EC%9D%B8",
+     "selected": true
+    },
+    {
+     "title": "엘람",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%98%EB%9E%8C",
+     "selected": true
+    },
+    {
+     "title": "수사 (엘람)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EC%82%AC_%28%EC%97%98%EB%9E%8C%29",
+     "selected": true
+    },
+    {
+     "title": "아람인",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%9E%8C%EC%9D%B8",
+     "selected": true
+    },
+    {
+     "title": "칼데아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%8D%B0%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "에블라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%B8%94%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "아마르나 문서",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%EB%A5%B4%EB%82%98_%EB%AC%B8%EC%84%9C",
+     "selected": true
+    },
+    {
+     "title": "아시리아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8B%9C%EB%A6%AC%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "아수르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%88%98%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "고아시리아 시대",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%95%84%EC%8B%9C%EB%A6%AC%EC%95%84_%EC%8B%9C%EB%8C%80",
+     "selected": true
+    },
+    {
+     "title": "퀼테페",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%80%BC%ED%85%8C%ED%8E%98",
+     "selected": true
+    },
+    {
+     "title": "티그라트-필레세르 1세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8B%B0%EA%B7%B8%EB%9D%BC%ED%8A%B8-%ED%95%84%EB%A0%88%EC%84%B8%EB%A5%B4_1%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "신아시리아 제국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%95%84%EC%8B%9C%EB%A6%AC%EC%95%84_%EC%A0%9C%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "아슈르나시르팔 2세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%88%EB%A5%B4%EB%82%98%EC%8B%9C%EB%A5%B4%ED%8C%94_2%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "님루드",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%98%EB%A3%A8%EB%93%9C",
+     "selected": true
+    },
+    {
+     "title": "샬마네세르 3세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%83%AC%EB%A7%88%EB%84%A4%EC%84%B8%EB%A5%B4_3%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "샴무라마트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%83%B4%EB%AC%B4%EB%9D%BC%EB%A7%88%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "세미라미스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EB%AF%B8%EB%9D%BC%EB%AF%B8%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "티글라트-필레세르 3세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8B%B0%EA%B8%80%EB%9D%BC%ED%8A%B8-%ED%95%84%EB%A0%88%EC%84%B8%EB%A5%B4_3%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "사르곤 2세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%A5%B4%EA%B3%A4_2%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "두르샤루킨",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%91%90%EB%A5%B4%EC%83%A4%EB%A3%A8%ED%82%A8",
+     "selected": true
+    },
+    {
+     "title": "라마수",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%A7%88%EC%88%98",
+     "selected": true
+    },
+    {
+     "title": "센나케립",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%BC%EB%82%98%EC%BC%80%EB%A6%BD",
+     "selected": true
+    },
+    {
+     "title": "니네베",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%88%EB%84%A4%EB%B2%A0",
+     "selected": true
+    },
+    {
+     "title": "에사르하돈",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%82%AC%EB%A5%B4%ED%95%98%EB%8F%88",
+     "selected": true
+    },
+    {
+     "title": "아슈르바니팔",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%88%EB%A5%B4%EB%B0%94%EB%8B%88%ED%8C%94",
+     "selected": true
+    },
+    {
+     "title": "아슈르바니팔 도서관",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%88%EB%A5%B4%EB%B0%94%EB%8B%88%ED%8C%94_%EB%8F%84%EC%84%9C%EA%B4%80",
+     "selected": true
+    },
+    {
+     "title": "우라르투",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%9D%BC%EB%A5%B4%ED%88%AC",
+     "selected": true
+    },
+    {
+     "title": "메디아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A9%94%EB%94%94%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "신바빌로니아 제국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%B0%94%EB%B9%8C%EB%A1%9C%EB%8B%88%EC%95%84_%EC%A0%9C%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "나보폴라사르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%B3%B4%ED%8F%B4%EB%9D%BC%EC%82%AC%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "네부카드네자르 2세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%B6%80%EC%B9%B4%EB%93%9C%EB%84%A4%EC%9E%90%EB%A5%B4_2%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "이슈타르의 문",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%8A%88%ED%83%80%EB%A5%B4%EC%9D%98_%EB%AC%B8",
+     "selected": true
+    },
+    {
+     "title": "에테멘앙키",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%85%8C%EB%A9%98%EC%95%99%ED%82%A4",
+     "selected": true
+    },
+    {
+     "title": "바벨탑",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B2%A8%ED%83%91",
+     "selected": true
+    },
+    {
+     "title": "바빌론의 공중 정원",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%A0%EC%9D%98_%EA%B3%B5%EC%A4%91_%EC%A0%95%EC%9B%90",
+     "selected": true
+    },
+    {
+     "title": "바빌론 유수",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%A0_%EC%9C%A0%EC%88%98",
+     "selected": true
+    },
+    {
+     "title": "나보니두스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%B3%B4%EB%8B%88%EB%91%90%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "벨사살",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A8%EC%82%AC%EC%82%B4",
+     "selected": true
+    },
+    {
+     "title": "바빌론의 멸망",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%A0%EC%9D%98_%EB%A9%B8%EB%A7%9D",
+     "selected": true
+    },
+    {
+     "title": "키루스 2세",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%82%A4%EB%A3%A8%EC%8A%A4_2%EC%84%B8",
+     "selected": true
+    },
+    {
+     "title": "키루스 원통",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%82%A4%EB%A3%A8%EC%8A%A4_%EC%9B%90%ED%86%B5",
+     "selected": true
+    },
+    {
+     "title": "아케메네스 제국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%BC%80%EB%A9%94%EB%84%A4%EC%8A%A4_%EC%A0%9C%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "알렉산드로스 대왕",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A0%89%EC%82%B0%EB%93%9C%EB%A1%9C%EC%8A%A4_%EB%8C%80%EC%99%95",
+     "selected": true
+    },
+    {
+     "title": "셀레우코스 제국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%85%80%EB%A0%88%EC%9A%B0%EC%BD%94%EC%8A%A4_%EC%A0%9C%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "파르티아 제국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A5%B4%ED%8B%B0%EC%95%84_%EC%A0%9C%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "크테시폰",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%ED%85%8C%EC%8B%9C%ED%8F%B0",
+     "selected": true
+    },
+    {
+     "title": "하트라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%98%ED%8A%B8%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "고대 메소포타미아 종교",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%8C%80_%EB%A9%94%EC%86%8C%ED%8F%AC%ED%83%80%EB%AF%B8%EC%95%84_%EC%A2%85%EA%B5%90",
+     "selected": true
+    },
+    {
+     "title": "아누",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84",
+     "selected": true
+    },
+    {
+     "title": "엔릴",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%94%EB%A6%B4",
+     "selected": true
+    },
+    {
+     "title": "에아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "두무지드",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%91%90%EB%AC%B4%EC%A7%80%EB%93%9C",
+     "selected": true
+    },
+    {
+     "title": "신 (신화)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0_%28%EC%8B%A0%ED%99%94%29",
+     "selected": true
+    },
+    {
+     "title": "우투",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%ED%88%AC",
+     "selected": true
+    },
+    {
+     "title": "마르두크",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A5%B4%EB%91%90%ED%81%AC",
+     "selected": true
+    },
+    {
+     "title": "나부",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%B6%80",
+     "selected": true
+    },
+    {
+     "title": "아슈르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%88%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "닌우르타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%8C%EC%9A%B0%EB%A5%B4%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "네르갈",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%A5%B4%EA%B0%88",
+     "selected": true
+    },
+    {
+     "title": "에레쉬키갈",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%A0%88%EC%89%AC%ED%82%A4%EA%B0%88",
+     "selected": true
+    },
+    {
+     "title": "티아마트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8B%B0%EC%95%84%EB%A7%88%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "아눈나키",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%88%EB%82%98%ED%82%A4",
+     "selected": true
+    },
+    {
+     "title": "지구라트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EA%B5%AC%EB%9D%BC%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "에누마 엘리시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%88%84%EB%A7%88_%EC%97%98%EB%A6%AC%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "길가메시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B8%EA%B0%80%EB%A9%94%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "길가메시 서사시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B8%EA%B0%80%EB%A9%94%EC%8B%9C_%EC%84%9C%EC%82%AC%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "엔키두",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%94%ED%82%A4%EB%91%90",
+     "selected": true
+    },
+    {
+     "title": "후와와",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9B%84%EC%99%80%EC%99%80",
+     "selected": true
+    },
+    {
+     "title": "우트나피쉬팀",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%ED%8A%B8%EB%82%98%ED%94%BC%EC%89%AC%ED%8C%80",
+     "selected": true
+    },
+    {
+     "title": "쐐기 문자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%90%90%EA%B8%B0_%EB%AC%B8%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "원통 인장",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%86%B5_%EC%9D%B8%EC%9E%A5",
+     "selected": true
+    },
+    {
+     "title": "수메르어",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EB%A9%94%EB%A5%B4%EC%96%B4",
+     "selected": true
+    },
+    {
+     "title": "아카드어",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%B9%B4%EB%93%9C%EC%96%B4",
+     "selected": true
+    },
+    {
+     "title": "아카드 문학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%B9%B4%EB%93%9C_%EB%AC%B8%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "바빌로니아 수학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%9C%EB%8B%88%EC%95%84_%EC%88%98%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "육십진법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%A1%EC%8B%AD%EC%A7%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "플림톤 322",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A6%BC%ED%86%A4_322",
+     "selected": true
+    },
+    {
+     "title": "바빌로니아 천문학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%9C%EB%8B%88%EC%95%84_%EC%B2%9C%EB%AC%B8%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "물.아핀",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AC%BC.%EC%95%84%ED%95%80",
+     "selected": true
+    },
+    {
+     "title": "바빌로니아 세계 지도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B9%8C%EB%A1%9C%EB%8B%88%EC%95%84_%EC%84%B8%EA%B3%84_%EC%A7%80%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "설형문자 법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%A4%ED%98%95%EB%AC%B8%EC%9E%90_%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "우르남무 법전",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4%EB%82%A8%EB%AC%B4_%EB%B2%95%EC%A0%84",
+     "selected": true
+    },
+    {
+     "title": "에아나시르에 대한 항의 점토판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%95%84%EB%82%98%EC%8B%9C%EB%A5%B4%EC%97%90_%EB%8C%80%ED%95%9C_%ED%95%AD%EC%9D%98_%EC%A0%90%ED%86%A0%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "메소포타미아 미술",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A9%94%EC%86%8C%ED%8F%AC%ED%83%80%EB%AF%B8%EC%95%84_%EB%AF%B8%EC%88%A0",
+     "selected": true
+    },
+    {
+     "title": "흙벽돌",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%99%EB%B2%BD%EB%8F%8C",
+     "selected": true
+    },
+    {
+     "title": "우르의 게임",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A5%B4%EC%9D%98_%EA%B2%8C%EC%9E%84",
+     "selected": true
+    },
+    {
+     "title": "아시리아학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8B%9C%EB%A6%AC%EC%95%84%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "베히스툰 비문",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%ED%9E%88%EC%8A%A4%ED%88%B0_%EB%B9%84%EB%AC%B8",
+     "selected": true
+    },
+    {
+     "title": "거트루드 벨",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B1%B0%ED%8A%B8%EB%A3%A8%EB%93%9C_%EB%B2%A8",
+     "selected": true
+    },
+    {
+     "title": "페르가몬 박물관",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%98%EB%A5%B4%EA%B0%80%EB%AA%AC_%EB%B0%95%EB%AC%BC%EA%B4%80",
+     "selected": true
+    },
+    {
+     "title": "이라크 박물관",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%9D%BC%ED%81%AC_%EB%B0%95%EB%AC%BC%EA%B4%80",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "두 강 사이의 땅",
+     "level": 1,
+     "article_keys": [
+      "ko:title:메소포타미아",
+      "ko:title:티그리스강",
+      "ko:title:유프라테스강",
+      "ko:title:비옥한 초승달 지대",
+      "ko:title:알자지라 (지명)",
+      "ko:title:고대 근동",
+      "ko:title:관개",
+      "ko:title:텔",
+      "ko:title:우루크 기"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "수메르와 아카드",
+     "level": 1,
+     "article_keys": [
+      "ko:title:수메르",
+      "ko:title:우루크",
+      "ko:title:에리두",
+      "ko:title:우르",
+      "ko:title:라가시",
+      "ko:title:기르수",
+      "ko:title:움마 (수메르)",
+      "ko:title:니푸르",
+      "ko:title:키시",
+      "ko:title:슈루팍",
+      "ko:title:시파르",
+      "ko:title:수메르 왕명표",
+      "ko:title:에안나툼",
+      "ko:title:루갈자게시",
+      "ko:title:우르의 왕릉",
+      "ko:title:푸아비",
+      "ko:title:우르의 깃발",
+      "ko:title:아카드 제국",
+      "ko:title:아카드",
+      "ko:title:사르곤",
+      "ko:title:엔헤두안나",
+      "ko:title:나람신",
+      "ko:title:구티족",
+      "ko:title:우르 제3왕조",
+      "ko:title:우르남무",
+      "ko:title:우르의 지구라트"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "바빌론과 이웃 나라들",
+     "level": 1,
+     "article_keys": [
+      "ko:title:바빌로니아",
+      "ko:title:바빌론",
+      "ko:title:아모리인",
+      "ko:title:이신 (메소포타미아)",
+      "ko:title:라르사",
+      "ko:title:에쉬눈나",
+      "ko:title:마리 (시리아)",
+      "ko:title:짐리-림",
+      "ko:title:고바빌로니아 제국",
+      "ko:title:함무라비",
+      "ko:title:함무라비 법전",
+      "ko:title:삼수 일루나",
+      "ko:title:히타이트",
+      "ko:title:카시트인",
+      "ko:title:미탄니",
+      "ko:title:후르리인",
+      "ko:title:엘람",
+      "ko:title:수사 (엘람)",
+      "ko:title:아람인",
+      "ko:title:칼데아",
+      "ko:title:에블라",
+      "ko:title:아마르나 문서"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "아시리아",
+     "level": 1,
+     "article_keys": [
+      "ko:title:아시리아",
+      "ko:title:아수르",
+      "ko:title:고아시리아 시대",
+      "ko:title:퀼테페",
+      "ko:title:티그라트-필레세르 1세",
+      "ko:title:신아시리아 제국",
+      "ko:title:아슈르나시르팔 2세",
+      "ko:title:님루드",
+      "ko:title:샬마네세르 3세",
+      "ko:title:샴무라마트",
+      "ko:title:세미라미스",
+      "ko:title:티글라트-필레세르 3세",
+      "ko:title:사르곤 2세",
+      "ko:title:두르샤루킨",
+      "ko:title:라마수",
+      "ko:title:센나케립",
+      "ko:title:니네베",
+      "ko:title:에사르하돈",
+      "ko:title:아슈르바니팔",
+      "ko:title:아슈르바니팔 도서관",
+      "ko:title:우라르투",
+      "ko:title:메디아"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "네부카드네자르에서 알렉산드로스까지",
+     "level": 1,
+     "article_keys": [
+      "ko:title:신바빌로니아 제국",
+      "ko:title:나보폴라사르",
+      "ko:title:네부카드네자르 2세",
+      "ko:title:이슈타르의 문",
+      "ko:title:에테멘앙키",
+      "ko:title:바벨탑",
+      "ko:title:바빌론의 공중 정원",
+      "ko:title:바빌론 유수",
+      "ko:title:나보니두스",
+      "ko:title:벨사살",
+      "ko:title:바빌론의 멸망",
+      "ko:title:키루스 2세",
+      "ko:title:키루스 원통",
+      "ko:title:아케메네스 제국",
+      "ko:title:알렉산드로스 대왕",
+      "ko:title:셀레우코스 제국",
+      "ko:title:파르티아 제국",
+      "ko:title:크테시폰",
+      "ko:title:하트라"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "신들과 이야기",
+     "level": 1,
+     "article_keys": [
+      "ko:title:고대 메소포타미아 종교",
+      "ko:title:아누",
+      "ko:title:엔릴",
+      "ko:title:에아",
+      "ko:title:두무지드",
+      "ko:title:신 (신화)",
+      "ko:title:우투",
+      "ko:title:마르두크",
+      "ko:title:나부",
+      "ko:title:아슈르",
+      "ko:title:닌우르타",
+      "ko:title:네르갈",
+      "ko:title:에레쉬키갈",
+      "ko:title:티아마트",
+      "ko:title:아눈나키",
+      "ko:title:지구라트",
+      "ko:title:에누마 엘리시",
+      "ko:title:길가메시",
+      "ko:title:길가메시 서사시",
+      "ko:title:엔키두",
+      "ko:title:후와와",
+      "ko:title:우트나피쉬팀"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "쓰고, 세고, 짓다",
+     "level": 1,
+     "article_keys": [
+      "ko:title:쐐기 문자",
+      "ko:title:원통 인장",
+      "ko:title:수메르어",
+      "ko:title:아카드어",
+      "ko:title:아카드 문학",
+      "ko:title:바빌로니아 수학",
+      "ko:title:육십진법",
+      "ko:title:플림톤 322",
+      "ko:title:바빌로니아 천문학",
+      "ko:title:물.아핀",
+      "ko:title:바빌로니아 세계 지도",
+      "ko:title:설형문자 법",
+      "ko:title:우르남무 법전",
+      "ko:title:에아나시르에 대한 항의 점토판",
+      "ko:title:메소포타미아 미술",
+      "ko:title:흙벽돌",
+      "ko:title:우르의 게임"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "다시 발견하다",
+     "level": 1,
+     "article_keys": [
+      "ko:title:아시리아학",
+      "ko:title:베히스툰 비문",
+      "ko:title:거트루드 벨",
+      "ko:title:페르가몬 박물관",
+      "ko:title:이라크 박물관"
+     ]
+    }
+   ],
+   "article_order": [
+    "ko:title:메소포타미아",
+    "ko:title:티그리스강",
+    "ko:title:유프라테스강",
+    "ko:title:비옥한 초승달 지대",
+    "ko:title:알자지라 (지명)",
+    "ko:title:고대 근동",
+    "ko:title:관개",
+    "ko:title:텔",
+    "ko:title:우루크 기",
+    "ko:title:수메르",
+    "ko:title:우루크",
+    "ko:title:에리두",
+    "ko:title:우르",
+    "ko:title:라가시",
+    "ko:title:기르수",
+    "ko:title:움마 (수메르)",
+    "ko:title:니푸르",
+    "ko:title:키시",
+    "ko:title:슈루팍",
+    "ko:title:시파르",
+    "ko:title:수메르 왕명표",
+    "ko:title:에안나툼",
+    "ko:title:루갈자게시",
+    "ko:title:우르의 왕릉",
+    "ko:title:푸아비",
+    "ko:title:우르의 깃발",
+    "ko:title:아카드 제국",
+    "ko:title:아카드",
+    "ko:title:사르곤",
+    "ko:title:엔헤두안나",
+    "ko:title:나람신",
+    "ko:title:구티족",
+    "ko:title:우르 제3왕조",
+    "ko:title:우르남무",
+    "ko:title:우르의 지구라트",
+    "ko:title:바빌로니아",
+    "ko:title:바빌론",
+    "ko:title:아모리인",
+    "ko:title:이신 (메소포타미아)",
+    "ko:title:라르사",
+    "ko:title:에쉬눈나",
+    "ko:title:마리 (시리아)",
+    "ko:title:짐리-림",
+    "ko:title:고바빌로니아 제국",
+    "ko:title:함무라비",
+    "ko:title:함무라비 법전",
+    "ko:title:삼수 일루나",
+    "ko:title:히타이트",
+    "ko:title:카시트인",
+    "ko:title:미탄니",
+    "ko:title:후르리인",
+    "ko:title:엘람",
+    "ko:title:수사 (엘람)",
+    "ko:title:아람인",
+    "ko:title:칼데아",
+    "ko:title:에블라",
+    "ko:title:아마르나 문서",
+    "ko:title:아시리아",
+    "ko:title:아수르",
+    "ko:title:고아시리아 시대",
+    "ko:title:퀼테페",
+    "ko:title:티그라트-필레세르 1세",
+    "ko:title:신아시리아 제국",
+    "ko:title:아슈르나시르팔 2세",
+    "ko:title:님루드",
+    "ko:title:샬마네세르 3세",
+    "ko:title:샴무라마트",
+    "ko:title:세미라미스",
+    "ko:title:티글라트-필레세르 3세",
+    "ko:title:사르곤 2세",
+    "ko:title:두르샤루킨",
+    "ko:title:라마수",
+    "ko:title:센나케립",
+    "ko:title:니네베",
+    "ko:title:에사르하돈",
+    "ko:title:아슈르바니팔",
+    "ko:title:아슈르바니팔 도서관",
+    "ko:title:우라르투",
+    "ko:title:메디아",
+    "ko:title:신바빌로니아 제국",
+    "ko:title:나보폴라사르",
+    "ko:title:네부카드네자르 2세",
+    "ko:title:이슈타르의 문",
+    "ko:title:에테멘앙키",
+    "ko:title:바벨탑",
+    "ko:title:바빌론의 공중 정원",
+    "ko:title:바빌론 유수",
+    "ko:title:나보니두스",
+    "ko:title:벨사살",
+    "ko:title:바빌론의 멸망",
+    "ko:title:키루스 2세",
+    "ko:title:키루스 원통",
+    "ko:title:아케메네스 제국",
+    "ko:title:알렉산드로스 대왕",
+    "ko:title:셀레우코스 제국",
+    "ko:title:파르티아 제국",
+    "ko:title:크테시폰",
+    "ko:title:하트라",
+    "ko:title:고대 메소포타미아 종교",
+    "ko:title:아누",
+    "ko:title:엔릴",
+    "ko:title:에아",
+    "ko:title:두무지드",
+    "ko:title:신 (신화)",
+    "ko:title:우투",
+    "ko:title:마르두크",
+    "ko:title:나부",
+    "ko:title:아슈르",
+    "ko:title:닌우르타",
+    "ko:title:네르갈",
+    "ko:title:에레쉬키갈",
+    "ko:title:티아마트",
+    "ko:title:아눈나키",
+    "ko:title:지구라트",
+    "ko:title:에누마 엘리시",
+    "ko:title:길가메시",
+    "ko:title:길가메시 서사시",
+    "ko:title:엔키두",
+    "ko:title:후와와",
+    "ko:title:우트나피쉬팀",
+    "ko:title:쐐기 문자",
+    "ko:title:원통 인장",
+    "ko:title:수메르어",
+    "ko:title:아카드어",
+    "ko:title:아카드 문학",
+    "ko:title:바빌로니아 수학",
+    "ko:title:육십진법",
+    "ko:title:플림톤 322",
+    "ko:title:바빌로니아 천문학",
+    "ko:title:물.아핀",
+    "ko:title:바빌로니아 세계 지도",
+    "ko:title:설형문자 법",
+    "ko:title:우르남무 법전",
+    "ko:title:에아나시르에 대한 항의 점토판",
+    "ko:title:메소포타미아 미술",
+    "ko:title:흙벽돌",
+    "ko:title:우르의 게임",
+    "ko:title:아시리아학",
+    "ko:title:베히스툰 비문",
+    "ko:title:거트루드 벨",
+    "ko:title:페르가몬 박물관",
+    "ko:title:이라크 박물관"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}

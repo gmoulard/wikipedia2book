@@ -10,6 +10,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 | LOT-2 | Livres mécanique et navigation à la voile | TODO-30dec26-00:14-120, TODO-30dec26-00:14-882, TODO-30dec26-00:14-750, TODO-30dec26-00:14-796 | aucun |
 | LOT-3 | Livres : Histoire | TODO-30dec26-00:25-355, TODO-30dec26-00:25-398, TODO-30dec26-00:25-828, TODO-30dec26-00:25-819, TODO-30dec26-00:25-546, TODO-30dec26-00:25-449, TODO-30dec26-00:25-172, TODO-30dec26-00:25-526, TODO-30dec26-00:25-642, TODO-30dec26-00:25-378, TODO-30dec26-00:25-478, TODO-30dec26-00:25-729, TODO-30dec26-00:25-859, TODO-30dec26-00:25-462, TODO-30dec26-00:25-458 | aucun |
 | LOT-23 | Livres : Aviation | TODO-30dec26-00:26-988, TODO-30dec26-00:26-858, TODO-30dec26-00:26-64 | aucun |
+| LOT-49 | Outils des livres générés : 20 langues et adaptation d'un livre français existant | TODO-30dec26-16:50-975 | aucun |
 
 ## 0. Suivi et statistiques
 
@@ -66,6 +67,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **TODO-30dec26-00:25-163** Livre « Le Pays basque » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-163.md))
 - [x] **TODO-30dec26-00:25-159** Livre « La Savoie et le Mont-Blanc » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-159.md))
 - [x] **[TODO-30dec26-10:03-930](item/TODO-30dec26-10h03-930.md)**: Bibliothèque en français : les livres des contributeurs restants sur Wikilivres, inachevés compris (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-16:50-975](item/TODO-30dec26-16h50-975.md)**: Outils des livres générés : 20 langues et adaptation d'un livre français existant (demande du 30/12/2026). Dépend de : aucune.
 
 ## 2. Améliorations possibles
 

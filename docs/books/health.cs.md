@@ -25,5 +25,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FDopl%25C5%2588ky_stravy"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>Doplňky stravy</h4><p class="sub">Přehled</p><p class="note">Vitaminy, minerály a další doplňky.</p><p class="note count">25 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/Dopl%C5%88ky_stravy">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FDopl%25C5%2588ky_stravy">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmozek-a-neurovedy.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Mozek a neurovědy</h4><p class="sub">Neurony, paměť, nemoci a objevy</p><p class="note">Z čeho se mozek skládá, jak si neurony předávají zprávy, co víme o paměti a vědomí a kdo to zjistil.</p><p class="note count">197 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmozek-a-neurovedy.json">Otevřít</a><a class="yaml" href="catalogue/cs/mozek-a-neurovedy.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

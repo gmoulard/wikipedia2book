@@ -1,0 +1,727 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-terkepeszet",
+   "name": "Térképészet",
+   "book_title": "Térképészet",
+   "book_subtitle": "Az első térképektől a műholdakig",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "Térképet rajzolni annyi, mint megérteni, hol vagyunk. Ptolemaiosztól Lázár deák Magyarország-térképén át a GPS-ig.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv a térképekről és készítőikről szól. Alapja ugyanennek a könyvtárnak az automatikusan összeállított francia kötete; itt a szócikkeket újra kiválogattuk: kihagytuk a véletlenül bekerült témákat, és hozzáadtunk műszereket, régi térképeket és egy fejezetet Magyarország térképészeiről.\n\nA könyv nyolc fejezetből áll. Az első elmagyarázza, mi a térkép, a méretarány és a jelkulcs. A második és a harmadik az ókori földrajztudósoktól Ptolemaioszon és a portolántérképeken át a nagy felfedezések atlaszaiig vezet. A negyedik a magyar térképészeté, Lázár deáktól a Cartographiáig. Az ötödik a szélességről, a hosszúságról, a műszerekről és a Föld méréséről szól, a hatodik a vetületeket hasonlítja össze. A hetedik a domborzat, a kőzetek és a tenger térképeit írja le, az utolsó a műholdas helymeghatározást és a digitális térképeket.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón a Ga-Szúrból származó agyagtábla rajza látható, az utolsó oldalon egy Mercator-vetületű világtérkép. A könyvet Kosztolányi Dezső „Mély éjeken hányszor nézlek, te Térkép” című verse zárja a Wikiforrásból: egy gyermek a térkép fölé hajolva járja be a világot.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. Minden térkép torzítja a gömböt: olvassa el a vetület tulajdonságait, mielőtt területeket vagy távolságokat hasonlít össze.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "Mély éjeken hányszor nézlek, te Térkép — Kosztolányi Dezső\n\nMély éjeken hányszor nézlek, te Térkép,\nhogy sistereg fehéren künn a hó.\nÍgy rohanok egy pirinyó vasúton,\ns ringat tovább egy pirinyó hajó.\nFestéktócsádon, a lilán, a zöldön.\ncsavargó én, dalolva utazom.\nJárok japán, olasz és muszka földön,\nsíró vizen és sívó szárazon.\nTávolságok és sínek gombolyagja,\nölembe gombolyul a messzeség.\nHipp, itt a vízen, hopp, most ott a földön,\nhipp-hopp valóra válnak a mesék.\nMegszínesül a lázamtól a karton,\nzászlók feszülnek ki a sárga parton.\nAz óceánon vezetem a tollam\nazt mondom csöndben: itten nyugalom van,\nsápadva mondom, hol kékebb a festék:\nitt viharoktól vemhesek az esték,\nés tollammal, ha nem lát senki-senki,\na festett vízből hínárt emelek ki.\n\nAz ablakon fehért fehérre hímez\na fagy, akár egy kínai leány.\nApám szivarja füstölög az útra,\nés nesztelenül iszom a teám.\nA villanyunk - Aequator napja - lángol,\na kis vasút is mintha zengene.\nA mély s a messze egy ütemre lüktet,\nés zúgni kezd a térkép tengere.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/M%C3%A9ly_%C3%A9jeken_h%C3%A1nyszor_n%C3%A9zlek%2C_te_T%C3%A9rk%C3%A9p",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Térképészet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C3%A9rk%C3%A9p%C3%A9szet",
+     "selected": true
+    },
+    {
+     "title": "Földrajztudomány",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%B6ldrajztudom%C3%A1ny",
+     "selected": true
+    },
+    {
+     "title": "Térkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C3%A9rk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Földgömb",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%B6ldg%C3%B6mb",
+     "selected": true
+    },
+    {
+     "title": "Méretarány",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A9retar%C3%A1ny",
+     "selected": true
+    },
+    {
+     "title": "Jelkulcs",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jelkulcs",
+     "selected": true
+    },
+    {
+     "title": "Szintvonal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szintvonal",
+     "selected": true
+    },
+    {
+     "title": "Szélrózsa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A9lr%C3%B3zsa",
+     "selected": true
+    },
+    {
+     "title": "Tematikus térkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tematikus_t%C3%A9rk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Anaximandrosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Anaximandrosz",
+     "selected": true
+    },
+    {
+     "title": "Dikaiarkhosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dikaiarkhosz",
+     "selected": true
+    },
+    {
+     "title": "Knidoszi Eudoxosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Knidoszi_Eudoxosz",
+     "selected": true
+    },
+    {
+     "title": "Klaudiosz Ptolemaiosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Klaudiosz_Ptolemaiosz",
+     "selected": true
+    },
+    {
+     "title": "Tabula Peutingeriana",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tabula_Peutingeriana",
+     "selected": true
+    },
+    {
+     "title": "Abu Abdalláh al-Idríszi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Abu_Abdall%C3%A1h_al-Idr%C3%ADszi",
+     "selected": true
+    },
+    {
+     "title": "Portolántérkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Portol%C3%A1nt%C3%A9rk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Martin Waldseemüller",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Martin_Waldseem%C3%BCller",
+     "selected": true
+    },
+    {
+     "title": "Piri reisz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Piri_reisz",
+     "selected": true
+    },
+    {
+     "title": "Piri reisz térképe",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Piri_reisz_t%C3%A9rk%C3%A9pe",
+     "selected": true
+    },
+    {
+     "title": "Gerardus Mercator",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gerardus_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Abraham Ortelius",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Abraham_Ortelius",
+     "selected": true
+    },
+    {
+     "title": "Terra Australis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Terra_Australis",
+     "selected": true
+    },
+    {
+     "title": "Lázár deák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/L%C3%A1z%C3%A1r_de%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Tabula Hungariae",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tabula_Hungariae",
+     "selected": true
+    },
+    {
+     "title": "Mikoviny Sámuel",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mikoviny_S%C3%A1muel",
+     "selected": true
+    },
+    {
+     "title": "Karacs Ferenc",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Karacs_Ferenc",
+     "selected": true
+    },
+    {
+     "title": "Lipszky János",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lipszky_J%C3%A1nos",
+     "selected": true
+    },
+    {
+     "title": "Fasching Antal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fasching_Antal",
+     "selected": true
+    },
+    {
+     "title": "Irmédi-Molnár László",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Irm%C3%A9di-Moln%C3%A1r_L%C3%A1szl%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Cartographia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cartographia",
+     "selected": true
+    },
+    {
+     "title": "Földrajzi koordináta-rendszer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%B6ldrajzi_koordin%C3%A1ta-rendszer",
+     "selected": true
+    },
+    {
+     "title": "Szélességi kör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sz%C3%A9less%C3%A9gi_k%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Hosszúsági kör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hossz%C3%BAs%C3%A1gi_k%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Greenwichi délkör",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Greenwichi_d%C3%A9lk%C3%B6r",
+     "selected": true
+    },
+    {
+     "title": "Déli-sark",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/D%C3%A9li-sark",
+     "selected": true
+    },
+    {
+     "title": "Egyenlítő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Egyenl%C3%ADt%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Északi-sark",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89szaki-sark",
+     "selected": true
+    },
+    {
+     "title": "Észak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89szak",
+     "selected": true
+    },
+    {
+     "title": "Loxodroma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Loxodroma",
+     "selected": true
+    },
+    {
+     "title": "Navigáció",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Navig%C3%A1ci%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Iránytű",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ir%C3%A1nyt%C5%B1",
+     "selected": true
+    },
+    {
+     "title": "Asztrolábium",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Asztrol%C3%A1bium",
+     "selected": true
+    },
+    {
+     "title": "Szextáns",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szext%C3%A1ns",
+     "selected": true
+    },
+    {
+     "title": "Geodézia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Geod%C3%A9zia",
+     "selected": true
+    },
+    {
+     "title": "Háromszögelés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%A1romsz%C3%B6gel%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Struve földmérő vonal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Struve_f%C3%B6ldm%C3%A9r%C5%91_vonal",
+     "selected": true
+    },
+    {
+     "title": "Vetülettan",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vet%C3%BClettan",
+     "selected": true
+    },
+    {
+     "title": "Mercator-vetület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mercator-vet%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "UTM",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/UTM",
+     "selected": true
+    },
+    {
+     "title": "Robinson-vetület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Robinson-vet%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "Winkel tripel vetülete",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Winkel_tripel_vet%C3%BClete",
+     "selected": true
+    },
+    {
+     "title": "Mollweide vetülete",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mollweide_vet%C3%BClete",
+     "selected": true
+    },
+    {
+     "title": "Mercator–Sanson-vetület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mercator%E2%80%93Sanson-vet%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "Goode vetülete",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Goode_vet%C3%BClete",
+     "selected": true
+    },
+    {
+     "title": "Egyenlő Föld-vetület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Egyenl%C5%91_F%C3%B6ld-vet%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "Fuller-vetület",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fuller-vet%C3%BClet",
+     "selected": true
+    },
+    {
+     "title": "Topográfia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Topogr%C3%A1fia",
+     "selected": true
+    },
+    {
+     "title": "Domborzat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Domborzat",
+     "selected": true
+    },
+    {
+     "title": "Topográfiai térkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Topogr%C3%A1fiai_t%C3%A9rk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Földtani térkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%B6ldtani_t%C3%A9rk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Hajózási térkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Haj%C3%B3z%C3%A1si_t%C3%A9rk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Helymeghatározás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Helymeghat%C3%A1roz%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Global Positioning System",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Global_Positioning_System",
+     "selected": true
+    },
+    {
+     "title": "Földrajzi információs rendszer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%B6ldrajzi_inform%C3%A1ci%C3%B3s_rendszer",
+     "selected": true
+    },
+    {
+     "title": "OpenStreetMap",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/OpenStreetMap",
+     "selected": true
+    },
+    {
+     "title": "Google Térkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Google_T%C3%A9rk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Google Föld",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Google_F%C3%B6ld",
+     "selected": true
+    },
+    {
+     "title": "Degree Confluence Project",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Degree_Confluence_Project",
+     "selected": true
+    },
+    {
+     "title": "INSPIRE",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/INSPIRE",
+     "selected": true
+    },
+    {
+     "title": "Mars Global Surveyor",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mars_Global_Surveyor",
+     "selected": true
+    },
+    {
+     "title": "National Geospatial-Intelligence Agency",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/National_Geospatial-Intelligence_Agency",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Mi a térkép?",
+     "level": 1,
+     "article_keys": [
+      "hu:title:térképészet",
+      "hu:title:földrajztudomány",
+      "hu:title:térkép",
+      "hu:title:földgömb",
+      "hu:title:méretarány",
+      "hu:title:jelkulcs",
+      "hu:title:szintvonal",
+      "hu:title:szélrózsa",
+      "hu:title:tematikus térkép"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Az első térképektől a középkorig",
+     "level": 1,
+     "article_keys": [
+      "hu:title:anaximandrosz",
+      "hu:title:dikaiarkhosz",
+      "hu:title:knidoszi eudoxosz",
+      "hu:title:klaudiosz ptolemaiosz",
+      "hu:title:tabula peutingeriana",
+      "hu:title:abu abdalláh al-idríszi",
+      "hu:title:portolántérkép"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Nagy felfedezések és atlaszok",
+     "level": 1,
+     "article_keys": [
+      "hu:title:martin waldseemüller",
+      "hu:title:piri reisz",
+      "hu:title:piri reisz térképe",
+      "hu:title:gerardus mercator",
+      "hu:title:abraham ortelius",
+      "hu:title:terra australis"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Magyarország térképészei",
+     "level": 1,
+     "article_keys": [
+      "hu:title:lázár deák",
+      "hu:title:tabula hungariae",
+      "hu:title:mikoviny sámuel",
+      "hu:title:karacs ferenc",
+      "hu:title:lipszky jános",
+      "hu:title:fasching antal",
+      "hu:title:irmédi-molnár lászló",
+      "hu:title:cartographia"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Koordináták és a Föld mérése",
+     "level": 1,
+     "article_keys": [
+      "hu:title:földrajzi koordináta-rendszer",
+      "hu:title:szélességi kör",
+      "hu:title:hosszúsági kör",
+      "hu:title:greenwichi délkör",
+      "hu:title:déli-sark",
+      "hu:title:egyenlítő",
+      "hu:title:északi-sark",
+      "hu:title:észak",
+      "hu:title:loxodroma",
+      "hu:title:navigáció",
+      "hu:title:iránytű",
+      "hu:title:asztrolábium",
+      "hu:title:szextáns",
+      "hu:title:geodézia",
+      "hu:title:háromszögelés",
+      "hu:title:struve földmérő vonal"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Vetületek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:vetülettan",
+      "hu:title:mercator-vetület",
+      "hu:title:utm",
+      "hu:title:robinson-vetület",
+      "hu:title:winkel tripel vetülete",
+      "hu:title:mollweide vetülete",
+      "hu:title:mercator–sanson-vetület",
+      "hu:title:goode vetülete",
+      "hu:title:egyenlő föld-vetület",
+      "hu:title:fuller-vetület"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "A domborzat, a kőzetek és a tenger térképei",
+     "level": 1,
+     "article_keys": [
+      "hu:title:topográfia",
+      "hu:title:domborzat",
+      "hu:title:topográfiai térkép",
+      "hu:title:földtani térkép",
+      "hu:title:hajózási térkép"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Műholdak és digitális térképek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:helymeghatározás",
+      "hu:title:global positioning system",
+      "hu:title:földrajzi információs rendszer",
+      "hu:title:openstreetmap",
+      "hu:title:google térkép",
+      "hu:title:google föld",
+      "hu:title:degree confluence project",
+      "hu:title:inspire",
+      "hu:title:mars global surveyor",
+      "hu:title:national geospatial-intelligence agency"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:térképészet",
+    "hu:title:földrajztudomány",
+    "hu:title:térkép",
+    "hu:title:földgömb",
+    "hu:title:méretarány",
+    "hu:title:jelkulcs",
+    "hu:title:szintvonal",
+    "hu:title:szélrózsa",
+    "hu:title:tematikus térkép",
+    "hu:title:anaximandrosz",
+    "hu:title:dikaiarkhosz",
+    "hu:title:knidoszi eudoxosz",
+    "hu:title:klaudiosz ptolemaiosz",
+    "hu:title:tabula peutingeriana",
+    "hu:title:abu abdalláh al-idríszi",
+    "hu:title:portolántérkép",
+    "hu:title:martin waldseemüller",
+    "hu:title:piri reisz",
+    "hu:title:piri reisz térképe",
+    "hu:title:gerardus mercator",
+    "hu:title:abraham ortelius",
+    "hu:title:terra australis",
+    "hu:title:lázár deák",
+    "hu:title:tabula hungariae",
+    "hu:title:mikoviny sámuel",
+    "hu:title:karacs ferenc",
+    "hu:title:lipszky jános",
+    "hu:title:fasching antal",
+    "hu:title:irmédi-molnár lászló",
+    "hu:title:cartographia",
+    "hu:title:földrajzi koordináta-rendszer",
+    "hu:title:szélességi kör",
+    "hu:title:hosszúsági kör",
+    "hu:title:greenwichi délkör",
+    "hu:title:déli-sark",
+    "hu:title:egyenlítő",
+    "hu:title:északi-sark",
+    "hu:title:észak",
+    "hu:title:loxodroma",
+    "hu:title:navigáció",
+    "hu:title:iránytű",
+    "hu:title:asztrolábium",
+    "hu:title:szextáns",
+    "hu:title:geodézia",
+    "hu:title:háromszögelés",
+    "hu:title:struve földmérő vonal",
+    "hu:title:vetülettan",
+    "hu:title:mercator-vetület",
+    "hu:title:utm",
+    "hu:title:robinson-vetület",
+    "hu:title:winkel tripel vetülete",
+    "hu:title:mollweide vetülete",
+    "hu:title:mercator–sanson-vetület",
+    "hu:title:goode vetülete",
+    "hu:title:egyenlő föld-vetület",
+    "hu:title:fuller-vetület",
+    "hu:title:topográfia",
+    "hu:title:domborzat",
+    "hu:title:topográfiai térkép",
+    "hu:title:földtani térkép",
+    "hu:title:hajózási térkép",
+    "hu:title:helymeghatározás",
+    "hu:title:global positioning system",
+    "hu:title:földrajzi információs rendszer",
+    "hu:title:openstreetmap",
+    "hu:title:google térkép",
+    "hu:title:google föld",
+    "hu:title:degree confluence project",
+    "hu:title:inspire",
+    "hu:title:mars global surveyor",
+    "hu:title:national geospatial-intelligence agency"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}

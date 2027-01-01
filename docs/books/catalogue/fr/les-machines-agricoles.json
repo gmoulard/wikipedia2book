@@ -1,0 +1,398 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-machines-agricoles",
+   "name": "Les machines agricoles",
+   "book_title": "Les machines agricoles",
+   "book_subtitle": "De la charrue à la moissonneuse",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Labourer, semer, récolter : des outils attelés aux tracteurs guidés par satellite, les machines qui ont transformé les campagnes.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte la mécanisation du travail des champs. Les pages ont été choisies pour les grandes familles de machines, rangées dans l'ordre des travaux d'une saison. Les chapitres s'intitulent « Histoire », « Travailler le sol », « Semer et soigner », « Récolter », « Tracteurs et élevage », « Aujourd'hui ».\n\nUn chapitre d'histoire ouvre le livre, puis viennent la préparation du sol, le semis et les soins, et la récolte. Les tracteurs et l'élevage sont présentés ensuite, avant l'agriculture de précision, les coopératives de matériel et deux constructeurs. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes images viennent des articles sur la moissonneuse-batteuse et la charrue. La conclusion est le poème « Saison des semailles. Le soir » de Victor Hugo, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les modèles et les marques se renouvellent sans cesse.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Saison des semailles. Le soir — Victor Hugo\n\nC’est le moment crépusculaire.\nJ’admire, assis sous un portail,\nCe reste de jour dont s’éclaire\nLa dernière heure du travail.\n\nDans les terres, de nuit baignées,\nJe contemple, ému, les haillons\nD’un vieillard qui jette à poignées\nLa moisson future aux sillons.\n\nSa haute silhouette noire\nDomine les profonds labours.\nOn sent à quel point il doit croire\nÀ la fuite utile des jours.\n\nIl marche dans la plaine immense,\nVa, vient, lance la graine au loin,\nRouvre sa main, et recommence,\nEt je médite, obscur témoin,\n\nPendant que, déployant ses voiles,\nL’ombre, où se mêle une rumeur,\nSemble élargir jusqu’aux étoiles\nLe geste auguste du semeur.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Saison_des_semailles._Le_soir",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Machinisme agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machinisme_agricole",
+     "selected": true
+    },
+    {
+     "title": "Araire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araire",
+     "selected": true
+    },
+    {
+     "title": "Traction animale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traction_animale",
+     "selected": true
+    },
+    {
+     "title": "Révolution verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_verte",
+     "selected": true
+    },
+    {
+     "title": "Cyrus McCormick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyrus_McCormick",
+     "selected": true
+    },
+    {
+     "title": "John Deere (industriel)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Deere_%28industriel%29",
+     "selected": true
+    },
+    {
+     "title": "Charrue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charrue",
+     "selected": true
+    },
+    {
+     "title": "Labour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Labour",
+     "selected": true
+    },
+    {
+     "title": "Herse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herse",
+     "selected": true
+    },
+    {
+     "title": "Rouleau agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouleau_agricole",
+     "selected": true
+    },
+    {
+     "title": "Semis direct",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semis_direct",
+     "selected": true
+    },
+    {
+     "title": "Semoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semoir",
+     "selected": true
+    },
+    {
+     "title": "Planteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Planteuse",
+     "selected": true
+    },
+    {
+     "title": "Pulvérisateur (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pulv%C3%A9risateur_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Irrigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irrigation",
+     "selected": true
+    },
+    {
+     "title": "Irrigation à pivot central",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irrigation_%C3%A0_pivot_central",
+     "selected": true
+    },
+    {
+     "title": "Faucille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucille",
+     "selected": true
+    },
+    {
+     "title": "Faux (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faux_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Batteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batteuse",
+     "selected": true
+    },
+    {
+     "title": "Moissonneuse-batteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moissonneuse-batteuse",
+     "selected": true
+    },
+    {
+     "title": "Faucheuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucheuse",
+     "selected": true
+    },
+    {
+     "title": "Presse à balles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Presse_%C3%A0_balles",
+     "selected": true
+    },
+    {
+     "title": "Ensileuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ensileuse",
+     "selected": true
+    },
+    {
+     "title": "Machine à vendanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vendanger",
+     "selected": true
+    },
+    {
+     "title": "Tracteur agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracteur_agricole",
+     "selected": true
+    },
+    {
+     "title": "Motoculteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Motoculteur",
+     "selected": true
+    },
+    {
+     "title": "Prise de force",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prise_de_force",
+     "selected": true
+    },
+    {
+     "title": "Attelage trois-points",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attelage_trois-points",
+     "selected": true
+    },
+    {
+     "title": "Robot de traite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robot_de_traite",
+     "selected": true
+    },
+    {
+     "title": "Chariot télescopique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chariot_t%C3%A9lescopique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture de précision",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_de_pr%C3%A9cision",
+     "selected": true
+    },
+    {
+     "title": "Système de positionnement par satellites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_positionnement_par_satellites",
+     "selected": true
+    },
+    {
+     "title": "Drone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drone",
+     "selected": true
+    },
+    {
+     "title": "Coopérative d'utilisation de matériel agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coop%C3%A9rative_d%27utilisation_de_mat%C3%A9riel_agricole",
+     "selected": true
+    },
+    {
+     "title": "Renault Agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renault_Agriculture",
+     "selected": true
+    },
+    {
+     "title": "Claas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claas",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:machinisme agricole",
+      "fr:title:araire",
+      "fr:title:traction animale",
+      "fr:title:révolution verte",
+      "fr:title:cyrus mccormick",
+      "fr:title:john deere (industriel)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Travailler le sol",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charrue",
+      "fr:title:labour",
+      "fr:title:herse",
+      "fr:title:rouleau agricole",
+      "fr:title:semis direct"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Semer et soigner",
+     "level": 1,
+     "article_keys": [
+      "fr:title:semoir",
+      "fr:title:planteuse",
+      "fr:title:pulvérisateur (agriculture)",
+      "fr:title:irrigation",
+      "fr:title:irrigation à pivot central"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Récolter",
+     "level": 1,
+     "article_keys": [
+      "fr:title:faucille",
+      "fr:title:faux (outil)",
+      "fr:title:batteuse",
+      "fr:title:moissonneuse-batteuse",
+      "fr:title:faucheuse",
+      "fr:title:presse à balles",
+      "fr:title:ensileuse",
+      "fr:title:machine à vendanger"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Tracteurs et élevage",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tracteur agricole",
+      "fr:title:motoculteur",
+      "fr:title:prise de force",
+      "fr:title:attelage trois-points",
+      "fr:title:robot de traite",
+      "fr:title:chariot télescopique"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:agriculture de précision",
+      "fr:title:système de positionnement par satellites",
+      "fr:title:drone",
+      "fr:title:coopérative d'utilisation de matériel agricole",
+      "fr:title:renault agriculture",
+      "fr:title:claas"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:machinisme agricole",
+    "fr:title:araire",
+    "fr:title:traction animale",
+    "fr:title:révolution verte",
+    "fr:title:cyrus mccormick",
+    "fr:title:john deere (industriel)",
+    "fr:title:charrue",
+    "fr:title:labour",
+    "fr:title:herse",
+    "fr:title:rouleau agricole",
+    "fr:title:semis direct",
+    "fr:title:semoir",
+    "fr:title:planteuse",
+    "fr:title:pulvérisateur (agriculture)",
+    "fr:title:irrigation",
+    "fr:title:irrigation à pivot central",
+    "fr:title:faucille",
+    "fr:title:faux (outil)",
+    "fr:title:batteuse",
+    "fr:title:moissonneuse-batteuse",
+    "fr:title:faucheuse",
+    "fr:title:presse à balles",
+    "fr:title:ensileuse",
+    "fr:title:machine à vendanger",
+    "fr:title:tracteur agricole",
+    "fr:title:motoculteur",
+    "fr:title:prise de force",
+    "fr:title:attelage trois-points",
+    "fr:title:robot de traite",
+    "fr:title:chariot télescopique",
+    "fr:title:agriculture de précision",
+    "fr:title:système de positionnement par satellites",
+    "fr:title:drone",
+    "fr:title:coopérative d'utilisation de matériel agricole",
+    "fr:title:renault agriculture",
+    "fr:title:claas"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kombajn_New_Holland_TX68_se%C4%8De_pole_mezi_Slatinkami_a_L%C3%ADpami%2C_okres_Prost%C4%9Bjov.jpg",
+    "title": "Kombajn_New_Holland_TX68_seče_pole_mezi_Slatinkami_a_Lípami,_okres_Prostějov.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Rosa_Bonheur_-_Ploughing_in_Nevers_-_Google_Art_Project.jpg",
+    "title": "Rosa_Bonheur_-_Ploughing_in_Nevers_-_Google_Art_Project.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-lutherie-et-la-facture-d-instruments",
+   "name": "La lutherie et la facture d'instruments",
+   "book_title": "La lutherie et la facture d'instruments",
+   "book_subtitle": "Fabriquer le son",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Avant la musique, il y a l'atelier. Un érable, une table d'épicéa, un tuyau de métal ou une peau tendue : les facteurs donnent une voix à la matière.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre entre chez ceux qui fabriquent et réparent les instruments, du violon à l'orgue et à la cloche. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les métiers et quelques notions d'acoustique. Le deuxième détaille les instruments à archet et leurs pièces. Le troisième rend visite aux maîtres de Crémone et de Mirecourt. Le quatrième concerne les cordes pincées et les claviers. Le cinquième réunit les instruments à vent, les cloches et les percussions. Le dernier parle des bois choisis et de ce qui fait sonner un corps sonore.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un luthier au travail et la dernière page des détails d'un violon. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez la « Chanson d'automne » de Paul Verlaine et ses violons, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les instruments des traditions non européennes et électroniques sont très peu présents.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Chanson d’automne — Paul Verlaine\n\nLes sanglots longs\nDes violons\nDe l’automne\nBlessent mon cœur\nD’une langueur\nMonotone.\n\nTout suffocant\nEt blême, quand\nSonne l’heure,\nJe me souviens\nDes jours anciens\nEt je pleure ;\n\nEt je m’en vais\nAu vent mauvais\nQui m’emporte\nDeçà, delà,\nPareil à la\nFeuille morte.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A8mes_saturniens_(1866)/Chanson_d%E2%80%99automne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Lutherie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutherie",
+     "selected": true
+    },
+    {
+     "title": "Luthier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luthier",
+     "selected": true
+    },
+    {
+     "title": "Facture instrumentale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Facture_instrumentale",
+     "selected": true
+    },
+    {
+     "title": "Archet (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archet_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Facteur d'orgues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Facteur_d%27orgues",
+     "selected": true
+    },
+    {
+     "title": "Accordeur (métier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accordeur_%28m%C3%A9tier%29",
+     "selected": true
+    },
+    {
+     "title": "Instrument de musique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instrument_de_musique",
+     "selected": true
+    },
+    {
+     "title": "Acoustique musicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acoustique_musicale",
+     "selected": true
+    },
+    {
+     "title": "Violon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violon",
+     "selected": true
+    },
+    {
+     "title": "Alto (instrument à cordes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alto_%28instrument_%C3%A0_cordes%29",
+     "selected": true
+    },
+    {
+     "title": "Violoncelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violoncelle",
+     "selected": true
+    },
+    {
+     "title": "Contrebasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contrebasse",
+     "selected": true
+    },
+    {
+     "title": "Archet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archet",
+     "selected": true
+    },
+    {
+     "title": "Âme (lutherie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82me_%28lutherie%29",
+     "selected": true
+    },
+    {
+     "title": "Chevalet (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevalet_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Vernis (lutherie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vernis_%28lutherie%29",
+     "selected": true
+    },
+    {
+     "title": "Viole de gambe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viole_de_gambe",
+     "selected": true
+    },
+    {
+     "title": "Vielle à roue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vielle_%C3%A0_roue",
+     "selected": true
+    },
+    {
+     "title": "Antonio Stradivari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antonio_Stradivari",
+     "selected": true
+    },
+    {
+     "title": "Instruments de Stradivarius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instruments_de_Stradivarius",
+     "selected": true
+    },
+    {
+     "title": "Niccolò Amati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Niccol%C3%B2_Amati",
+     "selected": true
+    },
+    {
+     "title": "Guarneri del Gesù",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guarneri_del_Ges%C3%B9",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Vuillaume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Vuillaume",
+     "selected": true
+    },
+    {
+     "title": "François Xavier Tourte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Xavier_Tourte",
+     "selected": true
+    },
+    {
+     "title": "Mirecourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mirecourt",
+     "selected": true
+    },
+    {
+     "title": "Crémone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9mone",
+     "selected": true
+    },
+    {
+     "title": "Guitare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guitare",
+     "selected": true
+    },
+    {
+     "title": "Luth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luth",
+     "selected": true
+    },
+    {
+     "title": "Mandoline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandoline",
+     "selected": true
+    },
+    {
+     "title": "Harpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpe",
+     "selected": true
+    },
+    {
+     "title": "Clavecin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clavecin",
+     "selected": true
+    },
+    {
+     "title": "Piano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piano",
+     "selected": true
+    },
+    {
+     "title": "Sébastien Érard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_%C3%89rard",
+     "selected": true
+    },
+    {
+     "title": "Pleyel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleyel",
+     "selected": true
+    },
+    {
+     "title": "Orgue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orgue",
+     "selected": true
+    },
+    {
+     "title": "Aristide Cavaillé-Coll",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristide_Cavaill%C3%A9-Coll",
+     "selected": true
+    },
+    {
+     "title": "Flûte traversière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fl%C3%BBte_traversi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Clarinette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clarinette",
+     "selected": true
+    },
+    {
+     "title": "Saxophone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saxophone",
+     "selected": true
+    },
+    {
+     "title": "Adolphe Sax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adolphe_Sax",
+     "selected": true
+    },
+    {
+     "title": "Trompette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trompette",
+     "selected": true
+    },
+    {
+     "title": "Cloche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cloche",
+     "selected": true
+    },
+    {
+     "title": "Fonderie de cloches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonderie_de_cloches",
+     "selected": true
+    },
+    {
+     "title": "Timbales (musique classique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Timbales_%28musique_classique%29",
+     "selected": true
+    },
+    {
+     "title": "Érable sycomore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable_sycomore",
+     "selected": true
+    },
+    {
+     "title": "Épicéa commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pic%C3%A9a_commun",
+     "selected": true
+    },
+    {
+     "title": "Ébène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89b%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Diapason",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diapason",
+     "selected": true
+    },
+    {
+     "title": "Résonance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sonance",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les métiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lutherie",
+      "fr:title:luthier",
+      "fr:title:facture instrumentale",
+      "fr:title:archet (musique)",
+      "fr:title:facteur d'orgues",
+      "fr:title:accordeur (métier)",
+      "fr:title:instrument de musique",
+      "fr:title:acoustique musicale"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les cordes frottées",
+     "level": 1,
+     "article_keys": [
+      "fr:title:violon",
+      "fr:title:alto (instrument à cordes)",
+      "fr:title:violoncelle",
+      "fr:title:contrebasse",
+      "fr:title:archet",
+      "fr:title:âme (lutherie)",
+      "fr:title:chevalet (musique)",
+      "fr:title:vernis (lutherie)",
+      "fr:title:viole de gambe",
+      "fr:title:vielle à roue"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les grands luthiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:antonio stradivari",
+      "fr:title:instruments de stradivarius",
+      "fr:title:niccolò amati",
+      "fr:title:guarneri del gesù",
+      "fr:title:jean-baptiste vuillaume",
+      "fr:title:françois xavier tourte",
+      "fr:title:mirecourt",
+      "fr:title:crémone"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Cordes pincées et claviers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:guitare",
+      "fr:title:luth",
+      "fr:title:mandoline",
+      "fr:title:harpe",
+      "fr:title:clavecin",
+      "fr:title:piano",
+      "fr:title:sébastien érard",
+      "fr:title:pleyel"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Vents et percussions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:orgue",
+      "fr:title:aristide cavaillé-coll",
+      "fr:title:flûte traversière",
+      "fr:title:clarinette",
+      "fr:title:saxophone",
+      "fr:title:adolphe sax",
+      "fr:title:trompette",
+      "fr:title:cloche",
+      "fr:title:fonderie de cloches",
+      "fr:title:timbales (musique classique)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "La matière",
+     "level": 1,
+     "article_keys": [
+      "fr:title:érable sycomore",
+      "fr:title:épicéa commun",
+      "fr:title:ébène",
+      "fr:title:diapason",
+      "fr:title:résonance"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:lutherie",
+    "fr:title:luthier",
+    "fr:title:facture instrumentale",
+    "fr:title:archet (musique)",
+    "fr:title:facteur d'orgues",
+    "fr:title:accordeur (métier)",
+    "fr:title:instrument de musique",
+    "fr:title:acoustique musicale",
+    "fr:title:violon",
+    "fr:title:alto (instrument à cordes)",
+    "fr:title:violoncelle",
+    "fr:title:contrebasse",
+    "fr:title:archet",
+    "fr:title:âme (lutherie)",
+    "fr:title:chevalet (musique)",
+    "fr:title:vernis (lutherie)",
+    "fr:title:viole de gambe",
+    "fr:title:vielle à roue",
+    "fr:title:antonio stradivari",
+    "fr:title:instruments de stradivarius",
+    "fr:title:niccolò amati",
+    "fr:title:guarneri del gesù",
+    "fr:title:jean-baptiste vuillaume",
+    "fr:title:françois xavier tourte",
+    "fr:title:mirecourt",
+    "fr:title:crémone",
+    "fr:title:guitare",
+    "fr:title:luth",
+    "fr:title:mandoline",
+    "fr:title:harpe",
+    "fr:title:clavecin",
+    "fr:title:piano",
+    "fr:title:sébastien érard",
+    "fr:title:pleyel",
+    "fr:title:orgue",
+    "fr:title:aristide cavaillé-coll",
+    "fr:title:flûte traversière",
+    "fr:title:clarinette",
+    "fr:title:saxophone",
+    "fr:title:adolphe sax",
+    "fr:title:trompette",
+    "fr:title:cloche",
+    "fr:title:fonderie de cloches",
+    "fr:title:timbales (musique classique)",
+    "fr:title:érable sycomore",
+    "fr:title:épicéa commun",
+    "fr:title:ébène",
+    "fr:title:diapason",
+    "fr:title:résonance"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:A_luthier_at_work_on_a_violin_02.jpg",
+    "title": "A_luthier_at_work_on_a_violin_02.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Violin_Details.jpg",
+    "title": "Violin_Details.jpg"
+   }
+  }
+ ]
+}

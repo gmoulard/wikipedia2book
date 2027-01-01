@@ -1,0 +1,497 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-elevage",
+   "name": "L'élevage",
+   "book_title": "L'élevage",
+   "book_subtitle": "Bêtes, prairies et filières",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Vaches, moutons, porcs, volailles : depuis le Néolithique, des familles vivent avec des troupeaux. L'élevage façonne les paysages, nourrit et fait débat.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre fait le tour de l'élevage : son histoire, les animaux, ce qu'ils mangent, les métiers qui les entourent et les questions qu'il pose. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier remonte à la domestication et présente la sélection. Le deuxième décrit les grandes filières. Le troisième regarde les animaux eux-mêmes. Le quatrième parcourt prairies, alpages et transhumances. Le cinquième suit les métiers et les produits. Le dernier aborde les épidémies, le bien-être animal et les différentes façons de produire.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un berger et son troupeau et la dernière page la traite peinte par David Teniers. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « La Vache » de Victor Hugo, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les élevages d'Afrique, d'Asie et d'Amérique du Sud sont peu détaillés, et les débats ne sont pas tranchés ici.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Vache — Victor Hugo\n\nDevant la blanche ferme où parfois vers midi\nUn vieillard vient s’asseoir sur le seuil attiédi,\nOù cent poules gaîment mêlent leurs crêtes rouges,\nOù, gardiens du sommeil, les dogues dans leurs bouges\nEcoutent les chansons du gardien du réveil,\nDu beau coq vernissé qui reluit au soleil,\nUne vache était là, tout à l’heure arrêtée.\nSuperbe, énorme, rousse et de blanc tachetée,\nDouce comme une biche avec ses jeunes faons,\nElle avait sous le ventre un beau groupe d’enfants,\nD’enfants aux dents de marbre, aux cheveux en broussailles\nFrais, et plus charbonnés que de vieilles murailles,\nQui, bruyants, tous ensemble, à grands cris appelant\nD’autres qui, tout petits, se hâtaient en tremblant,\nDérobant sans pitié quelque laitière absente,\nSous leur bouche joyeuse et peut-être blessante\nEt sous leurs doigts pressant le lait pas mille trous,\nTiraient le pis fécond de la mère au poil roux.\nElle, bonne et puissante et de son trésor pleine,\nSous leurs mains par moments faisant frémir à peine\nSon beau flanc plus ombré qu’un flanc de léopard,\nDistraite, regardait vaguement quelque part.\nAinsi, Nature ! abri de toute créature !\nO mère universelle ! indulgente Nature !\nAinsi, tous à la fois, mystiques et charnels,\nCherchant l’ombre et le lait sous tes flancs éternels,\nNous sommes là, savants, poëtes, pêle-mêle,\nPendus de toutes parts à ta forte mamelle !\nEt tandis qu’affamés, avec des cris vainqueurs,\nA tes sources sans fin désaltérant nos cœurs,\nPour en faire plus tard notre sang et notre âme,\nNous aspirons à flots ta lumière et ta flamme,\nLes feuillages, les monts, les prés verts, le ciel bleu,\nToi, sans te déranger, tu rêves à ton Dieu !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Voix_int%C3%A9rieures/La_Vache",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Élevage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage",
+     "selected": true
+    },
+    {
+     "title": "Domestication",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domestication",
+     "selected": true
+    },
+    {
+     "title": "Néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Zootechnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zootechnie",
+     "selected": true
+    },
+    {
+     "title": "Sélection artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9lection_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Insémination artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ins%C3%A9mination_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Élevage bovin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_bovin",
+     "selected": true
+    },
+    {
+     "title": "Élevage ovin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_ovin",
+     "selected": true
+    },
+    {
+     "title": "Élevage caprin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_caprin",
+     "selected": true
+    },
+    {
+     "title": "Élevage porcin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_porcin",
+     "selected": true
+    },
+    {
+     "title": "Aviculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aviculture",
+     "selected": true
+    },
+    {
+     "title": "Cuniculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuniculture",
+     "selected": true
+    },
+    {
+     "title": "Equidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equidae",
+     "selected": true
+    },
+    {
+     "title": "Pisciculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pisciculture",
+     "selected": true
+    },
+    {
+     "title": "Apiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture",
+     "selected": true
+    },
+    {
+     "title": "Bœuf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C5%93uf",
+     "selected": true
+    },
+    {
+     "title": "Mouton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouton",
+     "selected": true
+    },
+    {
+     "title": "Chèvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Porc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc",
+     "selected": true
+    },
+    {
+     "title": "Gallus gallus domesticus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gallus_gallus_domesticus",
+     "selected": true
+    },
+    {
+     "title": "Canard domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_domestique",
+     "selected": true
+    },
+    {
+     "title": "Abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abeille",
+     "selected": true
+    },
+    {
+     "title": "Chien de berger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chien_de_berger",
+     "selected": true
+    },
+    {
+     "title": "Pâturage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2turage",
+     "selected": true
+    },
+    {
+     "title": "Transhumance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transhumance",
+     "selected": true
+    },
+    {
+     "title": "Pastoralisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastoralisme",
+     "selected": true
+    },
+    {
+     "title": "Alpage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alpage",
+     "selected": true
+    },
+    {
+     "title": "Bocage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bocage",
+     "selected": true
+    },
+    {
+     "title": "Foin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foin",
+     "selected": true
+    },
+    {
+     "title": "Ensilage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ensilage",
+     "selected": true
+    },
+    {
+     "title": "Ruminantia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruminantia",
+     "selected": true
+    },
+    {
+     "title": "Berger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berger",
+     "selected": true
+    },
+    {
+     "title": "Vacher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vacher",
+     "selected": true
+    },
+    {
+     "title": "Vétérinaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9t%C3%A9rinaire",
+     "selected": true
+    },
+    {
+     "title": "Maréchal-ferrant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9chal-ferrant",
+     "selected": true
+    },
+    {
+     "title": "Traite du bétail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traite_du_b%C3%A9tail",
+     "selected": true
+    },
+    {
+     "title": "Lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait",
+     "selected": true
+    },
+    {
+     "title": "Laine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laine",
+     "selected": true
+    },
+    {
+     "title": "Abattoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abattoir",
+     "selected": true
+    },
+    {
+     "title": "Épizootie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pizootie",
+     "selected": true
+    },
+    {
+     "title": "Fièvre aphteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_aphteuse",
+     "selected": true
+    },
+    {
+     "title": "Encéphalopathie spongiforme bovine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enc%C3%A9phalopathie_spongiforme_bovine",
+     "selected": true
+    },
+    {
+     "title": "Grippe aviaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grippe_aviaire",
+     "selected": true
+    },
+    {
+     "title": "Bien-être animal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bien-%C3%AAtre_animal",
+     "selected": true
+    },
+    {
+     "title": "Élevage intensif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_intensif",
+     "selected": true
+    },
+    {
+     "title": "Agriculture biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_biologique",
+     "selected": true
+    },
+    {
+     "title": "Salon international de l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salon_international_de_l%27agriculture",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Histoire et principes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:élevage",
+      "fr:title:domestication",
+      "fr:title:néolithique",
+      "fr:title:zootechnie",
+      "fr:title:sélection artificielle",
+      "fr:title:insémination artificielle"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les élevages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:élevage bovin",
+      "fr:title:élevage ovin",
+      "fr:title:élevage caprin",
+      "fr:title:élevage porcin",
+      "fr:title:aviculture",
+      "fr:title:cuniculture",
+      "fr:title:equidae",
+      "fr:title:pisciculture",
+      "fr:title:apiculture"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les bêtes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bœuf",
+      "fr:title:mouton",
+      "fr:title:chèvre",
+      "fr:title:porc",
+      "fr:title:gallus gallus domesticus",
+      "fr:title:canard domestique",
+      "fr:title:abeille",
+      "fr:title:chien de berger"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Prairies et alimentation",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pâturage",
+      "fr:title:transhumance",
+      "fr:title:pastoralisme",
+      "fr:title:alpage",
+      "fr:title:bocage",
+      "fr:title:foin",
+      "fr:title:ensilage",
+      "fr:title:ruminantia"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les métiers et les produits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:berger",
+      "fr:title:vacher",
+      "fr:title:vétérinaire",
+      "fr:title:maréchal-ferrant",
+      "fr:title:traite du bétail",
+      "fr:title:lait",
+      "fr:title:laine",
+      "fr:title:abattoir"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Santé et société",
+     "level": 1,
+     "article_keys": [
+      "fr:title:épizootie",
+      "fr:title:fièvre aphteuse",
+      "fr:title:encéphalopathie spongiforme bovine",
+      "fr:title:grippe aviaire",
+      "fr:title:bien-être animal",
+      "fr:title:élevage intensif",
+      "fr:title:agriculture biologique",
+      "fr:title:salon international de l'agriculture"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:élevage",
+    "fr:title:domestication",
+    "fr:title:néolithique",
+    "fr:title:zootechnie",
+    "fr:title:sélection artificielle",
+    "fr:title:insémination artificielle",
+    "fr:title:élevage bovin",
+    "fr:title:élevage ovin",
+    "fr:title:élevage caprin",
+    "fr:title:élevage porcin",
+    "fr:title:aviculture",
+    "fr:title:cuniculture",
+    "fr:title:equidae",
+    "fr:title:pisciculture",
+    "fr:title:apiculture",
+    "fr:title:bœuf",
+    "fr:title:mouton",
+    "fr:title:chèvre",
+    "fr:title:porc",
+    "fr:title:gallus gallus domesticus",
+    "fr:title:canard domestique",
+    "fr:title:abeille",
+    "fr:title:chien de berger",
+    "fr:title:pâturage",
+    "fr:title:transhumance",
+    "fr:title:pastoralisme",
+    "fr:title:alpage",
+    "fr:title:bocage",
+    "fr:title:foin",
+    "fr:title:ensilage",
+    "fr:title:ruminantia",
+    "fr:title:berger",
+    "fr:title:vacher",
+    "fr:title:vétérinaire",
+    "fr:title:maréchal-ferrant",
+    "fr:title:traite du bétail",
+    "fr:title:lait",
+    "fr:title:laine",
+    "fr:title:abattoir",
+    "fr:title:épizootie",
+    "fr:title:fièvre aphteuse",
+    "fr:title:encéphalopathie spongiforme bovine",
+    "fr:title:grippe aviaire",
+    "fr:title:bien-être animal",
+    "fr:title:élevage intensif",
+    "fr:title:agriculture biologique",
+    "fr:title:salon international de l'agriculture"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berger_et_son_troupeau.jpg",
+    "title": "Berger_et_son_troupeau.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:David_II_Teniers_-_La_Traite_du_troupeau.jpg",
+    "title": "David_II_Teniers_-_La_Traite_du_troupeau.jpg"
+   }
+  }
+ ]
+}

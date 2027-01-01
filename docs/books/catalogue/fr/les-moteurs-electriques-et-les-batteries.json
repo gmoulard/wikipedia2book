@@ -1,0 +1,425 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-moteurs-electriques-et-les-batteries",
+   "name": "Les moteurs électriques et les batteries",
+   "book_title": "Les moteurs électriques et les batteries",
+   "book_subtitle": "Mobilité de demain",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Comment un courant fait tourner une roue et comment on le stocke : moteurs, accumulateurs, recharge et véhicules électriques.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre explique les deux cœurs d'un véhicule électrique, le moteur et la batterie. Les articles ont été retenus pour la physique, les technologies actuelles et les conséquences de leur essor. Les chapitres s'intitulent « Les bases », « Les moteurs », « Les accumulateurs », « Recharger », « Les véhicules », « Enjeux ».\n\nIl commence par l'électromagnétisme, décrit les familles de moteurs puis les accumulateurs. La recharge et la récupération d'énergie précèdent un tour des véhicules. Le dernier chapitre parle des métaux, du recyclage et de deux inventeurs. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes images viennent des articles sur le moteur et la voiture électriques. La conclusion est le poème « Le Progrès », pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les performances et les chiffres des batteries changent d'une année à l'autre. Comparez toujours des données de même date.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Progrès\n\nÀ quoi servent, grand Dieu ! Les leçons de l’histoire\nPour l’avenir des citoyens,\nEt tous les faits notés dans une page noire\nPar la main des historiens,\nSi les mêmes excès et les mêmes misères\nReparaissent dans tous les temps,\nEt si de tous les temps les exemples des pères\nSont imités par leurs enfants ?\n\nÔ pauvres insensés ! qui, le front ceint de chêne\nDevant l’univers enchanté,\nVoilà six ans bientôt, entonnions d’une haleine\nL’hymne brûlant de liberté !\nNous chantions tous en chœur, dans une sainte ivresse,\nLa vierge pure comme l’or,\nSans penser que plus tard l’immortelle déesse\nDevait tant nous coûter encor.\nNous rêvions un ciel doux, un ciel exempt d’orages,\nUn éternel et vaste azur,\nTandis que sur nos fronts s’amassaient les nuages :\nL’avenir devenait obscur.\n\nEt nous avons revu ce qu’avaient vu nos pères,\nLe sang humain dans les ruisseaux,\nEt l’angoisse des nuits glaçant le cœur des mères,\nQuand le plomb battait les carreaux ;\nLe régicide infect aux vengeances infâmes\nEt ses stupides attentats,\nLa baïonnette ardente entrant au sein des femmes,\nLes enfants percés dans leurs bras :\nEnfin les vieux forfaits d’une époque cruelle\nSe sont tous relevés, hélas !\nPour nous faire douter qu’en sa marche éternelle\nLe monde ait avancé d’un pas.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Progr%C3%A8s",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Électromagnétisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectromagn%C3%A9tisme",
+     "selected": true
+    },
+    {
+     "title": "Induction électromagnétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Induction_%C3%A9lectromagn%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Force de Laplace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Force_de_Laplace",
+     "selected": true
+    },
+    {
+     "title": "Courant alternatif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courant_alternatif",
+     "selected": true
+    },
+    {
+     "title": "Michael Faraday",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Faraday",
+     "selected": true
+    },
+    {
+     "title": "Électronique de puissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectronique_de_puissance",
+     "selected": true
+    },
+    {
+     "title": "Machine électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Machine à courant continu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_courant_continu",
+     "selected": true
+    },
+    {
+     "title": "Machine synchrone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_synchrone",
+     "selected": true
+    },
+    {
+     "title": "Machine asynchrone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_asynchrone",
+     "selected": true
+    },
+    {
+     "title": "Moteur à courant continu sans balais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_courant_continu_sans_balais",
+     "selected": true
+    },
+    {
+     "title": "Moteur linéaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_lin%C3%A9aire",
+     "selected": true
+    },
+    {
+     "title": "Onduleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onduleur",
+     "selected": true
+    },
+    {
+     "title": "Accumulateur électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accumulateur_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Batterie au plomb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batterie_au_plomb",
+     "selected": true
+    },
+    {
+     "title": "Accumulateur lithium-ion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion",
+     "selected": true
+    },
+    {
+     "title": "Accumulateur nickel-hydrure métallique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accumulateur_nickel-hydrure_m%C3%A9tallique",
+     "selected": true
+    },
+    {
+     "title": "Accumulateur sodium-ion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accumulateur_sodium-ion",
+     "selected": true
+    },
+    {
+     "title": "Batterie solide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batterie_solide",
+     "selected": true
+    },
+    {
+     "title": "Supercondensateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Supercondensateur",
+     "selected": true
+    },
+    {
+     "title": "Pile à combustible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pile_%C3%A0_combustible",
+     "selected": true
+    },
+    {
+     "title": "Station de recharge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Station_de_recharge",
+     "selected": true
+    },
+    {
+     "title": "Freinage régénératif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freinage_r%C3%A9g%C3%A9n%C3%A9ratif",
+     "selected": true
+    },
+    {
+     "title": "Système de contrôle des batteries d'accumulateurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_contr%C3%B4le_des_batteries_d%27accumulateurs",
+     "selected": true
+    },
+    {
+     "title": "Réseau électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Véhicule-réseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9hicule-r%C3%A9seau",
+     "selected": true
+    },
+    {
+     "title": "Voiture électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voiture_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Automobile hybride électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Automobile_hybride_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Vélo à assistance électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9lo_%C3%A0_assistance_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Trottinette électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trottinette_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Bus électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bus_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Trolleybus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trolleybus",
+     "selected": true
+    },
+    {
+     "title": "Avion électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avion_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Lithium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithium",
+     "selected": true
+    },
+    {
+     "title": "Nickel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nickel",
+     "selected": true
+    },
+    {
+     "title": "Recyclage des piles et des batteries",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recyclage_des_piles_et_des_batteries",
+     "selected": true
+    },
+    {
+     "title": "Transition énergétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transition_%C3%A9nerg%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Nikola Tesla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nikola_Tesla",
+     "selected": true
+    },
+    {
+     "title": "Gaston Planté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaston_Plant%C3%A9",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les bases",
+     "level": 1,
+     "article_keys": [
+      "fr:title:électromagnétisme",
+      "fr:title:induction électromagnétique",
+      "fr:title:force de laplace",
+      "fr:title:courant alternatif",
+      "fr:title:michael faraday",
+      "fr:title:électronique de puissance"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les moteurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:machine électrique",
+      "fr:title:machine à courant continu",
+      "fr:title:machine synchrone",
+      "fr:title:machine asynchrone",
+      "fr:title:moteur à courant continu sans balais",
+      "fr:title:moteur linéaire",
+      "fr:title:onduleur"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les accumulateurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:accumulateur électrique",
+      "fr:title:batterie au plomb",
+      "fr:title:accumulateur lithium-ion",
+      "fr:title:accumulateur nickel-hydrure métallique",
+      "fr:title:accumulateur sodium-ion",
+      "fr:title:batterie solide",
+      "fr:title:supercondensateur",
+      "fr:title:pile à combustible"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Recharger",
+     "level": 1,
+     "article_keys": [
+      "fr:title:station de recharge",
+      "fr:title:freinage régénératif",
+      "fr:title:système de contrôle des batteries d'accumulateurs",
+      "fr:title:réseau électrique",
+      "fr:title:véhicule-réseau"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les véhicules",
+     "level": 1,
+     "article_keys": [
+      "fr:title:voiture électrique",
+      "fr:title:automobile hybride électrique",
+      "fr:title:vélo à assistance électrique",
+      "fr:title:trottinette électrique",
+      "fr:title:bus électrique",
+      "fr:title:trolleybus",
+      "fr:title:avion électrique"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Enjeux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lithium",
+      "fr:title:nickel",
+      "fr:title:recyclage des piles et des batteries",
+      "fr:title:transition énergétique",
+      "fr:title:nikola tesla",
+      "fr:title:gaston planté"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:électromagnétisme",
+    "fr:title:induction électromagnétique",
+    "fr:title:force de laplace",
+    "fr:title:courant alternatif",
+    "fr:title:michael faraday",
+    "fr:title:électronique de puissance",
+    "fr:title:machine électrique",
+    "fr:title:machine à courant continu",
+    "fr:title:machine synchrone",
+    "fr:title:machine asynchrone",
+    "fr:title:moteur à courant continu sans balais",
+    "fr:title:moteur linéaire",
+    "fr:title:onduleur",
+    "fr:title:accumulateur électrique",
+    "fr:title:batterie au plomb",
+    "fr:title:accumulateur lithium-ion",
+    "fr:title:accumulateur nickel-hydrure métallique",
+    "fr:title:accumulateur sodium-ion",
+    "fr:title:batterie solide",
+    "fr:title:supercondensateur",
+    "fr:title:pile à combustible",
+    "fr:title:station de recharge",
+    "fr:title:freinage régénératif",
+    "fr:title:système de contrôle des batteries d'accumulateurs",
+    "fr:title:réseau électrique",
+    "fr:title:véhicule-réseau",
+    "fr:title:voiture électrique",
+    "fr:title:automobile hybride électrique",
+    "fr:title:vélo à assistance électrique",
+    "fr:title:trottinette électrique",
+    "fr:title:bus électrique",
+    "fr:title:trolleybus",
+    "fr:title:avion électrique",
+    "fr:title:lithium",
+    "fr:title:nickel",
+    "fr:title:recyclage des piles et des batteries",
+    "fr:title:transition énergétique",
+    "fr:title:nikola tesla",
+    "fr:title:gaston planté"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Motor_Jacobi.jpg",
+    "title": "Motor_Jacobi.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Renault_Zoe_charging.jpg",
+    "title": "Renault_Zoe_charging.jpg"
+   }
+  }
+ ]
+}

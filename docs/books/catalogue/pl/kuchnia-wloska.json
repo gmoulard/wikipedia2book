@@ -1,0 +1,562 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pl-kuchnia-wloska",
+   "name": "Kuchnia włoska",
+   "book_title": "Kuchnia włoska",
+   "book_subtitle": "Makarony, sery, wina i desery",
+   "book_author": "Wygenerowano przez Wikipedia2Book - MCP",
+   "description": "Pizza, makarony, sery, wędliny, sosy, słodycze i wina z Włoch.",
+   "introduction": "Jak wybrano artykuły do tej książki\nKsiążka przedstawia kuchnię Włoch w artykułach polskiej Wikipedii. Temat wzięto z francuskiej książki tej biblioteki, a artykuły wyszukano w polskiej Wikipedii i wybrano automatycznie na podstawie tytułów.\n\nPo wstępie o kuchni i pizzy następują makarony i dania, sery i wędliny, desery, a na końcu wina.\n\nCo zawiera każdy artykuł\nKażdy artykuł to oficjalny plik PDF Wikipedii, bez zmian, w postaci z dnia wygenerowania książki, dlatego dwa egzemplarze z różnych dni mogą się różnić. Spis treści prowadzi do pierwszej strony każdego artykułu, a strony są numerowane.\n\nZdjęcia i wiersz\nZdjęcia na okładce i na ostatniej stronie pochodzą z książki francuskiej. Książkę zamyka wiersz Adama Mickiewicza „Wezwanie do Neapolu”, naśladowanie z Goethego o kraju, gdzie dojrzewa cytryna.\n\nO czym warto pamiętać\nWybór nie jest pełny, a artykuły nie zostały przeczytane od początku do końca. Wikipedię piszą wolontariusze: ważne dla siebie informacje sprawdzaj w podanych źródłach. To nie jest książka kucharska: brak w niej pełnych przepisów. Listę artykułów możesz dowolnie uzupełnić.\n\nJak zmienić tę książkę\nOtwórz ją w Wikipedia2Book, aby usunąć, dodać lub przenieść artykuły, a następnie wygeneruj plik PDF i wyeksportuj plik JSON, aby ją zachować. Teksty artykułów są dostępne na licencji CC BY-SA 4.0; każde zdjęcie ma własną licencję, podaną na stronie pliku.",
+   "conclusion": "Do H *** Wezwanie do Neapolu — Adam Mickiewicz (fragment)\n\nZnaszli ten kraj,\nGdzie cytryna dojrzewa,\nPomarańcz blask\nMajowe złoci drzewa?\nGdzie wieńcem bluszcz\nRuiny dawne stroi,\nGdzie buja laur\nI cyprys cicho stoi?\nZnaszli ten kraj?...\nAch, tam, o moja miła!\nTam był mi raj,\nPókiś ty ze mną była!\n\nŹródło: Wikisource, https://pl.wikisource.org/wiki/Do_H_%2A%2A%2A_Wezwanie_do_Neapolu",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kuchnia włoska",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kuchnia_w%C5%82oska",
+     "selected": true
+    },
+    {
+     "title": "Kuchnia piemoncka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kuchnia_piemoncka",
+     "selected": true
+    },
+    {
+     "title": "Pizza",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pizza",
+     "selected": true
+    },
+    {
+     "title": "Pizza Margherita",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pizza_Margherita",
+     "selected": true
+    },
+    {
+     "title": "Ciabatta",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Ciabatta",
+     "selected": true
+    },
+    {
+     "title": "Piadina",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Piadina",
+     "selected": true
+    },
+    {
+     "title": "Olej oliwkowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Olej_oliwkowy",
+     "selected": true
+    },
+    {
+     "title": "Makaron",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Makaron",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Spaghetti",
+     "selected": true
+    },
+    {
+     "title": "Lasagne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Lasagne",
+     "selected": true
+    },
+    {
+     "title": "Tagliatelle",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Tagliatelle",
+     "selected": true
+    },
+    {
+     "title": "Fettuccine",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Fettuccine",
+     "selected": true
+    },
+    {
+     "title": "Linguine",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Linguine",
+     "selected": true
+    },
+    {
+     "title": "Bucatini",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Bucatini",
+     "selected": true
+    },
+    {
+     "title": "Penne (makaron)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Penne_%28makaron%29",
+     "selected": true
+    },
+    {
+     "title": "Fusilli",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Fusilli",
+     "selected": true
+    },
+    {
+     "title": "Orecchiette",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Orecchiette",
+     "selected": true
+    },
+    {
+     "title": "Cannelloni",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Cannelloni",
+     "selected": true
+    },
+    {
+     "title": "Agnolotti",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Agnolotti",
+     "selected": true
+    },
+    {
+     "title": "Carbonara",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Carbonara",
+     "selected": true
+    },
+    {
+     "title": "Sos arrabbiata",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sos_arrabbiata",
+     "selected": true
+    },
+    {
+     "title": "Pasta alla Norma",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pasta_alla_Norma",
+     "selected": true
+    },
+    {
+     "title": "Polenta",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Polenta",
+     "selected": true
+    },
+    {
+     "title": "Caponata",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Caponata",
+     "selected": true
+    },
+    {
+     "title": "Carpaccio",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Carpaccio",
+     "selected": true
+    },
+    {
+     "title": "Frittata",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Frittata",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mozzarella",
+     "selected": true
+    },
+    {
+     "title": "Burrata",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Burrata",
+     "selected": true
+    },
+    {
+     "title": "Mascarpone",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mascarpone",
+     "selected": true
+    },
+    {
+     "title": "Ricotta",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Ricotta",
+     "selected": true
+    },
+    {
+     "title": "Parmezan",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Parmezan",
+     "selected": true
+    },
+    {
+     "title": "Grana padano",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Grana_padano",
+     "selected": true
+    },
+    {
+     "title": "Gorgonzola (ser)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Gorgonzola_%28ser%29",
+     "selected": true
+    },
+    {
+     "title": "Pecorino Romano",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pecorino_Romano",
+     "selected": true
+    },
+    {
+     "title": "Casu marzu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Casu_marzu",
+     "selected": true
+    },
+    {
+     "title": "Guanciale",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Guanciale",
+     "selected": true
+    },
+    {
+     "title": "Pancetta",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pancetta",
+     "selected": true
+    },
+    {
+     "title": "’Nduja",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/%E2%80%99Nduja",
+     "selected": true
+    },
+    {
+     "title": "Salami (wędlina)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Salami_%28w%C4%99dlina%29",
+     "selected": true
+    },
+    {
+     "title": "Tiramisu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Tiramisu",
+     "selected": true
+    },
+    {
+     "title": "Panna cotta",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Panna_cotta",
+     "selected": true
+    },
+    {
+     "title": "Panettone",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Panettone",
+     "selected": true
+    },
+    {
+     "title": "Pandoro",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pandoro",
+     "selected": true
+    },
+    {
+     "title": "Zabaione",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Zabaione",
+     "selected": true
+    },
+    {
+     "title": "Affogato",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Affogato",
+     "selected": true
+    },
+    {
+     "title": "Struffoli",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Struffoli",
+     "selected": true
+    },
+    {
+     "title": "Sfogliatelle",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sfogliatelle",
+     "selected": true
+    },
+    {
+     "title": "Granita",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Granita",
+     "selected": true
+    },
+    {
+     "title": "Wina włoskie",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Wina_w%C5%82oskie",
+     "selected": true
+    },
+    {
+     "title": "Chianti (wino)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Chianti_%28wino%29",
+     "selected": true
+    },
+    {
+     "title": "Lambrusco",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Lambrusco",
+     "selected": true
+    },
+    {
+     "title": "Prosecco",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Prosecco",
+     "selected": true
+    },
+    {
+     "title": "Marsala (wino)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Marsala_%28wino%29",
+     "selected": true
+    },
+    {
+     "title": "Bardolino (wino)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Bardolino_%28wino%29",
+     "selected": true
+    },
+    {
+     "title": "Vin santo",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Vin_santo",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Kuchnia i pizza",
+     "level": 1,
+     "article_keys": [
+      "pl:title:kuchnia włoska",
+      "pl:title:kuchnia piemoncka",
+      "pl:title:pizza",
+      "pl:title:pizza margherita",
+      "pl:title:ciabatta",
+      "pl:title:piadina",
+      "pl:title:olej oliwkowy"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Makarony i dania",
+     "level": 1,
+     "article_keys": [
+      "pl:title:makaron",
+      "pl:title:spaghetti",
+      "pl:title:lasagne",
+      "pl:title:tagliatelle",
+      "pl:title:fettuccine",
+      "pl:title:linguine",
+      "pl:title:bucatini",
+      "pl:title:penne (makaron)",
+      "pl:title:fusilli",
+      "pl:title:orecchiette",
+      "pl:title:cannelloni",
+      "pl:title:agnolotti",
+      "pl:title:carbonara",
+      "pl:title:sos arrabbiata",
+      "pl:title:pasta alla norma",
+      "pl:title:polenta",
+      "pl:title:caponata",
+      "pl:title:carpaccio",
+      "pl:title:frittata"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Sery i wędliny",
+     "level": 1,
+     "article_keys": [
+      "pl:title:mozzarella",
+      "pl:title:burrata",
+      "pl:title:mascarpone",
+      "pl:title:ricotta",
+      "pl:title:parmezan",
+      "pl:title:grana padano",
+      "pl:title:gorgonzola (ser)",
+      "pl:title:pecorino romano",
+      "pl:title:casu marzu",
+      "pl:title:guanciale",
+      "pl:title:pancetta",
+      "pl:title:’nduja",
+      "pl:title:salami (wędlina)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Desery",
+     "level": 1,
+     "article_keys": [
+      "pl:title:tiramisu",
+      "pl:title:panna cotta",
+      "pl:title:panettone",
+      "pl:title:pandoro",
+      "pl:title:zabaione",
+      "pl:title:affogato",
+      "pl:title:struffoli",
+      "pl:title:sfogliatelle",
+      "pl:title:granita"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Wina",
+     "level": 1,
+     "article_keys": [
+      "pl:title:wina włoskie",
+      "pl:title:chianti (wino)",
+      "pl:title:lambrusco",
+      "pl:title:prosecco",
+      "pl:title:marsala (wino)",
+      "pl:title:bardolino (wino)",
+      "pl:title:vin santo"
+     ]
+    }
+   ],
+   "article_order": [
+    "pl:title:kuchnia włoska",
+    "pl:title:kuchnia piemoncka",
+    "pl:title:pizza",
+    "pl:title:pizza margherita",
+    "pl:title:ciabatta",
+    "pl:title:piadina",
+    "pl:title:olej oliwkowy",
+    "pl:title:makaron",
+    "pl:title:spaghetti",
+    "pl:title:lasagne",
+    "pl:title:tagliatelle",
+    "pl:title:fettuccine",
+    "pl:title:linguine",
+    "pl:title:bucatini",
+    "pl:title:penne (makaron)",
+    "pl:title:fusilli",
+    "pl:title:orecchiette",
+    "pl:title:cannelloni",
+    "pl:title:agnolotti",
+    "pl:title:carbonara",
+    "pl:title:sos arrabbiata",
+    "pl:title:pasta alla norma",
+    "pl:title:polenta",
+    "pl:title:caponata",
+    "pl:title:carpaccio",
+    "pl:title:frittata",
+    "pl:title:mozzarella",
+    "pl:title:burrata",
+    "pl:title:mascarpone",
+    "pl:title:ricotta",
+    "pl:title:parmezan",
+    "pl:title:grana padano",
+    "pl:title:gorgonzola (ser)",
+    "pl:title:pecorino romano",
+    "pl:title:casu marzu",
+    "pl:title:guanciale",
+    "pl:title:pancetta",
+    "pl:title:’nduja",
+    "pl:title:salami (wędlina)",
+    "pl:title:tiramisu",
+    "pl:title:panna cotta",
+    "pl:title:panettone",
+    "pl:title:pandoro",
+    "pl:title:zabaione",
+    "pl:title:affogato",
+    "pl:title:struffoli",
+    "pl:title:sfogliatelle",
+    "pl:title:granita",
+    "pl:title:wina włoskie",
+    "pl:title:chianti (wino)",
+    "pl:title:lambrusco",
+    "pl:title:prosecco",
+    "pl:title:marsala (wino)",
+    "pl:title:bardolino (wino)",
+    "pl:title:vin santo"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}

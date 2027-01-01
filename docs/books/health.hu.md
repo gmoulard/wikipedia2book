@@ -23,5 +23,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FV%25C3%25A9d%25C5%2591olt%25C3%25A1s_nemzetk%25C3%25B6zi_utaz%25C3%25B3knak"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Coronaviruses_004_lores.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikikönyvek</span><h4>Védőoltás nemzetközi utazóknak</h4><p class="sub">Oltások utazás előtt</p><p class="note">Védőoltások beadása és javaslatok térségenként.</p><p class="note count">20 oldal</p><p class="note"><a href="https://hu.wikibooks.org/wiki/V%C3%A9d%C5%91olt%C3%A1s_nemzetk%C3%B6zi_utaz%C3%B3knak">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FV%25C3%25A9d%25C5%2591olt%25C3%25A1s_nemzetk%25C3%25B6zi_utaz%25C3%25B3knak">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Faz-agy-es-az-idegtudomany.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Az agy és az idegtudomány</h4><p class="sub">Idegsejtek, emlékezet és felfedezések</p><p class="note">Az agy felépítése, idegsejtek és szinapszisok, emlékezet és tudat, betegségek, tudósok és híres betegek: hogyan működik az agy, és hogyan ismertük meg.</p><p class="note count">183 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Faz-agy-es-az-idegtudomany.json">Megnyitás</a><a class="yaml" href="catalogue/hu/az-agy-es-az-idegtudomany.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.

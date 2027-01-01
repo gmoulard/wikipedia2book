@@ -1,0 +1,407 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-radio-amateur",
+   "name": "La radio amateur",
+   "book_title": "La radio amateur",
+   "book_subtitle": "Ondes et antennes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Parler au monde avec une antenne : les ondes, la propagation, les émetteurs, le morse, la licence et l'entraide des radioamateurs.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le service radioamateur et la technique qu'il met en pratique. Les pages ont été choisies pour les usages, les ondes, les antennes et le matériel. Les chapitres s'intitulent « Les radioamateurs », « Les ondes », « Les antennes », « Émettre et recevoir », « Modes et activités », « Pionniers et électronique ».\n\nLe premier chapitre décrit l'activité et ses organisations. Viennent les ondes et leur propagation, les antennes, puis l'émission et la réception. Le livre se poursuit avec le morse, les satellites et les concours, et se termine par les pionniers de la radio. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes images viennent des articles sur les radioamateurs et les antennes. La conclusion est le sonnet « Correspondances » de Charles Baudelaire, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Émettre exige une licence, dont les conditions sont fixées par l'autorité de chaque pays.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Correspondances — Baudelaire\n\nLa Nature est un temple où de vivants piliers\nLaissent parfois sortir de confuses paroles ;\nL’homme y passe à travers des forêts de symboles\nQui l’observent avec des regards familiers.\n\nComme de longs échos qui de loin se confondent\nDans une ténébreuse et profonde unité,\nVaste comme la nuit et comme la clarté,\nLes parfums, les couleurs et les sons se répondent.\n\nIl est des parfums frais comme des chairs d’enfants,\nDoux comme les hautbois, verts comme les prairies,\n— Et d’autres, corrompus, riches et triomphants,\n\nAyant l’expansion des choses infinies,\nComme l’ambre, le musc, le benjoin et l’encens,\nQui chantent les transports de l’esprit et des sens.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_%281861%29/Correspondances",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Radioamateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radioamateur",
+     "selected": true
+    },
+    {
+     "title": "Indicatif (radio)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indicatif_%28radio%29",
+     "selected": true
+    },
+    {
+     "title": "Réseau des émetteurs français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_des_%C3%A9metteurs_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Union internationale des radioamateurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_internationale_des_radioamateurs",
+     "selected": true
+    },
+    {
+     "title": "Code Q",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_Q",
+     "selected": true
+    },
+    {
+     "title": "Onde radio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onde_radio",
+     "selected": true
+    },
+    {
+     "title": "Fréquence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9quence",
+     "selected": true
+    },
+    {
+     "title": "Longueur d'onde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longueur_d%27onde",
+     "selected": true
+    },
+    {
+     "title": "Propagation des ondes radio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propagation_des_ondes_radio",
+     "selected": true
+    },
+    {
+     "title": "Ionosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ionosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Cycle solaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_solaire",
+     "selected": true
+    },
+    {
+     "title": "Décibel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9cibel",
+     "selected": true
+    },
+    {
+     "title": "Antenne radioélectrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antenne_radio%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Antenne dipolaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antenne_dipolaire",
+     "selected": true
+    },
+    {
+     "title": "Antenne Yagi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antenne_Yagi",
+     "selected": true
+    },
+    {
+     "title": "Antenne fouet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antenne_fouet",
+     "selected": true
+    },
+    {
+     "title": "Ligne de transmission",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligne_de_transmission",
+     "selected": true
+    },
+    {
+     "title": "Câble coaxial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A2ble_coaxial",
+     "selected": true
+    },
+    {
+     "title": "Rapport d'ondes stationnaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rapport_d%27ondes_stationnaires",
+     "selected": true
+    },
+    {
+     "title": "Émetteur-récepteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89metteur-r%C3%A9cepteur",
+     "selected": true
+    },
+    {
+     "title": "Récepteur radio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9cepteur_radio",
+     "selected": true
+    },
+    {
+     "title": "Modulation d'amplitude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Modulation_d%27amplitude",
+     "selected": true
+    },
+    {
+     "title": "Modulation de fréquence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Modulation_de_fr%C3%A9quence",
+     "selected": true
+    },
+    {
+     "title": "Bande latérale unique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bande_lat%C3%A9rale_unique",
+     "selected": true
+    },
+    {
+     "title": "Radio logicielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radio_logicielle",
+     "selected": true
+    },
+    {
+     "title": "Récepteur superhétérodyne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9cepteur_superh%C3%A9t%C3%A9rodyne",
+     "selected": true
+    },
+    {
+     "title": "Code Morse international",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_Morse_international",
+     "selected": true
+    },
+    {
+     "title": "Automatic Packet Reporting System",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Automatic_Packet_Reporting_System",
+     "selected": true
+    },
+    {
+     "title": "Radiogoniométrie sportive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiogoniom%C3%A9trie_sportive",
+     "selected": true
+    },
+    {
+     "title": "Orbiting Satellite Carrying Amateur Radio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orbiting_Satellite_Carrying_Amateur_Radio",
+     "selected": true
+    },
+    {
+     "title": "Citizen-band",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Citizen-band",
+     "selected": true
+    },
+    {
+     "title": "Heinrich Hertz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heinrich_Hertz",
+     "selected": true
+    },
+    {
+     "title": "Guglielmo Marconi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guglielmo_Marconi",
+     "selected": true
+    },
+    {
+     "title": "Édouard Branly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Branly",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Popov (physicien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Popov_%28physicien%29",
+     "selected": true
+    },
+    {
+     "title": "Transistor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transistor",
+     "selected": true
+    },
+    {
+     "title": "Oscillateur (électronique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oscillateur_%28%C3%A9lectronique%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les radioamateurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:radioamateur",
+      "fr:title:indicatif (radio)",
+      "fr:title:réseau des émetteurs français",
+      "fr:title:union internationale des radioamateurs",
+      "fr:title:code q"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les ondes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:onde radio",
+      "fr:title:fréquence",
+      "fr:title:longueur d'onde",
+      "fr:title:propagation des ondes radio",
+      "fr:title:ionosphère",
+      "fr:title:cycle solaire",
+      "fr:title:décibel"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les antennes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:antenne radioélectrique",
+      "fr:title:antenne dipolaire",
+      "fr:title:antenne yagi",
+      "fr:title:antenne fouet",
+      "fr:title:ligne de transmission",
+      "fr:title:câble coaxial",
+      "fr:title:rapport d'ondes stationnaires"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Émettre et recevoir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:émetteur-récepteur",
+      "fr:title:récepteur radio",
+      "fr:title:modulation d'amplitude",
+      "fr:title:modulation de fréquence",
+      "fr:title:bande latérale unique",
+      "fr:title:radio logicielle",
+      "fr:title:récepteur superhétérodyne"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Modes et activités",
+     "level": 1,
+     "article_keys": [
+      "fr:title:code morse international",
+      "fr:title:automatic packet reporting system",
+      "fr:title:radiogoniométrie sportive",
+      "fr:title:orbiting satellite carrying amateur radio",
+      "fr:title:citizen-band"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Pionniers et électronique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:heinrich hertz",
+      "fr:title:guglielmo marconi",
+      "fr:title:édouard branly",
+      "fr:title:alexandre popov (physicien)",
+      "fr:title:transistor",
+      "fr:title:oscillateur (électronique)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:radioamateur",
+    "fr:title:indicatif (radio)",
+    "fr:title:réseau des émetteurs français",
+    "fr:title:union internationale des radioamateurs",
+    "fr:title:code q",
+    "fr:title:onde radio",
+    "fr:title:fréquence",
+    "fr:title:longueur d'onde",
+    "fr:title:propagation des ondes radio",
+    "fr:title:ionosphère",
+    "fr:title:cycle solaire",
+    "fr:title:décibel",
+    "fr:title:antenne radioélectrique",
+    "fr:title:antenne dipolaire",
+    "fr:title:antenne yagi",
+    "fr:title:antenne fouet",
+    "fr:title:ligne de transmission",
+    "fr:title:câble coaxial",
+    "fr:title:rapport d'ondes stationnaires",
+    "fr:title:émetteur-récepteur",
+    "fr:title:récepteur radio",
+    "fr:title:modulation d'amplitude",
+    "fr:title:modulation de fréquence",
+    "fr:title:bande latérale unique",
+    "fr:title:radio logicielle",
+    "fr:title:récepteur superhétérodyne",
+    "fr:title:code morse international",
+    "fr:title:automatic packet reporting system",
+    "fr:title:radiogoniométrie sportive",
+    "fr:title:orbiting satellite carrying amateur radio",
+    "fr:title:citizen-band",
+    "fr:title:heinrich hertz",
+    "fr:title:guglielmo marconi",
+    "fr:title:édouard branly",
+    "fr:title:alexandre popov (physicien)",
+    "fr:title:transistor",
+    "fr:title:oscillateur (électronique)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Amateurfunkstation.jpg",
+    "title": "Amateurfunkstation.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Uhf_002.jpg",
+    "title": "Uhf_002.jpg"
+   }
+  }
+ ]
+}

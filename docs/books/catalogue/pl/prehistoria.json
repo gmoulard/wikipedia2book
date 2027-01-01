@@ -1,0 +1,510 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pl-prehistoria",
+   "name": "Prehistoria",
+   "book_title": "Prehistoria",
+   "book_subtitle": "Od pierwszych narzędzi do epoki brązu",
+   "book_author": "Wygenerowano przez Wikipedia2Book - MCP",
+   "description": "Ewolucja człowieka, epoki kamienia, sztuka jaskiniowa, megality i pradzieje ziem polskich.",
+   "introduction": "Jak wybrano artykuły do tej książki\nKsiążka przedstawia pradzieje w artykułach polskiej Wikipedii. Temat wzięto z francuskiej książki tej biblioteki, a artykuły wyszukano w polskiej Wikipedii i wybrano automatycznie na podstawie tytułów.\n\nRozdziały obejmują pochodzenie człowieka, epoki kamienia, sztukę i megality, epokę metali oraz Biskupin i ziemie polskie.\n\nCo zawiera każdy artykuł\nKażdy artykuł to oficjalny plik PDF Wikipedii, bez zmian, w postaci z dnia wygenerowania książki, dlatego dwa egzemplarze z różnych dni mogą się różnić. Spis treści prowadzi do pierwszej strony każdego artykułu, a strony są numerowane.\n\nZdjęcia i wiersz\nZdjęcia na okładce i na ostatniej stronie pochodzą z książki francuskiej. Książkę zamyka wiersz Adama Asnyka „Daremne żale” o tym, że przeżytych kształtów nic nie wskrzesi.\n\nO czym warto pamiętać\nWybór nie jest pełny, a artykuły nie zostały przeczytane od początku do końca. Wikipedię piszą wolontariusze: ważne dla siebie informacje sprawdzaj w podanych źródłach. Nowe wykopaliska i nowe metody badań często zmieniają datowania oraz ich interpretacje. Listę artykułów możesz dowolnie uzupełnić.\n\nJak zmienić tę książkę\nOtwórz ją w Wikipedia2Book, aby usunąć, dodać lub przenieść artykuły, a następnie wygeneruj plik PDF i wyeksportuj plik JSON, aby ją zachować. Teksty artykułów są dostępne na licencji CC BY-SA 4.0; każde zdjęcie ma własną licencję, podaną na stronie pliku.",
+   "conclusion": "Daremne żale — Adam Asnyk\n\nDaremne żale, próżny trud,\nBezsilne złorzeczenia!\nPrzeżytych kształtów żaden cud\nNie wróci do istnienia.\nŚwiat wam nie odda, idąc wstecz,\nZniknionych mar szeregu:\nNie zdoła ogień ani miecz\nPowstrzymać myśli w biegu.\nTrzeba z Żywymi naprzód iść,\nPo życie sięgać nowe:\nA nie w uwiędłych laurów liść\nZ uporem stroić głowę!\nWy nie cofniecie życia fal!\nNic skargi nie pomogą!\nBezsilne gniewy, próżny żal!\nŚwiat pójdzie swoją drogą.\n\nŹródło: Wikisource, https://pl.wikisource.org/wiki/Daremne_%C5%BCale",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Prehistoria",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Prehistoria",
+     "selected": true
+    },
+    {
+     "title": "Antropogeneza",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Antropogeneza",
+     "selected": true
+    },
+    {
+     "title": "Człowiekowate",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Cz%C5%82owiekowate",
+     "selected": true
+    },
+    {
+     "title": "Australopitek",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Australopitek",
+     "selected": true
+    },
+    {
+     "title": "Człowiek (rodzaj)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Cz%C5%82owiek_%28rodzaj%29",
+     "selected": true
+    },
+    {
+     "title": "Homo rudolfensis",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Homo_rudolfensis",
+     "selected": true
+    },
+    {
+     "title": "Chłopiec z Nariokotome",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Ch%C5%82opiec_z_Nariokotome",
+     "selected": true
+    },
+    {
+     "title": "Dmanisi",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dmanisi",
+     "selected": true
+    },
+    {
+     "title": "Homo antecessor",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Homo_antecessor",
+     "selected": true
+    },
+    {
+     "title": "Człowiek pekiński",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Cz%C5%82owiek_peki%C5%84ski",
+     "selected": true
+    },
+    {
+     "title": "Neandertalczyk",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neandertalczyk",
+     "selected": true
+    },
+    {
+     "title": "Człowiek rozumny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Cz%C5%82owiek_rozumny",
+     "selected": true
+    },
+    {
+     "title": "Teoria wyjścia z Afryki",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Teoria_wyj%C5%9Bcia_z_Afryki",
+     "selected": true
+    },
+    {
+     "title": "Ślady stóp z Laetoli",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/%C5%9Alady_st%C3%B3p_z_Laetoli",
+     "selected": true
+    },
+    {
+     "title": "Katastrofa wulkanu Toba",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Katastrofa_wulkanu_Toba",
+     "selected": true
+    },
+    {
+     "title": "Epoka kamienia",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Epoka_kamienia",
+     "selected": true
+    },
+    {
+     "title": "Paleolit",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Paleolit",
+     "selected": true
+    },
+    {
+     "title": "Paleolit dolny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Paleolit_dolny",
+     "selected": true
+    },
+    {
+     "title": "Paleolit środkowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Paleolit_%C5%9Brodkowy",
+     "selected": true
+    },
+    {
+     "title": "Paleolit górny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Paleolit_g%C3%B3rny",
+     "selected": true
+    },
+    {
+     "title": "Kultura olduwajska",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_olduwajska",
+     "selected": true
+    },
+    {
+     "title": "Mezolit",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mezolit",
+     "selected": true
+    },
+    {
+     "title": "Neolit",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neolit",
+     "selected": true
+    },
+    {
+     "title": "Rewolucja neolityczna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Rewolucja_neolityczna",
+     "selected": true
+    },
+    {
+     "title": "Jerycho",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Jerycho",
+     "selected": true
+    },
+    {
+     "title": "Kultura pucharów lejkowatych",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_puchar%C3%B3w_lejkowatych",
+     "selected": true
+    },
+    {
+     "title": "Kultura ceramiki wstęgowej rytej",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_ceramiki_wst%C4%99gowej_rytej",
+     "selected": true
+    },
+    {
+     "title": "Sztuka prehistoryczna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sztuka_prehistoryczna",
+     "selected": true
+    },
+    {
+     "title": "Malarstwo jaskiniowe",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Malarstwo_jaskiniowe",
+     "selected": true
+    },
+    {
+     "title": "Lascaux",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Lascaux",
+     "selected": true
+    },
+    {
+     "title": "Altamira (jaskinia)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Altamira_%28jaskinia%29",
+     "selected": true
+    },
+    {
+     "title": "Wenus z Laussel",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Wenus_z_Laussel",
+     "selected": true
+    },
+    {
+     "title": "Człowiek-lew",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Cz%C5%82owiek-lew",
+     "selected": true
+    },
+    {
+     "title": "Religie prehistoryczne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Religie_prehistoryczne",
+     "selected": true
+    },
+    {
+     "title": "Budowle megalityczne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Budowle_megalityczne",
+     "selected": true
+    },
+    {
+     "title": "Stonehenge",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Stonehenge",
+     "selected": true
+    },
+    {
+     "title": "Chalkolit",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Chalkolit",
+     "selected": true
+    },
+    {
+     "title": "Epoka brązu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Epoka_br%C4%85zu",
+     "selected": true
+    },
+    {
+     "title": "Epoka żelaza",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Epoka_%C5%BCelaza",
+     "selected": true
+    },
+    {
+     "title": "Kultura ceramiki sznurowej",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_ceramiki_sznurowej",
+     "selected": true
+    },
+    {
+     "title": "Kultura unietycka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_unietycka",
+     "selected": true
+    },
+    {
+     "title": "Kultura trzciniecka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_trzciniecka",
+     "selected": true
+    },
+    {
+     "title": "Kultura łużycka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_%C5%82u%C5%BCycka",
+     "selected": true
+    },
+    {
+     "title": "Kultura halsztacka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_halsztacka",
+     "selected": true
+    },
+    {
+     "title": "Kultura pomorska",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_pomorska",
+     "selected": true
+    },
+    {
+     "title": "Kultura przeworska",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_przeworska",
+     "selected": true
+    },
+    {
+     "title": "Kultura wielbarska",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kultura_wielbarska",
+     "selected": true
+    },
+    {
+     "title": "Biskupin",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Biskupin",
+     "selected": true
+    },
+    {
+     "title": "Józef Kostrzewski",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/J%C3%B3zef_Kostrzewski",
+     "selected": true
+    },
+    {
+     "title": "Prehistoria ziem polskich",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Prehistoria_ziem_polskich",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Człowiek",
+     "level": 1,
+     "article_keys": [
+      "pl:title:prehistoria",
+      "pl:title:antropogeneza",
+      "pl:title:człowiekowate",
+      "pl:title:australopitek",
+      "pl:title:człowiek (rodzaj)",
+      "pl:title:homo rudolfensis",
+      "pl:title:chłopiec z nariokotome",
+      "pl:title:dmanisi",
+      "pl:title:homo antecessor",
+      "pl:title:człowiek pekiński",
+      "pl:title:neandertalczyk",
+      "pl:title:człowiek rozumny",
+      "pl:title:teoria wyjścia z afryki",
+      "pl:title:ślady stóp z laetoli",
+      "pl:title:katastrofa wulkanu toba"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Epoki kamienia",
+     "level": 1,
+     "article_keys": [
+      "pl:title:epoka kamienia",
+      "pl:title:paleolit",
+      "pl:title:paleolit dolny",
+      "pl:title:paleolit środkowy",
+      "pl:title:paleolit górny",
+      "pl:title:kultura olduwajska",
+      "pl:title:mezolit",
+      "pl:title:neolit",
+      "pl:title:rewolucja neolityczna",
+      "pl:title:jerycho",
+      "pl:title:kultura pucharów lejkowatych",
+      "pl:title:kultura ceramiki wstęgowej rytej"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Sztuka i megality",
+     "level": 1,
+     "article_keys": [
+      "pl:title:sztuka prehistoryczna",
+      "pl:title:malarstwo jaskiniowe",
+      "pl:title:lascaux",
+      "pl:title:altamira (jaskinia)",
+      "pl:title:wenus z laussel",
+      "pl:title:człowiek-lew",
+      "pl:title:religie prehistoryczne",
+      "pl:title:budowle megalityczne",
+      "pl:title:stonehenge"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Epoka metali i ziemie polskie",
+     "level": 1,
+     "article_keys": [
+      "pl:title:chalkolit",
+      "pl:title:epoka brązu",
+      "pl:title:epoka żelaza",
+      "pl:title:kultura ceramiki sznurowej",
+      "pl:title:kultura unietycka",
+      "pl:title:kultura trzciniecka",
+      "pl:title:kultura łużycka",
+      "pl:title:kultura halsztacka",
+      "pl:title:kultura pomorska",
+      "pl:title:kultura przeworska",
+      "pl:title:kultura wielbarska",
+      "pl:title:biskupin",
+      "pl:title:józef kostrzewski",
+      "pl:title:prehistoria ziem polskich"
+     ]
+    }
+   ],
+   "article_order": [
+    "pl:title:prehistoria",
+    "pl:title:antropogeneza",
+    "pl:title:człowiekowate",
+    "pl:title:australopitek",
+    "pl:title:człowiek (rodzaj)",
+    "pl:title:homo rudolfensis",
+    "pl:title:chłopiec z nariokotome",
+    "pl:title:dmanisi",
+    "pl:title:homo antecessor",
+    "pl:title:człowiek pekiński",
+    "pl:title:neandertalczyk",
+    "pl:title:człowiek rozumny",
+    "pl:title:teoria wyjścia z afryki",
+    "pl:title:ślady stóp z laetoli",
+    "pl:title:katastrofa wulkanu toba",
+    "pl:title:epoka kamienia",
+    "pl:title:paleolit",
+    "pl:title:paleolit dolny",
+    "pl:title:paleolit środkowy",
+    "pl:title:paleolit górny",
+    "pl:title:kultura olduwajska",
+    "pl:title:mezolit",
+    "pl:title:neolit",
+    "pl:title:rewolucja neolityczna",
+    "pl:title:jerycho",
+    "pl:title:kultura pucharów lejkowatych",
+    "pl:title:kultura ceramiki wstęgowej rytej",
+    "pl:title:sztuka prehistoryczna",
+    "pl:title:malarstwo jaskiniowe",
+    "pl:title:lascaux",
+    "pl:title:altamira (jaskinia)",
+    "pl:title:wenus z laussel",
+    "pl:title:człowiek-lew",
+    "pl:title:religie prehistoryczne",
+    "pl:title:budowle megalityczne",
+    "pl:title:stonehenge",
+    "pl:title:chalkolit",
+    "pl:title:epoka brązu",
+    "pl:title:epoka żelaza",
+    "pl:title:kultura ceramiki sznurowej",
+    "pl:title:kultura unietycka",
+    "pl:title:kultura trzciniecka",
+    "pl:title:kultura łużycka",
+    "pl:title:kultura halsztacka",
+    "pl:title:kultura pomorska",
+    "pl:title:kultura przeworska",
+    "pl:title:kultura wielbarska",
+    "pl:title:biskupin",
+    "pl:title:józef kostrzewski",
+    "pl:title:prehistoria ziem polskich"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+    "title": "9_Bisonte_Magdaleniense_polícromo.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Stonehenge2007_07_30.jpg",
+    "title": "Stonehenge2007_07_30.jpg"
+   }
+  }
+ ]
+}

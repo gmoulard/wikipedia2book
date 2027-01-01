@@ -1,0 +1,943 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-nagymacskak",
+   "name": "Nagymacskák",
+   "book_title": "Nagymacskák",
+   "book_subtitle": "Oroszlánok, tigrisek, leopárdok és más ragadozók",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "Az oroszlán, a tigris, a leopárd, a jaguár, a gepárd és a puma: fajok, kardfogú ősök, védelem, valamint helyük a művészetben és a történetekben.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv a nagymacskákról szól: oroszlánokról, tigrisekről, leopárdokról, jaguárokról, gepárdokról és pumákról. A könyv ugyanennek a könyvtárnak az automatikusan összeállított francia kötetén alapul; a magyar szócikkeket a Wikidata hivatkozásai alapján kerestük meg. Minden szócikk egy-egy fajt, alfajt, nemzeti parkot, személyt, mítoszt vagy művet mutat be.\n\nA könyv nyolc fejezetből áll. Az első a macskafélék családját és kihalt őseit írja le. A következő négy az oroszlánt, a tigrist, a leopárdokat és a jaguárt, majd a gepárdot, a pumát és a hiúzokat mutatja be. A hatodik az orvvadászatról, a védelemről és az állatkertekről szól. Az utolsó kettő a jelképeket, mítoszokat és műalkotásokat, majd a könyveket és filmeket gyűjti össze.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón egy vadon élő hím oroszlán látható a tanzániai Serengeti Nemzeti Parkban, az utolsó oldalon egy szumátrai tigris a washingtoni Nemzeti Állatkertben. A könyvet William Blake „Tigris” című verse zárja Kosztolányi Dezső fordításában, a Wikiforrásból.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. Az állatok száma és védettségi helyzete változik: nézze meg, mikori az adat.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "Tigris — William Blake, Kosztolányi Dezső fordítása\n\nTigris, tigris, csóvafény\néjszakáknak erdején,\nmily kéz adta teneked\nszörnyű és szép termeted?\n\nMily mélyben, ég-tájakon\nizzott a szemed vakon?\nVolt tüzét felkapni vész?\nVolt-e megragadni kéz?\n\nSzíved izmait mi csel\nés mi váll csavarta fel?\nÉs mikor vert, volt erő,\nkéz-láb, dacra vakmerő?\n\nVolt pöröly? és lánc-e, több?\nMily kohón forrt a velőd?\nVolt üllő? volt vad kapocs,\ngyilkos présével dacos?\n\nHogy a csillagfény kigyúlt\ns az ég nedves könnye hullt,\nrád mosolygott Alkotód?\nKi bárányt is alkotott?\n\nTigris, tigris, csóvafény\néjszakáknak erdején,\nmily kéz adta teneked\nszörnyű és szép termeted?\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/Tigris",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Macskafélék",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Macskaf%C3%A9l%C3%A9k",
+     "selected": true
+    },
+    {
+     "title": "Párducformák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/P%C3%A1rducform%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Panthera",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Panthera",
+     "selected": true
+    },
+    {
+     "title": "Macskaformák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Macskaform%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Macskaalkatúak",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Macskaalkat%C3%BAak",
+     "selected": true
+    },
+    {
+     "title": "Dorombolás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dorombol%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Melanizmus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Melanizmus",
+     "selected": true
+    },
+    {
+     "title": "Fekete párduc",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fekete_p%C3%A1rduc",
+     "selected": true
+    },
+    {
+     "title": "Proailurus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Proailurus",
+     "selected": true
+    },
+    {
+     "title": "Pseudaelurus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pseudaelurus",
+     "selected": true
+    },
+    {
+     "title": "Kardfogú macskaformák",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kardfog%C3%BA_macskaform%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Smilodon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Smilodon",
+     "selected": true
+    },
+    {
+     "title": "Homotherium",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Homotherium",
+     "selected": true
+    },
+    {
+     "title": "Machairodus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Machairodus",
+     "selected": true
+    },
+    {
+     "title": "Megantereon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Megantereon",
+     "selected": true
+    },
+    {
+     "title": "Dinofelis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dinofelis",
+     "selected": true
+    },
+    {
+     "title": "Barlangi oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Barlangi_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Amerikai oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amerikai_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Európai jaguár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_jagu%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Panthera palaeosinensis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Panthera_palaeosinensis",
+     "selected": true
+    },
+    {
+     "title": "Miracinonyx",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Miracinonyx",
+     "selected": true
+    },
+    {
+     "title": "Oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Berber oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Berber_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Ázsiai oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%81zsiai_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Fokföldi oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fokf%C3%B6ldi_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Joy Adamson",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Joy_Adamson",
+     "selected": true
+    },
+    {
+     "title": "Gir Nemzeti Park",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gir_Nemzeti_Park",
+     "selected": true
+    },
+    {
+     "title": "Serengeti Nemzeti Park",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Serengeti_Nemzeti_Park",
+     "selected": true
+    },
+    {
+     "title": "Kruger Nemzeti Park",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kruger_Nemzeti_Park",
+     "selected": true
+    },
+    {
+     "title": "Masai Mara Nemzeti Rezervátum",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Masai_Mara_Nemzeti_Rezerv%C3%A1tum",
+     "selected": true
+    },
+    {
+     "title": "Tigris (állat)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tigris_%28%C3%A1llat%29",
+     "selected": true
+    },
+    {
+     "title": "Bengáli tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Beng%C3%A1li_tigris",
+     "selected": true
+    },
+    {
+     "title": "Szibériai tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szib%C3%A9riai_tigris",
+     "selected": true
+    },
+    {
+     "title": "Szumátrai tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szum%C3%A1trai_tigris",
+     "selected": true
+    },
+    {
+     "title": "Indokínai tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Indok%C3%ADnai_tigris",
+     "selected": true
+    },
+    {
+     "title": "Maláj tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mal%C3%A1j_tigris",
+     "selected": true
+    },
+    {
+     "title": "Dél-kínai tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/D%C3%A9l-k%C3%ADnai_tigris",
+     "selected": true
+    },
+    {
+     "title": "Jávai tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/J%C3%A1vai_tigris",
+     "selected": true
+    },
+    {
+     "title": "Bali tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bali_tigris",
+     "selected": true
+    },
+    {
+     "title": "Kaszpi tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kaszpi_tigris",
+     "selected": true
+    },
+    {
+     "title": "Fehér tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Feh%C3%A9r_tigris",
+     "selected": true
+    },
+    {
+     "title": "Arany tigris",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Arany_tigris",
+     "selected": true
+    },
+    {
+     "title": "Szundarbansz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szundarbansz",
+     "selected": true
+    },
+    {
+     "title": "Leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Afrikai leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Afrikai_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Amuri leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amuri_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Észak-kínai leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89szak-k%C3%ADnai_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Jávai leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/J%C3%A1vai_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Perzsa leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Perzsa_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Arab leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Arab_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Indiai leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Indiai_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Srí Lanka-i leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sr%C3%AD_Lanka-i_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Zanzibári leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Zanzib%C3%A1ri_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Berber leopárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Berber_leop%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Hópárduc",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%B3p%C3%A1rduc",
+     "selected": true
+    },
+    {
+     "title": "Ködfoltos párduc",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%B6dfoltos_p%C3%A1rduc",
+     "selected": true
+    },
+    {
+     "title": "Neofelis",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Neofelis",
+     "selected": true
+    },
+    {
+     "title": "Borneói ködfoltos párduc",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Borne%C3%B3i_k%C3%B6dfoltos_p%C3%A1rduc",
+     "selected": true
+    },
+    {
+     "title": "Jaguár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Jagu%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Pantanal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pantanal",
+     "selected": true
+    },
+    {
+     "title": "Gepárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gep%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Ázsiai gepárd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%81zsiai_gep%C3%A1rd",
+     "selected": true
+    },
+    {
+     "title": "Puma (állatfaj)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Puma_%28%C3%A1llatfaj%29",
+     "selected": true
+    },
+    {
+     "title": "Puma (állatnem)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Puma_%28%C3%A1llatnem%29",
+     "selected": true
+    },
+    {
+     "title": "Floridai puma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Floridai_puma",
+     "selected": true
+    },
+    {
+     "title": "Hiúz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hi%C3%BAz",
+     "selected": true
+    },
+    {
+     "title": "Eurázsiai hiúz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eur%C3%A1zsiai_hi%C3%BAz",
+     "selected": true
+    },
+    {
+     "title": "Ibériai hiúz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ib%C3%A9riai_hi%C3%BAz",
+     "selected": true
+    },
+    {
+     "title": "Kanadai hiúz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kanadai_hi%C3%BAz",
+     "selected": true
+    },
+    {
+     "title": "Vörös hiúz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6s_hi%C3%BAz",
+     "selected": true
+    },
+    {
+     "title": "Washingtoni egyezmény",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Washingtoni_egyezm%C3%A9ny",
+     "selected": true
+    },
+    {
+     "title": "Orvvadászat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Orvvad%C3%A1szat",
+     "selected": true
+    },
+    {
+     "title": "Siegfried & Roy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Siegfried_%26_Roy",
+     "selected": true
+    },
+    {
+     "title": "Kittenberger Kálmán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kittenberger_K%C3%A1lm%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Állatkert",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%81llatkert",
+     "selected": true
+    },
+    {
+     "title": "Fővárosi Állat- és Növénykert",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C5%91v%C3%A1rosi_%C3%81llat-_%C3%A9s_N%C3%B6v%C3%A9nykert",
+     "selected": true
+    },
+    {
+     "title": "Nemeai oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nemeai_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Szahmet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szahmet",
+     "selected": true
+    },
+    {
+     "title": "Naraszimha",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Naraszimha",
+     "selected": true
+    },
+    {
+     "title": "Durga",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Durga",
+     "selected": true
+    },
+    {
+     "title": "Oroszlán csillagkép",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Oroszl%C3%A1n_csillagk%C3%A9p",
+     "selected": true
+    },
+    {
+     "title": "Oroszlántánc",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Oroszl%C3%A1nt%C3%A1nc",
+     "selected": true
+    },
+    {
+     "title": "Sisza",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sisza",
+     "selected": true
+    },
+    {
+     "title": "Júda oroszlánja",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/J%C3%BAda_oroszl%C3%A1nja",
+     "selected": true
+    },
+    {
+     "title": "Pireuszi oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pireuszi_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Tigris a trópusi viharban",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tigris_a_tr%C3%B3pusi_viharban",
+     "selected": true
+    },
+    {
+     "title": "Chauvet-barlang",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Chauvet-barlang",
+     "selected": true
+    },
+    {
+     "title": "A dzsungel könyve (könyv)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/A_dzsungel_k%C3%B6nyve_%28k%C3%B6nyv%29",
+     "selected": true
+    },
+    {
+     "title": "Bagira",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bagira",
+     "selected": true
+    },
+    {
+     "title": "Az oroszlánkirály (film, 1994)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Az_oroszl%C3%A1nkir%C3%A1ly_%28film%2C_1994%29",
+     "selected": true
+    },
+    {
+     "title": "Pi élete (könyv)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pi_%C3%A9lete_%28k%C3%B6nyv%29",
+     "selected": true
+    },
+    {
+     "title": "Pi élete (film)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pi_%C3%A9lete_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Ragadozók (film, 1996)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ragadoz%C3%B3k_%28film%2C_1996%29",
+     "selected": true
+    },
+    {
+     "title": "Mia és a fehér oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mia_%C3%A9s_a_feh%C3%A9r_oroszl%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Kimba, a fehér oroszlán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kimba%2C_a_feh%C3%A9r_oroszl%C3%A1n",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "A család és eredete",
+     "level": 1,
+     "article_keys": [
+      "hu:title:macskafélék",
+      "hu:title:párducformák",
+      "hu:title:panthera",
+      "hu:title:macskaformák",
+      "hu:title:macskaalkatúak",
+      "hu:title:dorombolás",
+      "hu:title:melanizmus",
+      "hu:title:fekete párduc",
+      "hu:title:proailurus",
+      "hu:title:pseudaelurus",
+      "hu:title:kardfogú macskaformák",
+      "hu:title:smilodon",
+      "hu:title:homotherium",
+      "hu:title:machairodus",
+      "hu:title:megantereon",
+      "hu:title:dinofelis",
+      "hu:title:barlangi oroszlán",
+      "hu:title:amerikai oroszlán",
+      "hu:title:európai jaguár",
+      "hu:title:panthera palaeosinensis",
+      "hu:title:miracinonyx"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Az oroszlán",
+     "level": 1,
+     "article_keys": [
+      "hu:title:oroszlán",
+      "hu:title:berber oroszlán",
+      "hu:title:ázsiai oroszlán",
+      "hu:title:fokföldi oroszlán",
+      "hu:title:joy adamson",
+      "hu:title:gir nemzeti park",
+      "hu:title:serengeti nemzeti park",
+      "hu:title:kruger nemzeti park",
+      "hu:title:masai mara nemzeti rezervátum"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "A tigris",
+     "level": 1,
+     "article_keys": [
+      "hu:title:tigris (állat)",
+      "hu:title:bengáli tigris",
+      "hu:title:szibériai tigris",
+      "hu:title:szumátrai tigris",
+      "hu:title:indokínai tigris",
+      "hu:title:maláj tigris",
+      "hu:title:dél-kínai tigris",
+      "hu:title:jávai tigris",
+      "hu:title:bali tigris",
+      "hu:title:kaszpi tigris",
+      "hu:title:fehér tigris",
+      "hu:title:arany tigris",
+      "hu:title:szundarbansz"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Leopárdok, hópárduc és jaguár",
+     "level": 1,
+     "article_keys": [
+      "hu:title:leopárd",
+      "hu:title:afrikai leopárd",
+      "hu:title:amuri leopárd",
+      "hu:title:észak-kínai leopárd",
+      "hu:title:jávai leopárd",
+      "hu:title:perzsa leopárd",
+      "hu:title:arab leopárd",
+      "hu:title:indiai leopárd",
+      "hu:title:srí lanka-i leopárd",
+      "hu:title:zanzibári leopárd",
+      "hu:title:berber leopárd",
+      "hu:title:hópárduc",
+      "hu:title:ködfoltos párduc",
+      "hu:title:neofelis",
+      "hu:title:borneói ködfoltos párduc",
+      "hu:title:jaguár",
+      "hu:title:pantanal"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "A gepárd, a puma és a hiúzok",
+     "level": 1,
+     "article_keys": [
+      "hu:title:gepárd",
+      "hu:title:ázsiai gepárd",
+      "hu:title:puma (állatfaj)",
+      "hu:title:puma (állatnem)",
+      "hu:title:floridai puma",
+      "hu:title:hiúz",
+      "hu:title:eurázsiai hiúz",
+      "hu:title:ibériai hiúz",
+      "hu:title:kanadai hiúz",
+      "hu:title:vörös hiúz"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Védelem, vadászat és állatkertek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:washingtoni egyezmény",
+      "hu:title:orvvadászat",
+      "hu:title:siegfried & roy",
+      "hu:title:kittenberger kálmán",
+      "hu:title:állatkert",
+      "hu:title:fővárosi állat- és növénykert"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Jelképek, mítoszok és műalkotások",
+     "level": 1,
+     "article_keys": [
+      "hu:title:nemeai oroszlán",
+      "hu:title:szahmet",
+      "hu:title:naraszimha",
+      "hu:title:durga",
+      "hu:title:oroszlán csillagkép",
+      "hu:title:oroszlántánc",
+      "hu:title:sisza",
+      "hu:title:júda oroszlánja",
+      "hu:title:pireuszi oroszlán",
+      "hu:title:tigris a trópusi viharban",
+      "hu:title:chauvet-barlang"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Könyvek és filmek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:a dzsungel könyve (könyv)",
+      "hu:title:bagira",
+      "hu:title:az oroszlánkirály (film, 1994)",
+      "hu:title:pi élete (könyv)",
+      "hu:title:pi élete (film)",
+      "hu:title:ragadozók (film, 1996)",
+      "hu:title:mia és a fehér oroszlán",
+      "hu:title:kimba, a fehér oroszlán"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:macskafélék",
+    "hu:title:párducformák",
+    "hu:title:panthera",
+    "hu:title:macskaformák",
+    "hu:title:macskaalkatúak",
+    "hu:title:dorombolás",
+    "hu:title:melanizmus",
+    "hu:title:fekete párduc",
+    "hu:title:proailurus",
+    "hu:title:pseudaelurus",
+    "hu:title:kardfogú macskaformák",
+    "hu:title:smilodon",
+    "hu:title:homotherium",
+    "hu:title:machairodus",
+    "hu:title:megantereon",
+    "hu:title:dinofelis",
+    "hu:title:barlangi oroszlán",
+    "hu:title:amerikai oroszlán",
+    "hu:title:európai jaguár",
+    "hu:title:panthera palaeosinensis",
+    "hu:title:miracinonyx",
+    "hu:title:oroszlán",
+    "hu:title:berber oroszlán",
+    "hu:title:ázsiai oroszlán",
+    "hu:title:fokföldi oroszlán",
+    "hu:title:joy adamson",
+    "hu:title:gir nemzeti park",
+    "hu:title:serengeti nemzeti park",
+    "hu:title:kruger nemzeti park",
+    "hu:title:masai mara nemzeti rezervátum",
+    "hu:title:tigris (állat)",
+    "hu:title:bengáli tigris",
+    "hu:title:szibériai tigris",
+    "hu:title:szumátrai tigris",
+    "hu:title:indokínai tigris",
+    "hu:title:maláj tigris",
+    "hu:title:dél-kínai tigris",
+    "hu:title:jávai tigris",
+    "hu:title:bali tigris",
+    "hu:title:kaszpi tigris",
+    "hu:title:fehér tigris",
+    "hu:title:arany tigris",
+    "hu:title:szundarbansz",
+    "hu:title:leopárd",
+    "hu:title:afrikai leopárd",
+    "hu:title:amuri leopárd",
+    "hu:title:észak-kínai leopárd",
+    "hu:title:jávai leopárd",
+    "hu:title:perzsa leopárd",
+    "hu:title:arab leopárd",
+    "hu:title:indiai leopárd",
+    "hu:title:srí lanka-i leopárd",
+    "hu:title:zanzibári leopárd",
+    "hu:title:berber leopárd",
+    "hu:title:hópárduc",
+    "hu:title:ködfoltos párduc",
+    "hu:title:neofelis",
+    "hu:title:borneói ködfoltos párduc",
+    "hu:title:jaguár",
+    "hu:title:pantanal",
+    "hu:title:gepárd",
+    "hu:title:ázsiai gepárd",
+    "hu:title:puma (állatfaj)",
+    "hu:title:puma (állatnem)",
+    "hu:title:floridai puma",
+    "hu:title:hiúz",
+    "hu:title:eurázsiai hiúz",
+    "hu:title:ibériai hiúz",
+    "hu:title:kanadai hiúz",
+    "hu:title:vörös hiúz",
+    "hu:title:washingtoni egyezmény",
+    "hu:title:orvvadászat",
+    "hu:title:siegfried & roy",
+    "hu:title:kittenberger kálmán",
+    "hu:title:állatkert",
+    "hu:title:fővárosi állat- és növénykert",
+    "hu:title:nemeai oroszlán",
+    "hu:title:szahmet",
+    "hu:title:naraszimha",
+    "hu:title:durga",
+    "hu:title:oroszlán csillagkép",
+    "hu:title:oroszlántánc",
+    "hu:title:sisza",
+    "hu:title:júda oroszlánja",
+    "hu:title:pireuszi oroszlán",
+    "hu:title:tigris a trópusi viharban",
+    "hu:title:chauvet-barlang",
+    "hu:title:a dzsungel könyve (könyv)",
+    "hu:title:bagira",
+    "hu:title:az oroszlánkirály (film, 1994)",
+    "hu:title:pi élete (könyv)",
+    "hu:title:pi élete (film)",
+    "hu:title:ragadozók (film, 1996)",
+    "hu:title:mia és a fehér oroszlán",
+    "hu:title:kimba, a fehér oroszlán"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "title": "011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sumatran_Tiger_at_Smithsonian%27s_National_Zoo.jpg",
+    "title": "Sumatran_Tiger_at_Smithsonian's_National_Zoo.jpg"
+   }
+  }
+ ]
+}

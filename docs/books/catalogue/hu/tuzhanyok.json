@@ -1,0 +1,1220 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-tuzhanyok",
+   "name": "Tűzhányók",
+   "book_title": "Tűzhányók",
+   "book_subtitle": "Láva, kitörések és tűzhegyek a világ körül",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "A tűzhányók pusztítanak, de termővé is teszik a földet. A magmától a Vezúvig, a Badacsonytól a Krakatauig és az Olympus Monsig.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv a tűzhányókról szól. Alapja ugyanennek a könyvtárnak az automatikusan összeállított francia kötete; itt a szócikkeket újra kiválogattuk: kihagytuk azokat, amelyek csak távolról érintették a témát, és hozzáadtuk többek között a Kárpát-medence vulkáni tájait.\n\nA könyv kilenc fejezetből áll. Az első a tűzhányók működését és formáit magyarázza el, a második a kitöréseket és a veszélyeket. A harmadik a kőzeteket, a negyedik a kőzetlemezeket mutatja be. Az ötödik Olaszország, Izland és Európa más tűzhányóit járja be, a hatodik a Badacsonytól a Szent Anna-tóig vezet. Két fejezet szól Amerika, Ázsia és Afrika tűzhányóiról. Az utolsó mítoszokat, egy filmet és más égitestek vulkánjait gyűjti össze.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón a Bromo vidéke látható Jáva szigetén, az utolsó oldalon a Szaricsev kitörése a Kuril-szigeteken. A könyvet Jean Richepin „A tűz ünnepe” című verse zárja Kosztolányi Dezső fordításában, a Wikiforrásból: a tenger fölött lángoló napot a költő a dühös Vezúvhoz hasonlítja.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. A működő tűzhányók helyzete gyorsan változik: utazás előtt a helyi hatóságok tájékoztatását kövesse.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "A tűz ünnepe — Jean Richepin, Kosztolányi Dezső fordítása\n\nEz a tűz ünnepe. A mély vizek felett\naz őrjítő forróság nő nyugodtan,\na nap okádja aranyos habokban,\nmint egy dühös Vezúv, s mindent-mindent\nbefed.\n\nHalványkéken cikáz a toma-sárga ég.\nA gőzfürdőszerű víz forró üst már.\nHullámain olvadt, folyós ezüst jár.\nEz a tűz ünnepe. A víz tajtéka ég.\n\nA tűz birokra kel a bús sötéttel.\nHiába lebben a fekete éjjel,\na hab, a széltől verve, nékitámad;\n\nés mégse tagit a kevély, pogány nap\nküzd, és a víz tüzes párnája lesz már.\nés a legyőzött éj is foszforeszkál.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/A_t%C5%B1z_%C3%BCnnepe",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Tűzhányó",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C5%B1zh%C3%A1ny%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Vulkanizmus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulkanizmus",
+     "selected": true
+    },
+    {
+     "title": "Magma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magma",
+     "selected": true
+    },
+    {
+     "title": "Láva",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/L%C3%A1va",
+     "selected": true
+    },
+    {
+     "title": "Vulkáni hamu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulk%C3%A1ni_hamu",
+     "selected": true
+    },
+    {
+     "title": "Vulkáni bomba",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulk%C3%A1ni_bomba",
+     "selected": true
+    },
+    {
+     "title": "Kitörési oszlop",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kit%C3%B6r%C3%A9si_oszlop",
+     "selected": true
+    },
+    {
+     "title": "Fumarola",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fumarola",
+     "selected": true
+    },
+    {
+     "title": "Kaldera",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kaldera",
+     "selected": true
+    },
+    {
+     "title": "Maar",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Maar",
+     "selected": true
+    },
+    {
+     "title": "Viszkozitás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Viszkozit%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Rétegvulkán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/R%C3%A9tegvulk%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Pajzsvulkán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pajzsvulk%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Iszapvulkán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Iszapvulk%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Szupervulkán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szupervulk%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Gejzír",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gejz%C3%ADr",
+     "selected": true
+    },
+    {
+     "title": "Geotermikus energia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Geotermikus_energia",
+     "selected": true
+    },
+    {
+     "title": "Tűzhányókitörések fajtái",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C5%B1zh%C3%A1ny%C3%B3kit%C3%B6r%C3%A9sek_fajt%C3%A1i",
+     "selected": true
+    },
+    {
+     "title": "Plíniuszi kitörés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pl%C3%ADniuszi_kit%C3%B6r%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Surtsey-típusú kitörés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Surtsey-t%C3%ADpus%C3%BA_kit%C3%B6r%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Limnikus kitörés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Limnikus_kit%C3%B6r%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Vulkánkitörési index",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulk%C3%A1nkit%C3%B6r%C3%A9si_index",
+     "selected": true
+    },
+    {
+     "title": "Vulkanikus tél",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulkanikus_t%C3%A9l",
+     "selected": true
+    },
+    {
+     "title": "A Szamalasz tűzhányó kitörése 1257-ben",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/A_Szamalasz_t%C5%B1zh%C3%A1ny%C3%B3_kit%C3%B6r%C3%A9se_1257-ben",
+     "selected": true
+    },
+    {
+     "title": "Iszapár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Iszap%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Vulkanikus törmelékár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulkanikus_t%C3%B6rmel%C3%A9k%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Földcsuszamlás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%B6ldcsuszaml%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Földrengés",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%B6ldreng%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Cunami",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cunami",
+     "selected": true
+    },
+    {
+     "title": "Szeizmológia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szeizmol%C3%B3gia",
+     "selected": true
+    },
+    {
+     "title": "Decade Volcanoes",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Decade_Volcanoes",
+     "selected": true
+    },
+    {
+     "title": "United States Geological Survey",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/United_States_Geological_Survey",
+     "selected": true
+    },
+    {
+     "title": "Kőzet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C5%91zet",
+     "selected": true
+    },
+    {
+     "title": "Magmás kőzetek",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magm%C3%A1s_k%C5%91zetek",
+     "selected": true
+    },
+    {
+     "title": "Bazalt",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bazalt",
+     "selected": true
+    },
+    {
+     "title": "Andezit",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Andezit",
+     "selected": true
+    },
+    {
+     "title": "Riolit",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Riolit",
+     "selected": true
+    },
+    {
+     "title": "Obszidián",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Obszidi%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Habkő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Habk%C5%91",
+     "selected": true
+    },
+    {
+     "title": "Tufa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tufa",
+     "selected": true
+    },
+    {
+     "title": "Ignimbrit",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ignimbrit",
+     "selected": true
+    },
+    {
+     "title": "Párnaláva",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/P%C3%A1rnal%C3%A1va",
+     "selected": true
+    },
+    {
+     "title": "Olivin",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Olivin",
+     "selected": true
+    },
+    {
+     "title": "Lemeztektonika",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lemeztektonika",
+     "selected": true
+    },
+    {
+     "title": "Tektonika (geológia)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tektonika_%28geol%C3%B3gia%29",
+     "selected": true
+    },
+    {
+     "title": "Szubdukció",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szubdukci%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Óceáni hátság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%93ce%C3%A1ni_h%C3%A1ts%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Óceáni árok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%93ce%C3%A1ni_%C3%A1rok",
+     "selected": true
+    },
+    {
+     "title": "Forrópont",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Forr%C3%B3pont",
+     "selected": true
+    },
+    {
+     "title": "Cirkumpacifikus-hegységrendszer",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cirkumpacifikus-hegys%C3%A9grendszer",
+     "selected": true
+    },
+    {
+     "title": "Kelet-afrikai árok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kelet-afrikai_%C3%A1rok",
+     "selected": true
+    },
+    {
+     "title": "Afrikai-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Afrikai-lemez",
+     "selected": true
+    },
+    {
+     "title": "Eurázsiai-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eur%C3%A1zsiai-lemez",
+     "selected": true
+    },
+    {
+     "title": "Arábiai-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ar%C3%A1biai-lemez",
+     "selected": true
+    },
+    {
+     "title": "Szomáliai-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szom%C3%A1liai-lemez",
+     "selected": true
+    },
+    {
+     "title": "Apuliai-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Apuliai-lemez",
+     "selected": true
+    },
+    {
+     "title": "Észak-amerikai-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/%C3%89szak-amerikai-lemez",
+     "selected": true
+    },
+    {
+     "title": "Dél-amerikai-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/D%C3%A9l-amerikai-lemez",
+     "selected": true
+    },
+    {
+     "title": "Csendes-óceáni-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Csendes-%C3%B3ce%C3%A1ni-lemez",
+     "selected": true
+    },
+    {
+     "title": "Nazca-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nazca-lemez",
+     "selected": true
+    },
+    {
+     "title": "Antarktiszi-lemez",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Antarktiszi-lemez",
+     "selected": true
+    },
+    {
+     "title": "Vezúv",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vez%C3%BAv",
+     "selected": true
+    },
+    {
+     "title": "A Vezúv 79-es kitörése",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/A_Vez%C3%BAv_79-es_kit%C3%B6r%C3%A9se",
+     "selected": true
+    },
+    {
+     "title": "Herculaneum",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Herculaneum",
+     "selected": true
+    },
+    {
+     "title": "Caius Plinius Caecilius Secundus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Caius_Plinius_Caecilius_Secundus",
+     "selected": true
+    },
+    {
+     "title": "Vezúvi Nemzeti Park",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vez%C3%BAvi_Nemzeti_Park",
+     "selected": true
+    },
+    {
+     "title": "Campaniai vulkáni ív",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Campaniai_vulk%C3%A1ni_%C3%ADv",
+     "selected": true
+    },
+    {
+     "title": "Campi Flegrei",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Campi_Flegrei",
+     "selected": true
+    },
+    {
+     "title": "Etna",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Etna",
+     "selected": true
+    },
+    {
+     "title": "Lipari-szigetek",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lipari-szigetek",
+     "selected": true
+    },
+    {
+     "title": "Stromboli",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Stromboli",
+     "selected": true
+    },
+    {
+     "title": "Vulcano (sziget)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulcano_%28sziget%29",
+     "selected": true
+    },
+    {
+     "title": "Szantorini",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szantorini",
+     "selected": true
+    },
+    {
+     "title": "Teide",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Teide",
+     "selected": true
+    },
+    {
+     "title": "Izland",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Izland",
+     "selected": true
+    },
+    {
+     "title": "Hekla",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hekla",
+     "selected": true
+    },
+    {
+     "title": "Grímsvötn",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gr%C3%ADmsv%C3%B6tn",
+     "selected": true
+    },
+    {
+     "title": "Vatnajökull",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vatnaj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Eyjafjallajökull",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Eyjafjallaj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Surtsey",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Surtsey",
+     "selected": true
+    },
+    {
+     "title": "Tanúhegy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tan%C3%BAhegy",
+     "selected": true
+    },
+    {
+     "title": "Badacsony",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Badacsony",
+     "selected": true
+    },
+    {
+     "title": "Szent György-hegy",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szent_Gy%C3%B6rgy-hegy",
+     "selected": true
+    },
+    {
+     "title": "Tapolcai-medence",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tapolcai-medence",
+     "selected": true
+    },
+    {
+     "title": "Ság (hegy)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/S%C3%A1g_%28hegy%29",
+     "selected": true
+    },
+    {
+     "title": "Tihanyi-félsziget",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tihanyi-f%C3%A9lsziget",
+     "selected": true
+    },
+    {
+     "title": "Mátra",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/M%C3%A1tra",
+     "selected": true
+    },
+    {
+     "title": "Visegrádi-hegység",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Visegr%C3%A1di-hegys%C3%A9g",
+     "selected": true
+    },
+    {
+     "title": "Hargita (hegység)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hargita_%28hegys%C3%A9g%29",
+     "selected": true
+    },
+    {
+     "title": "Szent Anna-tó",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szent_Anna-t%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Harangi Szabolcs",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Harangi_Szabolcs",
+     "selected": true
+    },
+    {
+     "title": "Mont Pelée",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mont_Pel%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Saint-Pierre (Martinique)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Saint-Pierre_%28Martinique%29",
+     "selected": true
+    },
+    {
+     "title": "Nevado del Ruiz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nevado_del_Ruiz",
+     "selected": true
+    },
+    {
+     "title": "Armeró",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Armer%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Galeras",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Galeras",
+     "selected": true
+    },
+    {
+     "title": "Santa María (vulkán)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Santa_Mar%C3%ADa_%28vulk%C3%A1n%29",
+     "selected": true
+    },
+    {
+     "title": "Colima (vulkán)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Colima_%28vulk%C3%A1n%29",
+     "selected": true
+    },
+    {
+     "title": "Popocatépetl",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Popocat%C3%A9petl",
+     "selected": true
+    },
+    {
+     "title": "Mount Rainier",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mount_Rainier",
+     "selected": true
+    },
+    {
+     "title": "Mount Saint Helens",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mount_Saint_Helens",
+     "selected": true
+    },
+    {
+     "title": "Yellowstone Nemzeti Park",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Yellowstone_Nemzeti_Park",
+     "selected": true
+    },
+    {
+     "title": "Hawaii",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hawaii",
+     "selected": true
+    },
+    {
+     "title": "Kilauea",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kilauea",
+     "selected": true
+    },
+    {
+     "title": "Mauna Kea",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mauna_Kea",
+     "selected": true
+    },
+    {
+     "title": "Mauna Loa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mauna_Loa",
+     "selected": true
+    },
+    {
+     "title": "Fudzsi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Fudzsi",
+     "selected": true
+    },
+    {
+     "title": "Pinatubo",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pinatubo",
+     "selected": true
+    },
+    {
+     "title": "Mayon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mayon",
+     "selected": true
+    },
+    {
+     "title": "Krakatau",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Krakatau",
+     "selected": true
+    },
+    {
+     "title": "Tambora",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tambora",
+     "selected": true
+    },
+    {
+     "title": "Sumbawa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sumbawa",
+     "selected": true
+    },
+    {
+     "title": "Merapi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Merapi",
+     "selected": true
+    },
+    {
+     "title": "Erta Ale",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Erta_Ale",
+     "selected": true
+    },
+    {
+     "title": "Nyiragongo",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nyiragongo",
+     "selected": true
+    },
+    {
+     "title": "Kilimandzsáró",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kilimandzs%C3%A1r%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Héphaisztosz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/H%C3%A9phaisztosz",
+     "selected": true
+    },
+    {
+     "title": "Vulcanus",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vulcanus",
+     "selected": true
+    },
+    {
+     "title": "Küklópszok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/K%C3%BCkl%C3%B3pszok",
+     "selected": true
+    },
+    {
+     "title": "Gigászok",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gig%C3%A1szok",
+     "selected": true
+    },
+    {
+     "title": "Szent Januáriusz",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szent_Janu%C3%A1riusz",
+     "selected": true
+    },
+    {
+     "title": "Szent Ágota",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szent_%C3%81gota",
+     "selected": true
+    },
+    {
+     "title": "Tűzhányó (film)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/T%C5%B1zh%C3%A1ny%C3%B3_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Olympus Mons",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Olympus_Mons",
+     "selected": true
+    },
+    {
+     "title": "Io (hold)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Io_%28hold%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Hogyan működik a tűzhányó?",
+     "level": 1,
+     "article_keys": [
+      "hu:title:tűzhányó",
+      "hu:title:vulkanizmus",
+      "hu:title:magma",
+      "hu:title:láva",
+      "hu:title:vulkáni hamu",
+      "hu:title:vulkáni bomba",
+      "hu:title:kitörési oszlop",
+      "hu:title:fumarola",
+      "hu:title:kaldera",
+      "hu:title:maar",
+      "hu:title:viszkozitás",
+      "hu:title:rétegvulkán",
+      "hu:title:pajzsvulkán",
+      "hu:title:iszapvulkán",
+      "hu:title:szupervulkán",
+      "hu:title:gejzír",
+      "hu:title:geotermikus energia"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Kitörések és veszélyek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:tűzhányókitörések fajtái",
+      "hu:title:plíniuszi kitörés",
+      "hu:title:surtsey-típusú kitörés",
+      "hu:title:limnikus kitörés",
+      "hu:title:vulkánkitörési index",
+      "hu:title:vulkanikus tél",
+      "hu:title:a szamalasz tűzhányó kitörése 1257-ben",
+      "hu:title:iszapár",
+      "hu:title:vulkanikus törmelékár",
+      "hu:title:földcsuszamlás",
+      "hu:title:földrengés",
+      "hu:title:cunami",
+      "hu:title:szeizmológia",
+      "hu:title:decade volcanoes",
+      "hu:title:united states geological survey"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Vulkáni kőzetek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:kőzet",
+      "hu:title:magmás kőzetek",
+      "hu:title:bazalt",
+      "hu:title:andezit",
+      "hu:title:riolit",
+      "hu:title:obszidián",
+      "hu:title:habkő",
+      "hu:title:tufa",
+      "hu:title:ignimbrit",
+      "hu:title:párnaláva",
+      "hu:title:olivin"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Lemezek mozgásban",
+     "level": 1,
+     "article_keys": [
+      "hu:title:lemeztektonika",
+      "hu:title:tektonika (geológia)",
+      "hu:title:szubdukció",
+      "hu:title:óceáni hátság",
+      "hu:title:óceáni árok",
+      "hu:title:forrópont",
+      "hu:title:cirkumpacifikus-hegységrendszer",
+      "hu:title:kelet-afrikai árok",
+      "hu:title:afrikai-lemez",
+      "hu:title:eurázsiai-lemez",
+      "hu:title:arábiai-lemez",
+      "hu:title:szomáliai-lemez",
+      "hu:title:apuliai-lemez",
+      "hu:title:észak-amerikai-lemez",
+      "hu:title:dél-amerikai-lemez",
+      "hu:title:csendes-óceáni-lemez",
+      "hu:title:nazca-lemez",
+      "hu:title:antarktiszi-lemez"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Európa tűzhányói",
+     "level": 1,
+     "article_keys": [
+      "hu:title:vezúv",
+      "hu:title:a vezúv 79-es kitörése",
+      "hu:title:herculaneum",
+      "hu:title:caius plinius caecilius secundus",
+      "hu:title:vezúvi nemzeti park",
+      "hu:title:campaniai vulkáni ív",
+      "hu:title:campi flegrei",
+      "hu:title:etna",
+      "hu:title:lipari-szigetek",
+      "hu:title:stromboli",
+      "hu:title:vulcano (sziget)",
+      "hu:title:szantorini",
+      "hu:title:teide",
+      "hu:title:izland",
+      "hu:title:hekla",
+      "hu:title:grímsvötn",
+      "hu:title:vatnajökull",
+      "hu:title:eyjafjallajökull",
+      "hu:title:surtsey"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "A Kárpát-medence vulkáni tájai",
+     "level": 1,
+     "article_keys": [
+      "hu:title:tanúhegy",
+      "hu:title:badacsony",
+      "hu:title:szent györgy-hegy",
+      "hu:title:tapolcai-medence",
+      "hu:title:ság (hegy)",
+      "hu:title:tihanyi-félsziget",
+      "hu:title:mátra",
+      "hu:title:visegrádi-hegység",
+      "hu:title:hargita (hegység)",
+      "hu:title:szent anna-tó",
+      "hu:title:harangi szabolcs"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Amerika és Hawaii",
+     "level": 1,
+     "article_keys": [
+      "hu:title:mont pelée",
+      "hu:title:saint-pierre (martinique)",
+      "hu:title:nevado del ruiz",
+      "hu:title:armeró",
+      "hu:title:galeras",
+      "hu:title:santa maría (vulkán)",
+      "hu:title:colima (vulkán)",
+      "hu:title:popocatépetl",
+      "hu:title:mount rainier",
+      "hu:title:mount saint helens",
+      "hu:title:yellowstone nemzeti park",
+      "hu:title:hawaii",
+      "hu:title:kilauea",
+      "hu:title:mauna kea",
+      "hu:title:mauna loa"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Ázsia és Afrika",
+     "level": 1,
+     "article_keys": [
+      "hu:title:fudzsi",
+      "hu:title:pinatubo",
+      "hu:title:mayon",
+      "hu:title:krakatau",
+      "hu:title:tambora",
+      "hu:title:sumbawa",
+      "hu:title:merapi",
+      "hu:title:erta ale",
+      "hu:title:nyiragongo",
+      "hu:title:kilimandzsáró"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Mítoszok, film és más világok",
+     "level": 1,
+     "article_keys": [
+      "hu:title:héphaisztosz",
+      "hu:title:vulcanus",
+      "hu:title:küklópszok",
+      "hu:title:gigászok",
+      "hu:title:szent januáriusz",
+      "hu:title:szent ágota",
+      "hu:title:tűzhányó (film)",
+      "hu:title:olympus mons",
+      "hu:title:io (hold)"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:tűzhányó",
+    "hu:title:vulkanizmus",
+    "hu:title:magma",
+    "hu:title:láva",
+    "hu:title:vulkáni hamu",
+    "hu:title:vulkáni bomba",
+    "hu:title:kitörési oszlop",
+    "hu:title:fumarola",
+    "hu:title:kaldera",
+    "hu:title:maar",
+    "hu:title:viszkozitás",
+    "hu:title:rétegvulkán",
+    "hu:title:pajzsvulkán",
+    "hu:title:iszapvulkán",
+    "hu:title:szupervulkán",
+    "hu:title:gejzír",
+    "hu:title:geotermikus energia",
+    "hu:title:tűzhányókitörések fajtái",
+    "hu:title:plíniuszi kitörés",
+    "hu:title:surtsey-típusú kitörés",
+    "hu:title:limnikus kitörés",
+    "hu:title:vulkánkitörési index",
+    "hu:title:vulkanikus tél",
+    "hu:title:a szamalasz tűzhányó kitörése 1257-ben",
+    "hu:title:iszapár",
+    "hu:title:vulkanikus törmelékár",
+    "hu:title:földcsuszamlás",
+    "hu:title:földrengés",
+    "hu:title:cunami",
+    "hu:title:szeizmológia",
+    "hu:title:decade volcanoes",
+    "hu:title:united states geological survey",
+    "hu:title:kőzet",
+    "hu:title:magmás kőzetek",
+    "hu:title:bazalt",
+    "hu:title:andezit",
+    "hu:title:riolit",
+    "hu:title:obszidián",
+    "hu:title:habkő",
+    "hu:title:tufa",
+    "hu:title:ignimbrit",
+    "hu:title:párnaláva",
+    "hu:title:olivin",
+    "hu:title:lemeztektonika",
+    "hu:title:tektonika (geológia)",
+    "hu:title:szubdukció",
+    "hu:title:óceáni hátság",
+    "hu:title:óceáni árok",
+    "hu:title:forrópont",
+    "hu:title:cirkumpacifikus-hegységrendszer",
+    "hu:title:kelet-afrikai árok",
+    "hu:title:afrikai-lemez",
+    "hu:title:eurázsiai-lemez",
+    "hu:title:arábiai-lemez",
+    "hu:title:szomáliai-lemez",
+    "hu:title:apuliai-lemez",
+    "hu:title:észak-amerikai-lemez",
+    "hu:title:dél-amerikai-lemez",
+    "hu:title:csendes-óceáni-lemez",
+    "hu:title:nazca-lemez",
+    "hu:title:antarktiszi-lemez",
+    "hu:title:vezúv",
+    "hu:title:a vezúv 79-es kitörése",
+    "hu:title:herculaneum",
+    "hu:title:caius plinius caecilius secundus",
+    "hu:title:vezúvi nemzeti park",
+    "hu:title:campaniai vulkáni ív",
+    "hu:title:campi flegrei",
+    "hu:title:etna",
+    "hu:title:lipari-szigetek",
+    "hu:title:stromboli",
+    "hu:title:vulcano (sziget)",
+    "hu:title:szantorini",
+    "hu:title:teide",
+    "hu:title:izland",
+    "hu:title:hekla",
+    "hu:title:grímsvötn",
+    "hu:title:vatnajökull",
+    "hu:title:eyjafjallajökull",
+    "hu:title:surtsey",
+    "hu:title:tanúhegy",
+    "hu:title:badacsony",
+    "hu:title:szent györgy-hegy",
+    "hu:title:tapolcai-medence",
+    "hu:title:ság (hegy)",
+    "hu:title:tihanyi-félsziget",
+    "hu:title:mátra",
+    "hu:title:visegrádi-hegység",
+    "hu:title:hargita (hegység)",
+    "hu:title:szent anna-tó",
+    "hu:title:harangi szabolcs",
+    "hu:title:mont pelée",
+    "hu:title:saint-pierre (martinique)",
+    "hu:title:nevado del ruiz",
+    "hu:title:armeró",
+    "hu:title:galeras",
+    "hu:title:santa maría (vulkán)",
+    "hu:title:colima (vulkán)",
+    "hu:title:popocatépetl",
+    "hu:title:mount rainier",
+    "hu:title:mount saint helens",
+    "hu:title:yellowstone nemzeti park",
+    "hu:title:hawaii",
+    "hu:title:kilauea",
+    "hu:title:mauna kea",
+    "hu:title:mauna loa",
+    "hu:title:fudzsi",
+    "hu:title:pinatubo",
+    "hu:title:mayon",
+    "hu:title:krakatau",
+    "hu:title:tambora",
+    "hu:title:sumbawa",
+    "hu:title:merapi",
+    "hu:title:erta ale",
+    "hu:title:nyiragongo",
+    "hu:title:kilimandzsáró",
+    "hu:title:héphaisztosz",
+    "hu:title:vulcanus",
+    "hu:title:küklópszok",
+    "hu:title:gigászok",
+    "hu:title:szent januáriusz",
+    "hu:title:szent ágota",
+    "hu:title:tűzhányó (film)",
+    "hu:title:olympus mons",
+    "hu:title:io (hold)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg",
+    "title": "Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sarychev_Peak_Volcano_erupts_on_Matua_Island.jpg",
+    "title": "Sarychev_Peak_Volcano_erupts_on_Matua_Island.jpg"
+   }
+  }
+ ]
+}

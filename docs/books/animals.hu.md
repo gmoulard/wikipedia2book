@@ -28,5 +28,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2F%25C3%2581llatok"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Animal_diversity.png?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikikönyvek</span><h4>Állatok</h4><p class="sub">Rendszeres áttekintés</p><p class="note">A szivacsoktól az emlősökig.</p><p class="note count">220 oldal</p><p class="note"><a href="https://hu.wikibooks.org/wiki/%C3%81llatok">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2F%25C3%2581llatok">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fnagymacskak.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Nagymacskák</h4><p class="sub">Oroszlánok, tigrisek, leopárdok és más ragadozók</p><p class="note">Az oroszlán, a tigris, a leopárd, a jaguár, a gepárd és a puma: fajok, kardfogú ősök, védelem, valamint helyük a művészetben és a történetekben.</p><p class="note count">95 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fnagymacskak.json">Megnyitás</a><a class="yaml" href="catalogue/hu/nagymacskak.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.

@@ -1,0 +1,609 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pl-mezopotamia",
+   "name": "Mezopotamia",
+   "book_title": "Mezopotamia",
+   "book_subtitle": "Sumer, Akad, Babilon i Asyria",
+   "book_author": "Wygenerowano przez Wikipedia2Book - MCP",
+   "description": "Miasta między Tygrysem a Eufratem, ich władcy, pismo, bogowie i eposy.",
+   "introduction": "Jak wybrano artykuły do tej książki\nKsiążka przedstawia dawną Mezopotamię w artykułach polskiej Wikipedii. Temat wzięto z francuskiej książki tej biblioteki, a artykuły wyszukano w polskiej Wikipedii i wybrano automatycznie na podstawie tytułów.\n\nRozdziały obejmują krainę i miasta, państwa i władców, pismo i języki, a wreszcie wierzenia i literaturę.\n\nCo zawiera każdy artykuł\nKażdy artykuł to oficjalny plik PDF Wikipedii, bez zmian, w postaci z dnia wygenerowania książki, dlatego dwa egzemplarze z różnych dni mogą się różnić. Spis treści prowadzi do pierwszej strony każdego artykułu, a strony są numerowane.\n\nZdjęcia i wiersz\nZdjęcia na okładce i na ostatniej stronie pochodzą z książki francuskiej. Książkę zamyka przekład Psalmu 137 Jana Kochanowskiego o wygnańcach siedzących nad brzegami babilońskiej wody.\n\nO czym warto pamiętać\nWybór nie jest pełny, a artykuły nie zostały przeczytane od początku do końca. Wikipedię piszą wolontariusze: ważne dla siebie informacje sprawdzaj w podanych źródłach. Daty i odczytania dawnych tekstów bywają przedmiotem sporów. Listę artykułów możesz dowolnie uzupełnić.\n\nJak zmienić tę książkę\nOtwórz ją w Wikipedia2Book, aby usunąć, dodać lub przenieść artykuły, a następnie wygeneruj plik PDF i wyeksportuj plik JSON, aby ją zachować. Teksty artykułów są dostępne na licencji CC BY-SA 4.0; każde zdjęcie ma własną licencję, podaną na stronie pliku.",
+   "conclusion": "Tren z czasów niewoli babilońskiej (Psalm 137) — tłum. Jan Kochanowski (fragment)\n\nSiedząc po nizkich brzegach babilońskiej wody,\nA na piękne syońskie wspominając grody,\nCo nam inszego czynić jedno płakać smutnie,\nPowieszawszy po wierzbach niepotrzebne lutnie?\nLecz poganin niebaczny w tej naszej żałobie,\nPrzedsię piosnkę Syóńską każe śpiewać sobie.\n\nŹródło: Wikisource, https://pl.wikisource.org/wiki/Tren_z_czas%C3%B3w_niewoli_babilo%C5%84skiej_(t%C5%82um._Kochanowski)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mezopotamia",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mezopotamia",
+     "selected": true
+    },
+    {
+     "title": "Górna Mezopotamia",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/G%C3%B3rna_Mezopotamia",
+     "selected": true
+    },
+    {
+     "title": "Sumer",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sumer",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Eridu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Eridu",
+     "selected": true
+    },
+    {
+     "title": "Ur (miasto)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Ur_%28miasto%29",
+     "selected": true
+    },
+    {
+     "title": "Lagasz",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Lagasz",
+     "selected": true
+    },
+    {
+     "title": "Umma (miasto)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Umma_%28miasto%29",
+     "selected": true
+    },
+    {
+     "title": "Isin",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Isin",
+     "selected": true
+    },
+    {
+     "title": "Adab (miasto)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Adab_%28miasto%29",
+     "selected": true
+    },
+    {
+     "title": "Esznunna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Esznunna",
+     "selected": true
+    },
+    {
+     "title": "Akad (miasto)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Akad_%28miasto%29",
+     "selected": true
+    },
+    {
+     "title": "Babilon",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Babilon",
+     "selected": true
+    },
+    {
+     "title": "Niniwa",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Niniwa",
+     "selected": true
+    },
+    {
+     "title": "Aszur (miasto)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Aszur_%28miasto%29",
+     "selected": true
+    },
+    {
+     "title": "Karkemisz",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Karkemisz",
+     "selected": true
+    },
+    {
+     "title": "Hatra",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Hatra",
+     "selected": true
+    },
+    {
+     "title": "Suza",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Suza",
+     "selected": true
+    },
+    {
+     "title": "Sumerowie",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sumerowie",
+     "selected": true
+    },
+    {
+     "title": "Lugalzagesi",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Lugalzagesi",
+     "selected": true
+    },
+    {
+     "title": "Imperium akadyjskie",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Imperium_akadyjskie",
+     "selected": true
+    },
+    {
+     "title": "Sargon Wielki",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sargon_Wielki",
+     "selected": true
+    },
+    {
+     "title": "Naram-Sin z Akadu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Naram-Sin_z_Akadu",
+     "selected": true
+    },
+    {
+     "title": "Gutejowie",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Gutejowie",
+     "selected": true
+    },
+    {
+     "title": "III dynastia z Ur",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/III_dynastia_z_Ur",
+     "selected": true
+    },
+    {
+     "title": "Amoryci",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Amoryci",
+     "selected": true
+    },
+    {
+     "title": "Babilonia",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Babilonia",
+     "selected": true
+    },
+    {
+     "title": "Kodeks Hammurabiego",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kodeks_Hammurabiego",
+     "selected": true
+    },
+    {
+     "title": "Asyria",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Asyria",
+     "selected": true
+    },
+    {
+     "title": "Tiglat-Pileser I",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Tiglat-Pileser_I",
+     "selected": true
+    },
+    {
+     "title": "Sargonidzi",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sargonidzi",
+     "selected": true
+    },
+    {
+     "title": "Nabopolassar",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Nabopolassar",
+     "selected": true
+    },
+    {
+     "title": "Chaldejczycy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Chaldejczycy",
+     "selected": true
+    },
+    {
+     "title": "Mitanni",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mitanni",
+     "selected": true
+    },
+    {
+     "title": "Elam",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Elam",
+     "selected": true
+    },
+    {
+     "title": "Pismo klinowe",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pismo_klinowe",
+     "selected": true
+    },
+    {
+     "title": "Język sumeryjski",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/J%C4%99zyk_sumeryjski",
+     "selected": true
+    },
+    {
+     "title": "Język akadyjski",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/J%C4%99zyk_akadyjski",
+     "selected": true
+    },
+    {
+     "title": "Język elamicki",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/J%C4%99zyk_elamicki",
+     "selected": true
+    },
+    {
+     "title": "Pieczęć cylindryczna",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Piecz%C4%99%C4%87_cylindryczna",
+     "selected": true
+    },
+    {
+     "title": "Inskrypcja z Behistun",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Inskrypcja_z_Behistun",
+     "selected": true
+    },
+    {
+     "title": "Georg Friedrich Grotefend",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Georg_Friedrich_Grotefend",
+     "selected": true
+    },
+    {
+     "title": "Babilońska mapa świata",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Babilo%C5%84ska_mapa_%C5%9Bwiata",
+     "selected": true
+    },
+    {
+     "title": "Sztandar z Ur",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sztandar_z_Ur",
+     "selected": true
+    },
+    {
+     "title": "Sztuka starożytnej Mezopotamii",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Sztuka_staro%C5%BCytnej_Mezopotamii",
+     "selected": true
+    },
+    {
+     "title": "Religia Mezopotamii",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Religia_Mezopotamii",
+     "selected": true
+    },
+    {
+     "title": "Mitologia sumeryjska",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mitologia_sumeryjska",
+     "selected": true
+    },
+    {
+     "title": "Anunnaki",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Anunnaki",
+     "selected": true
+    },
+    {
+     "title": "Isztar",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Isztar",
+     "selected": true
+    },
+    {
+     "title": "Ea (bóg)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Ea_%28b%C3%B3g%29",
+     "selected": true
+    },
+    {
+     "title": "Dumuzi (bóg)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dumuzi_%28b%C3%B3g%29",
+     "selected": true
+    },
+    {
+     "title": "Erra",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Erra",
+     "selected": true
+    },
+    {
+     "title": "Pazuzu (demon)",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pazuzu_%28demon%29",
+     "selected": true
+    },
+    {
+     "title": "Muszhuszu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Muszhuszu",
+     "selected": true
+    },
+    {
+     "title": "Epos o Gilgameszu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Epos_o_Gilgameszu",
+     "selected": true
+    },
+    {
+     "title": "Enuma elisz",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Enuma_elisz",
+     "selected": true
+    },
+    {
+     "title": "Lugalbanda",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Lugalbanda",
+     "selected": true
+    },
+    {
+     "title": "Enmerkar",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Enmerkar",
+     "selected": true
+    },
+    {
+     "title": "Etana",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Etana",
+     "selected": true
+    },
+    {
+     "title": "Literatura sumero-akadyjska",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Literatura_sumero-akadyjska",
+     "selected": true
+    },
+    {
+     "title": "Dilmun",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dilmun",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Kraina i miasta",
+     "level": 1,
+     "article_keys": [
+      "pl:title:mezopotamia",
+      "pl:title:górna mezopotamia",
+      "pl:title:sumer",
+      "pl:title:uruk",
+      "pl:title:eridu",
+      "pl:title:ur (miasto)",
+      "pl:title:lagasz",
+      "pl:title:umma (miasto)",
+      "pl:title:isin",
+      "pl:title:adab (miasto)",
+      "pl:title:esznunna",
+      "pl:title:akad (miasto)",
+      "pl:title:babilon",
+      "pl:title:niniwa",
+      "pl:title:aszur (miasto)",
+      "pl:title:karkemisz",
+      "pl:title:hatra",
+      "pl:title:suza"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Państwa i władcy",
+     "level": 1,
+     "article_keys": [
+      "pl:title:sumerowie",
+      "pl:title:lugalzagesi",
+      "pl:title:imperium akadyjskie",
+      "pl:title:sargon wielki",
+      "pl:title:naram-sin z akadu",
+      "pl:title:gutejowie",
+      "pl:title:iii dynastia z ur",
+      "pl:title:amoryci",
+      "pl:title:babilonia",
+      "pl:title:kodeks hammurabiego",
+      "pl:title:asyria",
+      "pl:title:tiglat-pileser i",
+      "pl:title:sargonidzi",
+      "pl:title:nabopolassar",
+      "pl:title:chaldejczycy",
+      "pl:title:mitanni",
+      "pl:title:elam"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pismo i języki",
+     "level": 1,
+     "article_keys": [
+      "pl:title:pismo klinowe",
+      "pl:title:język sumeryjski",
+      "pl:title:język akadyjski",
+      "pl:title:język elamicki",
+      "pl:title:pieczęć cylindryczna",
+      "pl:title:inskrypcja z behistun",
+      "pl:title:georg friedrich grotefend",
+      "pl:title:babilońska mapa świata",
+      "pl:title:sztandar z ur",
+      "pl:title:sztuka starożytnej mezopotamii"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Bogowie i eposy",
+     "level": 1,
+     "article_keys": [
+      "pl:title:religia mezopotamii",
+      "pl:title:mitologia sumeryjska",
+      "pl:title:anunnaki",
+      "pl:title:isztar",
+      "pl:title:ea (bóg)",
+      "pl:title:dumuzi (bóg)",
+      "pl:title:erra",
+      "pl:title:pazuzu (demon)",
+      "pl:title:muszhuszu",
+      "pl:title:epos o gilgameszu",
+      "pl:title:enuma elisz",
+      "pl:title:lugalbanda",
+      "pl:title:enmerkar",
+      "pl:title:etana",
+      "pl:title:literatura sumero-akadyjska",
+      "pl:title:dilmun"
+     ]
+    }
+   ],
+   "article_order": [
+    "pl:title:mezopotamia",
+    "pl:title:górna mezopotamia",
+    "pl:title:sumer",
+    "pl:title:uruk",
+    "pl:title:eridu",
+    "pl:title:ur (miasto)",
+    "pl:title:lagasz",
+    "pl:title:umma (miasto)",
+    "pl:title:isin",
+    "pl:title:adab (miasto)",
+    "pl:title:esznunna",
+    "pl:title:akad (miasto)",
+    "pl:title:babilon",
+    "pl:title:niniwa",
+    "pl:title:aszur (miasto)",
+    "pl:title:karkemisz",
+    "pl:title:hatra",
+    "pl:title:suza",
+    "pl:title:sumerowie",
+    "pl:title:lugalzagesi",
+    "pl:title:imperium akadyjskie",
+    "pl:title:sargon wielki",
+    "pl:title:naram-sin z akadu",
+    "pl:title:gutejowie",
+    "pl:title:iii dynastia z ur",
+    "pl:title:amoryci",
+    "pl:title:babilonia",
+    "pl:title:kodeks hammurabiego",
+    "pl:title:asyria",
+    "pl:title:tiglat-pileser i",
+    "pl:title:sargonidzi",
+    "pl:title:nabopolassar",
+    "pl:title:chaldejczycy",
+    "pl:title:mitanni",
+    "pl:title:elam",
+    "pl:title:pismo klinowe",
+    "pl:title:język sumeryjski",
+    "pl:title:język akadyjski",
+    "pl:title:język elamicki",
+    "pl:title:pieczęć cylindryczna",
+    "pl:title:inskrypcja z behistun",
+    "pl:title:georg friedrich grotefend",
+    "pl:title:babilońska mapa świata",
+    "pl:title:sztandar z ur",
+    "pl:title:sztuka starożytnej mezopotamii",
+    "pl:title:religia mezopotamii",
+    "pl:title:mitologia sumeryjska",
+    "pl:title:anunnaki",
+    "pl:title:isztar",
+    "pl:title:ea (bóg)",
+    "pl:title:dumuzi (bóg)",
+    "pl:title:erra",
+    "pl:title:pazuzu (demon)",
+    "pl:title:muszhuszu",
+    "pl:title:epos o gilgameszu",
+    "pl:title:enuma elisz",
+    "pl:title:lugalbanda",
+    "pl:title:enmerkar",
+    "pl:title:etana",
+    "pl:title:literatura sumero-akadyjska",
+    "pl:title:dilmun"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}

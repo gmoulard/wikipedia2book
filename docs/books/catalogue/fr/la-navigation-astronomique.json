@@ -1,0 +1,533 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-navigation-astronomique",
+   "name": "La navigation astronomique",
+   "book_title": "La navigation astronomique",
+   "book_subtitle": "Sextant et éphémérides",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Trouver sa position avec le Soleil et les étoiles : le sextant, les éphémérides, l'heure exacte et le problème de la longitude.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit la question la plus ancienne du navigateur : où suis-je ? Les articles ont été choisis pour relier les méthodes, les instruments, les repères du ciel et la mesure du temps.\n\nIl commence par la façon de faire le point, présente les instruments du sextant à l'astrolabe, puis la sphère céleste. Un chapitre traite des éphémérides et de l'heure, un autre des horlogers, astronomes et explorateurs. Le dernier mène aux systèmes modernes de positionnement.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre un sextant, la dernière un officier de la Royal Navy qui l'utilise en 1942. La conclusion est le sonnet « Les Conquérants » de José-Maria de Heredia, pris sur Wikisource, où des marins voient monter des étoiles nouvelles.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre n'est ni un cours complet, ni une table d'éphémérides. Les articles viennent de Wikipédia : leur qualité varie d'une page à l'autre et certains sont courts. Chaque page garde son texte, ses images et ses références, ce qui permet de vérifier une information ou de poursuivre la lecture.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Conquérants — José-Maria de Heredia\n\nComme un vol de gerfauts hors du charnier natal,\nFatigués de porter leurs misères hautaines,\nDe Palos de Moguer, routiers et capitaines\nPartaient, ivres d’un rêve héroïque et brutal.\n\nIls allaient conquérir le fabuleux métal\nQue Cipango mûrit dans ses mines lointaines,\nEt les vents alizés inclinaient leurs antennes\nAux bords mystérieux du monde Occidental.\n\nChaque soir, espérant des lendemains épiques,\nL’azur phosphorescent de la mer des Tropiques\nEnchantait leur sommeil d’un mirage doré ;\n\nOu penchés à l’avant des blanches caravelles,\nIls regardaient monter en un ciel ignoré\nDu fond de l’Océan des étoiles nouvelles.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Les_Conqu%C3%A9rants",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Navigation astronomique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_astronomique",
+     "selected": true
+    },
+    {
+     "title": "Navigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation",
+     "selected": true
+    },
+    {
+     "title": "Point (navigation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_%28navigation%29",
+     "selected": true
+    },
+    {
+     "title": "Navigation à l'estime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_%C3%A0_l%27estime",
+     "selected": true
+    },
+    {
+     "title": "Latitude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latitude",
+     "selected": true
+    },
+    {
+     "title": "Longitude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longitude",
+     "selected": true
+    },
+    {
+     "title": "Méridienne (gnomonique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ridienne_%28gnomonique%29",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la navigation astronomique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_navigation_astronomique",
+     "selected": true
+    },
+    {
+     "title": "Navigation maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_maritime",
+     "selected": true
+    },
+    {
+     "title": "Sextant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sextant",
+     "selected": true
+    },
+    {
+     "title": "Octant (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Octant_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Astrolabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astrolabe",
+     "selected": true
+    },
+    {
+     "title": "Quadrant (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quadrant_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Bâton de Jacob",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2ton_de_Jacob",
+     "selected": true
+    },
+    {
+     "title": "Compas (navigation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compas_%28navigation%29",
+     "selected": true
+    },
+    {
+     "title": "Boussole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boussole",
+     "selected": true
+    },
+    {
+     "title": "Loch (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loch_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Chronomètre de marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chronom%C3%A8tre_de_marine",
+     "selected": true
+    },
+    {
+     "title": "Nocturlabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nocturlabe",
+     "selected": true
+    },
+    {
+     "title": "Sphère céleste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sph%C3%A8re_c%C3%A9leste",
+     "selected": true
+    },
+    {
+     "title": "Étoile polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89toile_polaire",
+     "selected": true
+    },
+    {
+     "title": "Croix du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Déclinaison (astronomie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9clinaison_%28astronomie%29",
+     "selected": true
+    },
+    {
+     "title": "Ascension droite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascension_droite",
+     "selected": true
+    },
+    {
+     "title": "Angle horaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angle_horaire",
+     "selected": true
+    },
+    {
+     "title": "Azimut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azimut",
+     "selected": true
+    },
+    {
+     "title": "Zénith",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9nith",
+     "selected": true
+    },
+    {
+     "title": "Horizon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horizon",
+     "selected": true
+    },
+    {
+     "title": "Constellation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constellation",
+     "selected": true
+    },
+    {
+     "title": "Connaissance des temps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Connaissance_des_temps",
+     "selected": true
+    },
+    {
+     "title": "Temps universel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temps_universel",
+     "selected": true
+    },
+    {
+     "title": "Temps solaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temps_solaire",
+     "selected": true
+    },
+    {
+     "title": "Équation du temps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quation_du_temps",
+     "selected": true
+    },
+    {
+     "title": "Bureau des longitudes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bureau_des_longitudes",
+     "selected": true
+    },
+    {
+     "title": "Observatoire royal de Greenwich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Observatoire_royal_de_Greenwich",
+     "selected": true
+    },
+    {
+     "title": "Méridien de Greenwich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ridien_de_Greenwich",
+     "selected": true
+    },
+    {
+     "title": "John Harrison (horloger)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Harrison_%28horloger%29",
+     "selected": true
+    },
+    {
+     "title": "Pierre Le Roy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Le_Roy",
+     "selected": true
+    },
+    {
+     "title": "Ferdinand Berthoud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferdinand_Berthoud",
+     "selected": true
+    },
+    {
+     "title": "John Hadley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Hadley",
+     "selected": true
+    },
+    {
+     "title": "Nevil Maskelyne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nevil_Maskelyne",
+     "selected": true
+    },
+    {
+     "title": "Thomas Sumner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Sumner",
+     "selected": true
+    },
+    {
+     "title": "Mesure de la longitude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mesure_de_la_longitude",
+     "selected": true
+    },
+    {
+     "title": "Pedro Nunes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pedro_Nunes",
+     "selected": true
+    },
+    {
+     "title": "James Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Cook",
+     "selected": true
+    },
+    {
+     "title": "Global Positioning System",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System",
+     "selected": true
+    },
+    {
+     "title": "Galileo (système de positionnement)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galileo_%28syst%C3%A8me_de_positionnement%29",
+     "selected": true
+    },
+    {
+     "title": "LORAN",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LORAN",
+     "selected": true
+    },
+    {
+     "title": "Radionavigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radionavigation",
+     "selected": true
+    },
+    {
+     "title": "Radiogoniométrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiogoniom%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Centrale à inertie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centrale_%C3%A0_inertie",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Faire le point",
+     "level": 1,
+     "article_keys": [
+      "fr:title:navigation astronomique",
+      "fr:title:navigation",
+      "fr:title:point (navigation)",
+      "fr:title:navigation à l'estime",
+      "fr:title:latitude",
+      "fr:title:longitude",
+      "fr:title:méridienne (gnomonique)",
+      "fr:title:histoire de la navigation astronomique",
+      "fr:title:navigation maritime"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les instruments",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sextant",
+      "fr:title:octant (instrument)",
+      "fr:title:astrolabe",
+      "fr:title:quadrant (instrument)",
+      "fr:title:bâton de jacob",
+      "fr:title:compas (navigation)",
+      "fr:title:boussole",
+      "fr:title:loch (bateau)",
+      "fr:title:chronomètre de marine",
+      "fr:title:nocturlabe"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le ciel du navigateur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sphère céleste",
+      "fr:title:étoile polaire",
+      "fr:title:croix du sud",
+      "fr:title:déclinaison (astronomie)",
+      "fr:title:ascension droite",
+      "fr:title:angle horaire",
+      "fr:title:azimut",
+      "fr:title:zénith",
+      "fr:title:horizon",
+      "fr:title:constellation"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les éphémérides et le temps",
+     "level": 1,
+     "article_keys": [
+      "fr:title:connaissance des temps",
+      "fr:title:temps universel",
+      "fr:title:temps solaire",
+      "fr:title:équation du temps",
+      "fr:title:bureau des longitudes",
+      "fr:title:observatoire royal de greenwich",
+      "fr:title:méridien de greenwich"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les hommes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:john harrison (horloger)",
+      "fr:title:pierre le roy",
+      "fr:title:ferdinand berthoud",
+      "fr:title:john hadley",
+      "fr:title:nevil maskelyne",
+      "fr:title:thomas sumner",
+      "fr:title:mesure de la longitude",
+      "fr:title:pedro nunes",
+      "fr:title:james cook"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:global positioning system",
+      "fr:title:galileo (système de positionnement)",
+      "fr:title:loran",
+      "fr:title:radionavigation",
+      "fr:title:radiogoniométrie",
+      "fr:title:centrale à inertie"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:navigation astronomique",
+    "fr:title:navigation",
+    "fr:title:point (navigation)",
+    "fr:title:navigation à l'estime",
+    "fr:title:latitude",
+    "fr:title:longitude",
+    "fr:title:méridienne (gnomonique)",
+    "fr:title:histoire de la navigation astronomique",
+    "fr:title:navigation maritime",
+    "fr:title:sextant",
+    "fr:title:octant (instrument)",
+    "fr:title:astrolabe",
+    "fr:title:quadrant (instrument)",
+    "fr:title:bâton de jacob",
+    "fr:title:compas (navigation)",
+    "fr:title:boussole",
+    "fr:title:loch (bateau)",
+    "fr:title:chronomètre de marine",
+    "fr:title:nocturlabe",
+    "fr:title:sphère céleste",
+    "fr:title:étoile polaire",
+    "fr:title:croix du sud",
+    "fr:title:déclinaison (astronomie)",
+    "fr:title:ascension droite",
+    "fr:title:angle horaire",
+    "fr:title:azimut",
+    "fr:title:zénith",
+    "fr:title:horizon",
+    "fr:title:constellation",
+    "fr:title:connaissance des temps",
+    "fr:title:temps universel",
+    "fr:title:temps solaire",
+    "fr:title:équation du temps",
+    "fr:title:bureau des longitudes",
+    "fr:title:observatoire royal de greenwich",
+    "fr:title:méridien de greenwich",
+    "fr:title:john harrison (horloger)",
+    "fr:title:pierre le roy",
+    "fr:title:ferdinand berthoud",
+    "fr:title:john hadley",
+    "fr:title:nevil maskelyne",
+    "fr:title:thomas sumner",
+    "fr:title:mesure de la longitude",
+    "fr:title:pedro nunes",
+    "fr:title:james cook",
+    "fr:title:global positioning system",
+    "fr:title:galileo (système de positionnement)",
+    "fr:title:loran",
+    "fr:title:radionavigation",
+    "fr:title:radiogoniométrie",
+    "fr:title:centrale à inertie"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sextant.jpg",
+    "title": "Sextant.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:A_Royal_Navy_officer_using_a_sextant_aboard_a_destroyer_on_convoy_protection_duties%2C_1942._TR92.jpg",
+    "title": "A_Royal_Navy_officer_using_a_sextant_aboard_a_destroyer_on_convoy_protection_duties,_1942._TR92.jpg"
+   }
+  }
+ ]
+}

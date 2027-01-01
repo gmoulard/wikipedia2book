@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">→ كل الموضوعات</a></p>
 
-الكتب قادمة قريباً.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Far%2Fkurat-al-salla.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">مولَّد (MCP)</span><h4>كرة السلة</h4><p class="sub">الرياضة والألعاب: مراكز اللعب ودوري NBA والأساطير…</p><p class="note">وُلدت سنة 1891 في قاعة رياضية أمريكية ثم انتشرت في العالم. أسس اللعبة، ودوري NBA، وكبار اللاعبين، والبطولات الدولية.</p><p class="note count">74 مقالةً · 1 مجلد</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Far%2Fkurat-al-salla.json">فتح</a><a class="yaml" href="catalogue/ar/kurat-al-salla.yaml">YAML</a></p></div>
+</div>
 
 الصور: ويكيميديا كومنز وويكيبيديا؛ راجع صفحة كل ملف لمعرفة المؤلف والترخيص. نصوص المقالات: CC BY-SA 4.0.

@@ -1,0 +1,1546 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-nl-mesopotamie",
+   "name": "Mesopotamië",
+   "book_title": "Mesopotamië",
+   "book_subtitle": "Sumer, Akkad, Babylonië en Assyrië",
+   "book_author": "Gemaakt door Wikipedia2Book - MCP",
+   "description": "Tussen de Tigris en de Eufraat ontstonden steden, het schrift, wetboeken en rijken. Van Sumer tot Babylon: drieduizend jaar geschiedenis, vastgelegd in klei.",
+   "introduction": "Hoe de artikelen van dit boek zijn gekozen\nDit boek gaat over het oude Mesopotamië, tussen de Tigris en de Eufraat, in het huidige Irak en de streken eromheen. Het vertrekpunt is een Frans boek uit dezelfde bibliotheek, waarvan de artikelen een voor een zijn gekozen; hier staan de artikelen die ook op de Nederlandstalige Wikipedia bestaan.\n\nAcht hoofdstukken leiden van de rivieren naar de musea. Het eerste beschrijft het land en de eerste dorpsculturen. De drie volgende vertellen de geschiedenis van Sumer en Akkad, van Babylon en zijn buren, en van Assyrië. Het vijfde loopt van Nebukadnezar II via de Perzen en Alexander de Grote tot de Parthen. Het zesde brengt de goden en de grote verhalen samen, waaronder het Gilgamesj-epos. Het zevende gaat over het spijkerschrift, het rekenen, de kunst en de bouw. Het laatste volgt de mensen die de kleitabletten ontcijferden en Nineveh, Babylon en Ur opgroeven.\n\nWat elk artikel bevat\nElk artikel is de officiële pdf van Wikipedia, ongewijzigd zoals die is op de dag waarop u het boek maakt. Twee exemplaren van verschillende datums kunnen dus verschillen. De inhoudsopgave verwijst naar de eerste pagina van elk artikel en de pagina's zijn genummerd.\n\nDe foto's en het gedicht\nOp het omslag staat de Isjtarpoort, opnieuw opgebouwd in het Pergamonmuseum in Berlijn, op de laatste pagina de ziggoerat van Ur. Het slot is «Oudheid» van Guido Gezelle, van Wikisource: elk voorjaarsblad is ouder dan alles wat mensenhanden hebben gemaakt.\n\nBeperkingen van de selectie\nDe selectie is niet volledig en de artikelen zijn niet van begin tot eind gelezen. Wikipedia wordt door vrijwilligers geschreven: controleer belangrijke informatie aan de hand van de vermelde bronnen. Oude jaartallen verschillen naargelang de gekozen chronologie.\n\nDit boek aanpassen\nOpen het in Wikipedia2Book om artikelen te verwijderen, toe te voegen of te verplaatsen, maak daarna uw pdf en exporteer het JSON-bestand om het te bewaren. De teksten vallen onder de licentie CC BY-SA 4.0; elke foto heeft een eigen licentie, vermeld op de bestandspagina.",
+   "conclusion": "Oudheid, van Guido Gezelle\n\n't IS wonder hoe men 't oude maar\nen acht als oud, dat menschenhanden\nbewrochten, en dat, duizend jaar\nmisschien daarna, komt aan te stranden,\nop de oevers van de zee, entwaar,\nder tijdlijkheid! o Menschenhand,\nonleefbaar is uw werk, en geenen tijd bestand !\n\nVeel ouder als al 't oudste, dat\n't museum, vol onschatbaarheden\nvan menschenwerk en kunst, bevat,\nis hier of daar, mijn hand beneden,\nhet minste voorjaarsblommenblad,\n— veel ouder! — langs den Leyekant,\nals de oudste onvindbaarheid van heel Egyptenland.\n\nEn dan nog blijft, na zoo veel tijd,\ndien 't leefde, en zag voorbij hem varen,\neene eeuwe of tiene of twintig zij 't,\nmijn bladtje zijnen glim bewaren.\nMaar gij, o werk van menschen, zijt\nontedeld door den taaien tand.\ndoor 't teren van den tijd, die u heeft aangerand.\n\nBron: Wikisource, https://nl.wikisource.org/wiki/Gezelle/Oudheid",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mesopotamië",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mesopotami%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Tigris",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tigris",
+     "selected": true
+    },
+    {
+     "title": "Eufraat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eufraat",
+     "selected": true
+    },
+    {
+     "title": "Vruchtbare Sikkel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vruchtbare_Sikkel",
+     "selected": true
+    },
+    {
+     "title": "Mesopotamische moerassen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mesopotamische_moerassen",
+     "selected": true
+    },
+    {
+     "title": "Oude Nabije Oosten",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oude_Nabije_Oosten",
+     "selected": true
+    },
+    {
+     "title": "Irrigatie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Irrigatie",
+     "selected": true
+    },
+    {
+     "title": "Tell (archeologie)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tell_%28archeologie%29",
+     "selected": true
+    },
+    {
+     "title": "Hassunacultuur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hassunacultuur",
+     "selected": true
+    },
+    {
+     "title": "Samarracultuur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Samarracultuur",
+     "selected": true
+    },
+    {
+     "title": "Halafcultuur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Halafcultuur",
+     "selected": true
+    },
+    {
+     "title": "Obeidcultuur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Obeidcultuur",
+     "selected": true
+    },
+    {
+     "title": "Urukperiode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Urukperiode",
+     "selected": true
+    },
+    {
+     "title": "Jemdet Nasr-periode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Jemdet_Nasr-periode",
+     "selected": true
+    },
+    {
+     "title": "Sumer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sumer",
+     "selected": true
+    },
+    {
+     "title": "Vroeg-dynastieke periode (Mesopotamië)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Vroeg-dynastieke_periode_%28Mesopotami%C3%AB%29",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Eridu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eridu",
+     "selected": true
+    },
+    {
+     "title": "Ur (Sumer)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ur_%28Sumer%29",
+     "selected": true
+    },
+    {
+     "title": "Lagash",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lagash",
+     "selected": true
+    },
+    {
+     "title": "Girsu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Girsu",
+     "selected": true
+    },
+    {
+     "title": "Umma (stad)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Umma_%28stad%29",
+     "selected": true
+    },
+    {
+     "title": "Nippur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nippur",
+     "selected": true
+    },
+    {
+     "title": "Kish (Irak)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kish_%28Irak%29",
+     "selected": true
+    },
+    {
+     "title": "Shuruppak",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Shuruppak",
+     "selected": true
+    },
+    {
+     "title": "Sippar",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sippar",
+     "selected": true
+    },
+    {
+     "title": "Lijst van koningen van Sumer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lijst_van_koningen_van_Sumer",
+     "selected": true
+    },
+    {
+     "title": "Eannatum",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eannatum",
+     "selected": true
+    },
+    {
+     "title": "Gierenstele",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gierenstele",
+     "selected": true
+    },
+    {
+     "title": "Uruinimgina",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Uruinimgina",
+     "selected": true
+    },
+    {
+     "title": "Lugalzagezi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Lugalzagezi",
+     "selected": true
+    },
+    {
+     "title": "Puabi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Puabi",
+     "selected": true
+    },
+    {
+     "title": "Akkadische Rijk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Akkadische_Rijk",
+     "selected": true
+    },
+    {
+     "title": "Akkad (stad)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Akkad_%28stad%29",
+     "selected": true
+    },
+    {
+     "title": "Sargon van Akkad",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sargon_van_Akkad",
+     "selected": true
+    },
+    {
+     "title": "Enheduanna",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Enheduanna",
+     "selected": true
+    },
+    {
+     "title": "Naram-Sin",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Naram-Sin",
+     "selected": true
+    },
+    {
+     "title": "Guti (volk)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Guti_%28volk%29",
+     "selected": true
+    },
+    {
+     "title": "Derde dynastie van Ur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Derde_dynastie_van_Ur",
+     "selected": true
+    },
+    {
+     "title": "Ur-Nammu van Ur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ur-Nammu_van_Ur",
+     "selected": true
+    },
+    {
+     "title": "Shulgi van Ur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Shulgi_van_Ur",
+     "selected": true
+    },
+    {
+     "title": "Ziggoerat van Ur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ziggoerat_van_Ur",
+     "selected": true
+    },
+    {
+     "title": "Babylonië",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Babyloni%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Babylon (stad)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Babylon_%28stad%29",
+     "selected": true
+    },
+    {
+     "title": "Amorieten",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Amorieten",
+     "selected": true
+    },
+    {
+     "title": "Isin",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Isin",
+     "selected": true
+    },
+    {
+     "title": "Larsa",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Larsa",
+     "selected": true
+    },
+    {
+     "title": "Eshnunna",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eshnunna",
+     "selected": true
+    },
+    {
+     "title": "Mari (stad)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mari_%28stad%29",
+     "selected": true
+    },
+    {
+     "title": "Zimri-Lim",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zimri-Lim",
+     "selected": true
+    },
+    {
+     "title": "Hammurabi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hammurabi",
+     "selected": true
+    },
+    {
+     "title": "Codex Hammurabi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Codex_Hammurabi",
+     "selected": true
+    },
+    {
+     "title": "Samsu-iluna",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Samsu-iluna",
+     "selected": true
+    },
+    {
+     "title": "Hettieten",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hettieten",
+     "selected": true
+    },
+    {
+     "title": "Kassieten",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kassieten",
+     "selected": true
+    },
+    {
+     "title": "Dur-Kurigalzu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dur-Kurigalzu",
+     "selected": true
+    },
+    {
+     "title": "Kudurru",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kudurru",
+     "selected": true
+    },
+    {
+     "title": "Mitanni",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mitanni",
+     "selected": true
+    },
+    {
+     "title": "Hurrieten",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hurrieten",
+     "selected": true
+    },
+    {
+     "title": "Elam",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Elam",
+     "selected": true
+    },
+    {
+     "title": "Susa (Iran)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Susa_%28Iran%29",
+     "selected": true
+    },
+    {
+     "title": "Nebukadnezar I",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nebukadnezar_I",
+     "selected": true
+    },
+    {
+     "title": "Arameeërs (oudheid)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Aramee%C3%ABrs_%28oudheid%29",
+     "selected": true
+    },
+    {
+     "title": "Chaldeeën",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Chaldee%C3%ABn",
+     "selected": true
+    },
+    {
+     "title": "Ebla",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ebla",
+     "selected": true
+    },
+    {
+     "title": "Amarnabrieven",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Amarnabrieven",
+     "selected": true
+    },
+    {
+     "title": "Assyrische Rijk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Assyrische_Rijk",
+     "selected": true
+    },
+    {
+     "title": "Assur (stad)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Assur_%28stad%29",
+     "selected": true
+    },
+    {
+     "title": "Oud-Assyrische periode",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Oud-Assyrische_periode",
+     "selected": true
+    },
+    {
+     "title": "Kültepe",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/K%C3%BCltepe",
+     "selected": true
+    },
+    {
+     "title": "Sjamsji-adad I",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sjamsji-adad_I",
+     "selected": true
+    },
+    {
+     "title": "Midden-Assyrische Rijk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Midden-Assyrische_Rijk",
+     "selected": true
+    },
+    {
+     "title": "Tukulti-ninurta I",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tukulti-ninurta_I",
+     "selected": true
+    },
+    {
+     "title": "Tiglat-Pileser I",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tiglat-Pileser_I",
+     "selected": true
+    },
+    {
+     "title": "Nieuw-Assyrische Rijk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nieuw-Assyrische_Rijk",
+     "selected": true
+    },
+    {
+     "title": "Assurnasirpal II",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Assurnasirpal_II",
+     "selected": true
+    },
+    {
+     "title": "Kalhu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kalhu",
+     "selected": true
+    },
+    {
+     "title": "Salmanasser III",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Salmanasser_III",
+     "selected": true
+    },
+    {
+     "title": "Zwarte obelisk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Zwarte_obelisk",
+     "selected": true
+    },
+    {
+     "title": "Semiramis (koningin)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Semiramis_%28koningin%29",
+     "selected": true
+    },
+    {
+     "title": "Tiglat-Pileser III",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Tiglat-Pileser_III",
+     "selected": true
+    },
+    {
+     "title": "Sargon II",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sargon_II",
+     "selected": true
+    },
+    {
+     "title": "Dur-Sharrukin",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dur-Sharrukin",
+     "selected": true
+    },
+    {
+     "title": "Stierman (mythologie)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Stierman_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Sanherib",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sanherib",
+     "selected": true
+    },
+    {
+     "title": "Nineveh",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nineveh",
+     "selected": true
+    },
+    {
+     "title": "Esarhaddon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Esarhaddon",
+     "selected": true
+    },
+    {
+     "title": "Assurbanipal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Assurbanipal",
+     "selected": true
+    },
+    {
+     "title": "Bibliotheek van Nineve",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Bibliotheek_van_Nineve",
+     "selected": true
+    },
+    {
+     "title": "Urartu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Urartu",
+     "selected": true
+    },
+    {
+     "title": "Meden",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Meden",
+     "selected": true
+    },
+    {
+     "title": "Nieuw-Babylonische Rijk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nieuw-Babylonische_Rijk",
+     "selected": true
+    },
+    {
+     "title": "Nabopolassar",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nabopolassar",
+     "selected": true
+    },
+    {
+     "title": "Nebukadnezar II",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nebukadnezar_II",
+     "selected": true
+    },
+    {
+     "title": "Isjtarpoort",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Isjtarpoort",
+     "selected": true
+    },
+    {
+     "title": "Toren van Babel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Toren_van_Babel",
+     "selected": true
+    },
+    {
+     "title": "Hangende tuinen van Babylon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hangende_tuinen_van_Babylon",
+     "selected": true
+    },
+    {
+     "title": "Babylonische ballingschap",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Babylonische_ballingschap",
+     "selected": true
+    },
+    {
+     "title": "Nabonidus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nabonidus",
+     "selected": true
+    },
+    {
+     "title": "Belsazar",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Belsazar",
+     "selected": true
+    },
+    {
+     "title": "Val van Babylon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Val_van_Babylon",
+     "selected": true
+    },
+    {
+     "title": "Cyrus II de Grote",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cyrus_II_de_Grote",
+     "selected": true
+    },
+    {
+     "title": "Cyruscilinder",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Cyruscilinder",
+     "selected": true
+    },
+    {
+     "title": "Achaemeniden",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Achaemeniden",
+     "selected": true
+    },
+    {
+     "title": "Alexander de Grote",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Alexander_de_Grote",
+     "selected": true
+    },
+    {
+     "title": "Seleucidische Rijk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Seleucidische_Rijk",
+     "selected": true
+    },
+    {
+     "title": "Seleucië aan de Tigris",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Seleuci%C3%AB_aan_de_Tigris",
+     "selected": true
+    },
+    {
+     "title": "Berossus",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Berossus",
+     "selected": true
+    },
+    {
+     "title": "Parthische Rijk",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Parthische_Rijk",
+     "selected": true
+    },
+    {
+     "title": "Ctesiphon",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ctesiphon",
+     "selected": true
+    },
+    {
+     "title": "Hatra",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hatra",
+     "selected": true
+    },
+    {
+     "title": "Anu (Babylon)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Anu_%28Babylon%29",
+     "selected": true
+    },
+    {
+     "title": "Enlil",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Enlil",
+     "selected": true
+    },
+    {
+     "title": "Enki",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Enki",
+     "selected": true
+    },
+    {
+     "title": "Ishtar (godin)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ishtar_%28godin%29",
+     "selected": true
+    },
+    {
+     "title": "Dumuzi",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Dumuzi",
+     "selected": true
+    },
+    {
+     "title": "Ninhursag",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ninhursag",
+     "selected": true
+    },
+    {
+     "title": "Nanna (god)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nanna_%28god%29",
+     "selected": true
+    },
+    {
+     "title": "Sjamasj",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sjamasj",
+     "selected": true
+    },
+    {
+     "title": "Marduk (god)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Marduk_%28god%29",
+     "selected": true
+    },
+    {
+     "title": "Nabu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nabu",
+     "selected": true
+    },
+    {
+     "title": "Assur (godheid)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Assur_%28godheid%29",
+     "selected": true
+    },
+    {
+     "title": "Ninurta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ninurta",
+     "selected": true
+    },
+    {
+     "title": "Nergal (god)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nergal_%28god%29",
+     "selected": true
+    },
+    {
+     "title": "Eresjkigal",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eresjkigal",
+     "selected": true
+    },
+    {
+     "title": "Pazuzu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pazuzu",
+     "selected": true
+    },
+    {
+     "title": "Anunnaki",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Anunnaki",
+     "selected": true
+    },
+    {
+     "title": "Ziggoerat",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Ziggoerat",
+     "selected": true
+    },
+    {
+     "title": "Akitu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Akitu",
+     "selected": true
+    },
+    {
+     "title": "Enoema Elisj",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Enoema_Elisj",
+     "selected": true
+    },
+    {
+     "title": "Atrahasis-epos",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Atrahasis-epos",
+     "selected": true
+    },
+    {
+     "title": "Gilgamesj",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gilgamesj",
+     "selected": true
+    },
+    {
+     "title": "Gilgamesj-epos",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gilgamesj-epos",
+     "selected": true
+    },
+    {
+     "title": "Utnapishtim",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Utnapishtim",
+     "selected": true
+    },
+    {
+     "title": "Etana",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Etana",
+     "selected": true
+    },
+    {
+     "title": "Spijkerschrift",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Spijkerschrift",
+     "selected": true
+    },
+    {
+     "title": "Kleitablet",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kleitablet",
+     "selected": true
+    },
+    {
+     "title": "Rolzegel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Rolzegel",
+     "selected": true
+    },
+    {
+     "title": "Kopiist",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Kopiist",
+     "selected": true
+    },
+    {
+     "title": "Soemerisch",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Soemerisch",
+     "selected": true
+    },
+    {
+     "title": "Akkadisch",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Akkadisch",
+     "selected": true
+    },
+    {
+     "title": "Soemerische literatuur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Soemerische_literatuur",
+     "selected": true
+    },
+    {
+     "title": "Sexagesimaal talstelsel",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Sexagesimaal_talstelsel",
+     "selected": true
+    },
+    {
+     "title": "Plimpton 322",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Plimpton_322",
+     "selected": true
+    },
+    {
+     "title": "Babylonische wereldkaart",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Babylonische_wereldkaart",
+     "selected": true
+    },
+    {
+     "title": "Codex Ur-Nammu",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Codex_Ur-Nammu",
+     "selected": true
+    },
+    {
+     "title": "Mesopotamische kunst",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Mesopotamische_kunst",
+     "selected": true
+    },
+    {
+     "title": "Leemsteen",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Leemsteen",
+     "selected": true
+    },
+    {
+     "title": "Warkavaas",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Warkavaas",
+     "selected": true
+    },
+    {
+     "title": "Koningsspel van Ur",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Koningsspel_van_Ur",
+     "selected": true
+    },
+    {
+     "title": "Assyriologie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Assyriologie",
+     "selected": true
+    },
+    {
+     "title": "Behistuninscriptie",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Behistuninscriptie",
+     "selected": true
+    },
+    {
+     "title": "Georg Friedrich Grotefend",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Georg_Friedrich_Grotefend",
+     "selected": true
+    },
+    {
+     "title": "Henry Rawlinson (archeoloog)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Henry_Rawlinson_%28archeoloog%29",
+     "selected": true
+    },
+    {
+     "title": "Paul-Émile Botta",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Paul-%C3%89mile_Botta",
+     "selected": true
+    },
+    {
+     "title": "Austen Henry Layard",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Austen_Henry_Layard",
+     "selected": true
+    },
+    {
+     "title": "Hormuzd Rassam",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Hormuzd_Rassam",
+     "selected": true
+    },
+    {
+     "title": "George Smith (assyrioloog)",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/George_Smith_%28assyrioloog%29",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Bell",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Gertrude_Bell",
+     "selected": true
+    },
+    {
+     "title": "Samuel Noah Kramer",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Samuel_Noah_Kramer",
+     "selected": true
+    },
+    {
+     "title": "Pergamonmuseum",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Pergamonmuseum",
+     "selected": true
+    },
+    {
+     "title": "Nationaal Museum van Irak",
+     "language": "nl",
+     "site": "wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Nationaal_Museum_van_Irak",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Het land tussen de twee rivieren",
+     "level": 1,
+     "article_keys": [
+      "nl:title:mesopotamië",
+      "nl:title:tigris",
+      "nl:title:eufraat",
+      "nl:title:vruchtbare sikkel",
+      "nl:title:mesopotamische moerassen",
+      "nl:title:oude nabije oosten",
+      "nl:title:irrigatie",
+      "nl:title:tell (archeologie)",
+      "nl:title:hassunacultuur",
+      "nl:title:samarracultuur",
+      "nl:title:halafcultuur",
+      "nl:title:obeidcultuur",
+      "nl:title:urukperiode",
+      "nl:title:jemdet nasr-periode"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sumer en Akkad",
+     "level": 1,
+     "article_keys": [
+      "nl:title:sumer",
+      "nl:title:vroeg-dynastieke periode (mesopotamië)",
+      "nl:title:uruk",
+      "nl:title:eridu",
+      "nl:title:ur (sumer)",
+      "nl:title:lagash",
+      "nl:title:girsu",
+      "nl:title:umma (stad)",
+      "nl:title:nippur",
+      "nl:title:kish (irak)",
+      "nl:title:shuruppak",
+      "nl:title:sippar",
+      "nl:title:lijst van koningen van sumer",
+      "nl:title:eannatum",
+      "nl:title:gierenstele",
+      "nl:title:uruinimgina",
+      "nl:title:lugalzagezi",
+      "nl:title:puabi",
+      "nl:title:akkadische rijk",
+      "nl:title:akkad (stad)",
+      "nl:title:sargon van akkad",
+      "nl:title:enheduanna",
+      "nl:title:naram-sin",
+      "nl:title:guti (volk)",
+      "nl:title:derde dynastie van ur",
+      "nl:title:ur-nammu van ur",
+      "nl:title:shulgi van ur",
+      "nl:title:ziggoerat van ur"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Babylon en zijn buren",
+     "level": 1,
+     "article_keys": [
+      "nl:title:babylonië",
+      "nl:title:babylon (stad)",
+      "nl:title:amorieten",
+      "nl:title:isin",
+      "nl:title:larsa",
+      "nl:title:eshnunna",
+      "nl:title:mari (stad)",
+      "nl:title:zimri-lim",
+      "nl:title:hammurabi",
+      "nl:title:codex hammurabi",
+      "nl:title:samsu-iluna",
+      "nl:title:hettieten",
+      "nl:title:kassieten",
+      "nl:title:dur-kurigalzu",
+      "nl:title:kudurru",
+      "nl:title:mitanni",
+      "nl:title:hurrieten",
+      "nl:title:elam",
+      "nl:title:susa (iran)",
+      "nl:title:nebukadnezar i",
+      "nl:title:arameeërs (oudheid)",
+      "nl:title:chaldeeën",
+      "nl:title:ebla",
+      "nl:title:amarnabrieven"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Assyrië",
+     "level": 1,
+     "article_keys": [
+      "nl:title:assyrische rijk",
+      "nl:title:assur (stad)",
+      "nl:title:oud-assyrische periode",
+      "nl:title:kültepe",
+      "nl:title:sjamsji-adad i",
+      "nl:title:midden-assyrische rijk",
+      "nl:title:tukulti-ninurta i",
+      "nl:title:tiglat-pileser i",
+      "nl:title:nieuw-assyrische rijk",
+      "nl:title:assurnasirpal ii",
+      "nl:title:kalhu",
+      "nl:title:salmanasser iii",
+      "nl:title:zwarte obelisk",
+      "nl:title:semiramis (koningin)",
+      "nl:title:tiglat-pileser iii",
+      "nl:title:sargon ii",
+      "nl:title:dur-sharrukin",
+      "nl:title:stierman (mythologie)",
+      "nl:title:sanherib",
+      "nl:title:nineveh",
+      "nl:title:esarhaddon",
+      "nl:title:assurbanipal",
+      "nl:title:bibliotheek van nineve",
+      "nl:title:urartu",
+      "nl:title:meden"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Van Nebukadnezar tot Alexander",
+     "level": 1,
+     "article_keys": [
+      "nl:title:nieuw-babylonische rijk",
+      "nl:title:nabopolassar",
+      "nl:title:nebukadnezar ii",
+      "nl:title:isjtarpoort",
+      "nl:title:toren van babel",
+      "nl:title:hangende tuinen van babylon",
+      "nl:title:babylonische ballingschap",
+      "nl:title:nabonidus",
+      "nl:title:belsazar",
+      "nl:title:val van babylon",
+      "nl:title:cyrus ii de grote",
+      "nl:title:cyruscilinder",
+      "nl:title:achaemeniden",
+      "nl:title:alexander de grote",
+      "nl:title:seleucidische rijk",
+      "nl:title:seleucië aan de tigris",
+      "nl:title:berossus",
+      "nl:title:parthische rijk",
+      "nl:title:ctesiphon",
+      "nl:title:hatra"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "De goden en de verhalen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:anu (babylon)",
+      "nl:title:enlil",
+      "nl:title:enki",
+      "nl:title:ishtar (godin)",
+      "nl:title:dumuzi",
+      "nl:title:ninhursag",
+      "nl:title:nanna (god)",
+      "nl:title:sjamasj",
+      "nl:title:marduk (god)",
+      "nl:title:nabu",
+      "nl:title:assur (godheid)",
+      "nl:title:ninurta",
+      "nl:title:nergal (god)",
+      "nl:title:eresjkigal",
+      "nl:title:pazuzu",
+      "nl:title:anunnaki",
+      "nl:title:ziggoerat",
+      "nl:title:akitu",
+      "nl:title:enoema elisj",
+      "nl:title:atrahasis-epos",
+      "nl:title:gilgamesj",
+      "nl:title:gilgamesj-epos",
+      "nl:title:utnapishtim",
+      "nl:title:etana"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Schrijven, rekenen en bouwen",
+     "level": 1,
+     "article_keys": [
+      "nl:title:spijkerschrift",
+      "nl:title:kleitablet",
+      "nl:title:rolzegel",
+      "nl:title:kopiist",
+      "nl:title:soemerisch",
+      "nl:title:akkadisch",
+      "nl:title:soemerische literatuur",
+      "nl:title:sexagesimaal talstelsel",
+      "nl:title:plimpton 322",
+      "nl:title:babylonische wereldkaart",
+      "nl:title:codex ur-nammu",
+      "nl:title:mesopotamische kunst",
+      "nl:title:leemsteen",
+      "nl:title:warkavaas",
+      "nl:title:koningsspel van ur"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "De herontdekking",
+     "level": 1,
+     "article_keys": [
+      "nl:title:assyriologie",
+      "nl:title:behistuninscriptie",
+      "nl:title:georg friedrich grotefend",
+      "nl:title:henry rawlinson (archeoloog)",
+      "nl:title:paul-émile botta",
+      "nl:title:austen henry layard",
+      "nl:title:hormuzd rassam",
+      "nl:title:george smith (assyrioloog)",
+      "nl:title:gertrude bell",
+      "nl:title:samuel noah kramer",
+      "nl:title:pergamonmuseum",
+      "nl:title:nationaal museum van irak"
+     ]
+    }
+   ],
+   "article_order": [
+    "nl:title:mesopotamië",
+    "nl:title:tigris",
+    "nl:title:eufraat",
+    "nl:title:vruchtbare sikkel",
+    "nl:title:mesopotamische moerassen",
+    "nl:title:oude nabije oosten",
+    "nl:title:irrigatie",
+    "nl:title:tell (archeologie)",
+    "nl:title:hassunacultuur",
+    "nl:title:samarracultuur",
+    "nl:title:halafcultuur",
+    "nl:title:obeidcultuur",
+    "nl:title:urukperiode",
+    "nl:title:jemdet nasr-periode",
+    "nl:title:sumer",
+    "nl:title:vroeg-dynastieke periode (mesopotamië)",
+    "nl:title:uruk",
+    "nl:title:eridu",
+    "nl:title:ur (sumer)",
+    "nl:title:lagash",
+    "nl:title:girsu",
+    "nl:title:umma (stad)",
+    "nl:title:nippur",
+    "nl:title:kish (irak)",
+    "nl:title:shuruppak",
+    "nl:title:sippar",
+    "nl:title:lijst van koningen van sumer",
+    "nl:title:eannatum",
+    "nl:title:gierenstele",
+    "nl:title:uruinimgina",
+    "nl:title:lugalzagezi",
+    "nl:title:puabi",
+    "nl:title:akkadische rijk",
+    "nl:title:akkad (stad)",
+    "nl:title:sargon van akkad",
+    "nl:title:enheduanna",
+    "nl:title:naram-sin",
+    "nl:title:guti (volk)",
+    "nl:title:derde dynastie van ur",
+    "nl:title:ur-nammu van ur",
+    "nl:title:shulgi van ur",
+    "nl:title:ziggoerat van ur",
+    "nl:title:babylonië",
+    "nl:title:babylon (stad)",
+    "nl:title:amorieten",
+    "nl:title:isin",
+    "nl:title:larsa",
+    "nl:title:eshnunna",
+    "nl:title:mari (stad)",
+    "nl:title:zimri-lim",
+    "nl:title:hammurabi",
+    "nl:title:codex hammurabi",
+    "nl:title:samsu-iluna",
+    "nl:title:hettieten",
+    "nl:title:kassieten",
+    "nl:title:dur-kurigalzu",
+    "nl:title:kudurru",
+    "nl:title:mitanni",
+    "nl:title:hurrieten",
+    "nl:title:elam",
+    "nl:title:susa (iran)",
+    "nl:title:nebukadnezar i",
+    "nl:title:arameeërs (oudheid)",
+    "nl:title:chaldeeën",
+    "nl:title:ebla",
+    "nl:title:amarnabrieven",
+    "nl:title:assyrische rijk",
+    "nl:title:assur (stad)",
+    "nl:title:oud-assyrische periode",
+    "nl:title:kültepe",
+    "nl:title:sjamsji-adad i",
+    "nl:title:midden-assyrische rijk",
+    "nl:title:tukulti-ninurta i",
+    "nl:title:tiglat-pileser i",
+    "nl:title:nieuw-assyrische rijk",
+    "nl:title:assurnasirpal ii",
+    "nl:title:kalhu",
+    "nl:title:salmanasser iii",
+    "nl:title:zwarte obelisk",
+    "nl:title:semiramis (koningin)",
+    "nl:title:tiglat-pileser iii",
+    "nl:title:sargon ii",
+    "nl:title:dur-sharrukin",
+    "nl:title:stierman (mythologie)",
+    "nl:title:sanherib",
+    "nl:title:nineveh",
+    "nl:title:esarhaddon",
+    "nl:title:assurbanipal",
+    "nl:title:bibliotheek van nineve",
+    "nl:title:urartu",
+    "nl:title:meden",
+    "nl:title:nieuw-babylonische rijk",
+    "nl:title:nabopolassar",
+    "nl:title:nebukadnezar ii",
+    "nl:title:isjtarpoort",
+    "nl:title:toren van babel",
+    "nl:title:hangende tuinen van babylon",
+    "nl:title:babylonische ballingschap",
+    "nl:title:nabonidus",
+    "nl:title:belsazar",
+    "nl:title:val van babylon",
+    "nl:title:cyrus ii de grote",
+    "nl:title:cyruscilinder",
+    "nl:title:achaemeniden",
+    "nl:title:alexander de grote",
+    "nl:title:seleucidische rijk",
+    "nl:title:seleucië aan de tigris",
+    "nl:title:berossus",
+    "nl:title:parthische rijk",
+    "nl:title:ctesiphon",
+    "nl:title:hatra",
+    "nl:title:anu (babylon)",
+    "nl:title:enlil",
+    "nl:title:enki",
+    "nl:title:ishtar (godin)",
+    "nl:title:dumuzi",
+    "nl:title:ninhursag",
+    "nl:title:nanna (god)",
+    "nl:title:sjamasj",
+    "nl:title:marduk (god)",
+    "nl:title:nabu",
+    "nl:title:assur (godheid)",
+    "nl:title:ninurta",
+    "nl:title:nergal (god)",
+    "nl:title:eresjkigal",
+    "nl:title:pazuzu",
+    "nl:title:anunnaki",
+    "nl:title:ziggoerat",
+    "nl:title:akitu",
+    "nl:title:enoema elisj",
+    "nl:title:atrahasis-epos",
+    "nl:title:gilgamesj",
+    "nl:title:gilgamesj-epos",
+    "nl:title:utnapishtim",
+    "nl:title:etana",
+    "nl:title:spijkerschrift",
+    "nl:title:kleitablet",
+    "nl:title:rolzegel",
+    "nl:title:kopiist",
+    "nl:title:soemerisch",
+    "nl:title:akkadisch",
+    "nl:title:soemerische literatuur",
+    "nl:title:sexagesimaal talstelsel",
+    "nl:title:plimpton 322",
+    "nl:title:babylonische wereldkaart",
+    "nl:title:codex ur-nammu",
+    "nl:title:mesopotamische kunst",
+    "nl:title:leemsteen",
+    "nl:title:warkavaas",
+    "nl:title:koningsspel van ur",
+    "nl:title:assyriologie",
+    "nl:title:behistuninscriptie",
+    "nl:title:georg friedrich grotefend",
+    "nl:title:henry rawlinson (archeoloog)",
+    "nl:title:paul-émile botta",
+    "nl:title:austen henry layard",
+    "nl:title:hormuzd rassam",
+    "nl:title:george smith (assyrioloog)",
+    "nl:title:gertrude bell",
+    "nl:title:samuel noah kramer",
+    "nl:title:pergamonmuseum",
+    "nl:title:nationaal museum van irak"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}

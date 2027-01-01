@@ -1,0 +1,704 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-chanson-francaise",
+   "name": "La chanson française",
+   "book_title": "La chanson française",
+   "book_subtitle": "Auteurs et interprètes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Du café-concert aux auteurs-compositeurs d'aujourd'hui, la chanson en français a mis des mots simples sur les amours, les luttes et les jours. Voici ses voix.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit la chanson de langue française à travers celles et ceux qui l'ont écrite et chantée. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les lieux et les métiers de la chanson. Le deuxième évoque les vedettes d'entre les deux guerres. Le troisième réunit les grands noms d'après-guerre, où le texte compte autant que la mélodie. Le quatrième suit les années yéyé, le cinquième les auteurs venus ensuite. Le dernier ouvre sur le Québec, la Belgique, les artistes récents et les rendez-vous du métier.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre Jacques Brel en 1962, et la dernière page Édith Piaf photographiée en 1946. La conclusion est « Fantaisie », de Gérard de Nerval, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Chacun a ses chansons : la sélection est forcément partiale, et les scènes africaines en français en sont presque absentes. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Fantaisie — Gérard de Nerval\n\nIl est un air pour qui je donnerais\nTout Rossini, tout Mozart et tout Weber ;\nUn air très-vieux, languissant et funèbre,\nQui pour moi seul a des charmes secrets.\n\nOr, chaque fois que je viens à l’entendre,\nDe deux cents ans mon âme rajeunit :\nC’est sous Louis treize… et je crois voir s’étendre\nUn coteau vert que le couchant jaunit,\n\nPuis un château de brique à coins de pierre,\nAux vitraux teints de rougeâtres couleurs,\nCeint de grands parcs, avec une rivière\nBaignant ses pieds, qui coule entre des fleurs.\n\nPuis une dame, à sa haute fenêtre,\nBlonde aux yeux noirs, en ses habits anciens…\nQue, dans une autre existence peut-être,\nJ’ai déjà vue ! — et dont je me souviens !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fantaisie_(Nerval)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Chanson française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chanson_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Chanson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chanson",
+     "selected": true
+    },
+    {
+     "title": "Auteur-compositeur-interprète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auteur-compositeur-interpr%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Café-concert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9-concert",
+     "selected": true
+    },
+    {
+     "title": "Music-hall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Music-hall",
+     "selected": true
+    },
+    {
+     "title": "Cabaret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cabaret",
+     "selected": true
+    },
+    {
+     "title": "Goguette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goguette",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Jean de Béranger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Jean_de_B%C3%A9ranger",
+     "selected": true
+    },
+    {
+     "title": "Aristide Bruant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristide_Bruant",
+     "selected": true
+    },
+    {
+     "title": "Yvette Guilbert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yvette_Guilbert",
+     "selected": true
+    },
+    {
+     "title": "Société des auteurs, compositeurs et éditeurs de musique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_auteurs%2C_compositeurs_et_%C3%A9diteurs_de_musique",
+     "selected": true
+    },
+    {
+     "title": "Mistinguett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mistinguett",
+     "selected": true
+    },
+    {
+     "title": "Maurice Chevalier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Chevalier",
+     "selected": true
+    },
+    {
+     "title": "Joséphine Baker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker",
+     "selected": true
+    },
+    {
+     "title": "Fréhel (chanteuse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9hel_%28chanteuse%29",
+     "selected": true
+    },
+    {
+     "title": "Damia (chanteuse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Damia_%28chanteuse%29",
+     "selected": true
+    },
+    {
+     "title": "Tino Rossi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tino_Rossi",
+     "selected": true
+    },
+    {
+     "title": "Charles Trenet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Trenet",
+     "selected": true
+    },
+    {
+     "title": "Olympia (Paris)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olympia_%28Paris%29",
+     "selected": true
+    },
+    {
+     "title": "Édith Piaf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf",
+     "selected": true
+    },
+    {
+     "title": "Yves Montand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yves_Montand",
+     "selected": true
+    },
+    {
+     "title": "Juliette Gréco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juliette_Gr%C3%A9co",
+     "selected": true
+    },
+    {
+     "title": "Boris Vian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boris_Vian",
+     "selected": true
+    },
+    {
+     "title": "Charles Aznavour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Aznavour",
+     "selected": true
+    },
+    {
+     "title": "Georges Brassens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Brassens",
+     "selected": true
+    },
+    {
+     "title": "Jacques Brel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Brel",
+     "selected": true
+    },
+    {
+     "title": "Léo Ferré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9o_Ferr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Barbara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbara",
+     "selected": true
+    },
+    {
+     "title": "Jean Ferrat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Ferrat",
+     "selected": true
+    },
+    {
+     "title": "Serge Gainsbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg",
+     "selected": true
+    },
+    {
+     "title": "Claude Nougaro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Nougaro",
+     "selected": true
+    },
+    {
+     "title": "Gilbert Bécaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilbert_B%C3%A9caud",
+     "selected": true
+    },
+    {
+     "title": "Henri Salvador",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Salvador",
+     "selected": true
+    },
+    {
+     "title": "Yéyé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Y%C3%A9y%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Salut les copains (émission de radio)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salut_les_copains_%28%C3%A9mission_de_radio%29",
+     "selected": true
+    },
+    {
+     "title": "Johnny Hallyday",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johnny_Hallyday",
+     "selected": true
+    },
+    {
+     "title": "Sylvie Vartan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylvie_Vartan",
+     "selected": true
+    },
+    {
+     "title": "Françoise Hardy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Hardy",
+     "selected": true
+    },
+    {
+     "title": "France Gall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/France_Gall",
+     "selected": true
+    },
+    {
+     "title": "Claude François",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Fran%C3%A7ois",
+     "selected": true
+    },
+    {
+     "title": "Dalida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dalida",
+     "selected": true
+    },
+    {
+     "title": "Michel Polnareff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Polnareff",
+     "selected": true
+    },
+    {
+     "title": "Jacques Dutronc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Dutronc",
+     "selected": true
+    },
+    {
+     "title": "Michel Sardou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Sardou",
+     "selected": true
+    },
+    {
+     "title": "Joe Dassin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joe_Dassin",
+     "selected": true
+    },
+    {
+     "title": "Renaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renaud",
+     "selected": true
+    },
+    {
+     "title": "Alain Souchon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Souchon",
+     "selected": true
+    },
+    {
+     "title": "Laurent Voulzy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_Voulzy",
+     "selected": true
+    },
+    {
+     "title": "Francis Cabrel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Cabrel",
+     "selected": true
+    },
+    {
+     "title": "Michel Berger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Berger",
+     "selected": true
+    },
+    {
+     "title": "Jean-Jacques Goldman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Goldman",
+     "selected": true
+    },
+    {
+     "title": "Véronique Sanson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9ronique_Sanson",
+     "selected": true
+    },
+    {
+     "title": "Maxime Le Forestier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maxime_Le_Forestier",
+     "selected": true
+    },
+    {
+     "title": "Bernard Lavilliers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Lavilliers",
+     "selected": true
+    },
+    {
+     "title": "Alain Bashung",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Bashung",
+     "selected": true
+    },
+    {
+     "title": "Mylène Farmer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myl%C3%A8ne_Farmer",
+     "selected": true
+    },
+    {
+     "title": "Étienne Daho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Daho",
+     "selected": true
+    },
+    {
+     "title": "Félix Leclerc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Leclerc",
+     "selected": true
+    },
+    {
+     "title": "Gilles Vigneault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilles_Vigneault",
+     "selected": true
+    },
+    {
+     "title": "Robert Charlebois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Charlebois",
+     "selected": true
+    },
+    {
+     "title": "Céline Dion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9line_Dion",
+     "selected": true
+    },
+    {
+     "title": "Salvatore Adamo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvatore_Adamo",
+     "selected": true
+    },
+    {
+     "title": "Stromae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stromae",
+     "selected": true
+    },
+    {
+     "title": "Angèle (chanteuse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A8le_%28chanteuse%29",
+     "selected": true
+    },
+    {
+     "title": "Bénabar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9nabar",
+     "selected": true
+    },
+    {
+     "title": "Vincent Delerm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vincent_Delerm",
+     "selected": true
+    },
+    {
+     "title": "Zaz (chanteuse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zaz_%28chanteuse%29",
+     "selected": true
+    },
+    {
+     "title": "Victoires de la musique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victoires_de_la_musique",
+     "selected": true
+    },
+    {
+     "title": "Francofolies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francofolies",
+     "selected": true
+    },
+    {
+     "title": "Printemps de Bourges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Printemps_de_Bourges",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Une tradition",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chanson française",
+      "fr:title:chanson",
+      "fr:title:auteur-compositeur-interprète",
+      "fr:title:café-concert",
+      "fr:title:music-hall",
+      "fr:title:cabaret",
+      "fr:title:goguette",
+      "fr:title:pierre-jean de béranger",
+      "fr:title:aristide bruant",
+      "fr:title:yvette guilbert",
+      "fr:title:société des auteurs, compositeurs et éditeurs de musique"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Entre les deux guerres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mistinguett",
+      "fr:title:maurice chevalier",
+      "fr:title:joséphine baker",
+      "fr:title:fréhel (chanteuse)",
+      "fr:title:damia (chanteuse)",
+      "fr:title:tino rossi",
+      "fr:title:charles trenet",
+      "fr:title:olympia (paris)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La voix et le texte",
+     "level": 1,
+     "article_keys": [
+      "fr:title:édith piaf",
+      "fr:title:yves montand",
+      "fr:title:juliette gréco",
+      "fr:title:boris vian",
+      "fr:title:charles aznavour",
+      "fr:title:georges brassens",
+      "fr:title:jacques brel",
+      "fr:title:léo ferré",
+      "fr:title:barbara",
+      "fr:title:jean ferrat",
+      "fr:title:serge gainsbourg",
+      "fr:title:claude nougaro",
+      "fr:title:gilbert bécaud",
+      "fr:title:henri salvador"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les années yéyé et après",
+     "level": 1,
+     "article_keys": [
+      "fr:title:yéyé",
+      "fr:title:salut les copains (émission de radio)",
+      "fr:title:johnny hallyday",
+      "fr:title:sylvie vartan",
+      "fr:title:françoise hardy",
+      "fr:title:france gall",
+      "fr:title:claude françois",
+      "fr:title:dalida",
+      "fr:title:michel polnareff",
+      "fr:title:jacques dutronc",
+      "fr:title:michel sardou",
+      "fr:title:joe dassin"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les nouveaux auteurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:renaud",
+      "fr:title:alain souchon",
+      "fr:title:laurent voulzy",
+      "fr:title:francis cabrel",
+      "fr:title:michel berger",
+      "fr:title:jean-jacques goldman",
+      "fr:title:véronique sanson",
+      "fr:title:maxime le forestier",
+      "fr:title:bernard lavilliers",
+      "fr:title:alain bashung",
+      "fr:title:mylène farmer",
+      "fr:title:étienne daho"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Ailleurs en francophonie, et aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:félix leclerc",
+      "fr:title:gilles vigneault",
+      "fr:title:robert charlebois",
+      "fr:title:céline dion",
+      "fr:title:salvatore adamo",
+      "fr:title:stromae",
+      "fr:title:angèle (chanteuse)",
+      "fr:title:bénabar",
+      "fr:title:vincent delerm",
+      "fr:title:zaz (chanteuse)",
+      "fr:title:victoires de la musique",
+      "fr:title:francofolies",
+      "fr:title:printemps de bourges"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:chanson française",
+    "fr:title:chanson",
+    "fr:title:auteur-compositeur-interprète",
+    "fr:title:café-concert",
+    "fr:title:music-hall",
+    "fr:title:cabaret",
+    "fr:title:goguette",
+    "fr:title:pierre-jean de béranger",
+    "fr:title:aristide bruant",
+    "fr:title:yvette guilbert",
+    "fr:title:société des auteurs, compositeurs et éditeurs de musique",
+    "fr:title:mistinguett",
+    "fr:title:maurice chevalier",
+    "fr:title:joséphine baker",
+    "fr:title:fréhel (chanteuse)",
+    "fr:title:damia (chanteuse)",
+    "fr:title:tino rossi",
+    "fr:title:charles trenet",
+    "fr:title:olympia (paris)",
+    "fr:title:édith piaf",
+    "fr:title:yves montand",
+    "fr:title:juliette gréco",
+    "fr:title:boris vian",
+    "fr:title:charles aznavour",
+    "fr:title:georges brassens",
+    "fr:title:jacques brel",
+    "fr:title:léo ferré",
+    "fr:title:barbara",
+    "fr:title:jean ferrat",
+    "fr:title:serge gainsbourg",
+    "fr:title:claude nougaro",
+    "fr:title:gilbert bécaud",
+    "fr:title:henri salvador",
+    "fr:title:yéyé",
+    "fr:title:salut les copains (émission de radio)",
+    "fr:title:johnny hallyday",
+    "fr:title:sylvie vartan",
+    "fr:title:françoise hardy",
+    "fr:title:france gall",
+    "fr:title:claude françois",
+    "fr:title:dalida",
+    "fr:title:michel polnareff",
+    "fr:title:jacques dutronc",
+    "fr:title:michel sardou",
+    "fr:title:joe dassin",
+    "fr:title:renaud",
+    "fr:title:alain souchon",
+    "fr:title:laurent voulzy",
+    "fr:title:francis cabrel",
+    "fr:title:michel berger",
+    "fr:title:jean-jacques goldman",
+    "fr:title:véronique sanson",
+    "fr:title:maxime le forestier",
+    "fr:title:bernard lavilliers",
+    "fr:title:alain bashung",
+    "fr:title:mylène farmer",
+    "fr:title:étienne daho",
+    "fr:title:félix leclerc",
+    "fr:title:gilles vigneault",
+    "fr:title:robert charlebois",
+    "fr:title:céline dion",
+    "fr:title:salvatore adamo",
+    "fr:title:stromae",
+    "fr:title:angèle (chanteuse)",
+    "fr:title:bénabar",
+    "fr:title:vincent delerm",
+    "fr:title:zaz (chanteuse)",
+    "fr:title:victoires de la musique",
+    "fr:title:francofolies",
+    "fr:title:printemps de bourges"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jacques_Brel_(1962).jpg",
+    "title": "Jacques_Brel_(1962).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Piaf_Harcourt_1946_2.jpg",
+    "title": "Piaf_Harcourt_1946_2.jpg"
+   }
+  }
+ ]
+}

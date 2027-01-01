@@ -1,0 +1,632 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-cinema-d-animation",
+   "name": "Le cinéma d'animation",
+   "book_title": "Le cinéma d'animation",
+   "book_subtitle": "Du dessin à la 3D",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Des images fixes qui se succèdent, et voilà qu'un dessin court, parle et s'envole. Voici les techniques, les pionniers et les studios du cinéma d'animation.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit l'image animée des jouets optiques aux longs métrages conçus sur ordinateur. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les procédés, anciens et actuels. Le deuxième rend hommage aux inventeurs. Le troisième est consacré aux studios des États-Unis, de Disney à Hanna-Barbera. Le quatrième montre des créations de France et d'Europe, le cinquième l'animation japonaise. Le dernier arrive à la 3D et à ses studios.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un zootrope, et la dernière page un praxinoscope. La conclusion est « Le Hareng saur », de Charles Cros, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les séries pour la jeunesse et les courts métrages d'auteur mériteraient bien plus de place. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins. Vous pouvez aussi n'en garder qu'un chapitre, pour un livre plus court. Bonne lecture à toutes et à tous.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Hareng saur — Charles Cros\n\nIl était un grand mur blanc ― nu, nu, nu,\nContre le mur une échelle ― haute, haute, haute,\nEt, par terre, un hareng saur ― sec, sec, sec.\n\nIl vient, tenant dans ses mains ― sales, sales, sales,\nUn marteau lourd, un grand clou ― pointu, pointu, pointu,\nUn peloton de ficelle ― gros, gros, gros.\n\nAlors il monte à l’échelle ― haute, haute, haute,\nEt plante le clou pointu ― toc, toc, toc,\nTout en haut du grand mur nu ― nu, nu, nu.\n\nIl laisse aller le marteau ― qui tombe, qui tombe, qui tombe,\nAttache au clou la ficelle ― longue, longue, longue,\nEt, au bout, le hareng saur ― sec, sec, sec.\n\nIl redescend de l’échelle ― haute, haute, haute,\nL’emporte avec le marteau ― lourd, lourd, lourd ;\nEt puis, il s’en va ailleurs ― loin, loin, loin.\n\nEt, depuis, le hareng saur ― sec, sec, sec,\nAu bout de cette ficelle ― longue, longue, longue,\nTrès lentement se balance ― toujours, toujours, toujours.\n\nJ’ai composé cette histoire ― simple, simple, simple,\nPour mettre en fureur les gens ― graves, graves, graves,\nEt amuser les enfants ― petits, petits, petits.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Coffret_de_santal_(%C3%A9d._1879)/Le_Hareng_saur",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Animation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Animation",
+     "selected": true
+    },
+    {
+     "title": "Dessin animé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dessin_anim%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Phénakistiscope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nakistiscope",
+     "selected": true
+    },
+    {
+     "title": "Zootrope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zootrope",
+     "selected": true
+    },
+    {
+     "title": "Praxinoscope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Praxinoscope",
+     "selected": true
+    },
+    {
+     "title": "Théâtre optique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_optique",
+     "selected": true
+    },
+    {
+     "title": "Celluloïd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellulo%C3%AFd",
+     "selected": true
+    },
+    {
+     "title": "Rotoscopie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotoscopie",
+     "selected": true
+    },
+    {
+     "title": "Animation en volume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Animation_en_volume",
+     "selected": true
+    },
+    {
+     "title": "Pâte à modeler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_%C3%A0_modeler",
+     "selected": true
+    },
+    {
+     "title": "Infographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infographie",
+     "selected": true
+    },
+    {
+     "title": "Storyboard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Storyboard",
+     "selected": true
+    },
+    {
+     "title": "Émile Reynaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Reynaud",
+     "selected": true
+    },
+    {
+     "title": "Émile Cohl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Cohl",
+     "selected": true
+    },
+    {
+     "title": "Winsor McCay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winsor_McCay",
+     "selected": true
+    },
+    {
+     "title": "Ladislas Starewitch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ladislas_Starewitch",
+     "selected": true
+    },
+    {
+     "title": "Lotte Reiniger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lotte_Reiniger",
+     "selected": true
+    },
+    {
+     "title": "Fleischer Studios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleischer_Studios",
+     "selected": true
+    },
+    {
+     "title": "Betty Boop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Betty_Boop",
+     "selected": true
+    },
+    {
+     "title": "Félix le Chat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_le_Chat",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Alexeïeff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Alexe%C3%AFeff",
+     "selected": true
+    },
+    {
+     "title": "Walt Disney",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walt_Disney",
+     "selected": true
+    },
+    {
+     "title": "Walt Disney Animation Studios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walt_Disney_Animation_Studios",
+     "selected": true
+    },
+    {
+     "title": "Mickey Mouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mickey_Mouse",
+     "selected": true
+    },
+    {
+     "title": "Blanche-Neige et les Sept Nains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains",
+     "selected": true
+    },
+    {
+     "title": "Fantasia (film, 1940)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fantasia_%28film%2C_1940%29",
+     "selected": true
+    },
+    {
+     "title": "Warner Bros. Cartoons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Warner_Bros._Cartoons",
+     "selected": true
+    },
+    {
+     "title": "Looney Tunes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Looney_Tunes",
+     "selected": true
+    },
+    {
+     "title": "Tex Avery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tex_Avery",
+     "selected": true
+    },
+    {
+     "title": "Chuck Jones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chuck_Jones",
+     "selected": true
+    },
+    {
+     "title": "Hanna-Barbera Productions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanna-Barbera_Productions",
+     "selected": true
+    },
+    {
+     "title": "Paul Grimault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Grimault",
+     "selected": true
+    },
+    {
+     "title": "Le Roi et l'Oiseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Roi_et_l%27Oiseau",
+     "selected": true
+    },
+    {
+     "title": "René Laloux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Laloux",
+     "selected": true
+    },
+    {
+     "title": "La Planète sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Plan%C3%A8te_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Michel Ocelot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Ocelot",
+     "selected": true
+    },
+    {
+     "title": "Kirikou et la Sorcière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirikou_et_la_Sorci%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Sylvain Chomet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylvain_Chomet",
+     "selected": true
+    },
+    {
+     "title": "Les Triplettes de Belleville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Triplettes_de_Belleville",
+     "selected": true
+    },
+    {
+     "title": "Aardman Animations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aardman_Animations",
+     "selected": true
+    },
+    {
+     "title": "Wallace et Gromit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wallace_et_Gromit",
+     "selected": true
+    },
+    {
+     "title": "Karel Zeman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karel_Zeman",
+     "selected": true
+    },
+    {
+     "title": "Festival international du film d'animation d'Annecy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_international_du_film_d%27animation_d%27Annecy",
+     "selected": true
+    },
+    {
+     "title": "Anime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anime",
+     "selected": true
+    },
+    {
+     "title": "Osamu Tezuka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osamu_Tezuka",
+     "selected": true
+    },
+    {
+     "title": "Studio Ghibli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Studio_Ghibli",
+     "selected": true
+    },
+    {
+     "title": "Hayao Miyazaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki",
+     "selected": true
+    },
+    {
+     "title": "Isao Takahata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isao_Takahata",
+     "selected": true
+    },
+    {
+     "title": "Mon voisin Totoro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mon_voisin_Totoro",
+     "selected": true
+    },
+    {
+     "title": "Le Voyage de Chihiro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Voyage_de_Chihiro",
+     "selected": true
+    },
+    {
+     "title": "Akira (film d'animation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Akira_%28film_d%27animation%29",
+     "selected": true
+    },
+    {
+     "title": "Satoshi Kon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Satoshi_Kon",
+     "selected": true
+    },
+    {
+     "title": "Toei Animation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toei_Animation",
+     "selected": true
+    },
+    {
+     "title": "Pixar Animation Studios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pixar_Animation_Studios",
+     "selected": true
+    },
+    {
+     "title": "Toy Story",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toy_Story",
+     "selected": true
+    },
+    {
+     "title": "John Lasseter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Lasseter",
+     "selected": true
+    },
+    {
+     "title": "DreamWorks Animation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/DreamWorks_Animation",
+     "selected": true
+    },
+    {
+     "title": "Shrek (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shrek_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Illumination (société de production de films)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Illumination_%28soci%C3%A9t%C3%A9_de_production_de_films%29",
+     "selected": true
+    },
+    {
+     "title": "Capture de mouvement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capture_de_mouvement",
+     "selected": true
+    },
+    {
+     "title": "Persepolis (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Persepolis_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Folimage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Folimage",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Avant le cinéma et les techniques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:animation",
+      "fr:title:dessin animé",
+      "fr:title:phénakistiscope",
+      "fr:title:zootrope",
+      "fr:title:praxinoscope",
+      "fr:title:théâtre optique",
+      "fr:title:celluloïd",
+      "fr:title:rotoscopie",
+      "fr:title:animation en volume",
+      "fr:title:pâte à modeler",
+      "fr:title:infographie",
+      "fr:title:storyboard"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les pionniers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:émile reynaud",
+      "fr:title:émile cohl",
+      "fr:title:winsor mccay",
+      "fr:title:ladislas starewitch",
+      "fr:title:lotte reiniger",
+      "fr:title:fleischer studios",
+      "fr:title:betty boop",
+      "fr:title:félix le chat",
+      "fr:title:alexandre alexeïeff"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "L'âge des studios américains",
+     "level": 1,
+     "article_keys": [
+      "fr:title:walt disney",
+      "fr:title:walt disney animation studios",
+      "fr:title:mickey mouse",
+      "fr:title:blanche-neige et les sept nains",
+      "fr:title:fantasia (film, 1940)",
+      "fr:title:warner bros. cartoons",
+      "fr:title:looney tunes",
+      "fr:title:tex avery",
+      "fr:title:chuck jones",
+      "fr:title:hanna-barbera productions"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La France et l'Europe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:paul grimault",
+      "fr:title:le roi et l'oiseau",
+      "fr:title:rené laloux",
+      "fr:title:la planète sauvage",
+      "fr:title:michel ocelot",
+      "fr:title:kirikou et la sorcière",
+      "fr:title:sylvain chomet",
+      "fr:title:les triplettes de belleville",
+      "fr:title:aardman animations",
+      "fr:title:wallace et gromit",
+      "fr:title:karel zeman",
+      "fr:title:festival international du film d'animation d'annecy"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Le Japon",
+     "level": 1,
+     "article_keys": [
+      "fr:title:anime",
+      "fr:title:osamu tezuka",
+      "fr:title:studio ghibli",
+      "fr:title:hayao miyazaki",
+      "fr:title:isao takahata",
+      "fr:title:mon voisin totoro",
+      "fr:title:le voyage de chihiro",
+      "fr:title:akira (film d'animation)",
+      "fr:title:satoshi kon",
+      "fr:title:toei animation"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Le temps de la 3D",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pixar animation studios",
+      "fr:title:toy story",
+      "fr:title:john lasseter",
+      "fr:title:dreamworks animation",
+      "fr:title:shrek (film)",
+      "fr:title:illumination (société de production de films)",
+      "fr:title:capture de mouvement",
+      "fr:title:persepolis (film)",
+      "fr:title:folimage"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:animation",
+    "fr:title:dessin animé",
+    "fr:title:phénakistiscope",
+    "fr:title:zootrope",
+    "fr:title:praxinoscope",
+    "fr:title:théâtre optique",
+    "fr:title:celluloïd",
+    "fr:title:rotoscopie",
+    "fr:title:animation en volume",
+    "fr:title:pâte à modeler",
+    "fr:title:infographie",
+    "fr:title:storyboard",
+    "fr:title:émile reynaud",
+    "fr:title:émile cohl",
+    "fr:title:winsor mccay",
+    "fr:title:ladislas starewitch",
+    "fr:title:lotte reiniger",
+    "fr:title:fleischer studios",
+    "fr:title:betty boop",
+    "fr:title:félix le chat",
+    "fr:title:alexandre alexeïeff",
+    "fr:title:walt disney",
+    "fr:title:walt disney animation studios",
+    "fr:title:mickey mouse",
+    "fr:title:blanche-neige et les sept nains",
+    "fr:title:fantasia (film, 1940)",
+    "fr:title:warner bros. cartoons",
+    "fr:title:looney tunes",
+    "fr:title:tex avery",
+    "fr:title:chuck jones",
+    "fr:title:hanna-barbera productions",
+    "fr:title:paul grimault",
+    "fr:title:le roi et l'oiseau",
+    "fr:title:rené laloux",
+    "fr:title:la planète sauvage",
+    "fr:title:michel ocelot",
+    "fr:title:kirikou et la sorcière",
+    "fr:title:sylvain chomet",
+    "fr:title:les triplettes de belleville",
+    "fr:title:aardman animations",
+    "fr:title:wallace et gromit",
+    "fr:title:karel zeman",
+    "fr:title:festival international du film d'animation d'annecy",
+    "fr:title:anime",
+    "fr:title:osamu tezuka",
+    "fr:title:studio ghibli",
+    "fr:title:hayao miyazaki",
+    "fr:title:isao takahata",
+    "fr:title:mon voisin totoro",
+    "fr:title:le voyage de chihiro",
+    "fr:title:akira (film d'animation)",
+    "fr:title:satoshi kon",
+    "fr:title:toei animation",
+    "fr:title:pixar animation studios",
+    "fr:title:toy story",
+    "fr:title:john lasseter",
+    "fr:title:dreamworks animation",
+    "fr:title:shrek (film)",
+    "fr:title:illumination (société de production de films)",
+    "fr:title:capture de mouvement",
+    "fr:title:persepolis (film)",
+    "fr:title:folimage"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Zoetrope.jpg",
+    "title": "Zoetrope.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Praxinoscope.jpg",
+    "title": "Praxinoscope.jpg"
+   }
+  }
+ ]
+}

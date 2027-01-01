@@ -1,0 +1,650 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-reggae-et-les-musiques-des-caraibes",
+   "name": "Le reggae et les musiques des Caraïbes",
+   "book_title": "Le reggae et les musiques des Caraïbes",
+   "book_subtitle": "Rythmes insulaires",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "La Jamaïque, Cuba, Trinidad, Haïti ou les Antilles : de petites îles ont donné au monde des rythmes immenses. Voici le reggae et les musiques qui l'entourent.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre fait le tour des musiques nées dans la Caraïbe, avec le reggae au centre. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier situe les îles et leur histoire. Le deuxième suit les genres jamaïcains qui ont précédé le reggae. Le troisième présente le reggae, le mouvement rastafari et les grands interprètes. Le quatrième va du dub au reggaeton. Le cinquième écoute Cuba et la République dominicaine, le dernier les Antilles, Haïti et Trinidad.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre l'accord d'un tambour d'acier, et la dernière page Bob Marley en concert à Zurich en 1980. La conclusion est « Parfum exotique », de Charles Baudelaire, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Plusieurs îles et de nombreux genres locaux sont à peine évoqués ou absents. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins. Vous pouvez aussi n'en garder qu'un chapitre, pour un livre plus court.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Parfum exotique — Charles Baudelaire\n\nQuand, les deux yeux fermés, en un soir chaud d’automne,\nJe respire l’odeur de ton sein chaleureux,\nJe vois se dérouler des rivages heureux\nQu’éblouissent les feux d’un soleil monotone ;\n\nUne île paresseuse où la nature donne\nDes arbres singuliers et des fruits savoureux ;\nDes hommes dont le corps est mince et vigoureux,\nEt des femmes dont l’œil par sa franchise étonne.\n\nGuidé par ton odeur vers de charmants climats,\nJe vois un port rempli de voiles et de mâts\nEncor tout fatigués par la vague marine,\n\nPendant que le parfum des verts tamariniers,\nQui circule dans l’air et m’enfle la narine,\nSe mêle dans mon âme au chant des mariniers.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Parfum_exotique",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Caraïbes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cara%C3%AFbes",
+     "selected": true
+    },
+    {
+     "title": "Musique des Caraïbes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_des_Cara%C3%AFbes",
+     "selected": true
+    },
+    {
+     "title": "Jamaïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jama%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Cuba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuba",
+     "selected": true
+    },
+    {
+     "title": "Trinité-et-Tobago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trinit%C3%A9-et-Tobago",
+     "selected": true
+    },
+    {
+     "title": "Haïti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ha%C3%AFti",
+     "selected": true
+    },
+    {
+     "title": "Antilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antilles",
+     "selected": true
+    },
+    {
+     "title": "Traites négrières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traites_n%C3%A9gri%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Langues créoles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langues_cr%C3%A9oles",
+     "selected": true
+    },
+    {
+     "title": "Mento",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mento",
+     "selected": true
+    },
+    {
+     "title": "Calypso (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calypso_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Ska",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ska",
+     "selected": true
+    },
+    {
+     "title": "Rocksteady",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rocksteady",
+     "selected": true
+    },
+    {
+     "title": "Sound system",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sound_system",
+     "selected": true
+    },
+    {
+     "title": "Studio One",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Studio_One",
+     "selected": true
+    },
+    {
+     "title": "The Skatalites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Skatalites",
+     "selected": true
+    },
+    {
+     "title": "Prince Buster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prince_Buster",
+     "selected": true
+    },
+    {
+     "title": "Desmond Dekker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Desmond_Dekker",
+     "selected": true
+    },
+    {
+     "title": "Reggae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reggae",
+     "selected": true
+    },
+    {
+     "title": "Mouvement rastafari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_rastafari",
+     "selected": true
+    },
+    {
+     "title": "Haïlé Sélassié Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ha%C3%AFl%C3%A9_S%C3%A9lassi%C3%A9_Ier",
+     "selected": true
+    },
+    {
+     "title": "Marcus Garvey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcus_Garvey",
+     "selected": true
+    },
+    {
+     "title": "Bob Marley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bob_Marley",
+     "selected": true
+    },
+    {
+     "title": "The Wailers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Wailers",
+     "selected": true
+    },
+    {
+     "title": "Peter Tosh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Tosh",
+     "selected": true
+    },
+    {
+     "title": "Bunny Wailer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bunny_Wailer",
+     "selected": true
+    },
+    {
+     "title": "Jimmy Cliff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jimmy_Cliff",
+     "selected": true
+    },
+    {
+     "title": "Burning Spear",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Burning_Spear",
+     "selected": true
+    },
+    {
+     "title": "Toots and the Maytals",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toots_and_the_Maytals",
+     "selected": true
+    },
+    {
+     "title": "Gregory Isaacs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gregory_Isaacs",
+     "selected": true
+    },
+    {
+     "title": "Black Uhuru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Black_Uhuru",
+     "selected": true
+    },
+    {
+     "title": "Dub",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dub",
+     "selected": true
+    },
+    {
+     "title": "King Tubby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/King_Tubby",
+     "selected": true
+    },
+    {
+     "title": "Lee Scratch Perry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lee_Scratch_Perry",
+     "selected": true
+    },
+    {
+     "title": "Dancehall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dancehall",
+     "selected": true
+    },
+    {
+     "title": "Ragga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ragga",
+     "selected": true
+    },
+    {
+     "title": "Shaggy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shaggy",
+     "selected": true
+    },
+    {
+     "title": "Sean Paul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sean_Paul",
+     "selected": true
+    },
+    {
+     "title": "Reggaeton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reggaeton",
+     "selected": true
+    },
+    {
+     "title": "Tiken Jah Fakoly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+     "selected": true
+    },
+    {
+     "title": "Alpha Blondy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alpha_Blondy",
+     "selected": true
+    },
+    {
+     "title": "Tryo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tryo",
+     "selected": true
+    },
+    {
+     "title": "Son cubain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Son_cubain",
+     "selected": true
+    },
+    {
+     "title": "Salsa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salsa",
+     "selected": true
+    },
+    {
+     "title": "Mambo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mambo",
+     "selected": true
+    },
+    {
+     "title": "Cha-cha-cha (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cha-cha-cha_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Rumba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rumba",
+     "selected": true
+    },
+    {
+     "title": "Boléro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bol%C3%A9ro",
+     "selected": true
+    },
+    {
+     "title": "Merengue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merengue",
+     "selected": true
+    },
+    {
+     "title": "Bachata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bachata",
+     "selected": true
+    },
+    {
+     "title": "Compay Segundo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compay_Segundo",
+     "selected": true
+    },
+    {
+     "title": "Buena Vista Social Club (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buena_Vista_Social_Club_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Celia Cruz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celia_Cruz",
+     "selected": true
+    },
+    {
+     "title": "Biguine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biguine",
+     "selected": true
+    },
+    {
+     "title": "Zouk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zouk",
+     "selected": true
+    },
+    {
+     "title": "Kassav'",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kassav%27",
+     "selected": true
+    },
+    {
+     "title": "Gwoka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gwoka",
+     "selected": true
+    },
+    {
+     "title": "Bèlè",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A8l%C3%A8",
+     "selected": true
+    },
+    {
+     "title": "Compas (genre musical)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compas_%28genre_musical%29",
+     "selected": true
+    },
+    {
+     "title": "Soca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soca",
+     "selected": true
+    },
+    {
+     "title": "Pan (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pan_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Carnaval de Trinité-et-Tobago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnaval_de_Trinit%C3%A9-et-Tobago",
+     "selected": true
+    },
+    {
+     "title": "Carnaval de Guadeloupe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
+     "selected": true
+    },
+    {
+     "title": "Malavoi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malavoi",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les îles et leur histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:caraïbes",
+      "fr:title:musique des caraïbes",
+      "fr:title:jamaïque",
+      "fr:title:cuba",
+      "fr:title:trinité-et-tobago",
+      "fr:title:haïti",
+      "fr:title:antilles",
+      "fr:title:traites négrières",
+      "fr:title:langues créoles"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Avant le reggae",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mento",
+      "fr:title:calypso (musique)",
+      "fr:title:ska",
+      "fr:title:rocksteady",
+      "fr:title:sound system",
+      "fr:title:studio one",
+      "fr:title:the skatalites",
+      "fr:title:prince buster",
+      "fr:title:desmond dekker"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le reggae",
+     "level": 1,
+     "article_keys": [
+      "fr:title:reggae",
+      "fr:title:mouvement rastafari",
+      "fr:title:haïlé sélassié ier",
+      "fr:title:marcus garvey",
+      "fr:title:bob marley",
+      "fr:title:the wailers",
+      "fr:title:peter tosh",
+      "fr:title:bunny wailer",
+      "fr:title:jimmy cliff",
+      "fr:title:burning spear",
+      "fr:title:toots and the maytals",
+      "fr:title:gregory isaacs",
+      "fr:title:black uhuru"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Dub, dancehall et héritiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dub",
+      "fr:title:king tubby",
+      "fr:title:lee scratch perry",
+      "fr:title:dancehall",
+      "fr:title:ragga",
+      "fr:title:shaggy",
+      "fr:title:sean paul",
+      "fr:title:reggaeton",
+      "fr:title:tiken jah fakoly",
+      "fr:title:alpha blondy",
+      "fr:title:tryo"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Cuba et les îles hispanophones",
+     "level": 1,
+     "article_keys": [
+      "fr:title:son cubain",
+      "fr:title:salsa",
+      "fr:title:mambo",
+      "fr:title:cha-cha-cha (musique)",
+      "fr:title:rumba",
+      "fr:title:boléro",
+      "fr:title:merengue",
+      "fr:title:bachata",
+      "fr:title:compay segundo",
+      "fr:title:buena vista social club (groupe)",
+      "fr:title:celia cruz"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Antilles, Haïti et Trinidad",
+     "level": 1,
+     "article_keys": [
+      "fr:title:biguine",
+      "fr:title:zouk",
+      "fr:title:kassav'",
+      "fr:title:gwoka",
+      "fr:title:bèlè",
+      "fr:title:compas (genre musical)",
+      "fr:title:soca",
+      "fr:title:pan (instrument)",
+      "fr:title:carnaval de trinité-et-tobago",
+      "fr:title:carnaval de guadeloupe",
+      "fr:title:malavoi"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:caraïbes",
+    "fr:title:musique des caraïbes",
+    "fr:title:jamaïque",
+    "fr:title:cuba",
+    "fr:title:trinité-et-tobago",
+    "fr:title:haïti",
+    "fr:title:antilles",
+    "fr:title:traites négrières",
+    "fr:title:langues créoles",
+    "fr:title:mento",
+    "fr:title:calypso (musique)",
+    "fr:title:ska",
+    "fr:title:rocksteady",
+    "fr:title:sound system",
+    "fr:title:studio one",
+    "fr:title:the skatalites",
+    "fr:title:prince buster",
+    "fr:title:desmond dekker",
+    "fr:title:reggae",
+    "fr:title:mouvement rastafari",
+    "fr:title:haïlé sélassié ier",
+    "fr:title:marcus garvey",
+    "fr:title:bob marley",
+    "fr:title:the wailers",
+    "fr:title:peter tosh",
+    "fr:title:bunny wailer",
+    "fr:title:jimmy cliff",
+    "fr:title:burning spear",
+    "fr:title:toots and the maytals",
+    "fr:title:gregory isaacs",
+    "fr:title:black uhuru",
+    "fr:title:dub",
+    "fr:title:king tubby",
+    "fr:title:lee scratch perry",
+    "fr:title:dancehall",
+    "fr:title:ragga",
+    "fr:title:shaggy",
+    "fr:title:sean paul",
+    "fr:title:reggaeton",
+    "fr:title:tiken jah fakoly",
+    "fr:title:alpha blondy",
+    "fr:title:tryo",
+    "fr:title:son cubain",
+    "fr:title:salsa",
+    "fr:title:mambo",
+    "fr:title:cha-cha-cha (musique)",
+    "fr:title:rumba",
+    "fr:title:boléro",
+    "fr:title:merengue",
+    "fr:title:bachata",
+    "fr:title:compay segundo",
+    "fr:title:buena vista social club (groupe)",
+    "fr:title:celia cruz",
+    "fr:title:biguine",
+    "fr:title:zouk",
+    "fr:title:kassav'",
+    "fr:title:gwoka",
+    "fr:title:bèlè",
+    "fr:title:compas (genre musical)",
+    "fr:title:soca",
+    "fr:title:pan (instrument)",
+    "fr:title:carnaval de trinité-et-tobago",
+    "fr:title:carnaval de guadeloupe",
+    "fr:title:malavoi"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Steel_drum_tuning.jpg",
+    "title": "Steel_drum_tuning.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bob-Marley-in-Concert_Zurich_05-30-80.jpg",
+    "title": "Bob-Marley-in-Concert_Zurich_05-30-80.jpg"
+   }
+  }
+ ]
+}

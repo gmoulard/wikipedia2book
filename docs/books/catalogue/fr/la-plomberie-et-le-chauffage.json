@@ -1,0 +1,434 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-plomberie-et-le-chauffage",
+   "name": "La plomberie et le chauffage",
+   "book_title": "La plomberie et le chauffage",
+   "book_subtitle": "Réseaux de la maison",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Eau froide, eau chaude, évacuation et chaleur : tuyaux, robinets, chaudières, radiateurs et pompes à chaleur expliqués.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre explique les réseaux qui apportent l'eau et la chaleur dans un logement. Les articles ont été retenus pour comprendre les appareils, parler avec un artisan et repérer les risques. Les chapitres s'intitulent « L'eau dans la maison », « Tuyaux et appareils », « L'eau chaude et l'évacuation », « Produire la chaleur », « Diffuser et régler », « Confort et sécurité ».\n\nOn suit d'abord l'eau du compteur aux robinets, puis l'eau chaude et les eaux usées. Trois chapitres décrivent ensuite la production de chaleur, sa diffusion, son réglage et la sécurité, de l'isolation au ramonage. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes deux images viennent des articles sur la plomberie et le radiateur. La conclusion est le poème « Les Effarés » d'Arthur Rimbaud, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les règles et les aides changent : faites appel à un professionnel pour le gaz.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Effarés\n\nArthur Rimbaud\n\nNoirs dans la neige et dans la brume,\nAu grand soupirail qui s’allume,\n\nLeurs culs en rond\n\nÀ genoux, cinq petits, — misère ! —\nRegardent le boulanger faire\n\nLe lourd pain blond…\n\nIls voient le fort bras blanc qui tourne\nLa pâte grise, et qui l’enfourne\n\nDans un trou clair.\n\nIls écoutent le bon pain cuire.\nLe boulanger au gras sourire\n\nChante un vieil air.\n\nIls sont blottis, pas un ne bouge,\nAu souffle du soupirail rouge,\n\nChaud comme un sein.\n\nEt quand, pendant que minuit sonne,\nFaçonné, pétillant et jaune,\n\nOn sort le pain,\n\nQuand, sous les poutres enfumées,\nChantent les croûtes parfumées,\n\nEt les grillons,\n\nQuand ce trou chaud souffle la vie\nIls ont leur âme si ravie\n\nSous leurs haillons,\n\nIls se ressentent si bien vivre,\nLes pauvres petits pleins de givre !\n\n— Qu’ils sont là, tous,\n\nCollant leurs petits museaux roses\nAu grillage, chantant des choses,\n\nEntre les trous,\n\nMais bien bas, — comme une prière…\nRepliés vers cette lumière\n\nDu ciel rouvert,\n\nSi fort, qu’ils crèvent leur culotte,\nEt que leur lange blanc tremblotte\n\nAu vent d’hiver…\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Les_Effar%C3%A9s",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Plomberie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plomberie",
+     "selected": true
+    },
+    {
+     "title": "Eau potable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_potable",
+     "selected": true
+    },
+    {
+     "title": "Compteur d'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compteur_d%27eau",
+     "selected": true
+    },
+    {
+     "title": "Pression",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pression",
+     "selected": true
+    },
+    {
+     "title": "Coup de bélier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coup_de_b%C3%A9lier",
+     "selected": true
+    },
+    {
+     "title": "Calcaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calcaire",
+     "selected": true
+    },
+    {
+     "title": "Tuyau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tuyau",
+     "selected": true
+    },
+    {
+     "title": "Robinet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robinet",
+     "selected": true
+    },
+    {
+     "title": "Vanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vanne",
+     "selected": true
+    },
+    {
+     "title": "Siphon (tuyau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siphon_%28tuyau%29",
+     "selected": true
+    },
+    {
+     "title": "Chasse d'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasse_d%27eau",
+     "selected": true
+    },
+    {
+     "title": "Toilettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toilettes",
+     "selected": true
+    },
+    {
+     "title": "Raccord BSP",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raccord_BSP",
+     "selected": true
+    },
+    {
+     "title": "Chauffe-eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chauffe-eau",
+     "selected": true
+    },
+    {
+     "title": "Chauffe-eau solaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chauffe-eau_solaire",
+     "selected": true
+    },
+    {
+     "title": "Legionella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Legionella",
+     "selected": true
+    },
+    {
+     "title": "Assainissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assainissement",
+     "selected": true
+    },
+    {
+     "title": "Assainissement non collectif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assainissement_non_collectif",
+     "selected": true
+    },
+    {
+     "title": "Fosse septique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_septique",
+     "selected": true
+    },
+    {
+     "title": "Adoucissement de l'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adoucissement_de_l%27eau",
+     "selected": true
+    },
+    {
+     "title": "Chauffage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chauffage",
+     "selected": true
+    },
+    {
+     "title": "Chaudière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Chaudière à condensation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudi%C3%A8re_%C3%A0_condensation",
+     "selected": true
+    },
+    {
+     "title": "Poêle (chauffage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Po%C3%AAle_%28chauffage%29",
+     "selected": true
+    },
+    {
+     "title": "Pompe à chaleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_%C3%A0_chaleur",
+     "selected": true
+    },
+    {
+     "title": "Réseau de chaleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_chaleur",
+     "selected": true
+    },
+    {
+     "title": "Géothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9othermie",
+     "selected": true
+    },
+    {
+     "title": "Chauffage central",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chauffage_central",
+     "selected": true
+    },
+    {
+     "title": "Radiateur (échangeur de chaleur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiateur_%28%C3%A9changeur_de_chaleur%29",
+     "selected": true
+    },
+    {
+     "title": "Plancher chauffant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plancher_chauffant",
+     "selected": true
+    },
+    {
+     "title": "Vase d'expansion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vase_d%27expansion",
+     "selected": true
+    },
+    {
+     "title": "Thermostat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermostat",
+     "selected": true
+    },
+    {
+     "title": "Circulateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulateur",
+     "selected": true
+    },
+    {
+     "title": "Ventilation mécanique contrôlée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventilation_m%C3%A9canique_contr%C3%B4l%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Isolation thermique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isolation_thermique",
+     "selected": true
+    },
+    {
+     "title": "Confort thermique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confort_thermique",
+     "selected": true
+    },
+    {
+     "title": "Ramoneur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ramoneur",
+     "selected": true
+    },
+    {
+     "title": "Intoxication au monoxyde de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intoxication_au_monoxyde_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Plombier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plombier",
+     "selected": true
+    },
+    {
+     "title": "Chauffagiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chauffagiste",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'eau dans la maison",
+     "level": 1,
+     "article_keys": [
+      "fr:title:plomberie",
+      "fr:title:eau potable",
+      "fr:title:compteur d'eau",
+      "fr:title:pression",
+      "fr:title:coup de bélier",
+      "fr:title:calcaire"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Tuyaux et appareils",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tuyau",
+      "fr:title:robinet",
+      "fr:title:vanne",
+      "fr:title:siphon (tuyau)",
+      "fr:title:chasse d'eau",
+      "fr:title:toilettes",
+      "fr:title:raccord bsp"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "L'eau chaude et l'évacuation",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chauffe-eau",
+      "fr:title:chauffe-eau solaire",
+      "fr:title:legionella",
+      "fr:title:assainissement",
+      "fr:title:assainissement non collectif",
+      "fr:title:fosse septique",
+      "fr:title:adoucissement de l'eau"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Produire la chaleur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chauffage",
+      "fr:title:chaudière",
+      "fr:title:chaudière à condensation",
+      "fr:title:poêle (chauffage)",
+      "fr:title:pompe à chaleur",
+      "fr:title:réseau de chaleur",
+      "fr:title:géothermie"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Diffuser et régler",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chauffage central",
+      "fr:title:radiateur (échangeur de chaleur)",
+      "fr:title:plancher chauffant",
+      "fr:title:vase d'expansion",
+      "fr:title:thermostat",
+      "fr:title:circulateur",
+      "fr:title:ventilation mécanique contrôlée"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Confort et sécurité",
+     "level": 1,
+     "article_keys": [
+      "fr:title:isolation thermique",
+      "fr:title:confort thermique",
+      "fr:title:ramoneur",
+      "fr:title:intoxication au monoxyde de carbone",
+      "fr:title:plombier",
+      "fr:title:chauffagiste"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:plomberie",
+    "fr:title:eau potable",
+    "fr:title:compteur d'eau",
+    "fr:title:pression",
+    "fr:title:coup de bélier",
+    "fr:title:calcaire",
+    "fr:title:tuyau",
+    "fr:title:robinet",
+    "fr:title:vanne",
+    "fr:title:siphon (tuyau)",
+    "fr:title:chasse d'eau",
+    "fr:title:toilettes",
+    "fr:title:raccord bsp",
+    "fr:title:chauffe-eau",
+    "fr:title:chauffe-eau solaire",
+    "fr:title:legionella",
+    "fr:title:assainissement",
+    "fr:title:assainissement non collectif",
+    "fr:title:fosse septique",
+    "fr:title:adoucissement de l'eau",
+    "fr:title:chauffage",
+    "fr:title:chaudière",
+    "fr:title:chaudière à condensation",
+    "fr:title:poêle (chauffage)",
+    "fr:title:pompe à chaleur",
+    "fr:title:réseau de chaleur",
+    "fr:title:géothermie",
+    "fr:title:chauffage central",
+    "fr:title:radiateur (échangeur de chaleur)",
+    "fr:title:plancher chauffant",
+    "fr:title:vase d'expansion",
+    "fr:title:thermostat",
+    "fr:title:circulateur",
+    "fr:title:ventilation mécanique contrôlée",
+    "fr:title:isolation thermique",
+    "fr:title:confort thermique",
+    "fr:title:ramoneur",
+    "fr:title:intoxication au monoxyde de carbone",
+    "fr:title:plombier",
+    "fr:title:chauffagiste"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Robinetterie-outils.JPG",
+    "title": "Robinetterie-outils.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Household_radiator.jpg",
+    "title": "Household_radiator.jpg"
+   }
+  }
+ ]
+}

@@ -30,6 +30,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from hashlib import sha1
 from pathlib import Path
+from pprint import pformat
 from urllib.parse import quote, unquote
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -37,8 +38,13 @@ import community
 
 ROOT = Path(__file__).resolve().parents[2]
 LANGUAGES = ("fr", "en", "es", "it", "de")
+ADAPTED_LANGUAGES = ("pt", "nl", "tr", "zh", "ja", "ar", "fa", "ru", "pl", "id", "cs", "ko", "vi", "uk", "hu")
+ALL_LANGUAGES = LANGUAGES + ADAPTED_LANGUAGES
 MIN_LENGTH = 1200
 INTRODUCTION_WORDS = (300, 350)
+ADAPTED_WORDS = {"zh": (550, 900), "ja": (700, 1150), "vi": (280, 480)}
+VOLUME_LIMIT = 300
+TEXT_FIELDS = ("title", "subtitle", "note", "about", "plan", "pictures", "limits")
 USER_AGENT = "BookCatalogBuilder/1.0 (generic automated client) python-urllib"
 PUBLISHED = "https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2F"
 PENDING = "Reste à constater après publication sur `main` : **Open** charge chaque livre depuis le site."
@@ -93,10 +99,162 @@ FRAME = {
         "warning": "Die Auswahl ist nicht vollständig, und die Artikel wurden nicht von Anfang bis Ende gelesen. Die Wikipedia wird von Freiwilligen geschrieben: Prüfen Sie wichtige Angaben anhand der genannten Belege.",
         "adapt": "Das Buch anpassen\nÖffnen Sie es in Wikipedia2Book, um Artikel zu entfernen, hinzuzufügen oder zu verschieben, erzeugen Sie dann Ihr PDF und exportieren Sie die JSON-Datei. Die Texte stehen unter der Lizenz CC BY-SA 4.0; jedes Foto hat eine eigene Lizenz, angegeben auf seiner Dateiseite.",
     },
+    "pt": {
+        "author": "Gerado por Wikipedia2Book - MCP",
+        "choice": "Como foram escolhidos os artigos deste livro",
+        "content": "O que contém cada artigo\nCada artigo é o PDF oficial da Wikipédia, tal como está no dia em que o livro é gerado; duas cópias de datas diferentes podem, portanto, ser diferentes. O sumário leva à primeira página de cada artigo e as páginas são numeradas.",
+        "pictures": "As fotografias e o poema",
+        "limits": "Limites a conhecer",
+        "warning": "A seleção não é completa e os artigos não foram lidos do princípio ao fim. A Wikipédia é escrita por voluntários: confira nas referências citadas as informações importantes.",
+        "adapt": "Adaptar este livro\nAbra-o no Wikipedia2Book para retirar, acrescentar ou mover artigos, depois gere o PDF e exporte o ficheiro JSON para o conservar. Os textos estão sob a licença CC BY-SA 4.0; cada fotografia tem a sua própria licença, indicada na página do seu ficheiro.",
+        "source": "Fonte: ",
+    },
+    "nl": {
+        "author": "Gemaakt door Wikipedia2Book - MCP",
+        "choice": "Hoe de artikelen van dit boek zijn gekozen",
+        "content": "Wat elk artikel bevat\nElk artikel is de officiële pdf van Wikipedia, ongewijzigd zoals die is op de dag waarop u het boek maakt. Twee exemplaren van verschillende datums kunnen dus verschillen. De inhoudsopgave verwijst naar de eerste pagina van elk artikel en de pagina's zijn genummerd.",
+        "pictures": "De foto's en het gedicht",
+        "limits": "Beperkingen van de selectie",
+        "warning": "De selectie is niet volledig en de artikelen zijn niet van begin tot eind gelezen. Wikipedia wordt door vrijwilligers geschreven: controleer belangrijke informatie aan de hand van de vermelde bronnen.",
+        "adapt": "Dit boek aanpassen\nOpen het in Wikipedia2Book om artikelen te verwijderen, toe te voegen of te verplaatsen, maak daarna uw pdf en exporteer het JSON-bestand om het te bewaren. De teksten vallen onder de licentie CC BY-SA 4.0; elke foto heeft een eigen licentie, vermeld op de bestandspagina.",
+        "source": "Bron: ",
+    },
+    "tr": {
+        "author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+        "choice": "Bu kitabın maddeleri nasıl seçildi",
+        "content": "Her maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.",
+        "pictures": "Fotoğraflar ve şiir",
+        "limits": "Bilinmesi gereken sınırlar",
+        "warning": "Seçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın.",
+        "adapt": "Bu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+        "source": "Kaynak: ",
+    },
+    "zh": {
+        "author": "由 Wikipedia2Book - MCP 生成",
+        "choice": "本书条目的选择方式",
+        "content": "每篇条目的内容\n每篇条目都是维基百科的官方 PDF，与您生成本书当天的内容完全一致，因此不同日期生成的两本书可能有所不同。目录指向每篇条目的第一页，各页均有页码。",
+        "pictures": "照片与诗歌",
+        "limits": "需要了解的局限",
+        "warning": "所选条目并不完整，也没有逐篇从头到尾审读。维基百科由志愿者撰写：对您重要的信息，请依据条目所列的参考资料加以核实。",
+        "adapt": "修改本书\n在 Wikipedia2Book 中打开本书，可以删除、添加或移动条目，然后生成 PDF，并导出 JSON 文件加以保存。条目文字采用 CC BY-SA 4.0 许可协议；每张照片各有其许可协议，见其文件页面。",
+        "source": "来源：",
+    },
+    "ja": {
+        "author": "Wikipedia2Book - MCP により作成",
+        "choice": "この本の記事の選び方",
+        "content": "各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。",
+        "pictures": "写真と詩",
+        "limits": "知っておきたい限界",
+        "warning": "記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。",
+        "adapt": "この本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+        "source": "出典：",
+    },
+    "ar": {
+        "author": "أُنشئ بواسطة Wikipedia2Book - MCP",
+        "choice": "كيف اختيرت مقالات هذا الكتاب",
+        "content": "محتوى كل مقالة\nكل مقالة هي ملف PDF الرسمي من ويكيبيديا كما هو في يوم إنشاء الكتاب، ولذلك قد تختلف نسختان أُنشئتا في تاريخين مختلفين. يقود جدول المحتويات إلى الصفحة الأولى من كل مقالة، والصفحات مرقمة.",
+        "pictures": "الصور والقصيدة",
+        "limits": "حدود ينبغي معرفتها",
+        "warning": "هذه المجموعة ليست كاملة، ولم تُقرأ المقالات من أولها إلى آخرها. يكتب ويكيبيديا متطوعون: تحقق من المعلومات المهمة لك بالرجوع إلى المصادر المذكورة.",
+        "adapt": "تعديل هذا الكتاب\nافتحه في Wikipedia2Book لحذف مقالات أو إضافتها أو نقلها، ثم أنشئ ملف PDF وصدّر ملف JSON للاحتفاظ به. نصوص المقالات منشورة برخصة CC BY-SA 4.0، ولكل صورة رخصتها الخاصة المبينة في صفحة ملفها.",
+        "source": "المصدر: ",
+    },
+    "fa": {
+        "author": "ساخته‌شده با Wikipedia2Book - MCP",
+        "choice": "مقاله‌های این کتاب چگونه انتخاب شده‌اند",
+        "content": "محتوای هر مقاله\nهر مقاله همان فایل رسمی PDF ویکی‌پدیا در روز ساخت کتاب است؛ بنابراین دو نسخه با تاریخ‌های متفاوت ممکن است با هم فرق داشته باشند. فهرست مطالب به صفحهٔ نخست هر مقاله می‌رسد و صفحه‌ها شماره‌گذاری شده‌اند.",
+        "pictures": "عکس‌ها و شعر",
+        "limits": "محدودیت‌هایی که باید بدانید",
+        "warning": "این گزیده کامل نیست و مقاله‌ها از آغاز تا پایان خوانده نشده‌اند. ویکی‌پدیا را داوطلبان می‌نویسند: اطلاعاتی را که برایتان مهم است با منابع ذکرشده بسنجید.",
+        "adapt": "تغییر دادن این کتاب\nآن را در Wikipedia2Book باز کنید تا مقاله‌ها را حذف، اضافه یا جابه‌جا کنید؛ سپس PDF خود را بسازید و برای نگهداری، فایل JSON را برون‌بری کنید. متن مقاله‌ها با مجوز CC BY-SA 4.0 منتشر شده است و هر عکس مجوز خود را دارد که در صفحهٔ پرونده‌اش آمده است.",
+        "source": "منبع: ",
+    },
+    "ru": {
+        "author": "Создано с помощью Wikipedia2Book - MCP",
+        "choice": "Как отобраны статьи этой книги",
+        "content": "Что содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.",
+        "pictures": "Фотографии и стихотворение",
+        "limits": "Что следует учитывать",
+        "warning": "Подборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам.",
+        "adapt": "Как изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+        "source": "Источник: ",
+    },
+    "pl": {
+        "author": "Wygenerowano przez Wikipedia2Book - MCP",
+        "choice": "Jak wybrano artykuły do tej książki",
+        "content": "Co zawiera każdy artykuł\nKażdy artykuł to oficjalny plik PDF Wikipedii, bez zmian, w postaci z dnia wygenerowania książki, dlatego dwa egzemplarze z różnych dni mogą się różnić. Spis treści prowadzi do pierwszej strony każdego artykułu, a strony są numerowane.",
+        "pictures": "Zdjęcia i wiersz",
+        "limits": "O czym warto pamiętać",
+        "warning": "Wybór nie jest pełny, a artykuły nie zostały przeczytane od początku do końca. Wikipedię piszą wolontariusze: ważne dla siebie informacje sprawdzaj w podanych źródłach.",
+        "adapt": "Jak zmienić tę książkę\nOtwórz ją w Wikipedia2Book, aby usunąć, dodać lub przenieść artykuły, a następnie wygeneruj plik PDF i wyeksportuj plik JSON, aby ją zachować. Teksty artykułów są dostępne na licencji CC BY-SA 4.0; każde zdjęcie ma własną licencję, podaną na stronie pliku.",
+        "source": "Źródło: ",
+    },
+    "id": {
+        "author": "Dibuat oleh Wikipedia2Book - MCP",
+        "choice": "Cara memilih artikel dalam buku ini",
+        "content": "Isi setiap artikel\nSetiap artikel adalah PDF resmi Wikipedia, apa adanya pada hari Anda membuat buku ini, sehingga dua salinan dari tanggal yang berbeda dapat berbeda isinya. Daftar isi mengarah ke halaman pertama setiap artikel, dan halaman-halamannya diberi nomor.",
+        "pictures": "Foto dan puisi",
+        "limits": "Batasan yang perlu diketahui",
+        "warning": "Pilihan ini tidak lengkap dan artikelnya belum dibaca dari awal sampai akhir. Wikipedia ditulis oleh sukarelawan: periksalah informasi yang penting bagi Anda pada rujukan yang dicantumkan.",
+        "adapt": "Mengubah buku ini\nBukalah di Wikipedia2Book untuk menghapus, menambah, atau memindahkan artikel, lalu buat PDF Anda dan ekspor berkas JSON untuk menyimpannya. Teks artikel berada di bawah lisensi CC BY-SA 4.0; setiap foto memiliki lisensi sendiri yang tercantum di halaman berkasnya.",
+        "source": "Sumber: ",
+    },
+    "cs": {
+        "author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+        "choice": "Jak byly vybrány články této knihy",
+        "content": "Co obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.",
+        "pictures": "Fotografie a báseň",
+        "limits": "Na co pamatovat",
+        "warning": "Výběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích.",
+        "adapt": "Jak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+        "source": "Zdroj: ",
+    },
+    "ko": {
+        "author": "Wikipedia2Book - MCP로 생성",
+        "choice": "이 책의 문서를 고른 방법",
+        "content": "각 문서의 내용\n각 문서는 책을 만든 날의 위키백과 공식 PDF를 그대로 담은 것입니다. 따라서 서로 다른 날짜에 만든 두 권은 내용이 다를 수 있습니다. 차례는 각 문서의 첫 쪽으로 연결되며, 쪽마다 번호가 매겨져 있습니다.",
+        "pictures": "사진과 시",
+        "limits": "알아 둘 한계",
+        "warning": "이 선집은 완전하지 않으며, 문서를 처음부터 끝까지 검토하지 않았습니다. 위키백과는 자원봉사자가 작성합니다. 중요한 정보는 문서에 제시된 출처에서 확인하십시오.",
+        "adapt": "이 책 고치기\nWikipedia2Book에서 책을 열어 문서를 빼거나 더하거나 옮긴 뒤 PDF를 만들고, 보관하려면 JSON 파일을 내보내십시오. 문서의 글은 CC BY-SA 4.0 라이선스를 따르며, 사진마다 파일 문서에 표시된 별도의 라이선스가 있습니다.",
+        "source": "출처: ",
+    },
+    "vi": {
+        "author": "Tạo bởi Wikipedia2Book - MCP",
+        "choice": "Các bài viết trong sách được chọn như thế nào",
+        "content": "Nội dung của mỗi bài viết\nMỗi bài viết là bản PDF chính thức của Wikipedia, giữ nguyên như trong ngày bạn tạo sách, vì vậy hai bản tạo vào những ngày khác nhau có thể khác nhau. Mục lục dẫn đến trang đầu của mỗi bài viết và các trang đều được đánh số.",
+        "pictures": "Ảnh và bài thơ",
+        "limits": "Những giới hạn cần biết",
+        "warning": "Tuyển chọn này không đầy đủ và các bài viết chưa được đọc từ đầu đến cuối. Wikipedia do các tình nguyện viên viết: hãy kiểm tra những thông tin quan trọng với bạn qua các nguồn được dẫn.",
+        "adapt": "Chỉnh sửa cuốn sách này\nHãy mở sách trong Wikipedia2Book để bớt, thêm hoặc di chuyển bài viết, sau đó tạo tệp PDF và xuất tệp JSON để lưu lại. Văn bản của các bài viết theo giấy phép CC BY-SA 4.0; mỗi ảnh có giấy phép riêng, ghi trên trang tập tin của ảnh.",
+        "source": "Nguồn: ",
+    },
+    "uk": {
+        "author": "Створено за допомогою Wikipedia2Book - MCP",
+        "choice": "Як відібрано статті цієї книги",
+        "content": "Що містить кожна стаття\nКожна стаття — це офіційний PDF Вікіпедії без змін, у тому вигляді, який вона має в день створення книги, тому два примірники з різними датами можуть відрізнятися. Зміст веде на першу сторінку кожної статті, сторінки пронумеровано.",
+        "pictures": "Світлини та вірш",
+        "limits": "Що слід мати на увазі",
+        "warning": "Добірка неповна, і статті не було прочитано від початку до кінця. Вікіпедію пишуть добровольці: перевіряйте важливі для вас відомості за вказаними джерелами.",
+        "adapt": "Як змінити цю книгу\nВідкрийте її у Wikipedia2Book, щоб вилучити, додати або перемістити статті, потім створіть PDF і експортуйте файл JSON, щоб її зберегти. Тексти статей поширюються за ліцензією CC BY-SA 4.0; кожна світлина має власну ліцензію, зазначену на сторінці файлу.",
+        "source": "Джерело: ",
+    },
+    "hu": {
+        "author": "Készült a Wikipedia2Book - MCP segítségével",
+        "choice": "Hogyan választottuk ki a könyv szócikkeit",
+        "content": "Mit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.",
+        "pictures": "A fényképek és a vers",
+        "limits": "Amit érdemes tudni",
+        "warning": "A válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban.",
+        "adapt": "A könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+        "source": "Forrás: ",
+    },
 }
 
 
 def split(text):
+    if isinstance(text, list):
+        return text
     return [title.strip() for title in text.replace("\n", " ").split(";") if title.strip()]
 
 
@@ -110,9 +268,10 @@ class Book:
         self.root = Path(root)
         self.books = self.root / "docs" / "books"
         self.chapters = [split(chapter) for chapter in self.data["chapters"]]
-        self.languages = [language for language in LANGUAGES if self.data["languages"].get(language)]
-        if not self.languages or set(self.data["languages"]) - set(LANGUAGES):
-            raise SystemExit("languages : au moins une langue parmi " + ", ".join(LANGUAGES))
+        self.languages = [language for language in ALL_LANGUAGES if self.data["languages"].get(language)]
+        if not self.languages or set(self.data["languages"]) - set(ALL_LANGUAGES):
+            raise SystemExit("languages : au moins une langue parmi " + ", ".join(ALL_LANGUAGES))
+        self.titles = self.data.get("titles", "en")
         self.work = self.path.parent
         self.resolved_path = self.path.with_suffix(".resolved.json")
 
@@ -134,7 +293,10 @@ class Book:
         return self.books / f"{self.data['theme']}{'' if language == 'en' else '.' + language}.md"
 
     def portal(self, language):
-        return self.books / ("README.md" if language == "en" else f"books.{language}.md")
+        path = self.books / ("README.md" if language == "en" else f"books.{language}.md")
+        if not path.exists() or language in ADAPTED_LANGUAGES and language not in community.TEXTS:
+            raise SystemExit(f"{language} : pas de portail docs/books/{path.name}, à créer avant tout livre (bloc de la langue dans TEXTS de community.py)")
+        return path
 
     def resolved(self):
         return json.loads(self.resolved_path.read_text(encoding="utf-8"))
@@ -144,6 +306,7 @@ class Wiki:
     def __init__(self, cache):
         self.cache = Path(cache)
         self.cache.mkdir(parents=True, exist_ok=True)
+        self.requests = 0
 
     def get(self, host, **parameters):
         query = urllib.parse.urlencode({**parameters, "format": "json", "formatversion": 2, "maxlag": 5})
@@ -151,6 +314,7 @@ class Wiki:
         if path.exists():
             return json.loads(path.read_text(encoding="utf-8"))
         for _ in range(12):
+            self.requests += 1
             request = urllib.request.Request(f"https://{host}/w/api.php?{query}", headers={"User-Agent": USER_AGENT})
             try:
                 with urllib.request.urlopen(request, timeout=60) as response:
@@ -212,7 +376,7 @@ class Wiki:
     def sitelinks(self, items):
         links = {}
         items = sorted(items)
-        sites = [language + "wiki" for language in LANGUAGES]
+        sites = [language + "wiki" for language in ALL_LANGUAGES]
         for start in range(0, len(items), 50):
             answer = self.get(
                 "www.wikidata.org", action="wbgetentities", ids="|".join(items[start:start + 50]),
@@ -225,20 +389,20 @@ class Wiki:
 
 
 def resolve(book):
-    wiki = Wiki(book.work / "cache")
-    english = wiki.articles("en", {title for chapter in book.chapters for title in chapter})
-    links = wiki.sitelinks({row["item"] for row in english.values() if row["item"] and not row["disambiguation"]})
-    names = {title: links.get(row["item"], {}) for title, row in english.items()}
+    wiki, pivot = Wiki(book.work / "cache"), book.titles
+    listed = wiki.articles(pivot, {title for chapter in book.chapters for title in chapter})
+    links = wiki.sitelinks({row["item"] for row in listed.values() if row["item"] and not row["disambiguation"]})
+    names = {title: links.get(row["item"], {}) for title, row in listed.items()}
 
     def one(language):
         extra = {title for titles in book.extra_titles(language).values() for title in titles}
         wanted = extra | {name[language] for name in names.values() if language in name}
         return wiki.articles(language, wanted) if wanted else {}
 
-    others = [language for language in book.languages if language != "en"]
+    others = [language for language in book.languages if language != pivot]
     with ThreadPoolExecutor(len(others) or 1) as pool:
         articles = dict(zip(others, pool.map(one, others)))
-    articles["en"] = {**english, **one("en")} if book.extra_titles("en") else english
+    articles[pivot] = {**listed, **one(pivot)} if book.extra_titles(pivot) else listed
     book.resolved_path.write_text(
         json.dumps({"names": names, "articles": articles}, ensure_ascii=False, indent=1), encoding="utf-8"
     )
@@ -247,6 +411,81 @@ def resolve(book):
         print(language, sum(map(len, chapters)), [len(chapter) for chapter in chapters])
         for title, reason in refused:
             print("   ", title, ":", reason)
+
+
+def adapt(source, path, language, root=ROOT):
+    from arrange import ExistingBook
+
+    root, path = Path(root), Path(path).resolve()
+    model = ExistingBook(source)
+    if model.language != "fr" or language == "fr":
+        raise SystemExit("adapt part d'un livre français vers une autre langue")
+    if path.exists():
+        raise SystemExit(f"{path} existe déjà")
+    page = "README.md" if language == "en" else f"books.{language}.md"
+    if not (root / "docs" / "books" / page).exists():
+        raise SystemExit(f"{language} : pas de portail docs/books/{page}, à créer avant tout livre")
+    address = model.path.relative_to((root / "docs" / "books").resolve()).as_posix()
+    themes = [
+        theme for theme in re.findall(r'<a href="([a-z0-9-]+)\.html">', (root / "docs/books/books.fr.md").read_text(encoding="utf-8"))
+        if f'href="{address}"' in (root / "docs/books" / f"{theme}.fr.md").read_text(encoding="utf-8")
+    ]
+    if not themes:
+        raise SystemExit(f"{address} : absent des pages de thème françaises")
+    if (root / "docs/books/catalogue" / language / f"{model.path.stem}.yaml").exists():
+        raise SystemExit(f"{language} : le livre {model.path.stem} existe déjà, il n'est pas remplacé")
+    wiki, titles = Wiki(path.parent / "cache"), model.titles()
+    french = wiki.articles("fr", set(titles))
+    links = wiki.sitelinks({row["item"] for row in french.values() if row["item"] and not row["disambiguation"]})
+    names = {title: links.get(row["item"], {}).get(language) for title, row in french.items()}
+    rows = wiki.articles(language, {name for name in names.values() if name})
+    chapters, seen, missing, refused = [], set(), [], []
+    for chapter, listed in model.chapters():
+        kept = []
+        for title in listed:
+            name = names[title]
+            reason = refusal(rows.get(name)) if name else ""
+            if not name:
+                missing.append(title)
+            elif reason:
+                refused.append(f"{name} ({reason})")
+            elif rows[name]["title"] not in seen:
+                seen.add(rows[name]["title"])
+                kept.append(rows[name]["title"])
+        if kept:
+            chapters.append((chapter, kept))
+    if not 1 <= len(seen) <= VOLUME_LIMIT:
+        raise SystemExit(f"{len(seen)} articles en {language} : il en faut de 1 à {VOLUME_LIMIT}, choisir un autre livre")
+    photos = [unquote(model.summary[key].split("Fichier:", 1)[1]).replace("_", " ") for key in ("cover_photo", "back_photo")]
+    definition = {
+        "source": address,
+        "theme": themes[0],
+        "cover": photos[0],
+        "back": photos[1],
+        "titles": language,
+        "chapters": [kept for _, kept in chapters],
+        "french": {
+            "title": model.summary["title"], "subtitle": model.volumes[0].get("subtitle", ""),
+            "note": model.summary["cover_note"], "chapters": [chapter for chapter, _ in chapters],
+        },
+        "languages": {language: {
+            **dict.fromkeys(TEXT_FIELDS, ""), "slug": model.path.stem, "chapters": [""] * len(chapters),
+            "poem": {"page": "", "title": "", "start": ""},
+        }},
+    }
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("BOOK = " + pformat(definition, sort_dicts=False, width=140) + "\n", encoding="utf-8")
+    # NE PAS garder les lignes refusées : une redirection vers une section de l'article porte le même titre que lui et le ferait écarter.
+    checked = {row["title"]: row for row in rows.values() if not refusal(row)}
+    path.with_suffix(".resolved.json").write_text(
+        json.dumps({"names": {}, "articles": {language: checked}}, ensure_ascii=False, indent=1), encoding="utf-8"
+    )
+    print(f"{path} : {len(seen)} articles sur {len(titles)}, thème {themes[0]}, {wiki.requests} requête(s)")
+    for chapter, kept in chapters:
+        print(f"   {len(kept)} {chapter}")
+    print(f"sans article en {language} :", len(missing), "; écartés :", ", ".join(refused) or "aucun")
+    if any(re.match(r"L['’]essentiel|[A-Z] ?[-–à] ?[A-Z]$", chapter) for chapter, _ in chapters) or len(chapters) == 1:
+        print("livre français sans plan de lecture : chapitres à refaire, ou choisir un livre déjà rangé")
 
 
 def refusal(row):
@@ -269,7 +508,7 @@ def select(book, language):
     for number, titles in enumerate(book.chapters, 1):
         chapter = []
         native = extra.get(number, [])
-        for title, name in [(t, t if language == "en" else names.get(t, {}).get(language)) for t in titles] + [(t, t) for t in native]:
+        for title, name in [(t, t if language == book.titles else names.get(t, {}).get(language)) for t in titles] + [(t, t) for t in native]:
             row = articles.get(name) if name else None
             reason = refusal(row)
             if reason:
@@ -287,6 +526,15 @@ def introduction(book, language):
         f"{frame['choice']}\n{text['about']}\n\n{text['plan']}\n\n{frame['content']}\n\n"
         f"{frame['pictures']}\n{text['pictures']}\n\n{frame['limits']}\n{frame['warning']} {text['limits']}\n\n{frame['adapt']}"
     )
+
+
+def introduction_size(language, text):
+    if language in ("zh", "ja"):
+        size = len(re.sub(r"\s", "", text))
+    else:
+        size = len(text.split())
+    least, most = INTRODUCTION_WORDS if language in LANGUAGES else ADAPTED_WORDS.get(language, (200, 350))
+    return size, least <= size <= most
 
 
 def poem_text(page_html):
@@ -349,7 +597,7 @@ def poem(book, language, raw=False):
     if "§" in text:
         raise SystemExit(f"{language} : marque de page restée dans le poème")
     source = f"https://{language}.wikisource.org/wiki/" + quote(page.replace(" ", "_"), safe="/'()")
-    return f"{definition['title']}\n\n{text}\n\nSource : Wikisource, {source}"
+    return f"{definition['title']}\n\n{text}\n\n{FRAME[language].get('source', 'Source : ')}Wikisource, {source}"
 
 
 def file_page(name):
@@ -455,8 +703,18 @@ COUNT_WORDS = {
 }
 
 
+VOLUMES = {
+    "pt": ("volume", "volumes"), "nl": ("deel", "delen"), "tr": ("cilt",), "zh": ("卷",), "ja": ("巻",), "ar": ("مجلد", "مجلدات"),
+    "fa": ("جلد",), "ru": ("том", "тома", "томов"), "pl": ("tom", "tomy", "tomów"), "id": ("jilid",), "cs": ("svazek", "svazky", "svazků"),
+    "ko": ("권",), "vi": ("tập",), "uk": ("том", "томи", "томів"), "hu": ("kötet",),
+}
+
+
 def count_line(language, articles, volumes):
-    text = " · ".join(f"{number} {forms[number > 1]}" for number, forms in zip((articles, volumes), COUNT_WORDS[language]))
+    if language in COUNT_WORDS:
+        text = " · ".join(f"{number} {forms[number > 1]}" for number, forms in zip((articles, volumes), COUNT_WORDS[language]))
+    else:
+        text = f"{community.counted(language, 'articles', articles)} · {volumes} {community.form(language, VOLUMES[language], volumes)}"
     return f'<p class="note count">{text}</p>'
 
 
@@ -468,8 +726,9 @@ def wikibook_line(language, title):
     page = json.loads(WIKIBOOKS.read_text(encoding="utf-8")).get(language, {}).get(title)
     if not page:
         return ""
+    label = WIKIBOOK_LABELS.get(language) or f"{community.TEXTS[language]['wikibooks']}: "
     address = f"https://{language}.wikibooks.org/wiki/" + quote(page.replace(" ", "_"), safe="/()")
-    return f'<p class="note wikibook">{WIKIBOOK_LABELS[language]}<a href="{address}">{html.escape(page)}</a></p>'
+    return f'<p class="note wikibook">{label}<a href="{address}">{html.escape(page)}</a></p>'
 
 
 def card(language, slug, details, cover, open_label, articles):
@@ -490,7 +749,14 @@ def book_total(folder, language, portal):
     return len({address for page in pages for address in re.findall(r'<div class="card"><a href="([^"]*)"', page)})
 
 
-def set_portal_counts(portal, theme, count, total):
+def set_portal_counts(portal, theme, count, total, language):
+    if language in ADAPTED_LANGUAGES:
+        shown, books = community.counted(language, "books", count), community.counted(language, "books", total)
+        portal, changed = re.subn(rf'(<a href="{re.escape(theme)}\.html">.*?</a><p>)\d+ [^<]*', rf"\g<1>{shown}", portal)
+        portal, stated = re.subn(r"\*\*\d+ [^*]+\*\*", f"**{books}**", portal, count=1)
+        if changed != 1 or stated != 1:
+            raise SystemExit(f"compteur du thème {theme} ou total des livres introuvable sur le portail {language}")
+        return portal
     portal, changed = re.subn(rf'(<a href="{re.escape(theme)}\.html">.*?</a><p>)\d+( )', rf"\g<1>{count}\g<2>", portal)
     if changed != 1:
         raise SystemExit(f"compteur du thème {theme} introuvable sur le portail")
@@ -502,17 +768,41 @@ def set_portal_counts(portal, theme, count, total):
     return portal
 
 
+def add_card(page, new_card, address, language):
+    rows = page.splitlines(keepends=True)
+    mine = [n for n, row in enumerate(rows) if address in row]
+    if mine:
+        rows[mine[0]] = new_card
+    elif '<div class="grid">\n' in rows:
+        rows.insert(rows.index("</div>\n", rows.index('<div class="grid">\n')), new_card)
+    else:
+        words = community.TEXTS[language]
+        page = page.replace(f"{words['soon']}\n\n", "")
+        photos = [n for n, row in enumerate(page.splitlines()) if row.startswith(words["photos"])]
+        if not photos:
+            raise SystemExit(f"{language} : ligne « {words['photos']} » introuvable sur la page de thème")
+        rows = page.splitlines(keepends=True)
+        rows[photos[-1]:photos[-1]] = ['<div class="grid">\n', new_card, "</div>\n", "\n"]
+    return "".join(rows)
+
+
 def build(book):
     theme, cover, back = (book.data[key] for key in ("theme", "cover", "back"))
+    for language in book.languages:
+        text = book.language(language)
+        book.portal(language)
+        empty = [key for key in TEXT_FIELDS if not text.get(key)] + ["chapters"] * (not all(text["chapters"]))
+        if empty:
+            raise SystemExit(f"{language} : textes à compléter ({', '.join(empty)})")
     for language in book.languages:
         text = book.language(language)
         chapters, _ = select(book, language)
         if len(chapters) != len(text["chapters"]) or not all(chapters):
             raise SystemExit(f"{language} : chapitre vide ou sans titre")
         intro = introduction(book, language)
-        words = len(intro.split())
-        if not INTRODUCTION_WORDS[0] <= words <= INTRODUCTION_WORDS[1]:
-            raise SystemExit(f"{language} : introduction de {words} mots")
+        words, fits = introduction_size(language, intro)
+        if not fits:
+            raise SystemExit(f"{language} : introduction de {words} {'caractères' if language in ('zh', 'ja') else 'mots'}")
         theme_path, portal_path = book.theme_page(language), book.portal(language)
         page = theme_path.read_text(encoding="utf-8")
         details = {
@@ -528,23 +818,19 @@ def build(book):
         if json_path.exists() and f'catalogue/{language}/{text["slug"]}.yaml' not in page:
             raise SystemExit(f"{language} : {json_path.name} appartient déjà à un autre thème")
         workspace, summary = render(language, text["slug"], details, list(zip(text["chapters"], chapters)), cover, back)
+        json_path.parent.mkdir(parents=True, exist_ok=True)
         json_path.write_text(workspace, encoding="utf-8")
         yaml_path.write_text(summary, encoding="utf-8")
-        label = re.search(r'class="open" href="[^"]*">([^<]*)<', page)[1]
+        label = re.search(r'class="open" href="[^"]*">([^<]*)<', page)
+        label = label[1] if label else community.TEXTS[language]["open"]
         new_card = card(language, text["slug"], details, cover, label, sum(map(len, chapters)))
-        rows = page.splitlines(keepends=True)
-        mine = [n for n, row in enumerate(rows) if f"{PUBLISHED}{language}%2F{text['slug']}.json" in row]
-        if mine:
-            rows[mine[0]] = new_card
-        else:
-            rows.insert(rows.index("</div>\n", rows.index('<div class="grid">\n')), new_card)
-        page = "".join(rows)
+        page = add_card(page, new_card, f"{PUBLISHED}{language}%2F{text['slug']}.json", language)
         theme_path.write_text(page, encoding="utf-8")
         portal = portal_path.read_text(encoding="utf-8")
-        portal = set_portal_counts(portal, theme, page.count('<div class="card">'), book_total(book.books, language, portal))
+        portal = set_portal_counts(portal, theme, page.count('<div class="card">'), book_total(book.books, language, portal), language)
         portal_path.write_text(portal, encoding="utf-8")
-        print(language, text["slug"], sum(map(len, chapters)), "articles, introduction de", words, "mots")
-    community.apply(book.books)
+        print(language, text["slug"], sum(map(len, chapters)), "articles, introduction de", words, "caractères" if language in ("zh", "ja") else "mots")
+    community.apply(book.books, book.languages)
 
 
 def check(book):
@@ -638,11 +924,16 @@ def close(book):
 
 def main():
     parser = argparse.ArgumentParser(description="Livres de docs/books : un fichier de définition par livre, hors du dépôt.")
-    parser.add_argument("command", choices=("resolve", "poem", "build", "check", "open", "live", "close"))
+    parser.add_argument("command", choices=("adapt", "resolve", "poem", "build", "check", "open", "live", "close"))
     parser.add_argument("definition")
-    parser.add_argument("--language", choices=LANGUAGES)
+    parser.add_argument("--language", choices=ALL_LANGUAGES)
+    parser.add_argument("--source", help="livre français (YAML) à adapter, pour adapt")
     parser.add_argument("--root", default=ROOT)
     arguments = parser.parse_args()
+    if arguments.command == "adapt":
+        if not arguments.source or not arguments.language:
+            parser.error("adapt demande --source et --language")
+        return adapt(arguments.source, arguments.definition, arguments.language, arguments.root)
     book = Book(arguments.definition, arguments.root)
     if arguments.command == "poem":
         for language in [arguments.language] if arguments.language else book.languages:

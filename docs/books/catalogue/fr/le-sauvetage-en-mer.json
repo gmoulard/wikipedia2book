@@ -1,0 +1,391 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-sauvetage-en-mer",
+   "name": "Le sauvetage en mer",
+   "book_title": "Le sauvetage en mer",
+   "book_subtitle": "La SNSM et les secours",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Quand un appel de détresse arrive, des sauveteurs partent. Leur histoire, leurs moyens, les gestes de survie et les signaux qui donnent l'alerte.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre rend compte du sauvetage des personnes en mer. Les articles ont été choisis pour les organisations, l'histoire, les moyens d'intervention, la survie et les alertes.\n\nIl commence par la SNSM et les services voisins en France et à l'étranger, puis remonte aux sociétés de sauveteurs d'autrefois et à la figure de Grace Darling. Viennent les navires et les hélicoptères, les équipements qui aident à survivre, enfin les signaux de détresse et les règles internationales.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes deux photos montrent des embarcations de la SNSM. La conclusion est le sonnet « Maris Stella » de José-Maria de Heredia, pris sur Wikisource : des femmes y prient pour les marins en péril.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre ne remplace pas une formation aux premiers secours. En mer, l'alerte passe par le CROSS. Les articles viennent de Wikipédia : leur qualité varie d'une page à l'autre et certains sont courts. Chaque page garde son texte, ses images et ses références, ce qui permet de vérifier une information ou de poursuivre la lecture.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Maris Stella — José-Maria de Heredia\n\nSous les coiffes de lin, toutes, croisant leurs bras\nVêtus de laine rude ou de mince percale,\nLes femmes, à genoux sur le roc de la cale,\nRegardent l’Océan blanchir l’île de Batz.\n\nLes hommes, pères, fils, maris, amants, là-bas,\nAvec ceux de Paimpol, d’Audierne et de Cancale,\nVers le Nord, sont partis pour la lointaine escale.\nQue de hardis pêcheurs qui ne reviendront pas !\n\nPar-dessus la rumeur de la mer et des côtes\nLe chant plaintif s’élève, invoquant à voix hautes\nL’Étoile sainte, espoir des marins en péril ;\n\nEt l’Angélus, courbant tous ces fronts noirs de hâle,\nDes clochers de Roscoff à ceux de Sybiril\nS’envole, tinte et meurt dans le ciel rose et pâle.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Maris_Stella",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Recherche et sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recherche_et_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Société nationale de sauvetage en mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_nationale_de_sauvetage_en_mer",
+     "selected": true
+    },
+    {
+     "title": "Maître-nageur sauveteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre-nageur_sauveteur",
+     "selected": true
+    },
+    {
+     "title": "Centre régional opérationnel de surveillance et de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_r%C3%A9gional_op%C3%A9rationnel_de_surveillance_et_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Royal National Lifeboat Institution",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royal_National_Lifeboat_Institution",
+     "selected": true
+    },
+    {
+     "title": "Garde-côtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garde-c%C3%B4tes",
+     "selected": true
+    },
+    {
+     "title": "United States Coast Guard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/United_States_Coast_Guard",
+     "selected": true
+    },
+    {
+     "title": "Société centrale de sauvetage des naufragés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_centrale_de_sauvetage_des_naufrag%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Hospitaliers-Sauveteurs bretons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hospitaliers-Sauveteurs_bretons",
+     "selected": true
+    },
+    {
+     "title": "Grace Darling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grace_Darling",
+     "selected": true
+    },
+    {
+     "title": "Touline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touline",
+     "selected": true
+    },
+    {
+     "title": "Phare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phare",
+     "selected": true
+    },
+    {
+     "title": "Canot de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canot_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Vedette côtière de surveillance maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vedette_c%C3%B4ti%C3%A8re_de_surveillance_maritime",
+     "selected": true
+    },
+    {
+     "title": "Sikorsky S-61",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sikorsky_S-61",
+     "selected": true
+    },
+    {
+     "title": "Hélitreuillage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9litreuillage",
+     "selected": true
+    },
+    {
+     "title": "Abeille Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abeille_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Abeille Flandre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abeille_Flandre",
+     "selected": true
+    },
+    {
+     "title": "Abeille Bourbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abeille_Bourbon",
+     "selected": true
+    },
+    {
+     "title": "Motomarine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Motomarine",
+     "selected": true
+    },
+    {
+     "title": "Gilet de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilet_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Radeau de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radeau_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Bouée de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bou%C3%A9e_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Combinaison de survie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combinaison_de_survie",
+     "selected": true
+    },
+    {
+     "title": "Signal de détresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Signal_de_d%C3%A9tresse",
+     "selected": true
+    },
+    {
+     "title": "Radiobalise de localisation des sinistres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiobalise_de_localisation_des_sinistres",
+     "selected": true
+    },
+    {
+     "title": "Hypothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Noyade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyade",
+     "selected": true
+    },
+    {
+     "title": "Réanimation cardiopulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9animation_cardiopulmonaire",
+     "selected": true
+    },
+    {
+     "title": "SOS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SOS",
+     "selected": true
+    },
+    {
+     "title": "Mayday",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mayday",
+     "selected": true
+    },
+    {
+     "title": "Système mondial de détresse et de sécurité en mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_mondial_de_d%C3%A9tresse_et_de_s%C3%A9curit%C3%A9_en_mer",
+     "selected": true
+    },
+    {
+     "title": "Système d'identification automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27identification_automatique",
+     "selected": true
+    },
+    {
+     "title": "Cospas-Sarsat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cospas-Sarsat",
+     "selected": true
+    },
+    {
+     "title": "SOLAS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SOLAS",
+     "selected": true
+    },
+    {
+     "title": "Naufrage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naufrage",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Secourir en mer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:recherche et sauvetage",
+      "fr:title:société nationale de sauvetage en mer",
+      "fr:title:maître-nageur sauveteur",
+      "fr:title:centre régional opérationnel de surveillance et de sauvetage",
+      "fr:title:royal national lifeboat institution",
+      "fr:title:garde-côtes",
+      "fr:title:united states coast guard"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:société centrale de sauvetage des naufragés",
+      "fr:title:hospitaliers-sauveteurs bretons",
+      "fr:title:grace darling",
+      "fr:title:touline",
+      "fr:title:phare"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les moyens",
+     "level": 1,
+     "article_keys": [
+      "fr:title:canot de sauvetage",
+      "fr:title:vedette côtière de surveillance maritime",
+      "fr:title:sikorsky s-61",
+      "fr:title:hélitreuillage",
+      "fr:title:abeille normandie",
+      "fr:title:abeille flandre",
+      "fr:title:abeille bourbon",
+      "fr:title:motomarine"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La survie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gilet de sauvetage",
+      "fr:title:radeau de sauvetage",
+      "fr:title:bouée de sauvetage",
+      "fr:title:combinaison de survie",
+      "fr:title:signal de détresse",
+      "fr:title:radiobalise de localisation des sinistres",
+      "fr:title:hypothermie",
+      "fr:title:noyade",
+      "fr:title:réanimation cardiopulmonaire"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Détresse et droit",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sos",
+      "fr:title:mayday",
+      "fr:title:système mondial de détresse et de sécurité en mer",
+      "fr:title:système d'identification automatique",
+      "fr:title:cospas-sarsat",
+      "fr:title:solas",
+      "fr:title:naufrage"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:recherche et sauvetage",
+    "fr:title:société nationale de sauvetage en mer",
+    "fr:title:maître-nageur sauveteur",
+    "fr:title:centre régional opérationnel de surveillance et de sauvetage",
+    "fr:title:royal national lifeboat institution",
+    "fr:title:garde-côtes",
+    "fr:title:united states coast guard",
+    "fr:title:société centrale de sauvetage des naufragés",
+    "fr:title:hospitaliers-sauveteurs bretons",
+    "fr:title:grace darling",
+    "fr:title:touline",
+    "fr:title:phare",
+    "fr:title:canot de sauvetage",
+    "fr:title:vedette côtière de surveillance maritime",
+    "fr:title:sikorsky s-61",
+    "fr:title:hélitreuillage",
+    "fr:title:abeille normandie",
+    "fr:title:abeille flandre",
+    "fr:title:abeille bourbon",
+    "fr:title:motomarine",
+    "fr:title:gilet de sauvetage",
+    "fr:title:radeau de sauvetage",
+    "fr:title:bouée de sauvetage",
+    "fr:title:combinaison de survie",
+    "fr:title:signal de détresse",
+    "fr:title:radiobalise de localisation des sinistres",
+    "fr:title:hypothermie",
+    "fr:title:noyade",
+    "fr:title:réanimation cardiopulmonaire",
+    "fr:title:sos",
+    "fr:title:mayday",
+    "fr:title:système mondial de détresse et de sécurité en mer",
+    "fr:title:système d'identification automatique",
+    "fr:title:cospas-sarsat",
+    "fr:title:solas",
+    "fr:title:naufrage"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Le_canot_tous_temps_de_la_SNSM_Madeleine_Dassault_(3).JPG",
+    "title": "Le_canot_tous_temps_de_la_SNSM_Madeleine_Dassault_(3).JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:SNS-152_mg_6538.jpg",
+    "title": "SNS-152_mg_6538.jpg"
+   }
+  }
+ ]
+}

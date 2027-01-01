@@ -1,0 +1,506 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-maconnerie-et-la-taille-de-pierre",
+   "name": "La maçonnerie et la taille de pierre",
+   "book_title": "La maçonnerie et la taille de pierre",
+   "book_subtitle": "Bâtir en dur",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Extraire la pierre, la tailler, gâcher le mortier et monter un mur d'aplomb : des cathédrales aux maisons de village, des mains patientes ont bâti ce qui dure.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente l'art de bâtir avec la pierre, la brique et le mortier, des carrières aux chantiers de restauration. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier décrit les matériaux. Le deuxième rencontre les gens du chantier, du carrier à l'architecte. Le troisième ouvre la caisse à outils. Le quatrième explique comment tiennent les murs, les arcs et les voûtes. Le cinquième visite des ouvrages qui montrent ce savoir-faire, des pyramides à Guédelon. Le dernier parle d'entretien et de restauration.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un tailleur de pierre au travail et la dernière page une truelle. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « Les Maçons » de Pierre Lachambeaudie, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les constructions en terre et en bois, ainsi que les normes actuelles du bâtiment, sont peu abordées.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Maçons — Pierre Lachambeaudie\n\nGais maçons,\nÉpuisons\nLes carrières :\nBâtissons\nLes chaumières.\nLes chalets,\nLes palais :\nAu lieu de détruire,\nNous voulons construire,\nEt pour l’avenir\nNous saurons bâtir.\nBâtir, construire, édifier.\nMission sainte\nQue Dieu voulut nous confier !\nFrères, soyez sans crainte,\nPour vous nos mains élèveront\nLes murs qui vous abriteront.\nGais maçons, etc.,\nAmis, saisissons nos marteaux\nEt nos truelles :\nQue Dieu couronne nos travaux.\nAu lieu des citadelles,\nLe ciel vous verra resplendir,\nTemples du travail, du plaisir.\nGais maçons, etc.,\nFrères, chaque maison sera\nLa ruche pleine\nOù le bonheur pour tous naîtra.\nchaque famille humaine\nEn liberté respirera :\nL’humanité nous bénira.\nGais maçons,\nÉpuisons\nLes carrieres ;\nBâtissons\nLes chaumières,\nLes chalets,\nLes palais.\nAu lieu de détruire,\nNous voulons construire,\nEt pour l’avenir\nNous saurons bâtir.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Ma%C3%A7ons_(Lachambeaudie_1865)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Pierre de taille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_de_taille",
+     "selected": true
+    },
+    {
+     "title": "Calcaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calcaire",
+     "selected": true
+    },
+    {
+     "title": "Granite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granite",
+     "selected": true
+    },
+    {
+     "title": "Grès (géologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8s_%28g%C3%A9ologie%29",
+     "selected": true
+    },
+    {
+     "title": "Brique (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brique_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Chaux (matière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaux_%28mati%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Mortier (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mortier_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment",
+     "selected": true
+    },
+    {
+     "title": "Béton de ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_de_ciment",
+     "selected": true
+    },
+    {
+     "title": "Plâtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pl%C3%A2tre",
+     "selected": true
+    },
+    {
+     "title": "Carrière (géologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carri%C3%A8re_%28g%C3%A9ologie%29",
+     "selected": true
+    },
+    {
+     "title": "Maçonnerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%A7onnerie",
+     "selected": true
+    },
+    {
+     "title": "Maçon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%A7on",
+     "selected": true
+    },
+    {
+     "title": "Tailleur de pierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tailleur_de_pierre",
+     "selected": true
+    },
+    {
+     "title": "Carrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carrier",
+     "selected": true
+    },
+    {
+     "title": "Appareilleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareilleur",
+     "selected": true
+    },
+    {
+     "title": "Compagnonnage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnonnage",
+     "selected": true
+    },
+    {
+     "title": "Architecte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecte",
+     "selected": true
+    },
+    {
+     "title": "Maîtrise d'œuvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AEtrise_d%27%C5%93uvre",
+     "selected": true
+    },
+    {
+     "title": "Truelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truelle",
+     "selected": true
+    },
+    {
+     "title": "Fil à plomb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fil_%C3%A0_plomb",
+     "selected": true
+    },
+    {
+     "title": "Niveau à bulle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Niveau_%C3%A0_bulle",
+     "selected": true
+    },
+    {
+     "title": "Ciseau de tailleur de pierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciseau_de_tailleur_de_pierre",
+     "selected": true
+    },
+    {
+     "title": "Massette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massette",
+     "selected": true
+    },
+    {
+     "title": "Échafaudage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chafaudage",
+     "selected": true
+    },
+    {
+     "title": "Grue (engin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grue_%28engin%29",
+     "selected": true
+    },
+    {
+     "title": "Appareil (architecture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_%28architecture%29",
+     "selected": true
+    },
+    {
+     "title": "Mur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mur",
+     "selected": true
+    },
+    {
+     "title": "Fondation (construction)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondation_%28construction%29",
+     "selected": true
+    },
+    {
+     "title": "Linteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linteau",
+     "selected": true
+    },
+    {
+     "title": "Arc (architecture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arc_%28architecture%29",
+     "selected": true
+    },
+    {
+     "title": "Voûte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vo%C3%BBte",
+     "selected": true
+    },
+    {
+     "title": "Coupole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupole",
+     "selected": true
+    },
+    {
+     "title": "Contrefort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contrefort",
+     "selected": true
+    },
+    {
+     "title": "Escalier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalier",
+     "selected": true
+    },
+    {
+     "title": "Maçonnerie à pierres sèches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%A7onnerie_%C3%A0_pierres_s%C3%A8ches",
+     "selected": true
+    },
+    {
+     "title": "Stéréotomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9r%C3%A9otomie",
+     "selected": true
+    },
+    {
+     "title": "Pyramide de Khéops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Kh%C3%A9ops",
+     "selected": true
+    },
+    {
+     "title": "Pont du Gard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_du_Gard",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale Notre-Dame de Chartres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres",
+     "selected": true
+    },
+    {
+     "title": "Arc-boutant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arc-boutant",
+     "selected": true
+    },
+    {
+     "title": "Guédelon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9delon",
+     "selected": true
+    },
+    {
+     "title": "Sébastien Le Prestre de Vauban",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Le_Prestre_de_Vauban",
+     "selected": true
+    },
+    {
+     "title": "Marque de tâcheron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marque_de_t%C3%A2cheron",
+     "selected": true
+    },
+    {
+     "title": "Eugène Viollet-le-Duc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Viollet-le-Duc",
+     "selected": true
+    },
+    {
+     "title": "Monument historique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monument_historique",
+     "selected": true
+    },
+    {
+     "title": "Enduit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enduit",
+     "selected": true
+    },
+    {
+     "title": "Joint (maçonnerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joint_%28ma%C3%A7onnerie%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les matériaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pierre de taille",
+      "fr:title:calcaire",
+      "fr:title:granite",
+      "fr:title:grès (géologie)",
+      "fr:title:brique (matériau)",
+      "fr:title:chaux (matière)",
+      "fr:title:mortier (matériau)",
+      "fr:title:ciment",
+      "fr:title:béton de ciment",
+      "fr:title:plâtre",
+      "fr:title:carrière (géologie)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les métiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:maçonnerie",
+      "fr:title:maçon",
+      "fr:title:tailleur de pierre",
+      "fr:title:carrier",
+      "fr:title:appareilleur",
+      "fr:title:compagnonnage",
+      "fr:title:architecte",
+      "fr:title:maîtrise d'œuvre"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les outils",
+     "level": 1,
+     "article_keys": [
+      "fr:title:truelle",
+      "fr:title:fil à plomb",
+      "fr:title:niveau à bulle",
+      "fr:title:ciseau de tailleur de pierre",
+      "fr:title:massette",
+      "fr:title:échafaudage",
+      "fr:title:grue (engin)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Murs et ouvertures",
+     "level": 1,
+     "article_keys": [
+      "fr:title:appareil (architecture)",
+      "fr:title:mur",
+      "fr:title:fondation (construction)",
+      "fr:title:linteau",
+      "fr:title:arc (architecture)",
+      "fr:title:voûte",
+      "fr:title:coupole",
+      "fr:title:contrefort",
+      "fr:title:escalier",
+      "fr:title:maçonnerie à pierres sèches",
+      "fr:title:stéréotomie"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Grands ouvrages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pyramide de khéops",
+      "fr:title:pont du gard",
+      "fr:title:cathédrale notre-dame de chartres",
+      "fr:title:arc-boutant",
+      "fr:title:guédelon",
+      "fr:title:sébastien le prestre de vauban",
+      "fr:title:marque de tâcheron"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Entretenir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:eugène viollet-le-duc",
+      "fr:title:monument historique",
+      "fr:title:enduit",
+      "fr:title:joint (maçonnerie)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:pierre de taille",
+    "fr:title:calcaire",
+    "fr:title:granite",
+    "fr:title:grès (géologie)",
+    "fr:title:brique (matériau)",
+    "fr:title:chaux (matière)",
+    "fr:title:mortier (matériau)",
+    "fr:title:ciment",
+    "fr:title:béton de ciment",
+    "fr:title:plâtre",
+    "fr:title:carrière (géologie)",
+    "fr:title:maçonnerie",
+    "fr:title:maçon",
+    "fr:title:tailleur de pierre",
+    "fr:title:carrier",
+    "fr:title:appareilleur",
+    "fr:title:compagnonnage",
+    "fr:title:architecte",
+    "fr:title:maîtrise d'œuvre",
+    "fr:title:truelle",
+    "fr:title:fil à plomb",
+    "fr:title:niveau à bulle",
+    "fr:title:ciseau de tailleur de pierre",
+    "fr:title:massette",
+    "fr:title:échafaudage",
+    "fr:title:grue (engin)",
+    "fr:title:appareil (architecture)",
+    "fr:title:mur",
+    "fr:title:fondation (construction)",
+    "fr:title:linteau",
+    "fr:title:arc (architecture)",
+    "fr:title:voûte",
+    "fr:title:coupole",
+    "fr:title:contrefort",
+    "fr:title:escalier",
+    "fr:title:maçonnerie à pierres sèches",
+    "fr:title:stéréotomie",
+    "fr:title:pyramide de khéops",
+    "fr:title:pont du gard",
+    "fr:title:cathédrale notre-dame de chartres",
+    "fr:title:arc-boutant",
+    "fr:title:guédelon",
+    "fr:title:sébastien le prestre de vauban",
+    "fr:title:marque de tâcheron",
+    "fr:title:eugène viollet-le-duc",
+    "fr:title:monument historique",
+    "fr:title:enduit",
+    "fr:title:joint (maçonnerie)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:0404_Stone_mason_Milan.jpg",
+    "title": "0404_Stone_mason_Milan.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Masons_trowel.jpg",
+    "title": "Masons_trowel.jpg"
+   }
+  }
+ ]
+}

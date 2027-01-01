@@ -1,0 +1,713 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-id-jembatan",
+   "name": "Jembatan",
+   "book_title": "Jembatan",
+   "book_subtitle": "Lengkung, kabel, dan bentang besar",
+   "book_author": "Dibuat oleh Wikipedia2Book - MCP",
+   "description": "Jenis jembatan, bahan dan gayanya, serta jembatan terkenal di dunia, dengan bab khusus tentang jembatan di Indonesia dari Ampera sampai Suramadu.",
+   "introduction": "Cara memilih artikel dalam buku ini\nBuku ini memperkenalkan jembatan melalui 71 artikel Wikipedia bahasa Indonesia. Titik tolaknya adalah sebuah buku berbahasa Prancis dari perpustakaan yang sama, yang disusun secara otomatis; artikel bahasa Indonesianya dicari melalui tautan Wikidata. Halaman yang hanya sedikit menyentuh pokok bahasan dikeluarkan, lalu ditambahkan jembatan-jembatan Indonesia dan beberapa jembatan lain.\n\nBab pertama membedakan jenis jembatan, dan bab kedua membahas bahan, bagian, gaya, serta tokoh pembangunnya. Bab ketiga khusus tentang Indonesia, dari Palembang, Surabaya, dan Batam sampai Jayapura. Tiga bab terakhir mengelilingi dunia: Eropa dengan akuaduk Romawi dan jembatan modernnya, Amerika Utara, lalu Asia dan Australia.\n\nIsi setiap artikel\nSetiap artikel adalah PDF resmi Wikipedia, apa adanya pada hari Anda membuat buku ini, sehingga dua salinan dari tanggal yang berbeda dapat berbeda isinya. Daftar isi mengarah ke halaman pertama setiap artikel, dan halaman-halamannya diberi nomor.\n\nFoto dan puisi\nSampul depan menampilkan jalur metro layang di atas sebuah kanal di Belanda, dan halaman terakhir Jembatan Gard peninggalan Romawi di Prancis. Kami tidak menemukan puisi lama tentang jembatan di Wikisource; penutupnya adalah «Senja di Pelabuhan Kecil» karya Chairil Anwar, yang juga berlatar di tepi air.\n\nBatasan yang perlu diketahui\nPilihan ini tidak lengkap dan artikelnya belum dibaca dari awal sampai akhir. Wikipedia ditulis oleh sukarelawan: periksalah informasi yang penting bagi Anda pada rujukan yang dicantumkan. Rekor panjang dan tinggi jembatan cepat berubah.\n\nMengubah buku ini\nBukalah di Wikipedia2Book untuk menghapus, menambah, atau memindahkan artikel, lalu buat PDF Anda dan ekspor berkas JSON untuk menyimpannya. Teks artikel berada di bawah lisensi CC BY-SA 4.0; setiap foto memiliki lisensi sendiri yang tercantum di halaman berkasnya.",
+   "conclusion": "Senja di Pelabuhan Kecil — Chairil Anwar\n\nIni kali tidak ada yang mencari cinta\ndi antara gudang, rumah tua, pada cerita\ntiang serta temali. Kapal, perahu tiada berlaut\nmenghembus diri dalam mempercaya mau berpaut\n\nGerimis mempercepat kelam. Ada juga kelepak elang\nmenyinggung muram, desir hari lari berenang\nmenemu bujuk pangkal akanan. Tidak bergerak\ndan kini tanah dan air tidur hilang ombak.\n\nTiada lagi. Aku sendiri. Berjalan\nmenyisir semenanjung, masih pengap harap\nsekali tiba di ujung dan sekalian selamat jalan\ndari pantai keempat, sedu penghabisan bisa terdekap.\n\nSumber: Wikisource, https://id.wikisource.org/wiki/Senja_di_Pelabuhan_Kecil",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Jembatan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan",
+     "selected": true
+    },
+    {
+     "title": "Teknik sipil",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Teknik_sipil",
+     "selected": true
+    },
+    {
+     "title": "Viaduk",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Viaduk",
+     "selected": true
+    },
+    {
+     "title": "Jembatan pejalan kaki",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_pejalan_kaki",
+     "selected": true
+    },
+    {
+     "title": "Jembatan gantung",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_gantung",
+     "selected": true
+    },
+    {
+     "title": "Jembatan kabel pancang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_kabel_pancang",
+     "selected": true
+    },
+    {
+     "title": "Jembatan kereta api",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_kereta_api",
+     "selected": true
+    },
+    {
+     "title": "Jembatan beratap",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_beratap",
+     "selected": true
+    },
+    {
+     "title": "Jembatan kantilever",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_kantilever",
+     "selected": true
+    },
+    {
+     "title": "Jembatan rangka batang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_rangka_batang",
+     "selected": true
+    },
+    {
+     "title": "Jembatan ponton",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_ponton",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Bailey",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Bailey",
+     "selected": true
+    },
+    {
+     "title": "Akuaduk",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Akuaduk",
+     "selected": true
+    },
+    {
+     "title": "Jalan layang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jalan_layang",
+     "selected": true
+    },
+    {
+     "title": "Terowongan angin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Terowongan_angin",
+     "selected": true
+    },
+    {
+     "title": "Korosi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Korosi",
+     "selected": true
+    },
+    {
+     "title": "Beton",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Beton",
+     "selected": true
+    },
+    {
+     "title": "Semen",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Semen",
+     "selected": true
+    },
+    {
+     "title": "Beton bertulang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Beton_bertulang",
+     "selected": true
+    },
+    {
+     "title": "Abutmen",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Abutmen",
+     "selected": true
+    },
+    {
+     "title": "Balok (struktur)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Balok_%28struktur%29",
+     "selected": true
+    },
+    {
+     "title": "Bentang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Bentang",
+     "selected": true
+    },
+    {
+     "title": "Tali penegar",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tali_penegar",
+     "selected": true
+    },
+    {
+     "title": "Tali kawat",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tali_kawat",
+     "selected": true
+    },
+    {
+     "title": "Tol",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Tol",
+     "selected": true
+    },
+    {
+     "title": "Othmar Ammann",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Othmar_Ammann",
+     "selected": true
+    },
+    {
+     "title": "Gustave Eiffel",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Gustave_Eiffel",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Ampera",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Ampera",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Musi IV",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Musi_IV",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Merah",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Merah",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Nasional Suramadu",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Nasional_Suramadu",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Barelang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Barelang",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Batam–Bintan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Batam%E2%80%93Bintan",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Tengku Agung Sultanah Latifah",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Tengku_Agung_Sultanah_Latifah",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Sitti Nurbaya",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Sitti_Nurbaya",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Pasupati",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Pasupati",
+     "selected": true
+    },
+    {
+     "title": "Simpang Susun Semanggi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Simpang_Susun_Semanggi",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Kahayan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Kahayan",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Mahakam",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Mahakam",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Kutai Kartanegara",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Kutai_Kartanegara",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Ir. Soekarno",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Ir._Soekarno",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Merah Putih",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Merah_Putih",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Youtefa",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Youtefa",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Gard",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Gard",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Rialto",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Rialto",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Garabit",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Garabit",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Orb",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Orb",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Tiga Negara",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Tiga_Negara",
+     "selected": true
+    },
+    {
+     "title": "Pont de Normandie",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Pont_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Forth",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Forth",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Rio-Antirrio",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Rio-Antirrio",
+     "selected": true
+    },
+    {
+     "title": "Akuaduk Romawi",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Akuaduk_Romawi",
+     "selected": true
+    },
+    {
+     "title": "Jembatan London",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_London",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Menara",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Menara",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Teluk San Francisco–Oakland",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Teluk_San_Francisco%E2%80%93Oakland",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Tacoma Narrows (1940)",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Tacoma_Narrows_%281940%29",
+     "selected": true
+    },
+    {
+     "title": "Jembatan George Washington",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_George_Washington",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Verrazano-Narrows",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Verrazano-Narrows",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Brooklyn",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Brooklyn",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Golden Gate",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Golden_Gate",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Golden_Gate",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Akashi-Kaikyō",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Akashi-Kaiky%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Yi Sun-sin",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Yi_Sun-sin",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Incheon",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Incheon",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Yavuz Sultan Selim",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Yavuz_Sultan_Selim",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Çanakkale 1915",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_%C3%87anakkale_1915",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Russky",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Russky",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Sungai Yangtze Wushan",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Sungai_Yangtze_Wushan",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Teluk Hangzhou",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Teluk_Hangzhou",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Pulau Pinang",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Pulau_Pinang",
+     "selected": true
+    },
+    {
+     "title": "Jembatan Pelabuhan Sydney",
+     "language": "id",
+     "site": "wikipedia",
+     "url": "https://id.wikipedia.org/wiki/Jembatan_Pelabuhan_Sydney",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Jenis-jenis jembatan",
+     "level": 1,
+     "article_keys": [
+      "id:title:jembatan",
+      "id:title:teknik sipil",
+      "id:title:viaduk",
+      "id:title:jembatan pejalan kaki",
+      "id:title:jembatan gantung",
+      "id:title:jembatan kabel pancang",
+      "id:title:jembatan kereta api",
+      "id:title:jembatan beratap",
+      "id:title:jembatan kantilever",
+      "id:title:jembatan rangka batang",
+      "id:title:jembatan ponton",
+      "id:title:jembatan bailey",
+      "id:title:akuaduk",
+      "id:title:jalan layang"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Bahan, bagian, dan pembangunnya",
+     "level": 1,
+     "article_keys": [
+      "id:title:terowongan angin",
+      "id:title:korosi",
+      "id:title:beton",
+      "id:title:semen",
+      "id:title:beton bertulang",
+      "id:title:abutmen",
+      "id:title:balok (struktur)",
+      "id:title:bentang",
+      "id:title:tali penegar",
+      "id:title:tali kawat",
+      "id:title:tol",
+      "id:title:othmar ammann",
+      "id:title:gustave eiffel"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Jembatan di Indonesia",
+     "level": 1,
+     "article_keys": [
+      "id:title:jembatan ampera",
+      "id:title:jembatan musi iv",
+      "id:title:jembatan merah",
+      "id:title:jembatan nasional suramadu",
+      "id:title:jembatan barelang",
+      "id:title:jembatan batam–bintan",
+      "id:title:jembatan tengku agung sultanah latifah",
+      "id:title:jembatan sitti nurbaya",
+      "id:title:jembatan pasupati",
+      "id:title:simpang susun semanggi",
+      "id:title:jembatan kahayan",
+      "id:title:jembatan mahakam",
+      "id:title:jembatan kutai kartanegara",
+      "id:title:jembatan ir. soekarno",
+      "id:title:jembatan merah putih",
+      "id:title:jembatan youtefa"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Jembatan di Eropa",
+     "level": 1,
+     "article_keys": [
+      "id:title:jembatan gard",
+      "id:title:jembatan rialto",
+      "id:title:jembatan garabit",
+      "id:title:jembatan orb",
+      "id:title:jembatan tiga negara",
+      "id:title:pont de normandie",
+      "id:title:jembatan forth",
+      "id:title:jembatan rio-antirrio",
+      "id:title:akuaduk romawi",
+      "id:title:jembatan london",
+      "id:title:jembatan menara"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Jembatan di Amerika Utara",
+     "level": 1,
+     "article_keys": [
+      "id:title:jembatan teluk san francisco–oakland",
+      "id:title:jembatan tacoma narrows (1940)",
+      "id:title:jembatan george washington",
+      "id:title:jembatan verrazano-narrows",
+      "id:title:jembatan brooklyn",
+      "id:title:jembatan golden gate",
+      "id:title:golden gate"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Jembatan di Asia dan Australia",
+     "level": 1,
+     "article_keys": [
+      "id:title:jembatan akashi-kaikyō",
+      "id:title:jembatan yi sun-sin",
+      "id:title:jembatan incheon",
+      "id:title:jembatan yavuz sultan selim",
+      "id:title:jembatan çanakkale 1915",
+      "id:title:jembatan russky",
+      "id:title:jembatan sungai yangtze wushan",
+      "id:title:jembatan teluk hangzhou",
+      "id:title:jembatan pulau pinang",
+      "id:title:jembatan pelabuhan sydney"
+     ]
+    }
+   ],
+   "article_order": [
+    "id:title:jembatan",
+    "id:title:teknik sipil",
+    "id:title:viaduk",
+    "id:title:jembatan pejalan kaki",
+    "id:title:jembatan gantung",
+    "id:title:jembatan kabel pancang",
+    "id:title:jembatan kereta api",
+    "id:title:jembatan beratap",
+    "id:title:jembatan kantilever",
+    "id:title:jembatan rangka batang",
+    "id:title:jembatan ponton",
+    "id:title:jembatan bailey",
+    "id:title:akuaduk",
+    "id:title:jalan layang",
+    "id:title:terowongan angin",
+    "id:title:korosi",
+    "id:title:beton",
+    "id:title:semen",
+    "id:title:beton bertulang",
+    "id:title:abutmen",
+    "id:title:balok (struktur)",
+    "id:title:bentang",
+    "id:title:tali penegar",
+    "id:title:tali kawat",
+    "id:title:tol",
+    "id:title:othmar ammann",
+    "id:title:gustave eiffel",
+    "id:title:jembatan ampera",
+    "id:title:jembatan musi iv",
+    "id:title:jembatan merah",
+    "id:title:jembatan nasional suramadu",
+    "id:title:jembatan barelang",
+    "id:title:jembatan batam–bintan",
+    "id:title:jembatan tengku agung sultanah latifah",
+    "id:title:jembatan sitti nurbaya",
+    "id:title:jembatan pasupati",
+    "id:title:simpang susun semanggi",
+    "id:title:jembatan kahayan",
+    "id:title:jembatan mahakam",
+    "id:title:jembatan kutai kartanegara",
+    "id:title:jembatan ir. soekarno",
+    "id:title:jembatan merah putih",
+    "id:title:jembatan youtefa",
+    "id:title:jembatan gard",
+    "id:title:jembatan rialto",
+    "id:title:jembatan garabit",
+    "id:title:jembatan orb",
+    "id:title:jembatan tiga negara",
+    "id:title:pont de normandie",
+    "id:title:jembatan forth",
+    "id:title:jembatan rio-antirrio",
+    "id:title:akuaduk romawi",
+    "id:title:jembatan london",
+    "id:title:jembatan menara",
+    "id:title:jembatan teluk san francisco–oakland",
+    "id:title:jembatan tacoma narrows (1940)",
+    "id:title:jembatan george washington",
+    "id:title:jembatan verrazano-narrows",
+    "id:title:jembatan brooklyn",
+    "id:title:jembatan golden gate",
+    "id:title:golden gate",
+    "id:title:jembatan akashi-kaikyō",
+    "id:title:jembatan yi sun-sin",
+    "id:title:jembatan incheon",
+    "id:title:jembatan yavuz sultan selim",
+    "id:title:jembatan çanakkale 1915",
+    "id:title:jembatan russky",
+    "id:title:jembatan sungai yangtze wushan",
+    "id:title:jembatan teluk hangzhou",
+    "id:title:jembatan pulau pinang",
+    "id:title:jembatan pelabuhan sydney"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}

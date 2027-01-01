@@ -1,0 +1,492 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pl-mozg-i-neuronauki",
+   "name": "Mózg i neuronauki",
+   "book_title": "Mózg i neuronauki",
+   "book_subtitle": "Neurony, pamięć i choroby układu nerwowego",
+   "book_author": "Wygenerowano przez Wikipedia2Book - MCP",
+   "description": "Budowa mózgu, komórki nerwowe, neuroprzekaźniki, pamięć i choroby neurologiczne.",
+   "introduction": "Jak wybrano artykuły do tej książki\nKsiążka przedstawia mózg i nauki o nim w artykułach polskiej Wikipedii. Temat wzięto z francuskiej książki tej biblioteki, a artykuły wyszukano w polskiej Wikipedii i wybrano automatycznie na podstawie tytułów.\n\nRozdziały prowadzą od budowy układu nerwowego przez neurony i przekaźniki do pamięci oraz chorób.\n\nCo zawiera każdy artykuł\nKażdy artykuł to oficjalny plik PDF Wikipedii, bez zmian, w postaci z dnia wygenerowania książki, dlatego dwa egzemplarze z różnych dni mogą się różnić. Spis treści prowadzi do pierwszej strony każdego artykułu, a strony są numerowane.\n\nZdjęcia i wiersz\nZdjęcia na okładce i na ostatniej stronie pochodzą z książki francuskiej. Książkę zamyka fraszka Jana Kochanowskiego „Na zdrowie”, przypomnienie, ile warte jest zdrowie.\n\nO czym warto pamiętać\nWybór nie jest pełny, a artykuły nie zostały przeczytane od początku do końca. Wikipedię piszą wolontariusze: ważne dla siebie informacje sprawdzaj w podanych źródłach. To nie jest poradnik medyczny: w razie choroby trzeba iść do lekarza. Listę artykułów możesz dowolnie uzupełnić.\n\nJak zmienić tę książkę\nOtwórz ją w Wikipedia2Book, aby usunąć, dodać lub przenieść artykuły, a następnie wygeneruj plik PDF i wyeksportuj plik JSON, aby ją zachować. Teksty artykułów są dostępne na licencji CC BY-SA 4.0; każde zdjęcie ma własną licencję, podaną na stronie pliku.",
+   "conclusion": "Na zdrowie — Jan Kochanowski\n\nSzlachetne zdrowie!\nNikt sie nie dowie,\nJako smakujesz, aż sie zepsujesz.\nTam człowiek prawie\nWidzi na jawie\nI sam to powie,\nŻe nic nad zdrowie\nAni lepszego,\nAni droższego;\nBo dobre mienie,\nPerły, kamienie,\nTakże wiek młody\nI dar urody,\nMiejsca wysokie,\nWładze szerokie\nDobre są, ale,\nGdy zdrowie w cale.\nGdzie niemasz siły,\nI świat niemiły.\nKlejnocie drogi!\nMój dom ubogi,\nOddany tobie,\nUlubuj sobie!\n\nŹródło: Wikisource, https://pl.wikisource.org/wiki/Na_zdrowie_(Kochanowski%2C_1919)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mózg",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/M%C3%B3zg",
+     "selected": true
+    },
+    {
+     "title": "Mózgowie człowieka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/M%C3%B3zgowie_cz%C5%82owieka",
+     "selected": true
+    },
+    {
+     "title": "Układ nerwowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Uk%C5%82ad_nerwowy",
+     "selected": true
+    },
+    {
+     "title": "Układ nerwowy człowieka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Uk%C5%82ad_nerwowy_cz%C5%82owieka",
+     "selected": true
+    },
+    {
+     "title": "Ośrodkowy układ nerwowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/O%C5%9Brodkowy_uk%C5%82ad_nerwowy",
+     "selected": true
+    },
+    {
+     "title": "Obwodowy układ nerwowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Obwodowy_uk%C5%82ad_nerwowy",
+     "selected": true
+    },
+    {
+     "title": "Autonomiczny układ nerwowy",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Autonomiczny_uk%C5%82ad_nerwowy",
+     "selected": true
+    },
+    {
+     "title": "Kora mózgu",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kora_m%C3%B3zgu",
+     "selected": true
+    },
+    {
+     "title": "Kora przedczołowa",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kora_przedczo%C5%82owa",
+     "selected": true
+    },
+    {
+     "title": "Jądra podstawne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/J%C4%85dra_podstawne",
+     "selected": true
+    },
+    {
+     "title": "Układ limbiczny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Uk%C5%82ad_limbiczny",
+     "selected": true
+    },
+    {
+     "title": "Przysadka mózgowa",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Przysadka_m%C3%B3zgowa",
+     "selected": true
+    },
+    {
+     "title": "Bariera krew-mózg",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Bariera_krew-m%C3%B3zg",
+     "selected": true
+    },
+    {
+     "title": "Ewolucja układu nerwowego",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Ewolucja_uk%C5%82adu_nerwowego",
+     "selected": true
+    },
+    {
+     "title": "Neuron",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neuron",
+     "selected": true
+    },
+    {
+     "title": "Motoneuron",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Motoneuron",
+     "selected": true
+    },
+    {
+     "title": "Interneuron",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Interneuron",
+     "selected": true
+    },
+    {
+     "title": "Synapsa",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Synapsa",
+     "selected": true
+    },
+    {
+     "title": "Akson",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Akson",
+     "selected": true
+    },
+    {
+     "title": "Komórki glejowe",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Kom%C3%B3rki_glejowe",
+     "selected": true
+    },
+    {
+     "title": "Mikroglej",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Mikroglej",
+     "selected": true
+    },
+    {
+     "title": "Neurogeneza",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neurogeneza",
+     "selected": true
+    },
+    {
+     "title": "Neurony lustrzane",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neurony_lustrzane",
+     "selected": true
+    },
+    {
+     "title": "Neuroprzekaźnik",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neuroprzeka%C5%BAnik",
+     "selected": true
+    },
+    {
+     "title": "Dopamina",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Dopamina",
+     "selected": true
+    },
+    {
+     "title": "Serotonina",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Serotonina",
+     "selected": true
+    },
+    {
+     "title": "Noradrenalina",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Noradrenalina",
+     "selected": true
+    },
+    {
+     "title": "Wychwyt zwrotny",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Wychwyt_zwrotny",
+     "selected": true
+    },
+    {
+     "title": "Neuronauka",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neuronauka",
+     "selected": true
+    },
+    {
+     "title": "Neurobiologia",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neurobiologia",
+     "selected": true
+    },
+    {
+     "title": "Neuropsychologia",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Neuropsychologia",
+     "selected": true
+    },
+    {
+     "title": "Psychologia poznawcza",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Psychologia_poznawcza",
+     "selected": true
+    },
+    {
+     "title": "Procesy poznawcze",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Procesy_poznawcze",
+     "selected": true
+    },
+    {
+     "title": "Pamięć",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Pami%C4%99%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Zapominanie",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Zapominanie",
+     "selected": true
+    },
+    {
+     "title": "Świadomość",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/%C5%9Awiadomo%C5%9B%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Interfejs mózg–komputer",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Interfejs_m%C3%B3zg%E2%80%93komputer",
+     "selected": true
+    },
+    {
+     "title": "Choroby neurologiczne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Choroby_neurologiczne",
+     "selected": true
+    },
+    {
+     "title": "Choroba Alzheimera",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Choroba_Alzheimera",
+     "selected": true
+    },
+    {
+     "title": "Stwardnienie rozsiane",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Stwardnienie_rozsiane",
+     "selected": true
+    },
+    {
+     "title": "Stwardnienie zanikowe boczne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Stwardnienie_zanikowe_boczne",
+     "selected": true
+    },
+    {
+     "title": "Choroba Huntingtona",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Choroba_Huntingtona",
+     "selected": true
+    },
+    {
+     "title": "Choroba Creutzfeldta-Jakoba",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Choroba_Creutzfeldta-Jakoba",
+     "selected": true
+    },
+    {
+     "title": "Zespół Guillaina-Barrégo",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Zesp%C3%B3%C5%82_Guillaina-Barr%C3%A9go",
+     "selected": true
+    },
+    {
+     "title": "Migrena",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Migrena",
+     "selected": true
+    },
+    {
+     "title": "Padaczka skroniowa",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Padaczka_skroniowa",
+     "selected": true
+    },
+    {
+     "title": "Glejak",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Glejak",
+     "selected": true
+    },
+    {
+     "title": "Zaburzenia depresyjne",
+     "language": "pl",
+     "site": "wikipedia",
+     "url": "https://pl.wikipedia.org/wiki/Zaburzenia_depresyjne",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Budowa",
+     "level": 1,
+     "article_keys": [
+      "pl:title:mózg",
+      "pl:title:mózgowie człowieka",
+      "pl:title:układ nerwowy",
+      "pl:title:układ nerwowy człowieka",
+      "pl:title:ośrodkowy układ nerwowy",
+      "pl:title:obwodowy układ nerwowy",
+      "pl:title:autonomiczny układ nerwowy",
+      "pl:title:kora mózgu",
+      "pl:title:kora przedczołowa",
+      "pl:title:jądra podstawne",
+      "pl:title:układ limbiczny",
+      "pl:title:przysadka mózgowa",
+      "pl:title:bariera krew-mózg",
+      "pl:title:ewolucja układu nerwowego"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Komórki i przekaźniki",
+     "level": 1,
+     "article_keys": [
+      "pl:title:neuron",
+      "pl:title:motoneuron",
+      "pl:title:interneuron",
+      "pl:title:synapsa",
+      "pl:title:akson",
+      "pl:title:komórki glejowe",
+      "pl:title:mikroglej",
+      "pl:title:neurogeneza",
+      "pl:title:neurony lustrzane",
+      "pl:title:neuroprzekaźnik",
+      "pl:title:dopamina",
+      "pl:title:serotonina",
+      "pl:title:noradrenalina",
+      "pl:title:wychwyt zwrotny"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Umysł i pamięć",
+     "level": 1,
+     "article_keys": [
+      "pl:title:neuronauka",
+      "pl:title:neurobiologia",
+      "pl:title:neuropsychologia",
+      "pl:title:psychologia poznawcza",
+      "pl:title:procesy poznawcze",
+      "pl:title:pamięć",
+      "pl:title:zapominanie",
+      "pl:title:świadomość",
+      "pl:title:interfejs mózg–komputer"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Choroby",
+     "level": 1,
+     "article_keys": [
+      "pl:title:choroby neurologiczne",
+      "pl:title:choroba alzheimera",
+      "pl:title:stwardnienie rozsiane",
+      "pl:title:stwardnienie zanikowe boczne",
+      "pl:title:choroba huntingtona",
+      "pl:title:choroba creutzfeldta-jakoba",
+      "pl:title:zespół guillaina-barrégo",
+      "pl:title:migrena",
+      "pl:title:padaczka skroniowa",
+      "pl:title:glejak",
+      "pl:title:zaburzenia depresyjne"
+     ]
+    }
+   ],
+   "article_order": [
+    "pl:title:mózg",
+    "pl:title:mózgowie człowieka",
+    "pl:title:układ nerwowy",
+    "pl:title:układ nerwowy człowieka",
+    "pl:title:ośrodkowy układ nerwowy",
+    "pl:title:obwodowy układ nerwowy",
+    "pl:title:autonomiczny układ nerwowy",
+    "pl:title:kora mózgu",
+    "pl:title:kora przedczołowa",
+    "pl:title:jądra podstawne",
+    "pl:title:układ limbiczny",
+    "pl:title:przysadka mózgowa",
+    "pl:title:bariera krew-mózg",
+    "pl:title:ewolucja układu nerwowego",
+    "pl:title:neuron",
+    "pl:title:motoneuron",
+    "pl:title:interneuron",
+    "pl:title:synapsa",
+    "pl:title:akson",
+    "pl:title:komórki glejowe",
+    "pl:title:mikroglej",
+    "pl:title:neurogeneza",
+    "pl:title:neurony lustrzane",
+    "pl:title:neuroprzekaźnik",
+    "pl:title:dopamina",
+    "pl:title:serotonina",
+    "pl:title:noradrenalina",
+    "pl:title:wychwyt zwrotny",
+    "pl:title:neuronauka",
+    "pl:title:neurobiologia",
+    "pl:title:neuropsychologia",
+    "pl:title:psychologia poznawcza",
+    "pl:title:procesy poznawcze",
+    "pl:title:pamięć",
+    "pl:title:zapominanie",
+    "pl:title:świadomość",
+    "pl:title:interfejs mózg–komputer",
+    "pl:title:choroby neurologiczne",
+    "pl:title:choroba alzheimera",
+    "pl:title:stwardnienie rozsiane",
+    "pl:title:stwardnienie zanikowe boczne",
+    "pl:title:choroba huntingtona",
+    "pl:title:choroba creutzfeldta-jakoba",
+    "pl:title:zespół guillaina-barrégo",
+    "pl:title:migrena",
+    "pl:title:padaczka skroniowa",
+    "pl:title:glejak",
+    "pl:title:zaburzenia depresyjne"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-menuiserie-et-le-bois",
+   "name": "La menuiserie et le bois",
+   "book_title": "La menuiserie et le bois",
+   "book_subtitle": "Essences et assemblages",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Du chêne au contreplaqué, des tenons aux queues d'aronde : le bois, ses métiers, ses outils et les assemblages qui tiennent sans clou.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le bois et la façon de le travailler. Les pages ont été choisies pour la matière, les essences courantes, les métiers, les outils et les assemblages que rencontre un amateur. Les chapitres s'intitulent « Le matériau », « Les essences », « Les métiers », « Les outils », « Assembler », « Panneaux et finitions ».\n\nLe premier chapitre décrit la structure du bois, son sciage et son séchage. Viennent ensuite quelques essences, puis les métiers et les outils à main ou à machine. Les deux derniers expliquent comment réunir des pièces et comment on fabrique panneaux et finitions. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes deux images viennent des articles sur le métier et ses outils. La conclusion est le poème « Le Chêne » d'Auguste Brizeux, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre n'apprend pas le geste et ne remplace pas les consignes de sécurité des machines.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Chêne — Auguste Brizeux\n\nChantons tous le chêne, roi des grands bois !\nChantons tous, jeunes gens, et chantons les arbres verts\nCruel est celui qui coupe les chênes :\nHélas ! combien d’arbres en Bretagne ont été abattus !\n\nLes arbres sont sacrés ! Les Nains, chaque nuit,\nViennent danser autour des vieux chênes ;\nEt les pauvres Trépassés, à la clarté de la lune.\nRépandent là des larmes, des larmes sur la terre.\n\nAvec son feuillage touffu un chêne de cent ans,\nEt avec ses cheveux longs sur le cou un Breton,\nSont comme deux frères : deux frères sans mentir,\nPleins de force et de vie, fermes et durs tous deux.\nJ’ai vu à Scaer un chêne si élevé\nQu’il dressait dans les cieux sa tête au-dessus du vent ;\nJ’y ai trouvé un lutteur si solide\nQu’il avait sur la terre ses pieds comme attachés.\n\nSi le chêne tombait sous les coups du tonnerre,\nUn navire dans son corps profond, un navire sera taillé :\nA l’œuvre donc, charpentier ! puis accourez, marins !\nLe roi des montagnes est encore roi de la mer.\n\nVous aussi, campagnards, venez ! avec chaque branche,\nFaites des pieux et des fléaux, avec la souche une charrue !\nPourtant élevons d’abord à l’angle des chemins\nL’arbre de la croix sur lequel fut attaché Notre-Seigneur.\n\nSur ma tombe, jeunes gens, vous mettrez un chêne ;\nEt le rossignol plaintif chantera sur le faîte :\nLe Barde aux cheveux blonds est ici dans la tombe,\nCelui-là dans son cœur aimait les Bretons.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Harpe_d%E2%80%99Armorique/Le_Ch%C3%AAne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois",
+     "selected": true
+    },
+    {
+     "title": "Aubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aubier",
+     "selected": true
+    },
+    {
+     "title": "Duramen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duramen",
+     "selected": true
+    },
+    {
+     "title": "Fil du bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fil_du_bois",
+     "selected": true
+    },
+    {
+     "title": "Séchage du bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9chage_du_bois",
+     "selected": true
+    },
+    {
+     "title": "Scierie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scierie",
+     "selected": true
+    },
+    {
+     "title": "Sylviculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylviculture",
+     "selected": true
+    },
+    {
+     "title": "Chêne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne",
+     "selected": true
+    },
+    {
+     "title": "Hêtre commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%AAtre_commun",
+     "selected": true
+    },
+    {
+     "title": "Noyer commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyer_commun",
+     "selected": true
+    },
+    {
+     "title": "Abies alba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abies_alba",
+     "selected": true
+    },
+    {
+     "title": "Épicéa commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pic%C3%A9a_commun",
+     "selected": true
+    },
+    {
+     "title": "Pin sylvestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_sylvestre",
+     "selected": true
+    },
+    {
+     "title": "Frêne élevé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%AAne_%C3%A9lev%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Prunus avium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_avium",
+     "selected": true
+    },
+    {
+     "title": "Menuiserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menuiserie",
+     "selected": true
+    },
+    {
+     "title": "Ébéniste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89b%C3%A9niste",
+     "selected": true
+    },
+    {
+     "title": "Charpente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charpente",
+     "selected": true
+    },
+    {
+     "title": "Tournage sur bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tournage_sur_bois",
+     "selected": true
+    },
+    {
+     "title": "Marqueterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marqueterie",
+     "selected": true
+    },
+    {
+     "title": "Tonnelier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonnelier",
+     "selected": true
+    },
+    {
+     "title": "Compagnons du Devoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnons_du_Devoir",
+     "selected": true
+    },
+    {
+     "title": "Rabot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rabot",
+     "selected": true
+    },
+    {
+     "title": "Scie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scie",
+     "selected": true
+    },
+    {
+     "title": "Ciseau à bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciseau_%C3%A0_bois",
+     "selected": true
+    },
+    {
+     "title": "Maillet (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maillet_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Varlope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varlope",
+     "selected": true
+    },
+    {
+     "title": "Défonceuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fonceuse",
+     "selected": true
+    },
+    {
+     "title": "Établi (mobilier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tabli_%28mobilier%29",
+     "selected": true
+    },
+    {
+     "title": "Embrèvement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embr%C3%A8vement",
+     "selected": true
+    },
+    {
+     "title": "Tenon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tenon",
+     "selected": true
+    },
+    {
+     "title": "Mortaise (menuiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mortaise_%28menuiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Queue-d'aronde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queue-d%27aronde",
+     "selected": true
+    },
+    {
+     "title": "Cheville (assemblage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheville_%28assemblage%29",
+     "selected": true
+    },
+    {
+     "title": "Colle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colle",
+     "selected": true
+    },
+    {
+     "title": "Contreplaqué",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contreplaqu%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Panneau de particules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panneau_de_particules",
+     "selected": true
+    },
+    {
+     "title": "Panneau de fibres à densité moyenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panneau_de_fibres_%C3%A0_densit%C3%A9_moyenne",
+     "selected": true
+    },
+    {
+     "title": "Bois lamellé-collé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois_lamell%C3%A9-coll%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Placage (bois)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Placage_%28bois%29",
+     "selected": true
+    },
+    {
+     "title": "Vernis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vernis",
+     "selected": true
+    },
+    {
+     "title": "Cire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cire",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le matériau",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bois",
+      "fr:title:aubier",
+      "fr:title:duramen",
+      "fr:title:fil du bois",
+      "fr:title:séchage du bois",
+      "fr:title:scierie",
+      "fr:title:sylviculture"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les essences",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chêne",
+      "fr:title:hêtre commun",
+      "fr:title:noyer commun",
+      "fr:title:abies alba",
+      "fr:title:épicéa commun",
+      "fr:title:pin sylvestre",
+      "fr:title:frêne élevé",
+      "fr:title:prunus avium"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les métiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:menuiserie",
+      "fr:title:ébéniste",
+      "fr:title:charpente",
+      "fr:title:tournage sur bois",
+      "fr:title:marqueterie",
+      "fr:title:tonnelier",
+      "fr:title:compagnons du devoir"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les outils",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rabot",
+      "fr:title:scie",
+      "fr:title:ciseau à bois",
+      "fr:title:maillet (outil)",
+      "fr:title:varlope",
+      "fr:title:défonceuse",
+      "fr:title:établi (mobilier)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Assembler",
+     "level": 1,
+     "article_keys": [
+      "fr:title:embrèvement",
+      "fr:title:tenon",
+      "fr:title:mortaise (menuiserie)",
+      "fr:title:queue-d'aronde",
+      "fr:title:cheville (assemblage)",
+      "fr:title:colle"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Panneaux et finitions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:contreplaqué",
+      "fr:title:panneau de particules",
+      "fr:title:panneau de fibres à densité moyenne",
+      "fr:title:bois lamellé-collé",
+      "fr:title:placage (bois)",
+      "fr:title:vernis",
+      "fr:title:cire"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:bois",
+    "fr:title:aubier",
+    "fr:title:duramen",
+    "fr:title:fil du bois",
+    "fr:title:séchage du bois",
+    "fr:title:scierie",
+    "fr:title:sylviculture",
+    "fr:title:chêne",
+    "fr:title:hêtre commun",
+    "fr:title:noyer commun",
+    "fr:title:abies alba",
+    "fr:title:épicéa commun",
+    "fr:title:pin sylvestre",
+    "fr:title:frêne élevé",
+    "fr:title:prunus avium",
+    "fr:title:menuiserie",
+    "fr:title:ébéniste",
+    "fr:title:charpente",
+    "fr:title:tournage sur bois",
+    "fr:title:marqueterie",
+    "fr:title:tonnelier",
+    "fr:title:compagnons du devoir",
+    "fr:title:rabot",
+    "fr:title:scie",
+    "fr:title:ciseau à bois",
+    "fr:title:maillet (outil)",
+    "fr:title:varlope",
+    "fr:title:défonceuse",
+    "fr:title:établi (mobilier)",
+    "fr:title:embrèvement",
+    "fr:title:tenon",
+    "fr:title:mortaise (menuiserie)",
+    "fr:title:queue-d'aronde",
+    "fr:title:cheville (assemblage)",
+    "fr:title:colle",
+    "fr:title:contreplaqué",
+    "fr:title:panneau de particules",
+    "fr:title:panneau de fibres à densité moyenne",
+    "fr:title:bois lamellé-collé",
+    "fr:title:placage (bois)",
+    "fr:title:vernis",
+    "fr:title:cire"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Salle_%C3%A0_manger_art_nouveau_(Mus%C3%A9e_de_lEcole_de_Nancy)_(8029194773).jpg",
+    "title": "Salle_à_manger_art_nouveau_(Musée_de_lEcole_de_Nancy)_(8029194773).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Rabots_(c)MPottier_(6).jpg",
+    "title": "Rabots_(c)MPottier_(6).jpg"
+   }
+  }
+ ]
+}

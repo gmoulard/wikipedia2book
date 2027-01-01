@@ -1,0 +1,398 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-helicopteres",
+   "name": "Les hélicoptères",
+   "book_title": "Les hélicoptères",
+   "book_subtitle": "Voilures tournantes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Décoller à la verticale et rester immobile dans l'air : la mécanique du rotor, les pionniers, les appareils célèbres et leurs missions.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre explique comment vole un hélicoptère et à quoi il sert. Les pages ont été choisies pour les principes, les inventeurs, des appareils marquants et leurs missions. Les chapitres s'intitulent « La voilure tournante », « Les pionniers », « Appareils célèbres », « Missions », « Militaires », « Industrie et avenir ».\n\nLe rotor et le pilotage ouvrent le parcours, suivis des pionniers. Viennent ensuite des modèles civils et militaires connus, le secours et le travail aérien, puis les constructeurs et les machines hybrides, jusqu'au petit hélicoptère envoyé sur Mars. Vous pouvez lire le livre dans l'ordre ou aller directement au chapitre qui répond à votre question : chacun se lit seul, et le sommaire mène à chaque article.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLes images viennent des articles sur l'hélicoptère et l'un de ses modèles. La conclusion est le poème « Élévation » de Charles Baudelaire, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les noms commerciaux des appareils ont changé au fil des fusions.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Élévation — Charles Baudelaire\n\nAu-dessus des étangs, au-dessus des vallées,\nDes montagnes, des bois, des nuages, des mers,\nPar delà le soleil, par delà les éthers,\nPar delà les confins des sphères étoilées,\n\nMon esprit, tu te meus avec agilité,\nEt, comme un bon nageur qui se pâme dans l’onde,\nTu sillonnes gaiement l’immensité profonde\nAvec une indicible et mâle volupté.\n\nEnvole-toi bien loin de ces miasmes morbides ;\nVa te purifier dans l’air supérieur,\nEt bois, comme une pure et divine liqueur,\nLe feu clair qui remplit les espaces limpides.\n\nDerrière les ennuis et les vastes chagrins\nQui chargent de leur poids l’existence brumeuse,\nHeureux celui qui peut d’une aile vigoureuse\nS’élancer vers les champs lumineux et sereins ;\n\nCelui dont les pensers, comme des alouettes,\nVers les cieux le matin prennent un libre essor,\n— Qui plane sur la vie, et comprend sans effort\nLe langage des fleurs et des choses muettes !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_%281861%29/%C3%89l%C3%A9vation",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Hélicoptère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9licopt%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Rotor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotor",
+     "selected": true
+    },
+    {
+     "title": "Rotor anticouple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotor_anticouple",
+     "selected": true
+    },
+    {
+     "title": "Autorotation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autorotation",
+     "selected": true
+    },
+    {
+     "title": "Plateau cyclique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plateau_cyclique",
+     "selected": true
+    },
+    {
+     "title": "Turbomoteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turbomoteur",
+     "selected": true
+    },
+    {
+     "title": "Paul Cornu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Cornu",
+     "selected": true
+    },
+    {
+     "title": "Louis Charles Breguet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Charles_Breguet",
+     "selected": true
+    },
+    {
+     "title": "Juan de la Cierva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juan_de_la_Cierva",
+     "selected": true
+    },
+    {
+     "title": "Autogire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autogire",
+     "selected": true
+    },
+    {
+     "title": "Igor Sikorsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Igor_Sikorsky",
+     "selected": true
+    },
+    {
+     "title": "Étienne Œhmichen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_%C5%92hmichen",
+     "selected": true
+    },
+    {
+     "title": "Bell UH-1 Iroquois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bell_UH-1_Iroquois",
+     "selected": true
+    },
+    {
+     "title": "Sud-Aviation SA316 Alouette III",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sud-Aviation_SA316_Alouette_III",
+     "selected": true
+    },
+    {
+     "title": "Sud-Aviation SA330 Puma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sud-Aviation_SA330_Puma",
+     "selected": true
+    },
+    {
+     "title": "Eurocopter Écureuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eurocopter_%C3%89cureuil",
+     "selected": true
+    },
+    {
+     "title": "Mil Mi-8",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mil_Mi-8",
+     "selected": true
+    },
+    {
+     "title": "Boeing CH-47 Chinook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boeing_CH-47_Chinook",
+     "selected": true
+    },
+    {
+     "title": "Sikorsky UH-60 Black Hawk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk",
+     "selected": true
+    },
+    {
+     "title": "Hélitreuillage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9litreuillage",
+     "selected": true
+    },
+    {
+     "title": "Évacuation sanitaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89vacuation_sanitaire",
+     "selected": true
+    },
+    {
+     "title": "Sécurité civile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_civile",
+     "selected": true
+    },
+    {
+     "title": "Héliport",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9liport",
+     "selected": true
+    },
+    {
+     "title": "Travail aérien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travail_a%C3%A9rien",
+     "selected": true
+    },
+    {
+     "title": "Secours en montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secours_en_montagne",
+     "selected": true
+    },
+    {
+     "title": "Hélicoptère d'attaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9licopt%C3%A8re_d%27attaque",
+     "selected": true
+    },
+    {
+     "title": "Boeing AH-64 Apache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boeing_AH-64_Apache",
+     "selected": true
+    },
+    {
+     "title": "Eurocopter EC665 Tigre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eurocopter_EC665_Tigre",
+     "selected": true
+    },
+    {
+     "title": "Mil Mi-24",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mil_Mi-24",
+     "selected": true
+    },
+    {
+     "title": "NHIndustries NH90",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/NHIndustries_NH90",
+     "selected": true
+    },
+    {
+     "title": "Porte-hélicoptères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porte-h%C3%A9licopt%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Airbus Helicopters",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Airbus_Helicopters",
+     "selected": true
+    },
+    {
+     "title": "Sikorsky Aircraft Corporation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sikorsky_Aircraft_Corporation",
+     "selected": true
+    },
+    {
+     "title": "Bell Textron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bell_Textron",
+     "selected": true
+    },
+    {
+     "title": "Boeing-Bell V-22 Osprey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boeing-Bell_V-22_Osprey",
+     "selected": true
+    },
+    {
+     "title": "Ingenuity (hélicoptère)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ingenuity_%28h%C3%A9licopt%C3%A8re%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La voilure tournante",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hélicoptère",
+      "fr:title:rotor",
+      "fr:title:rotor anticouple",
+      "fr:title:autorotation",
+      "fr:title:plateau cyclique",
+      "fr:title:turbomoteur"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les pionniers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:paul cornu",
+      "fr:title:louis charles breguet",
+      "fr:title:juan de la cierva",
+      "fr:title:autogire",
+      "fr:title:igor sikorsky",
+      "fr:title:étienne œhmichen"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Appareils célèbres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bell uh-1 iroquois",
+      "fr:title:sud-aviation sa316 alouette iii",
+      "fr:title:sud-aviation sa330 puma",
+      "fr:title:eurocopter écureuil",
+      "fr:title:mil mi-8",
+      "fr:title:boeing ch-47 chinook",
+      "fr:title:sikorsky uh-60 black hawk"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Missions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hélitreuillage",
+      "fr:title:évacuation sanitaire",
+      "fr:title:sécurité civile",
+      "fr:title:héliport",
+      "fr:title:travail aérien",
+      "fr:title:secours en montagne"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Militaires",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hélicoptère d'attaque",
+      "fr:title:boeing ah-64 apache",
+      "fr:title:eurocopter ec665 tigre",
+      "fr:title:mil mi-24",
+      "fr:title:nhindustries nh90",
+      "fr:title:porte-hélicoptères"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Industrie et avenir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:airbus helicopters",
+      "fr:title:sikorsky aircraft corporation",
+      "fr:title:bell textron",
+      "fr:title:boeing-bell v-22 osprey",
+      "fr:title:ingenuity (hélicoptère)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:hélicoptère",
+    "fr:title:rotor",
+    "fr:title:rotor anticouple",
+    "fr:title:autorotation",
+    "fr:title:plateau cyclique",
+    "fr:title:turbomoteur",
+    "fr:title:paul cornu",
+    "fr:title:louis charles breguet",
+    "fr:title:juan de la cierva",
+    "fr:title:autogire",
+    "fr:title:igor sikorsky",
+    "fr:title:étienne œhmichen",
+    "fr:title:bell uh-1 iroquois",
+    "fr:title:sud-aviation sa316 alouette iii",
+    "fr:title:sud-aviation sa330 puma",
+    "fr:title:eurocopter écureuil",
+    "fr:title:mil mi-8",
+    "fr:title:boeing ch-47 chinook",
+    "fr:title:sikorsky uh-60 black hawk",
+    "fr:title:hélitreuillage",
+    "fr:title:évacuation sanitaire",
+    "fr:title:sécurité civile",
+    "fr:title:héliport",
+    "fr:title:travail aérien",
+    "fr:title:secours en montagne",
+    "fr:title:hélicoptère d'attaque",
+    "fr:title:boeing ah-64 apache",
+    "fr:title:eurocopter ec665 tigre",
+    "fr:title:mil mi-24",
+    "fr:title:nhindustries nh90",
+    "fr:title:porte-hélicoptères",
+    "fr:title:airbus helicopters",
+    "fr:title:sikorsky aircraft corporation",
+    "fr:title:bell textron",
+    "fr:title:boeing-bell v-22 osprey",
+    "fr:title:ingenuity (hélicoptère)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:MH-139%2C_Eglin_Air_Force_Base%2C_Florida%2C_2019.jpg",
+    "title": "MH-139,_Eglin_Air_Force_Base,_Florida,_2019.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ec145_REGA.jpg",
+    "title": "Ec145_REGA.jpg"
+   }
+  }
+ ]
+}

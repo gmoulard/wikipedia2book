@@ -1,0 +1,583 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ko-jidohak",
+   "name": "지도학",
+   "book_title": "지도학",
+   "book_subtitle": "역사: 지도, 위도와 경도, 투영법, GPS…",
+   "book_author": "Wikipedia2Book - MCP로 생성",
+   "description": "지도를 만드는 일은 내가 어디에 있는지 아는 일입니다. 프톨레마이오스에서 GPS까지, 둥근 지구를 평평한 종이에 옮긴 노력을 따라갑니다.",
+   "introduction": "이 책의 문서를 고른 방법\n프랑스어 위키백과로 만든 책을 바탕으로 했습니다. 프랑스어 문서마다 위키데이터에서 같은 주제의 한국어 문서를 찾고, 한국어판이 없거나 너무 짧거나 겹치는 것은 뺐습니다. 주제와 거리가 먼 문서도 뺐습니다. 이렇게 남은 문서는 55개입니다. 문서가 적어진 장은 내용이 가까운 장과 합쳤습니다.\n\n첫 장에서는 지도, 지구의, 세계 지도 같은 기본을 소개합니다. 둘째 장은 역사로, 프톨레마이오스와 이드리시, 중세의 TO 지도, 메르카토르가 나옵니다. 셋째 장과 넷째 장은 위도와 경도에서 위성 항법까지 위치를 알아내는 방법을 다룹니다. 이어지는 두 장은 투영법입니다. 둥근 표면을 일그러짐 없이 평면에 펼칠 수 없기 때문에 목적에 따라 여러 방법이 생겨났습니다. 마지막 두 장은 지형도와 일기도, 그리고 오늘날의 디지털 지도입니다. 수학이 어렵다면 투영법의 두 장을 건너뛰어도 괜찮습니다.\n\n각 문서의 내용\n각 문서는 책을 만든 날의 위키백과 공식 PDF를 그대로 담은 것입니다. 따라서 서로 다른 날짜에 만든 두 권은 내용이 다를 수 있습니다. 차례는 각 문서의 첫 쪽으로 연결되며, 쪽마다 번호가 매겨져 있습니다.\n\n사진과 시\n앞표지는 위성 영상으로 만든 메르카토르 도법의 세계 지도이고, 뒤표지는 조선에서 만든 「혼일강리역대국도지도」입니다. 맺음말로는 김소월의 시 「삭주구성」을 골랐습니다. 산 너머 먼 육천 리, 갈 수 없는 거리를 헤아리는 시입니다.\n\n알아 둘 한계\n이 선집은 완전하지 않으며, 문서를 처음부터 끝까지 검토하지 않았습니다. 위키백과는 자원봉사자가 작성합니다. 중요한 정보는 문서에 제시된 출처에서 확인하십시오. 원래의 책은 유럽 지도의 역사를 중심으로 엮었기 때문에 김정호의 「대동여지도」 같은 한국의 지도를 다룬 문서는 들어 있지 않습니다. 필요하면 직접 더해 보십시오.\n\n이 책 고치기\nWikipedia2Book에서 책을 열어 문서를 빼거나 더하거나 옮긴 뒤 PDF를 만들고, 보관하려면 JSON 파일을 내보내십시오. 문서의 글은 CC BY-SA 4.0 라이선스를 따르며, 사진마다 파일 문서에 표시된 별도의 라이선스가 있습니다.",
+   "conclusion": "삭주구성 — 김소월\n\n물로 사흘 배 사흘\n먼 삼천리\n더더구나 걸어넘는 먼 삼천리\n삭주구성(朔州龜城)은 산(山)을 넘은 육천리요\n\n물맞아 함빡이 젖은 제비도\n가다가 비에 걸려 오노랍니다\n저녁에는 높은 산\n밤에 높은 산\n\n삭주구성은 산 넘어\n먼 육천리\n가끔가끔 꿈에는 사오천리\n가다오다 돌아오는 길이겠지요\n\n서로 떠난 몸이길래 몸이 그리워\n님을 둔 곳이길래 곳이 그리워\n못 보았소 새들도 집이 그리워\n남북으로 오며가며 아니합디까\n\n들 끝에 날아가는 나는 구름은\n밤쯤은 어디 바로 가있을텐고\n삭주구성은 산 넘어\n먼 육천리\n\n출처: Wikisource, https://ko.wikisource.org/wiki/%EC%A7%84%EB%8B%AC%EB%9E%98%EA%BD%83_(%EC%8B%9C%EC%A7%91)/%EC%82%AD%EC%A3%BC%EA%B5%AC%EC%84%B1",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "지도학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%8F%84%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "지도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "지구의",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EA%B5%AC%EC%9D%98",
+     "selected": true
+    },
+    {
+     "title": "세계 지도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84_%EC%A7%80%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "북쪽",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%AA%BD",
+     "selected": true
+    },
+    {
+     "title": "지리학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A6%AC%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "지도 제작의 역사",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%8F%84_%EC%A0%9C%EC%9E%91%EC%9D%98_%EC%97%AD%EC%82%AC",
+     "selected": true
+    },
+    {
+     "title": "TO 지도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/TO_%EC%A7%80%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "이드리시",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%93%9C%EB%A6%AC%EC%8B%9C",
+     "selected": true
+    },
+    {
+     "title": "마요르카 지도 제작 학파",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9A%94%EB%A5%B4%EC%B9%B4_%EC%A7%80%EB%8F%84_%EC%A0%9C%EC%9E%91_%ED%95%99%ED%8C%8C",
+     "selected": true
+    },
+    {
+     "title": "디카이아르코스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%B9%B4%EC%9D%B4%EC%95%84%EB%A5%B4%EC%BD%94%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "에우독소스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%9A%B0%EB%8F%85%EC%86%8C%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "티로스의 마리노스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8B%B0%EB%A1%9C%EC%8A%A4%EC%9D%98_%EB%A7%88%EB%A6%AC%EB%85%B8%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "지평설",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%ED%8F%89%EC%84%A4",
+     "selected": true
+    },
+    {
+     "title": "클라우디오스 프톨레마이오스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%94%94%EC%98%A4%EC%8A%A4_%ED%94%84%ED%86%A8%EB%A0%88%EB%A7%88%EC%9D%B4%EC%98%A4%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "게라르두스 메르카토르",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B2%8C%EB%9D%BC%EB%A5%B4%EB%91%90%EC%8A%A4_%EB%A9%94%EB%A5%B4%EC%B9%B4%ED%86%A0%EB%A5%B4",
+     "selected": true
+    },
+    {
+     "title": "지리 좌표계",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A6%AC_%EC%A2%8C%ED%91%9C%EA%B3%84",
+     "selected": true
+    },
+    {
+     "title": "위도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "위선",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%EC%84%A0",
+     "selected": true
+    },
+    {
+     "title": "경도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "경선",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%84%A0",
+     "selected": true
+    },
+    {
+     "title": "지리극",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A6%AC%EA%B7%B9",
+     "selected": true
+    },
+    {
+     "title": "그리니치 자오선",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%A6%AC%EB%8B%88%EC%B9%98_%EC%9E%90%EC%98%A4%EC%84%A0",
+     "selected": true
+    },
+    {
+     "title": "남극점",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B7%B9%EC%A0%90",
+     "selected": true
+    },
+    {
+     "title": "대원",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%9B%90",
+     "selected": true
+    },
+    {
+     "title": "항정선",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%AD%EC%A0%95%EC%84%A0",
+     "selected": true
+    },
+    {
+     "title": "시계",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EA%B3%84",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "한국형 위성 항법시스템",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%ED%98%95_%EC%9C%84%EC%84%B1_%ED%95%AD%EB%B2%95%EC%8B%9C%EC%8A%A4%ED%85%9C",
+     "selected": true
+    },
+    {
+     "title": "WGS 위성",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/WGS_%EC%9C%84%EC%84%B1",
+     "selected": true
+    },
+    {
+     "title": "위성 항법 장치",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%EC%84%B1_%ED%95%AD%EB%B2%95_%EC%9E%A5%EC%B9%98",
+     "selected": true
+    },
+    {
+     "title": "위치 측정 및 동시 지도화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%EC%B9%98_%EC%B8%A1%EC%A0%95_%EB%B0%8F_%EB%8F%99%EC%8B%9C_%EC%A7%80%EB%8F%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "지도 투영법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%8F%84_%ED%88%AC%EC%98%81%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "메르카토르 도법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A9%94%EB%A5%B4%EC%B9%B4%ED%86%A0%EB%A5%B4_%EB%8F%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "UTM 좌표계",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/UTM_%EC%A2%8C%ED%91%9C%EA%B3%84",
+     "selected": true
+    },
+    {
+     "title": "등장방형도법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%93%B1%EC%9E%A5%EB%B0%A9%ED%98%95%EB%8F%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "람베르트 정각원추도법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9E%8C%EB%B2%A0%EB%A5%B4%ED%8A%B8_%EC%A0%95%EA%B0%81%EC%9B%90%EC%B6%94%EB%8F%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "평사 투영",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%89%EC%82%AC_%ED%88%AC%EC%98%81",
+     "selected": true
+    },
+    {
+     "title": "로빈슨 도법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%B9%88%EC%8A%A8_%EB%8F%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "몰바이데 도법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AA%B0%EB%B0%94%EC%9D%B4%EB%8D%B0_%EB%8F%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "구드 호몰로사인 도법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%93%9C_%ED%98%B8%EB%AA%B0%EB%A1%9C%EC%82%AC%EC%9D%B8_%EB%8F%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "이퀄 어스 도법",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%80%84_%EC%96%B4%EC%8A%A4_%EB%8F%84%EB%B2%95",
+     "selected": true
+    },
+    {
+     "title": "지형도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%ED%98%95%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "도로지도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%A1%9C%EC%A7%80%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "주제도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%A0%9C%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "카토그램",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%ED%86%A0%EA%B7%B8%EB%9E%A8",
+     "selected": true
+    },
+    {
+     "title": "일기도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EA%B8%B0%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "마스 글로벌 서베이어",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%8A%A4_%EA%B8%80%EB%A1%9C%EB%B2%8C_%EC%84%9C%EB%B2%A0%EC%9D%B4%EC%96%B4",
+     "selected": true
+    },
+    {
+     "title": "지리 정보 시스템",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A6%AC_%EC%A0%95%EB%B3%B4_%EC%8B%9C%EC%8A%A4%ED%85%9C",
+     "selected": true
+    },
+    {
+     "title": "지리정보학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A6%AC%EC%A0%95%EB%B3%B4%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "웹 매핑",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%B9_%EB%A7%A4%ED%95%91",
+     "selected": true
+    },
+    {
+     "title": "빙 맵스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%99_%EB%A7%B5%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "구글 어스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EA%B8%80_%EC%96%B4%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "랜드샛 계획",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9E%9C%EB%93%9C%EC%83%9B_%EA%B3%84%ED%9A%8D",
+     "selected": true
+    },
+    {
+     "title": "국가지리정보국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EA%B0%80%EC%A7%80%EB%A6%AC%EC%A0%95%EB%B3%B4%EA%B5%AD",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "지도란 무엇인가",
+     "level": 1,
+     "article_keys": [
+      "ko:title:지도학",
+      "ko:title:지도",
+      "ko:title:지구의",
+      "ko:title:세계 지도",
+      "ko:title:북쪽",
+      "ko:title:지리학"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "고대의 지도에서 메르카토르까지",
+     "level": 1,
+     "article_keys": [
+      "ko:title:지도 제작의 역사",
+      "ko:title:to 지도",
+      "ko:title:이드리시",
+      "ko:title:마요르카 지도 제작 학파",
+      "ko:title:디카이아르코스",
+      "ko:title:에우독소스",
+      "ko:title:티로스의 마리노스",
+      "ko:title:지평설",
+      "ko:title:클라우디오스 프톨레마이오스",
+      "ko:title:게라르두스 메르카토르"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "위도, 경도, 좌표",
+     "level": 1,
+     "article_keys": [
+      "ko:title:지리 좌표계",
+      "ko:title:위도",
+      "ko:title:위선",
+      "ko:title:경도",
+      "ko:title:경선",
+      "ko:title:지리극",
+      "ko:title:그리니치 자오선",
+      "ko:title:남극점",
+      "ko:title:대원",
+      "ko:title:항정선",
+      "ko:title:시계"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "위성으로 위치 찾기",
+     "level": 1,
+     "article_keys": [
+      "ko:title:gps",
+      "ko:title:한국형 위성 항법시스템",
+      "ko:title:wgs 위성",
+      "ko:title:위성 항법 장치",
+      "ko:title:위치 측정 및 동시 지도화"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "메르카토르 도법과 원통 도법",
+     "level": 1,
+     "article_keys": [
+      "ko:title:지도 투영법",
+      "ko:title:메르카토르 도법",
+      "ko:title:utm 좌표계",
+      "ko:title:등장방형도법"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "그 밖의 투영법",
+     "level": 1,
+     "article_keys": [
+      "ko:title:람베르트 정각원추도법",
+      "ko:title:평사 투영",
+      "ko:title:로빈슨 도법",
+      "ko:title:몰바이데 도법",
+      "ko:title:구드 호몰로사인 도법",
+      "ko:title:이퀄 어스 도법"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "목적에 맞춘 지도",
+     "level": 1,
+     "article_keys": [
+      "ko:title:지형도",
+      "ko:title:도로지도",
+      "ko:title:주제도",
+      "ko:title:카토그램",
+      "ko:title:일기도"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "디지털 지도와 지리 정보",
+     "level": 1,
+     "article_keys": [
+      "ko:title:마스 글로벌 서베이어",
+      "ko:title:지리 정보 시스템",
+      "ko:title:지리정보학",
+      "ko:title:웹 매핑",
+      "ko:title:빙 맵스",
+      "ko:title:구글 어스",
+      "ko:title:랜드샛 계획",
+      "ko:title:국가지리정보국"
+     ]
+    }
+   ],
+   "article_order": [
+    "ko:title:지도학",
+    "ko:title:지도",
+    "ko:title:지구의",
+    "ko:title:세계 지도",
+    "ko:title:북쪽",
+    "ko:title:지리학",
+    "ko:title:지도 제작의 역사",
+    "ko:title:to 지도",
+    "ko:title:이드리시",
+    "ko:title:마요르카 지도 제작 학파",
+    "ko:title:디카이아르코스",
+    "ko:title:에우독소스",
+    "ko:title:티로스의 마리노스",
+    "ko:title:지평설",
+    "ko:title:클라우디오스 프톨레마이오스",
+    "ko:title:게라르두스 메르카토르",
+    "ko:title:지리 좌표계",
+    "ko:title:위도",
+    "ko:title:위선",
+    "ko:title:경도",
+    "ko:title:경선",
+    "ko:title:지리극",
+    "ko:title:그리니치 자오선",
+    "ko:title:남극점",
+    "ko:title:대원",
+    "ko:title:항정선",
+    "ko:title:시계",
+    "ko:title:gps",
+    "ko:title:한국형 위성 항법시스템",
+    "ko:title:wgs 위성",
+    "ko:title:위성 항법 장치",
+    "ko:title:위치 측정 및 동시 지도화",
+    "ko:title:지도 투영법",
+    "ko:title:메르카토르 도법",
+    "ko:title:utm 좌표계",
+    "ko:title:등장방형도법",
+    "ko:title:람베르트 정각원추도법",
+    "ko:title:평사 투영",
+    "ko:title:로빈슨 도법",
+    "ko:title:몰바이데 도법",
+    "ko:title:구드 호몰로사인 도법",
+    "ko:title:이퀄 어스 도법",
+    "ko:title:지형도",
+    "ko:title:도로지도",
+    "ko:title:주제도",
+    "ko:title:카토그램",
+    "ko:title:일기도",
+    "ko:title:마스 글로벌 서베이어",
+    "ko:title:지리 정보 시스템",
+    "ko:title:지리정보학",
+    "ko:title:웹 매핑",
+    "ko:title:빙 맵스",
+    "ko:title:구글 어스",
+    "ko:title:랜드샛 계획",
+    "ko:title:국가지리정보국"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:GeneralMapOfDistancesAndHistoricCapitals.jpg",
+    "title": "GeneralMapOfDistancesAndHistoricCapitals.jpg"
+   }
+  }
+ ]
+}

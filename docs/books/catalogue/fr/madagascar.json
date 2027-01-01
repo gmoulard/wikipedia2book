@@ -1,0 +1,902 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-madagascar",
+   "name": "Madagascar",
+   "book_title": "Madagascar",
+   "book_subtitle": "La grande île de l'océan Indien",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Lémuriens, baobabs et hautes terres. Antananarivo, les royaumes, la colonisation, l'indépendance, les peuples de l'île, la vanille et le riz.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente Madagascar : sa nature, son histoire et ses habitants. Les articles ont été retenus un par un autour de cette île, sans collecte automatique de liens : chacun porte sur un lieu, un animal, une plante, un souverain, un peuple, une coutume ou un produit malgache.\n\nSix chapitres se suivent. Le premier décrit la géographie de l'île. Le deuxième est consacré à sa faune et à sa flore, dont beaucoup d'espèces n'existent nulle part ailleurs. Les villes viennent ensuite, puis l'histoire, des royaumes à la République en passant par la colonisation. Le cinquième parle des peuples, de la langue et des traditions, le dernier des cultures et de la vie quotidienne.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre l'allée des baobabs, près de Morondava, et la dernière page un maki catta. La conclusion est la huitième des « Chansons madécasses » de Parny, poèmes en prose pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La nature et l'histoire ancienne y sont plus développées que la vie politique récente.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Chansons madécasses, VIII\n\nIl est doux de se coucher, durant la chaleur, sous un arbre touffu, et d’attendre que le vent du soir amène la fraîcheur.\n\nFemmes, approchez. Tandis que je me repose ici sous un arbre touffu, occupez mon oreille par vos accens prolongés. Répétez la chanson de la jeune fille, lorsque ses doigts tressent la natte, ou lorsqu’assise auprès du riz, elle chasse les oiseaux avides.\n\nLe chant plaît à mon ame. La danse est pour moi presque aussi douce qu’un baiser. Que vos pas soient lents ; qu’ils imitent les attitudes du plaisir et l’abandon de la volupté.\n\nLe vent du soir se lève  ; la lune commence à briller au travers des arbres de la montagne. Allez, et préparez le repas.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Chansons_mad%C3%A9casses/Chanson_VIII",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Géographie de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Canal du Mozambique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_du_Mozambique",
+     "selected": true
+    },
+    {
+     "title": "Changement climatique à Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Changement_climatique_%C3%A0_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Hautes Terres de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hautes_Terres_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Tsaratanana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsaratanana",
+     "selected": true
+    },
+    {
+     "title": "Ankaratra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ankaratra",
+     "selected": true
+    },
+    {
+     "title": "Parc national de l'Isalo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_l%27Isalo",
+     "selected": true
+    },
+    {
+     "title": "Réserve naturelle intégrale du Tsingy de Bemaraha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_int%C3%A9grale_du_Tsingy_de_Bemaraha",
+     "selected": true
+    },
+    {
+     "title": "Canal des Pangalanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_des_Pangalanes",
+     "selected": true
+    },
+    {
+     "title": "Lac Alaotra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Alaotra",
+     "selected": true
+    },
+    {
+     "title": "Betsiboka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Betsiboka",
+     "selected": true
+    },
+    {
+     "title": "Tsiribihina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsiribihina",
+     "selected": true
+    },
+    {
+     "title": "Nosy Be",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nosy_Be",
+     "selected": true
+    },
+    {
+     "title": "Île Sainte-Marie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Sainte-Marie",
+     "selected": true
+    },
+    {
+     "title": "Allée des baobabs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/All%C3%A9e_des_baobabs",
+     "selected": true
+    },
+    {
+     "title": "Faune de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faune_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Flore de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flore_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Lemuriformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lemuriformes",
+     "selected": true
+    },
+    {
+     "title": "Indri indri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indri_indri",
+     "selected": true
+    },
+    {
+     "title": "Aye-aye",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aye-aye",
+     "selected": true
+    },
+    {
+     "title": "Lémur catta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9mur_catta",
+     "selected": true
+    },
+    {
+     "title": "Sifaka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sifaka",
+     "selected": true
+    },
+    {
+     "title": "Fossa (animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fossa_%28animal%29",
+     "selected": true
+    },
+    {
+     "title": "Tenrec ecaudatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tenrec_ecaudatus",
+     "selected": true
+    },
+    {
+     "title": "Chamaeleonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chamaeleonidae",
+     "selected": true
+    },
+    {
+     "title": "Brookesia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brookesia",
+     "selected": true
+    },
+    {
+     "title": "Æpyornis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%86pyornis",
+     "selected": true
+    },
+    {
+     "title": "Adansonia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adansonia",
+     "selected": true
+    },
+    {
+     "title": "Arbre du voyageur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_du_voyageur",
+     "selected": true
+    },
+    {
+     "title": "Orchidaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orchidaceae",
+     "selected": true
+    },
+    {
+     "title": "Pervenche de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pervenche_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Parc national d'Andasibe-Mantadia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_d%27Andasibe-Mantadia",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Ranomafana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Ranomafana",
+     "selected": true
+    },
+    {
+     "title": "Parc national de la Montagne d'Ambre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_la_Montagne_d%27Ambre",
+     "selected": true
+    },
+    {
+     "title": "Déforestation à Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9forestation_%C3%A0_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Antananarivo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antananarivo",
+     "selected": true
+    },
+    {
+     "title": "Toamasina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toamasina",
+     "selected": true
+    },
+    {
+     "title": "Antsirabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antsirabe",
+     "selected": true
+    },
+    {
+     "title": "Fianarantsoa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fianarantsoa",
+     "selected": true
+    },
+    {
+     "title": "Mahajanga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mahajanga",
+     "selected": true
+    },
+    {
+     "title": "Toliara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toliara",
+     "selected": true
+    },
+    {
+     "title": "Antsiranana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antsiranana",
+     "selected": true
+    },
+    {
+     "title": "Tôlanaro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%B4lanaro",
+     "selected": true
+    },
+    {
+     "title": "Morondava",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morondava",
+     "selected": true
+    },
+    {
+     "title": "Ambositra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambositra",
+     "selected": true
+    },
+    {
+     "title": "Ambohimanga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambohimanga",
+     "selected": true
+    },
+    {
+     "title": "Rova d'Antananarivo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rova_d%27Antananarivo",
+     "selected": true
+    },
+    {
+     "title": "Histoire de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Royaume de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Andrianampoinimerina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrianampoinimerina",
+     "selected": true
+    },
+    {
+     "title": "Radama Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radama_Ier",
+     "selected": true
+    },
+    {
+     "title": "Ranavalona Ire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ranavalona_Ire",
+     "selected": true
+    },
+    {
+     "title": "Radama II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radama_II",
+     "selected": true
+    },
+    {
+     "title": "Rainilaiarivony",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rainilaiarivony",
+     "selected": true
+    },
+    {
+     "title": "Ranavalona III",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ranavalona_III",
+     "selected": true
+    },
+    {
+     "title": "Expédition de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Joseph Gallieni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Gallieni",
+     "selected": true
+    },
+    {
+     "title": "Insurrection malgache de 1947",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insurrection_malgache_de_1947",
+     "selected": true
+    },
+    {
+     "title": "Philibert Tsiranana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philibert_Tsiranana",
+     "selected": true
+    },
+    {
+     "title": "Didier Ratsiraka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Didier_Ratsiraka",
+     "selected": true
+    },
+    {
+     "title": "Marc Ravalomanana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_Ravalomanana",
+     "selected": true
+    },
+    {
+     "title": "Andry Rajoelina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andry_Rajoelina",
+     "selected": true
+    },
+    {
+     "title": "Démographie de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mographie_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Merina (peuple)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merina_%28peuple%29",
+     "selected": true
+    },
+    {
+     "title": "Betsileos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Betsileos",
+     "selected": true
+    },
+    {
+     "title": "Betsimisaraka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Betsimisaraka",
+     "selected": true
+    },
+    {
+     "title": "Sakalava",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sakalava",
+     "selected": true
+    },
+    {
+     "title": "Antandroy (peuple)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antandroy_%28peuple%29",
+     "selected": true
+    },
+    {
+     "title": "Bara (peuple)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bara_%28peuple%29",
+     "selected": true
+    },
+    {
+     "title": "Malgache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malgache",
+     "selected": true
+    },
+    {
+     "title": "Famadihana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Famadihana",
+     "selected": true
+    },
+    {
+     "title": "Fady",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fady",
+     "selected": true
+    },
+    {
+     "title": "Hiragasy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hiragasy",
+     "selected": true
+    },
+    {
+     "title": "Valiha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valiha",
+     "selected": true
+    },
+    {
+     "title": "Lamba (Madagascar)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamba_%28Madagascar%29",
+     "selected": true
+    },
+    {
+     "title": "Zébu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9bu",
+     "selected": true
+    },
+    {
+     "title": "Jean-Joseph Rabearivelo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Joseph_Rabearivelo",
+     "selected": true
+    },
+    {
+     "title": "Jacques Rabemananjara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Rabemananjara",
+     "selected": true
+    },
+    {
+     "title": "Économie de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Vanille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vanille",
+     "selected": true
+    },
+    {
+     "title": "Giroflier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giroflier",
+     "selected": true
+    },
+    {
+     "title": "Litchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litchi",
+     "selected": true
+    },
+    {
+     "title": "Café",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pirogue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pirogue",
+     "selected": true
+    },
+    {
+     "title": "Taxi-brousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taxi-brousse",
+     "selected": true
+    },
+    {
+     "title": "Ariary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ariary",
+     "selected": true
+    },
+    {
+     "title": "Cuisine malgache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_malgache",
+     "selected": true
+    },
+    {
+     "title": "Romazava",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romazava",
+     "selected": true
+    },
+    {
+     "title": "Ravitoto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ravitoto",
+     "selected": true
+    },
+    {
+     "title": "Rhum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La grande île",
+     "level": 1,
+     "article_keys": [
+      "fr:title:madagascar",
+      "fr:title:géographie de madagascar",
+      "fr:title:canal du mozambique",
+      "fr:title:changement climatique à madagascar",
+      "fr:title:hautes terres de madagascar",
+      "fr:title:tsaratanana",
+      "fr:title:ankaratra",
+      "fr:title:parc national de l'isalo",
+      "fr:title:réserve naturelle intégrale du tsingy de bemaraha",
+      "fr:title:canal des pangalanes",
+      "fr:title:lac alaotra",
+      "fr:title:betsiboka",
+      "fr:title:tsiribihina",
+      "fr:title:nosy be",
+      "fr:title:île sainte-marie",
+      "fr:title:allée des baobabs"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Une nature unique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:faune de madagascar",
+      "fr:title:flore de madagascar",
+      "fr:title:lemuriformes",
+      "fr:title:indri indri",
+      "fr:title:aye-aye",
+      "fr:title:lémur catta",
+      "fr:title:sifaka",
+      "fr:title:fossa (animal)",
+      "fr:title:tenrec ecaudatus",
+      "fr:title:chamaeleonidae",
+      "fr:title:brookesia",
+      "fr:title:æpyornis",
+      "fr:title:adansonia",
+      "fr:title:arbre du voyageur",
+      "fr:title:orchidaceae",
+      "fr:title:pervenche de madagascar",
+      "fr:title:parc national d'andasibe-mantadia",
+      "fr:title:parc national de ranomafana",
+      "fr:title:parc national de la montagne d'ambre",
+      "fr:title:déforestation à madagascar"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Villes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:antananarivo",
+      "fr:title:toamasina",
+      "fr:title:antsirabe",
+      "fr:title:fianarantsoa",
+      "fr:title:mahajanga",
+      "fr:title:toliara",
+      "fr:title:antsiranana",
+      "fr:title:tôlanaro",
+      "fr:title:morondava",
+      "fr:title:ambositra",
+      "fr:title:ambohimanga",
+      "fr:title:rova d'antananarivo"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Royaumes, colonie et indépendance",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de madagascar",
+      "fr:title:royaume de madagascar",
+      "fr:title:andrianampoinimerina",
+      "fr:title:radama ier",
+      "fr:title:ranavalona ire",
+      "fr:title:radama ii",
+      "fr:title:rainilaiarivony",
+      "fr:title:ranavalona iii",
+      "fr:title:expédition de madagascar",
+      "fr:title:joseph gallieni",
+      "fr:title:insurrection malgache de 1947",
+      "fr:title:philibert tsiranana",
+      "fr:title:didier ratsiraka",
+      "fr:title:marc ravalomanana",
+      "fr:title:andry rajoelina"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Peuples, langue et traditions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:démographie de madagascar",
+      "fr:title:merina (peuple)",
+      "fr:title:betsileos",
+      "fr:title:betsimisaraka",
+      "fr:title:sakalava",
+      "fr:title:antandroy (peuple)",
+      "fr:title:bara (peuple)",
+      "fr:title:malgache",
+      "fr:title:famadihana",
+      "fr:title:fady",
+      "fr:title:hiragasy",
+      "fr:title:valiha",
+      "fr:title:lamba (madagascar)",
+      "fr:title:zébu",
+      "fr:title:jean-joseph rabearivelo",
+      "fr:title:jacques rabemananjara"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Vivre et cultiver",
+     "level": 1,
+     "article_keys": [
+      "fr:title:économie de madagascar",
+      "fr:title:riz",
+      "fr:title:vanille",
+      "fr:title:giroflier",
+      "fr:title:litchi",
+      "fr:title:café",
+      "fr:title:pirogue",
+      "fr:title:taxi-brousse",
+      "fr:title:ariary",
+      "fr:title:cuisine malgache",
+      "fr:title:romazava",
+      "fr:title:ravitoto",
+      "fr:title:rhum"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:madagascar",
+    "fr:title:géographie de madagascar",
+    "fr:title:canal du mozambique",
+    "fr:title:changement climatique à madagascar",
+    "fr:title:hautes terres de madagascar",
+    "fr:title:tsaratanana",
+    "fr:title:ankaratra",
+    "fr:title:parc national de l'isalo",
+    "fr:title:réserve naturelle intégrale du tsingy de bemaraha",
+    "fr:title:canal des pangalanes",
+    "fr:title:lac alaotra",
+    "fr:title:betsiboka",
+    "fr:title:tsiribihina",
+    "fr:title:nosy be",
+    "fr:title:île sainte-marie",
+    "fr:title:allée des baobabs",
+    "fr:title:faune de madagascar",
+    "fr:title:flore de madagascar",
+    "fr:title:lemuriformes",
+    "fr:title:indri indri",
+    "fr:title:aye-aye",
+    "fr:title:lémur catta",
+    "fr:title:sifaka",
+    "fr:title:fossa (animal)",
+    "fr:title:tenrec ecaudatus",
+    "fr:title:chamaeleonidae",
+    "fr:title:brookesia",
+    "fr:title:æpyornis",
+    "fr:title:adansonia",
+    "fr:title:arbre du voyageur",
+    "fr:title:orchidaceae",
+    "fr:title:pervenche de madagascar",
+    "fr:title:parc national d'andasibe-mantadia",
+    "fr:title:parc national de ranomafana",
+    "fr:title:parc national de la montagne d'ambre",
+    "fr:title:déforestation à madagascar",
+    "fr:title:antananarivo",
+    "fr:title:toamasina",
+    "fr:title:antsirabe",
+    "fr:title:fianarantsoa",
+    "fr:title:mahajanga",
+    "fr:title:toliara",
+    "fr:title:antsiranana",
+    "fr:title:tôlanaro",
+    "fr:title:morondava",
+    "fr:title:ambositra",
+    "fr:title:ambohimanga",
+    "fr:title:rova d'antananarivo",
+    "fr:title:histoire de madagascar",
+    "fr:title:royaume de madagascar",
+    "fr:title:andrianampoinimerina",
+    "fr:title:radama ier",
+    "fr:title:ranavalona ire",
+    "fr:title:radama ii",
+    "fr:title:rainilaiarivony",
+    "fr:title:ranavalona iii",
+    "fr:title:expédition de madagascar",
+    "fr:title:joseph gallieni",
+    "fr:title:insurrection malgache de 1947",
+    "fr:title:philibert tsiranana",
+    "fr:title:didier ratsiraka",
+    "fr:title:marc ravalomanana",
+    "fr:title:andry rajoelina",
+    "fr:title:démographie de madagascar",
+    "fr:title:merina (peuple)",
+    "fr:title:betsileos",
+    "fr:title:betsimisaraka",
+    "fr:title:sakalava",
+    "fr:title:antandroy (peuple)",
+    "fr:title:bara (peuple)",
+    "fr:title:malgache",
+    "fr:title:famadihana",
+    "fr:title:fady",
+    "fr:title:hiragasy",
+    "fr:title:valiha",
+    "fr:title:lamba (madagascar)",
+    "fr:title:zébu",
+    "fr:title:jean-joseph rabearivelo",
+    "fr:title:jacques rabemananjara",
+    "fr:title:économie de madagascar",
+    "fr:title:riz",
+    "fr:title:vanille",
+    "fr:title:giroflier",
+    "fr:title:litchi",
+    "fr:title:café",
+    "fr:title:pirogue",
+    "fr:title:taxi-brousse",
+    "fr:title:ariary",
+    "fr:title:cuisine malgache",
+    "fr:title:romazava",
+    "fr:title:ravitoto",
+    "fr:title:rhum"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All%C3%A9e_des_Baobabs.jpg",
+    "title": "Allée_des_Baobabs.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ring-tailed_lemur_(Lemur_catta).jpg",
+    "title": "Ring-tailed_lemur_(Lemur_catta).jpg"
+   }
+  }
+ ]
+}

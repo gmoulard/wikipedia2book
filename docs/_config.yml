@@ -7,6 +7,7 @@ plugins:
   - jekyll-relative-links
   - jekyll-optional-front-matter
   - jekyll-titles-from-headings
+  - jekyll-sitemap
 
 logo: /static/Wikipedia2bookLogo.png
 search_enabled: true
@@ -34,17 +35,20 @@ relative_links:
   enabled: true
   collections: false
 
+# NE PAS construire le site sans scripts/pages_front_matter.py (workflow Pages) : pour un chemin avec une étoile, Jekyll 3.10
+# relit le dossier à chaque recherche de valeur par défaut (plus de 2 h de construction au lieu d'une minute).
+# Une portée avec une étoile tient sur ces deux lignes, sinon le script ne la voit pas.
 defaults:
   - scope: { path: "helpSearch.*.md" }
-    values: { layout: translation, nav_exclude: true, search_exclude: true }
+    values: { layout: translation, sitemap: false, nav_exclude: true, search_exclude: true }
   - scope: { path: "mcp.*.md" }
-    values: { layout: translation, nav_exclude: true, search_exclude: true }
+    values: { layout: translation, sitemap: false, nav_exclude: true, search_exclude: true }
   - scope: { path: "FunctionalSpec.fr.md" }
-    values: { layout: translation, nav_exclude: true, search_exclude: true }
+    values: { layout: translation, sitemap: false, nav_exclude: true, search_exclude: true }
   - scope: { path: "TechnicalSpec.fr.md" }
-    values: { layout: translation, nav_exclude: true, search_exclude: true }
+    values: { layout: translation, sitemap: false, nav_exclude: true, search_exclude: true }
   - scope: { path: "books/*.*.md" }
-    values: { layout: translation, nav_exclude: true, search_exclude: true }
+    values: { layout: translation, sitemap: false, nav_exclude: true, search_exclude: true }
   - scope: { path: "index.md" }
     values: { title: Home, nav_order: 1 }
   - scope: { path: "FunctionalSpec.en.md" }
@@ -52,9 +56,9 @@ defaults:
   - scope: { path: "CHANGELOG.md" }
     values: { title: Version history, parent: Functional, nav_order: 2 }
   - scope: { path: "helpSearch.en.md" }
-    values: { layout: default, permalink: /helpSearch.html, title: Search help, parent: Functional, nav_order: 3, nav_exclude: false, search_exclude: false }
+    values: { layout: default, sitemap: true, permalink: /helpSearch.html, title: Search help, parent: Functional, nav_order: 3, nav_exclude: false, search_exclude: false }
   - scope: { path: "mcp.en.md" }
-    values: { layout: default, permalink: /mcp.html, title: AI assistant (MCP), parent: Functional, nav_order: 4, nav_exclude: false, search_exclude: false }
+    values: { layout: default, sitemap: true, permalink: /mcp.html, title: AI assistant (MCP), parent: Functional, nav_order: 4, nav_exclude: false, search_exclude: false }
   - scope: { path: "comparison-mediawiki2latex.md" }
     values: { title: Comparison with mediawiki2latex, parent: Functional, nav_order: 5 }
   - scope: { path: "comparison-ws-export.md" }
@@ -76,4 +80,4 @@ defaults:
   - scope: { path: "books/README.md" }
     values: { title: Books, parent: Functional, nav_order: 8 }
   - scope: { path: "todo" }
-    values: { nav_exclude: true }
+    values: { nav_exclude: true, sitemap: false }

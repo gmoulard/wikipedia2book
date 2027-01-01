@@ -29,5 +29,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FP%25C4%259Bni%25C5%25A1n%25C3%25ADky_a_jejich_p%25C4%259Bstov%25C3%25A1n%25C3%25AD"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deutsche_Eiche_Jahreszeiten.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>Pěnišníky a jejich pěstování</h4><p class="sub">Rododendrony</p><p class="note">Druhy a pěstování pěnišníků.</p><p class="note count">15 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/P%C4%9Bni%C5%A1n%C3%ADky_a_jejich_p%C4%9Bstov%C3%A1n%C3%AD">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FP%25C4%259Bni%25C5%25A1n%25C3%25ADky_a_jejich_p%25C4%259Bstov%25C3%25A1n%25C3%25AD">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmasozrave-rostliny.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Masožravé rostliny</h4><p class="sub">Rosnatky, láčkovky, špirlice a bublinatky</p><p class="note">Rostliny, které chytají kořist: lepkavé listy, sklapovací pasti, džbánky i podtlakové měchýřky, a druhy na hranici masožravosti.</p><p class="note count">51 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmasozrave-rostliny.json">Otevřít</a><a class="yaml" href="catalogue/cs/masozrave-rostliny.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

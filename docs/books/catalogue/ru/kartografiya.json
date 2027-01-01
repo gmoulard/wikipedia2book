@@ -1,0 +1,997 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-kartografiya",
+   "name": "Картография",
+   "book_title": "Картография",
+   "book_subtitle": "От глиняных табличек до спутников",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Составить карту — значит понять, где находишься. От Птолемея и портуланов до проекции Меркатора, ГЛОНАСС и электронных карт.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает о картах и о тех, кто их составлял. За основу взята французская книга той же библиотеки, составленная автоматически; здесь статьи отобраны заново: убраны случайные темы, добавлены приборы, старинные карты и картографы России.\n\nВ книге восемь глав. Первая объясняет, что такое карта, масштаб и условные знаки. Вторая и третья идут от первых карт к Птолемею, портуланам и атласам эпохи открытий. Четвёртая посвящена широте, долготе, приборам и измерению Земли. Пятая и шестая сравнивают проекции. Седьмая описывает карты рельефа, моря, дорог и погоды. Последняя рассказывает о спутниковой навигации и цифровых картах.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — глиняная табличка из Га-Сура, на последней странице — карта в проекции Меркатора. Книгу завершает стихотворение Николая Гумилёва из цикла «Капитаны», взятое из Викитеки: капитан отмечает свой путь иглой на разорванной карте.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Любая карта искажает шар: читайте свойства каждой проекции, прежде чем сравнивать площади или расстояния.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "«На полярных морях и на южных…» — Николай Гумилёв\n\nНа полярных морях и на южных,\nПо изгибам зелёных зыбей,\nМеж базальтовых скал и жемчужных\nШелестят паруса кораблей.\n\nБыстрокрылых ведут капитаны,\nОткрыватели новых земель,\nДля кого не страшны ураганы,\nКто изведал мальстрёмы и мель,\n\nЧья не пылью затерянных хартий, —\nСолью моря пропитана грудь,\nКто иглой на разорванной карте\nОтмечает свой дерзостный путь\n\nИ, взойдя на трепещущий мостик,\nВспоминает покинутый порт,\nОтряхая ударами трости\nКлочья пены с высоких ботфорт,\n\nИли, бунт на борту обнаружив,\nИз-за пояса рвёт пистолет,\nТак что сыпется золото с кружев,\nС розоватых брабантских манжет.\n\nПусть безумствует море и хлещет,\nГребни волн поднялись в небеса,\nНи один пред грозой не трепещет,\nНи один не свернёт паруса.\n\nРазве трусам даны эти руки,\nЭтот острый, уверенный взгляд\nЧто умеет на вражьи фелуки\nНеожиданно бросить фрегат,\n\nМеткой пулей, острогой железной\nНастигать исполинских китов\nИ приметить в ночи многозвездной\nОхранительный свет маяков?\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D1%85_%D0%BC%D0%BE%D1%80%D1%8F%D1%85_%D0%B8_%D0%BD%D0%B0_%D1%8E%D0%B6%D0%BD%D1%8B%D1%85_(%D0%93%D1%83%D0%BC%D0%B8%D0%BB%D1%91%D0%B2)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Картография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "География",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Географическая карта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Географический атлас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D1%82%D0%BB%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Глобус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%BE%D0%B1%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Карта мира",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BC%D0%B8%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Масштаб",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1",
+     "selected": true
+    },
+    {
+     "title": "Условные знаки (картография)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5_%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%28%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Легенда (картография)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0_%28%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Роза ветров (картография)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B0_%D0%B2%D0%B5%D1%82%D1%80%D0%BE%D0%B2_%28%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Изолиния",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BE%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "История картографии",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Карта Т-О",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%A2-%D0%9E",
+     "selected": true
+    },
+    {
+     "title": "Мухаммад аль-Идриси",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%85%D0%B0%D0%BC%D0%BC%D0%B0%D0%B4_%D0%B0%D0%BB%D1%8C-%D0%98%D0%B4%D1%80%D0%B8%D1%81%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Портулан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D1%83%D0%BB%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Дикеарх",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BA%D0%B5%D0%B0%D1%80%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Евдокс Книдский",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D0%B4%D0%BE%D0%BA%D1%81_%D0%9A%D0%BD%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Марин Тирский",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8%D0%BD_%D0%A2%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Плоская Земля",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%81%D0%BA%D0%B0%D1%8F_%D0%97%D0%B5%D0%BC%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Клавдий Птолемей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B2%D0%B4%D0%B8%D0%B9_%D0%9F%D1%82%D0%BE%D0%BB%D0%B5%D0%BC%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "География (Птолемей)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_%28%D0%9F%D1%82%D0%BE%D0%BB%D0%B5%D0%BC%D0%B5%D0%B9%29",
+     "selected": true
+    },
+    {
+     "title": "Карта Фра Мауро",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%A4%D1%80%D0%B0_%D0%9C%D0%B0%D1%83%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Каталонский атлас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D1%82%D0%BB%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Вальдземюллер, Мартин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D0%B4%D0%B7%D0%B5%D0%BC%D1%8E%D0%BB%D0%BB%D0%B5%D1%80%2C_%D0%9C%D0%B0%D1%80%D1%82%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Карта Пири-реиса",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%9F%D0%B8%D1%80%D0%B8-%D1%80%D0%B5%D0%B8%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Меркатор, Герард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%BA%D0%B0%D1%82%D0%BE%D1%80%2C_%D0%93%D0%B5%D1%80%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Ортелий, Абрахам",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D1%82%D0%B5%D0%BB%D0%B8%D0%B9%2C_%D0%90%D0%B1%D1%80%D0%B0%D1%85%D0%B0%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Райт, Эдвард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B9%D1%82%2C_%D0%AD%D0%B4%D0%B2%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Карта Кассини",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Ремезов, Семён Ульянович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BC%D0%B5%D0%B7%D0%BE%D0%B2%2C_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD_%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Национальный географический институт Франции",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Географические координаты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Широта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B8%D1%80%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Параллель",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Долгота",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D0%B3%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Меридиан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%B8%D0%B4%D0%B8%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Географический полюс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D1%8E%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Гринвичский меридиан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%BD%D0%B2%D0%B8%D1%87%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D1%80%D0%B8%D0%B4%D0%B8%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Полярный круг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D0%BA%D1%80%D1%83%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Южный полюс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B6%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D0%BB%D1%8E%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Большой круг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%BA%D1%80%D1%83%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Локсодрома",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%BA%D1%81%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Север",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Юг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Западное полушарие",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BE%D0%BB%D1%83%D1%88%D0%B0%D1%80%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Компас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Астролябия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%BE%D0%BB%D1%8F%D0%B1%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Секстант",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BA%D1%81%D1%82%D0%B0%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Морской хронометр",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D1%85%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B5%D1%82%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Гаррисон, Джон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D1%80%D0%B8%D1%81%D0%BE%D0%BD%2C_%D0%94%D0%B6%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Геодезия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B4%D0%B5%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Триангуляция (геодезия)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%B0%D0%BD%D0%B3%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%28%D0%B3%D0%B5%D0%BE%D0%B4%D0%B5%D0%B7%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Дуга Струве",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B3%D0%B0_%D0%A1%D1%82%D1%80%D1%83%D0%B2%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Картографическая проекция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Ортографическая проекция в картографии",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%B2_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Проекция Меркатора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9C%D0%B5%D1%80%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Универсальная поперечная проекция Меркатора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9C%D0%B5%D1%80%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Равновеликая цилиндрическая проекция Ламберта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%D1%8F_%D1%86%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9B%D0%B0%D0%BC%D0%B1%D0%B5%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проекция Галла — Петерса",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%93%D0%B0%D0%BB%D0%BB%D0%B0_%E2%80%94_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Равнопромежуточная проекция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Цилиндрическая проекция Миллера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9C%D0%B8%D0%BB%D0%BB%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проекция Альберса",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Равноугольная коническая проекция Ламберта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9B%D0%B0%D0%BC%D0%B1%D0%B5%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проекция Бонне",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%91%D0%BE%D0%BD%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Проекция Вернера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%92%D0%B5%D1%80%D0%BD%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Стереографическая проекция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%80%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Равновеликая азимутальная проекция Ламберта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%D1%8F_%D0%B0%D0%B7%D0%B8%D0%BC%D1%83%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9B%D0%B0%D0%BC%D0%B1%D0%B5%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гномоническая проекция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BD%D0%BE%D0%BC%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Проекция Мольвейде",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9C%D0%BE%D0%BB%D1%8C%D0%B2%D0%B5%D0%B9%D0%B4%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Синусоидальная проекция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D1%83%D1%81%D0%BE%D0%B8%D0%B4%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Проекция Гуда",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%93%D1%83%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проекция Эккерта IV",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%AD%D0%BA%D0%BA%D0%B5%D1%80%D1%82%D0%B0_IV",
+     "selected": true
+    },
+    {
+     "title": "Проекция Каврайского",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%9A%D0%B0%D0%B2%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Проекция Вагнера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%92%D0%B0%D0%B3%D0%BD%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гиперэллиптическая проекция Тоблера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%B5%D1%80%D1%8D%D0%BB%D0%BB%D0%B8%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%A2%D0%BE%D0%B1%D0%BB%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проекция равной Земли",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%D0%B9_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Проекция Димаксион",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%94%D0%B8%D0%BC%D0%B0%D0%BA%D1%81%D0%B8%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Каврайский, Владимир Владимирович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B2%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%2C_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Топография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Топографическая карта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Геологическая карта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Морская навигационная карта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Автомобильная навигационная карта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Синоптическая карта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%BE%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Спутниковая система навигации",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "ГЛОНАСС",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%9B%D0%9E%D0%9D%D0%90%D0%A1%D0%A1",
+     "selected": true
+    },
+    {
+     "title": "Спутниковый навигатор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Геолокация (информатика)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%BB%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%28%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "SLAM (метод)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/SLAM_%28%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%29",
+     "selected": true
+    },
+    {
+     "title": "Геоинформационная система",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Геоматика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Веб-картография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%B1-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "OpenStreetMap",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/OpenStreetMap",
+     "selected": true
+    },
+    {
+     "title": "Google Карты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Google_%D0%9A%D0%B0%D1%80%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Bing Maps",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Bing_Maps",
+     "selected": true
+    },
+    {
+     "title": "Google Планета Земля",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Google_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0_%D0%97%D0%B5%D0%BC%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Landsat",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Landsat",
+     "selected": true
+    },
+    {
+     "title": "Mars Global Surveyor",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Mars_Global_Surveyor",
+     "selected": true
+    },
+    {
+     "title": "Картография вымышленных миров",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_%D0%B2%D1%8B%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D0%BC%D0%B8%D1%80%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Национальное агентство геопространственной разведки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%BE_%D0%B3%D0%B5%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D0%B4%D0%BA%D0%B8",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Что такое карта",
+     "level": 1,
+     "article_keys": [
+      "ru:title:картография",
+      "ru:title:география",
+      "ru:title:географическая карта",
+      "ru:title:географический атлас",
+      "ru:title:глобус",
+      "ru:title:карта мира",
+      "ru:title:масштаб",
+      "ru:title:условные знаки (картография)",
+      "ru:title:легенда (картография)",
+      "ru:title:роза ветров (картография)",
+      "ru:title:изолиния"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "От первых карт до Средневековья",
+     "level": 1,
+     "article_keys": [
+      "ru:title:история картографии",
+      "ru:title:карта т-о",
+      "ru:title:мухаммад аль-идриси",
+      "ru:title:портулан",
+      "ru:title:дикеарх",
+      "ru:title:евдокс книдский",
+      "ru:title:марин тирский",
+      "ru:title:плоская земля",
+      "ru:title:клавдий птолемей",
+      "ru:title:география (птолемей)",
+      "ru:title:карта фра мауро",
+      "ru:title:каталонский атлас"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Великие открытия и атласы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:вальдземюллер, мартин",
+      "ru:title:карта пири-реиса",
+      "ru:title:меркатор, герард",
+      "ru:title:ортелий, абрахам",
+      "ru:title:райт, эдвард",
+      "ru:title:карта кассини",
+      "ru:title:ремезов, семён ульянович",
+      "ru:title:национальный географический институт франции"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Координаты и измерение Земли",
+     "level": 1,
+     "article_keys": [
+      "ru:title:географические координаты",
+      "ru:title:широта",
+      "ru:title:параллель",
+      "ru:title:долгота",
+      "ru:title:меридиан",
+      "ru:title:географический полюс",
+      "ru:title:гринвичский меридиан",
+      "ru:title:полярный круг",
+      "ru:title:южный полюс",
+      "ru:title:большой круг",
+      "ru:title:локсодрома",
+      "ru:title:север",
+      "ru:title:юг",
+      "ru:title:западное полушарие",
+      "ru:title:компас",
+      "ru:title:астролябия",
+      "ru:title:секстант",
+      "ru:title:морской хронометр",
+      "ru:title:гаррисон, джон",
+      "ru:title:геодезия",
+      "ru:title:триангуляция (геодезия)",
+      "ru:title:дуга струве"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Проекции: Меркатор, цилиндры, конусы, плоскости",
+     "level": 1,
+     "article_keys": [
+      "ru:title:картографическая проекция",
+      "ru:title:ортографическая проекция в картографии",
+      "ru:title:проекция меркатора",
+      "ru:title:универсальная поперечная проекция меркатора",
+      "ru:title:равновеликая цилиндрическая проекция ламберта",
+      "ru:title:проекция галла — петерса",
+      "ru:title:равнопромежуточная проекция",
+      "ru:title:цилиндрическая проекция миллера",
+      "ru:title:проекция альберса",
+      "ru:title:равноугольная коническая проекция ламберта",
+      "ru:title:проекция бонне",
+      "ru:title:проекция вернера",
+      "ru:title:стереографическая проекция",
+      "ru:title:равновеликая азимутальная проекция ламберта",
+      "ru:title:гномоническая проекция"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Другие проекции",
+     "level": 1,
+     "article_keys": [
+      "ru:title:проекция мольвейде",
+      "ru:title:синусоидальная проекция",
+      "ru:title:проекция гуда",
+      "ru:title:проекция эккерта iv",
+      "ru:title:проекция каврайского",
+      "ru:title:проекция вагнера",
+      "ru:title:гиперэллиптическая проекция тоблера",
+      "ru:title:проекция равной земли",
+      "ru:title:проекция димаксион",
+      "ru:title:каврайский, владимир владимирович"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Карты рельефа, моря, дорог и погоды",
+     "level": 1,
+     "article_keys": [
+      "ru:title:топография",
+      "ru:title:топографическая карта",
+      "ru:title:геологическая карта",
+      "ru:title:морская навигационная карта",
+      "ru:title:автомобильная навигационная карта",
+      "ru:title:синоптическая карта"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Спутники и цифровые карты",
+     "level": 1,
+     "article_keys": [
+      "ru:title:спутниковая система навигации",
+      "ru:title:gps",
+      "ru:title:глонасс",
+      "ru:title:спутниковый навигатор",
+      "ru:title:геолокация (информатика)",
+      "ru:title:slam (метод)",
+      "ru:title:геоинформационная система",
+      "ru:title:геоматика",
+      "ru:title:веб-картография",
+      "ru:title:openstreetmap",
+      "ru:title:google карты",
+      "ru:title:bing maps",
+      "ru:title:google планета земля",
+      "ru:title:landsat",
+      "ru:title:mars global surveyor",
+      "ru:title:картография вымышленных миров",
+      "ru:title:национальное агентство геопространственной разведки"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:картография",
+    "ru:title:география",
+    "ru:title:географическая карта",
+    "ru:title:географический атлас",
+    "ru:title:глобус",
+    "ru:title:карта мира",
+    "ru:title:масштаб",
+    "ru:title:условные знаки (картография)",
+    "ru:title:легенда (картография)",
+    "ru:title:роза ветров (картография)",
+    "ru:title:изолиния",
+    "ru:title:история картографии",
+    "ru:title:карта т-о",
+    "ru:title:мухаммад аль-идриси",
+    "ru:title:портулан",
+    "ru:title:дикеарх",
+    "ru:title:евдокс книдский",
+    "ru:title:марин тирский",
+    "ru:title:плоская земля",
+    "ru:title:клавдий птолемей",
+    "ru:title:география (птолемей)",
+    "ru:title:карта фра мауро",
+    "ru:title:каталонский атлас",
+    "ru:title:вальдземюллер, мартин",
+    "ru:title:карта пири-реиса",
+    "ru:title:меркатор, герард",
+    "ru:title:ортелий, абрахам",
+    "ru:title:райт, эдвард",
+    "ru:title:карта кассини",
+    "ru:title:ремезов, семён ульянович",
+    "ru:title:национальный географический институт франции",
+    "ru:title:географические координаты",
+    "ru:title:широта",
+    "ru:title:параллель",
+    "ru:title:долгота",
+    "ru:title:меридиан",
+    "ru:title:географический полюс",
+    "ru:title:гринвичский меридиан",
+    "ru:title:полярный круг",
+    "ru:title:южный полюс",
+    "ru:title:большой круг",
+    "ru:title:локсодрома",
+    "ru:title:север",
+    "ru:title:юг",
+    "ru:title:западное полушарие",
+    "ru:title:компас",
+    "ru:title:астролябия",
+    "ru:title:секстант",
+    "ru:title:морской хронометр",
+    "ru:title:гаррисон, джон",
+    "ru:title:геодезия",
+    "ru:title:триангуляция (геодезия)",
+    "ru:title:дуга струве",
+    "ru:title:картографическая проекция",
+    "ru:title:ортографическая проекция в картографии",
+    "ru:title:проекция меркатора",
+    "ru:title:универсальная поперечная проекция меркатора",
+    "ru:title:равновеликая цилиндрическая проекция ламберта",
+    "ru:title:проекция галла — петерса",
+    "ru:title:равнопромежуточная проекция",
+    "ru:title:цилиндрическая проекция миллера",
+    "ru:title:проекция альберса",
+    "ru:title:равноугольная коническая проекция ламберта",
+    "ru:title:проекция бонне",
+    "ru:title:проекция вернера",
+    "ru:title:стереографическая проекция",
+    "ru:title:равновеликая азимутальная проекция ламберта",
+    "ru:title:гномоническая проекция",
+    "ru:title:проекция мольвейде",
+    "ru:title:синусоидальная проекция",
+    "ru:title:проекция гуда",
+    "ru:title:проекция эккерта iv",
+    "ru:title:проекция каврайского",
+    "ru:title:проекция вагнера",
+    "ru:title:гиперэллиптическая проекция тоблера",
+    "ru:title:проекция равной земли",
+    "ru:title:проекция димаксион",
+    "ru:title:каврайский, владимир владимирович",
+    "ru:title:топография",
+    "ru:title:топографическая карта",
+    "ru:title:геологическая карта",
+    "ru:title:морская навигационная карта",
+    "ru:title:автомобильная навигационная карта",
+    "ru:title:синоптическая карта",
+    "ru:title:спутниковая система навигации",
+    "ru:title:gps",
+    "ru:title:глонасс",
+    "ru:title:спутниковый навигатор",
+    "ru:title:геолокация (информатика)",
+    "ru:title:slam (метод)",
+    "ru:title:геоинформационная система",
+    "ru:title:геоматика",
+    "ru:title:веб-картография",
+    "ru:title:openstreetmap",
+    "ru:title:google карты",
+    "ru:title:bing maps",
+    "ru:title:google планета земля",
+    "ru:title:landsat",
+    "ru:title:mars global surveyor",
+    "ru:title:картография вымышленных миров",
+    "ru:title:национальное агентство геопространственной разведки"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   }
+  }
+ ]
+}

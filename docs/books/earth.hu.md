@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3AKapucnis%2FK%25C3%25B6nyvek%2F%25C3%2596kol%25C3%25B3gia"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Paradise_subalpine_Mount_Rainier_National_Park.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Ökológia</h4><p class="sub">Élőlények és környezetük</p><p class="note">Az ökológia fogalmai és az élőhelyvédelem.</p><p class="note count">185 szócikk</p><p class="note"><a href="https://hu.wikipedia.org/wiki/Szerkeszt%C5%91:Kapucnis/K%C3%B6nyvek/%C3%96kol%C3%B3gia">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3AKapucnis%2FK%25C3%25B6nyvek%2F%25C3%2596kol%25C3%25B3gia">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Ftuzhanyok.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Tűzhányók</h4><p class="sub">Láva, kitörések és tűzhegyek a világ körül</p><p class="note">A tűzhányók pusztítanak, de termővé is teszik a földet. A magmától a Vezúvig, a Badacsonytól a Krakatauig és az Olympus Monsig.</p><p class="note count">125 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Ftuzhanyok.json">Megnyitás</a><a class="yaml" href="catalogue/hu/tuzhanyok.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.

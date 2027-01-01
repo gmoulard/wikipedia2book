@@ -26,7 +26,7 @@ None of this data is sold, shared, or used for advertising or profiling.
 
 ## Third-party services
 
-- **Wikimedia**: the server requests pages and their PDFs from Wikimedia sites (Wikipedia, Wikisource, etc.); for a file page, your browser queries the wiki's API directly. These sites apply the [Wikimedia Foundation privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
+- **Wikimedia**: the server requests pages and their PDFs from Wikimedia sites (Wikipedia, Wikisource, etc.); for a file page, your browser queries the wiki's API directly, and the home page shows three photos that your browser loads from Wikimedia Commons. These sites apply the [Wikimedia Foundation privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
 - **Hosting**: the service is hosted by Wikimedia Cloud Services (Toolforge), whose infrastructure may log connections under its [terms of use](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Cloud_Services_terms_of_use).
 - **Addresses you give**: an image, a PDF or a web page given by its address is downloaded by the server from the site concerned.
 - **Android application**: it shows the website in Chrome (or the default browser), which applies its own policy. It asks for no special permission and collects nothing itself.

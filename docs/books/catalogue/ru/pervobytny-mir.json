@@ -1,0 +1,1753 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-pervobytny-mir",
+   "name": "Первобытный мир",
+   "book_title": "Первобытный мир",
+   "book_subtitle": "От первых орудий до письменности",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Почти три миллиона лет без единого написанного слова люди обтёсывали камень, приручали огонь, расписывали пещеры и ставили мегалиты.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает о первобытном прошлом человека, от первых каменных орудий до первых письменностей. Это подборка французской книги той же библиотеки, составленной автоматически; русские статьи найдены по ссылкам Викиданных, а затем добавлены несколько памятников России: Сунгирь, Денисова и Капова пещеры, дольмены Кавказа, Аркаим.\n\nВ книге восемь глав. Первая представляет методы и основателей науки. Вторая идёт по родословной человека. Третья и четвёртая посвящены палеолиту: орудиям, культурам, животным, затем искусству. Пятая рассказывает о земледелии и первых деревнях, шестая — о мегалитах, седьмая — о меди, бронзе и железе. Последняя показывает, как возникла письменность.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — бизон, написанный в пещере Альтамира в Испании, на последней странице — Стоунхендж в Англии. Книгу завершает окончание поэмы Николая Гумилёва «Звёздный ужас», взятой из Викитеки: древнее племя впервые смотрит на звёзды.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Датировки и родословная человека пересматриваются с каждой находкой.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "Звёздный ужас (окончание) — Николай Гумилёв\n\nМелле было восемнадцать весен,\nНо она не ведала мужчины,\nВот она упала рядом с Гаррой,\nПосмотрела и запела тоже.\nА за Меллой Аха, и за Ахой\nУрр, её жених, и вот всё племя\nПолегло, и пело, пело, пело,\nСловно жаворонки жарким полднем,\nИли смутным вечером лягушки.\n\nТолько старый отошел в сторонку,\nЗажимая уши кулаками,\nИ слеза катилась за слезою\nИз его единственного глаза.\nОн свое оплакивал паденье\nС кручи, шишки на своих коленях,\nГара, и вдову его и время\nПрежнее, когда смотрели люди\nНа равнину, где паслось их стадо,\n\nНа воду, где пробегал их парус,\nНа траву, где их играли дети,\nА не в небо черное, где блещут\nНедоступные, чужие звезды.\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D0%BD%D1%8B%D0%B9_%D1%83%D0%B6%D0%B0%D1%81_(%D0%93%D1%83%D0%BC%D0%B8%D0%BB%D1%91%D0%B2)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Доисторический период",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Каменный век",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Археология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Палеоантропология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B5%D0%BE%D0%B0%D0%BD%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Радиоуглеродное датирование",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D1%83%D0%B3%D0%BB%D0%B5%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5_%D0%B4%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Дендрохронология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D1%85%D1%80%D0%BE%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Палинология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Экспериментальная археология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Томсен, Кристиан Юргенсен",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC%D1%81%D0%B5%D0%BD%2C_%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%B0%D0%BD_%D0%AE%D1%80%D0%B3%D0%B5%D0%BD%D1%81%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Буше де Перт, Жак",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%88%D0%B5_%D0%B4%D0%B5_%D0%9F%D0%B5%D1%80%D1%82%2C_%D0%96%D0%B0%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Леббок, Джон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B1%D0%B1%D0%BE%D0%BA%2C_%D0%94%D0%B6%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Мортилье, Габриель де",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%82%D0%B8%D0%BB%D1%8C%D0%B5%2C_%D0%93%D0%B0%D0%B1%D1%80%D0%B8%D0%B5%D0%BB%D1%8C_%D0%B4%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Саутуола, Марселино де",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%83%D1%82%D1%83%D0%BE%D0%BB%D0%B0%2C_%D0%9C%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%B8%D0%BD%D0%BE_%D0%B4%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Брёйль, Анри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D1%91%D0%B9%D0%BB%D1%8C%2C_%D0%90%D0%BD%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Леруа-Гуран, Андре",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%80%D1%83%D0%B0-%D0%93%D1%83%D1%80%D0%B0%D0%BD%2C_%D0%90%D0%BD%D0%B4%D1%80%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Лики, Луис",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BA%D0%B8%2C_%D0%9B%D1%83%D0%B8%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Лики, Мэри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BA%D0%B8%2C_%D0%9C%D1%8D%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Гимбутас, Мария",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BC%D0%B1%D1%83%D1%82%D0%B0%D1%81%2C_%D0%9C%D0%B0%D1%80%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Стратиграфия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Антропогенез",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Гоминини",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BC%D0%B8%D0%BD%D0%B8%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Бипедализм",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BF%D0%B5%D0%B4%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Сахелантроп",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%85%D0%B5%D0%BB%D0%B0%D0%BD%D1%82%D1%80%D0%BE%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Ардипитеки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B4%D0%B8%D0%BF%D0%B8%D1%82%D0%B5%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Австралопитеки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%B0%D0%BB%D0%BE%D0%BF%D0%B8%D1%82%D0%B5%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Афарский австралопитек",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%84%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D0%B2%D1%81%D1%82%D1%80%D0%B0%D0%BB%D0%BE%D0%BF%D0%B8%D1%82%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Люси (австралопитек)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%8E%D1%81%D0%B8_%28%D0%B0%D0%B2%D1%81%D1%82%D1%80%D0%B0%D0%BB%D0%BE%D0%BF%D0%B8%D1%82%D0%B5%D0%BA%29",
+     "selected": true
+    },
+    {
+     "title": "Лаэтоли",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%8D%D1%82%D0%BE%D0%BB%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Парантропы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D1%80%D0%BE%D0%BF%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Люди (род)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%8E%D0%B4%D0%B8_%28%D1%80%D0%BE%D0%B4%29",
+     "selected": true
+    },
+    {
+     "title": "Человек умелый",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D1%83%D0%BC%D0%B5%D0%BB%D1%8B%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Человек работающий",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Человек прямоходящий",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Мальчик из Турканы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA_%D0%B8%D0%B7_%D0%A2%D1%83%D1%80%D0%BA%D0%B0%D0%BD%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Синантроп",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D0%BD%D1%82%D1%80%D0%BE%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Человек-предшественник",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA-%D0%BF%D1%80%D0%B5%D0%B4%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Гейдельбергский человек",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%B9%D0%B4%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D0%B3%D1%81%D0%BA%D0%B8%D0%B9_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Неандерталец",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B0%D0%BD%D0%B4%D0%B5%D1%80%D1%82%D0%B0%D0%BB%D0%B5%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Денисовский человек",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Человек флоресский",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D1%84%D0%BB%D0%BE%D1%80%D0%B5%D1%81%D1%81%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Homo naledi",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Homo_naledi",
+     "selected": true
+    },
+    {
+     "title": "Кроманьонец",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD%D0%B5%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Теория африканского происхождения человека",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B0%D1%84%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Человек разумный",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D1%80%D0%B0%D0%B7%D1%83%D0%BC%D0%BD%D1%8B%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Палеолит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B5%D0%BE%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Ранний палеолит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B5%D0%BE%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Средний палеолит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B5%D0%BE%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Поздний палеолит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B7%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B5%D0%BE%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Каменные орудия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BE%D1%80%D1%83%D0%B4%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Кремень",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Рубило",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%B1%D0%B8%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Индустрия Леваллуа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%8F_%D0%9B%D0%B5%D0%B2%D0%B0%D0%BB%D0%BB%D1%83%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Олдувайская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B4%D1%83%D0%B2%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ашельская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%88%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мустьерская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%81%D1%82%D1%8C%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Шательперонская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BF%D0%B5%D1%80%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ориньякская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%B8%D0%BD%D1%8C%D1%8F%D0%BA%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Граветтская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B2%D0%B5%D1%82%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Солютрейская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D1%8E%D1%82%D1%80%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мадленская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B4%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Освоение огня",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BE%D0%B3%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Охотники-собиратели",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B8-%D1%81%D0%BE%D0%B1%D0%B8%D1%80%D0%B0%D1%82%D0%B5%D0%BB%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Копьеметалка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BF%D1%8C%D0%B5%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кость Ишанго",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D1%8C_%D0%98%D1%88%D0%B0%D0%BD%D0%B3%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Последняя ледниковая эпоха",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F_%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%8D%D0%BF%D0%BE%D1%85%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Максимум последнего оледенения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D1%83%D0%BC_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE_%D0%BE%D0%BB%D0%B5%D0%B4%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Шерстистый мамонт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D1%81%D1%82%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D0%BC%D0%B0%D0%BC%D0%BE%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Пещерный медведь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Олдувай",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B4%D1%83%D0%B2%D0%B0%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Атапуэрка (горы)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BF%D1%83%D1%8D%D1%80%D0%BA%D0%B0_%28%D0%B3%D0%BE%D1%80%D1%8B%29",
+     "selected": true
+    },
+    {
+     "title": "Денисова пещера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Сунгирь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BD%D0%B3%D0%B8%D1%80%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Первобытное искусство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B1%D1%8B%D1%82%D0%BD%D0%BE%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Пещерная живопись",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Петроглифы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Охра",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%85%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пещера Ласко",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%9B%D0%B0%D1%81%D0%BA%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Альтамира",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B0%D0%BC%D0%B8%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пещера Шове",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A8%D0%BE%D0%B2%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Коске",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BA%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Пещера Пеш-Мерль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%9F%D0%B5%D1%88-%D0%9C%D0%B5%D1%80%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Фон-де-Гом",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D0%BD-%D0%B4%D0%B5-%D0%93%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Нио (пещера)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BE_%28%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Долина Коа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_%D0%9A%D0%BE%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Бломбос",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%BE%D0%BC%D0%B1%D0%BE%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Венеры палеолита",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D1%8B_%D0%BF%D0%B0%D0%BB%D0%B5%D0%BE%D0%BB%D0%B8%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Венера из Холе-Фельс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0_%D0%B8%D0%B7_%D0%A5%D0%BE%D0%BB%D0%B5-%D0%A4%D0%B5%D0%BB%D1%8C%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Венера Виллендорфская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0_%D0%92%D0%B8%D0%BB%D0%BB%D0%B5%D0%BD%D0%B4%D0%BE%D1%80%D1%84%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Венера Брассампуйская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0_%D0%91%D1%80%D0%B0%D1%81%D1%81%D0%B0%D0%BC%D0%BF%D1%83%D0%B9%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Венера Леспюгская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0_%D0%9B%D0%B5%D1%81%D0%BF%D1%8E%D0%B3%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Венера Лоссельская",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0_%D0%9B%D0%BE%D1%81%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Человеколев",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D0%BB%D0%B5%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Тассилин-Адджер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%81%D1%81%D0%B8%D0%BB%D0%B8%D0%BD-%D0%90%D0%B4%D0%B4%D0%B6%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Куэва-де-лас-Манос",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%8D%D0%B2%D0%B0-%D0%B4%D0%B5-%D0%BB%D0%B0%D1%81-%D0%9C%D0%B0%D0%BD%D0%BE%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Наскальные рисунки Средиземноморского побережья Испании",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8_%D0%A1%D1%80%D0%B5%D0%B4%D0%B8%D0%B7%D0%B5%D0%BC%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D1%8C%D1%8F_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Петроглифы Валь-Камоники",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D1%8B_%D0%92%D0%B0%D0%BB%D1%8C-%D0%9A%D0%B0%D0%BC%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Капова пещера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мезолит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B7%D0%BE%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Натуфийская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%82%D1%83%D1%84%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Неолит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BE%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Неолитическая революция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Одомашнивание",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Происхождение домашней собаки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B9_%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Плодородный полумесяц",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D0%BB%D1%83%D0%BC%D0%B5%D1%81%D1%8F%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Гёбекли-Тепе",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%91%D0%B1%D0%B5%D0%BA%D0%BB%D0%B8-%D0%A2%D0%B5%D0%BF%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Иерихон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B5%D1%80%D0%B8%D1%85%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Чатал-Хююк",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%82%D0%B0%D0%BB-%D0%A5%D1%8E%D1%8E%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Гончарное производство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ткачество",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Лепенски-Вир",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%B8-%D0%92%D0%B8%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Винча (культура)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BD%D1%87%D0%B0_%28%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Импрессо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Культура линейно-ленточной керамики",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D0%BE-%D0%BB%D0%B5%D0%BD%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B9_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Культура Триполье — Кукутень",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D0%A2%D1%80%D0%B8%D0%BF%D0%BE%D0%BB%D1%8C%D0%B5_%E2%80%94_%D0%9A%D1%83%D0%BA%D1%83%D1%82%D0%B5%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Культура воронковидных кубков",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D0%B4%D0%BD%D1%8B%D1%85_%D0%BA%D1%83%D0%B1%D0%BA%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Доггерленд",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%B3%D0%B3%D0%B5%D1%80%D0%BB%D0%B5%D0%BD%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Свайное жилище",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B0%D0%B9%D0%BD%D0%BE%D0%B5_%D0%B6%D0%B8%D0%BB%D0%B8%D1%89%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Доисторические свайные поселения в Альпах",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%B2%D0%B0%D0%B9%D0%BD%D1%8B%D0%B5_%D0%BF%D0%BE%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B2_%D0%90%D0%BB%D1%8C%D0%BF%D0%B0%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Скара-Брей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B0%D1%80%D0%B0-%D0%91%D1%80%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Мехргарх",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%85%D1%80%D0%B3%D0%B0%D1%80%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Период Дзёмон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D0%BE%D0%B4_%D0%94%D0%B7%D1%91%D0%BC%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Яншао",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BD%D1%88%D0%B0%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мегалит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B3%D0%B0%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Менгир",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BD%D0%B3%D0%B8%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Дольмен",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Тур (груда камней)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80_%28%D0%B3%D1%80%D1%83%D0%B4%D0%B0_%D0%BA%D0%B0%D0%BC%D0%BD%D0%B5%D0%B9%29",
+     "selected": true
+    },
+    {
+     "title": "Тумулус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BC%D1%83%D0%BB%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Каменные круги",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BA%D1%80%D1%83%D0%B3%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Стоунхендж",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%BE%D1%83%D0%BD%D1%85%D0%B5%D0%BD%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Эйвбери",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B9%D0%B2%D0%B1%D0%B5%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Силбери-Хилл",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BB%D0%B1%D0%B5%D1%80%D0%B8-%D0%A5%D0%B8%D0%BB%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Ньюгрейндж",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D1%8C%D1%8E%D0%B3%D1%80%D0%B5%D0%B9%D0%BD%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Мейсхау",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B9%D1%81%D1%85%D0%B0%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Карнакские камни",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BD%D0%B0%D0%BA%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%B0%D0%BC%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Гаврини",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Барненес",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%BD%D0%B5%D0%BD%D0%B5%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Менгир Эр-Грах",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BD%D0%B3%D0%B8%D1%80_%D0%AD%D1%80-%D0%93%D1%80%D0%B0%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Мегалитические храмы Мальты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B3%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%85%D1%80%D0%B0%D0%BC%D1%8B_%D0%9C%D0%B0%D0%BB%D1%8C%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Хал-Сафлиени",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB-%D0%A1%D0%B0%D1%84%D0%BB%D0%B8%D0%B5%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Куэва-де-Менга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%8D%D0%B2%D0%B0-%D0%B4%D0%B5-%D0%9C%D0%B5%D0%BD%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нураги",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D1%83%D1%80%D0%B0%D0%B3%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Набта-Плая",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B1%D1%82%D0%B0-%D0%9F%D0%BB%D0%B0%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Дольмены Западного Кавказа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Медный век",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Бронзовый век",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%BD%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B2%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Железный век",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B5%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Медь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Бронза",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%BD%D0%B7%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Этци",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%82%D1%86%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Варненский могильник",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Лос-Мильярес",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D1%81-%D0%9C%D0%B8%D0%BB%D1%8C%D1%8F%D1%80%D0%B5%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Культура колоколовидных кубков",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D0%BA%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%B4%D0%BD%D1%8B%D1%85_%D0%BA%D1%83%D0%B1%D0%BA%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Культура шнуровой керамики",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D1%88%D0%BD%D1%83%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Ямная культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BC%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Курган",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%80%D0%B3%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Одомашнивание лошади",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BB%D0%BE%D1%88%D0%B0%D0%B4%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Колесо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Унетицкая культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B5%D1%82%D0%B8%D1%86%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Диск из Небры",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D1%81%D0%BA_%D0%B8%D0%B7_%D0%9D%D0%B5%D0%B1%D1%80%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Солнечная повозка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%B2%D0%BE%D0%B7%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Культура террамар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D1%82%D0%B5%D1%80%D1%80%D0%B0%D0%BC%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Культура курганных погребений",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D0%BA%D1%83%D1%80%D0%B3%D0%B0%D0%BD%D0%BD%D1%8B%D1%85_%D0%BF%D0%BE%D0%B3%D1%80%D0%B5%D0%B1%D0%B5%D0%BD%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Культура полей погребальных урн",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9_%D0%BF%D0%BE%D0%B3%D1%80%D0%B5%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D1%83%D1%80%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Гальштатская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D1%8C%D1%88%D1%82%D0%B0%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Майкопская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D0%BA%D0%BE%D0%BF%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Аркаим",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%BA%D0%B0%D0%B8%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Протоистория",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Протописьменность",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Бирка (финансы)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%80%D0%BA%D0%B0_%28%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D1%8B%29",
+     "selected": true
+    },
+    {
+     "title": "Тэртерийские таблички",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%8D%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Урукский период",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D1%83%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Урук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Шумер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D0%BC%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Глиняные таблички",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%B8%D0%BD%D1%8F%D0%BD%D1%8B%D0%B5_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Табличка из Киша",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0_%D0%B8%D0%B7_%D0%9A%D0%B8%D1%88%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Клинопись",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Доисторический Египет",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Палетка Нармера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%9D%D0%B0%D1%80%D0%BC%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Египетское иероглифическое письмо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%D0%B8%D0%B5%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Протоэламское письмо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%8D%D0%BB%D0%B0%D0%BC%D1%81%D0%BA%D0%BE%D0%B5_%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Письменность долины Инда",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%B4%D0%BE%D0%BB%D0%B8%D0%BD%D1%8B_%D0%98%D0%BD%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Цзягувэнь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B7%D1%8F%D0%B3%D1%83%D0%B2%D1%8D%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Линейное письмо А",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D0%BE%D0%B5_%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%90",
+     "selected": true
+    },
+    {
+     "title": "Протосинайская письменность",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%81%D0%B8%D0%BD%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "История письменности",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Читать прошлое без письменности",
+     "level": 1,
+     "article_keys": [
+      "ru:title:доисторический период",
+      "ru:title:каменный век",
+      "ru:title:археология",
+      "ru:title:палеоантропология",
+      "ru:title:радиоуглеродное датирование",
+      "ru:title:дендрохронология",
+      "ru:title:палинология",
+      "ru:title:экспериментальная археология",
+      "ru:title:томсен, кристиан юргенсен",
+      "ru:title:буше де перт, жак",
+      "ru:title:леббок, джон",
+      "ru:title:мортилье, габриель де",
+      "ru:title:саутуола, марселино де",
+      "ru:title:брёйль, анри",
+      "ru:title:леруа-гуран, андре",
+      "ru:title:лики, луис",
+      "ru:title:лики, мэри",
+      "ru:title:гимбутас, мария",
+      "ru:title:стратиграфия"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Род человеческий",
+     "level": 1,
+     "article_keys": [
+      "ru:title:антропогенез",
+      "ru:title:гоминини",
+      "ru:title:бипедализм",
+      "ru:title:сахелантроп",
+      "ru:title:ардипитеки",
+      "ru:title:австралопитеки",
+      "ru:title:афарский австралопитек",
+      "ru:title:люси (австралопитек)",
+      "ru:title:лаэтоли",
+      "ru:title:парантропы",
+      "ru:title:люди (род)",
+      "ru:title:человек умелый",
+      "ru:title:человек работающий",
+      "ru:title:человек прямоходящий",
+      "ru:title:мальчик из турканы",
+      "ru:title:синантроп",
+      "ru:title:человек-предшественник",
+      "ru:title:гейдельбергский человек",
+      "ru:title:неандерталец",
+      "ru:title:денисовский человек",
+      "ru:title:человек флоресский",
+      "ru:title:homo naledi",
+      "ru:title:кроманьонец",
+      "ru:title:теория африканского происхождения человека",
+      "ru:title:человек разумный"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Палеолит, время охотников",
+     "level": 1,
+     "article_keys": [
+      "ru:title:палеолит",
+      "ru:title:ранний палеолит",
+      "ru:title:средний палеолит",
+      "ru:title:поздний палеолит",
+      "ru:title:каменные орудия",
+      "ru:title:кремень",
+      "ru:title:рубило",
+      "ru:title:индустрия леваллуа",
+      "ru:title:олдувайская культура",
+      "ru:title:ашельская культура",
+      "ru:title:мустьерская культура",
+      "ru:title:шательперонская культура",
+      "ru:title:ориньякская культура",
+      "ru:title:граветтская культура",
+      "ru:title:солютрейская культура",
+      "ru:title:мадленская культура",
+      "ru:title:освоение огня",
+      "ru:title:охотники-собиратели",
+      "ru:title:копьеметалка",
+      "ru:title:кость ишанго",
+      "ru:title:последняя ледниковая эпоха",
+      "ru:title:максимум последнего оледенения",
+      "ru:title:шерстистый мамонт",
+      "ru:title:пещерный медведь",
+      "ru:title:олдувай",
+      "ru:title:атапуэрка (горы)",
+      "ru:title:денисова пещера",
+      "ru:title:сунгирь"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Искусство пещер и скал",
+     "level": 1,
+     "article_keys": [
+      "ru:title:первобытное искусство",
+      "ru:title:пещерная живопись",
+      "ru:title:петроглифы",
+      "ru:title:охра",
+      "ru:title:пещера ласко",
+      "ru:title:альтамира",
+      "ru:title:пещера шове",
+      "ru:title:коске",
+      "ru:title:пещера пеш-мерль",
+      "ru:title:фон-де-гом",
+      "ru:title:нио (пещера)",
+      "ru:title:долина коа",
+      "ru:title:бломбос",
+      "ru:title:венеры палеолита",
+      "ru:title:венера из холе-фельс",
+      "ru:title:венера виллендорфская",
+      "ru:title:венера брассампуйская",
+      "ru:title:венера леспюгская",
+      "ru:title:венера лоссельская",
+      "ru:title:человеколев",
+      "ru:title:тассилин-адджер",
+      "ru:title:куэва-де-лас-манос",
+      "ru:title:наскальные рисунки средиземноморского побережья испании",
+      "ru:title:петроглифы валь-камоники",
+      "ru:title:капова пещера"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Первые деревни",
+     "level": 1,
+     "article_keys": [
+      "ru:title:мезолит",
+      "ru:title:натуфийская культура",
+      "ru:title:неолит",
+      "ru:title:неолитическая революция",
+      "ru:title:одомашнивание",
+      "ru:title:происхождение домашней собаки",
+      "ru:title:плодородный полумесяц",
+      "ru:title:гёбекли-тепе",
+      "ru:title:иерихон",
+      "ru:title:чатал-хююк",
+      "ru:title:гончарное производство",
+      "ru:title:ткачество",
+      "ru:title:лепенски-вир",
+      "ru:title:винча (культура)",
+      "ru:title:импрессо",
+      "ru:title:культура линейно-ленточной керамики",
+      "ru:title:культура триполье — кукутень",
+      "ru:title:культура воронковидных кубков",
+      "ru:title:доггерленд",
+      "ru:title:свайное жилище",
+      "ru:title:доисторические свайные поселения в альпах",
+      "ru:title:скара-брей",
+      "ru:title:мехргарх",
+      "ru:title:период дзёмон",
+      "ru:title:яншао"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Время мегалитов",
+     "level": 1,
+     "article_keys": [
+      "ru:title:мегалит",
+      "ru:title:менгир",
+      "ru:title:дольмен",
+      "ru:title:тур (груда камней)",
+      "ru:title:тумулус",
+      "ru:title:каменные круги",
+      "ru:title:стоунхендж",
+      "ru:title:эйвбери",
+      "ru:title:силбери-хилл",
+      "ru:title:ньюгрейндж",
+      "ru:title:мейсхау",
+      "ru:title:карнакские камни",
+      "ru:title:гаврини",
+      "ru:title:барненес",
+      "ru:title:менгир эр-грах",
+      "ru:title:мегалитические храмы мальты",
+      "ru:title:хал-сафлиени",
+      "ru:title:куэва-де-менга",
+      "ru:title:нураги",
+      "ru:title:набта-плая",
+      "ru:title:дольмены западного кавказа"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "От меди к железу",
+     "level": 1,
+     "article_keys": [
+      "ru:title:медный век",
+      "ru:title:бронзовый век",
+      "ru:title:железный век",
+      "ru:title:медь",
+      "ru:title:бронза",
+      "ru:title:этци",
+      "ru:title:варненский могильник",
+      "ru:title:лос-мильярес",
+      "ru:title:культура колоколовидных кубков",
+      "ru:title:культура шнуровой керамики",
+      "ru:title:ямная культура",
+      "ru:title:курган",
+      "ru:title:одомашнивание лошади",
+      "ru:title:колесо",
+      "ru:title:унетицкая культура",
+      "ru:title:диск из небры",
+      "ru:title:солнечная повозка",
+      "ru:title:культура террамар",
+      "ru:title:культура курганных погребений",
+      "ru:title:культура полей погребальных урн",
+      "ru:title:гальштатская культура",
+      "ru:title:майкопская культура",
+      "ru:title:аркаим"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "К письменности",
+     "level": 1,
+     "article_keys": [
+      "ru:title:протоистория",
+      "ru:title:протописьменность",
+      "ru:title:бирка (финансы)",
+      "ru:title:тэртерийские таблички",
+      "ru:title:урукский период",
+      "ru:title:урук",
+      "ru:title:шумер",
+      "ru:title:глиняные таблички",
+      "ru:title:табличка из киша",
+      "ru:title:клинопись",
+      "ru:title:доисторический египет",
+      "ru:title:палетка нармера",
+      "ru:title:египетское иероглифическое письмо",
+      "ru:title:протоэламское письмо",
+      "ru:title:письменность долины инда",
+      "ru:title:цзягувэнь",
+      "ru:title:линейное письмо а",
+      "ru:title:протосинайская письменность",
+      "ru:title:история письменности"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:доисторический период",
+    "ru:title:каменный век",
+    "ru:title:археология",
+    "ru:title:палеоантропология",
+    "ru:title:радиоуглеродное датирование",
+    "ru:title:дендрохронология",
+    "ru:title:палинология",
+    "ru:title:экспериментальная археология",
+    "ru:title:томсен, кристиан юргенсен",
+    "ru:title:буше де перт, жак",
+    "ru:title:леббок, джон",
+    "ru:title:мортилье, габриель де",
+    "ru:title:саутуола, марселино де",
+    "ru:title:брёйль, анри",
+    "ru:title:леруа-гуран, андре",
+    "ru:title:лики, луис",
+    "ru:title:лики, мэри",
+    "ru:title:гимбутас, мария",
+    "ru:title:стратиграфия",
+    "ru:title:антропогенез",
+    "ru:title:гоминини",
+    "ru:title:бипедализм",
+    "ru:title:сахелантроп",
+    "ru:title:ардипитеки",
+    "ru:title:австралопитеки",
+    "ru:title:афарский австралопитек",
+    "ru:title:люси (австралопитек)",
+    "ru:title:лаэтоли",
+    "ru:title:парантропы",
+    "ru:title:люди (род)",
+    "ru:title:человек умелый",
+    "ru:title:человек работающий",
+    "ru:title:человек прямоходящий",
+    "ru:title:мальчик из турканы",
+    "ru:title:синантроп",
+    "ru:title:человек-предшественник",
+    "ru:title:гейдельбергский человек",
+    "ru:title:неандерталец",
+    "ru:title:денисовский человек",
+    "ru:title:человек флоресский",
+    "ru:title:homo naledi",
+    "ru:title:кроманьонец",
+    "ru:title:теория африканского происхождения человека",
+    "ru:title:человек разумный",
+    "ru:title:палеолит",
+    "ru:title:ранний палеолит",
+    "ru:title:средний палеолит",
+    "ru:title:поздний палеолит",
+    "ru:title:каменные орудия",
+    "ru:title:кремень",
+    "ru:title:рубило",
+    "ru:title:индустрия леваллуа",
+    "ru:title:олдувайская культура",
+    "ru:title:ашельская культура",
+    "ru:title:мустьерская культура",
+    "ru:title:шательперонская культура",
+    "ru:title:ориньякская культура",
+    "ru:title:граветтская культура",
+    "ru:title:солютрейская культура",
+    "ru:title:мадленская культура",
+    "ru:title:освоение огня",
+    "ru:title:охотники-собиратели",
+    "ru:title:копьеметалка",
+    "ru:title:кость ишанго",
+    "ru:title:последняя ледниковая эпоха",
+    "ru:title:максимум последнего оледенения",
+    "ru:title:шерстистый мамонт",
+    "ru:title:пещерный медведь",
+    "ru:title:олдувай",
+    "ru:title:атапуэрка (горы)",
+    "ru:title:денисова пещера",
+    "ru:title:сунгирь",
+    "ru:title:первобытное искусство",
+    "ru:title:пещерная живопись",
+    "ru:title:петроглифы",
+    "ru:title:охра",
+    "ru:title:пещера ласко",
+    "ru:title:альтамира",
+    "ru:title:пещера шове",
+    "ru:title:коске",
+    "ru:title:пещера пеш-мерль",
+    "ru:title:фон-де-гом",
+    "ru:title:нио (пещера)",
+    "ru:title:долина коа",
+    "ru:title:бломбос",
+    "ru:title:венеры палеолита",
+    "ru:title:венера из холе-фельс",
+    "ru:title:венера виллендорфская",
+    "ru:title:венера брассампуйская",
+    "ru:title:венера леспюгская",
+    "ru:title:венера лоссельская",
+    "ru:title:человеколев",
+    "ru:title:тассилин-адджер",
+    "ru:title:куэва-де-лас-манос",
+    "ru:title:наскальные рисунки средиземноморского побережья испании",
+    "ru:title:петроглифы валь-камоники",
+    "ru:title:капова пещера",
+    "ru:title:мезолит",
+    "ru:title:натуфийская культура",
+    "ru:title:неолит",
+    "ru:title:неолитическая революция",
+    "ru:title:одомашнивание",
+    "ru:title:происхождение домашней собаки",
+    "ru:title:плодородный полумесяц",
+    "ru:title:гёбекли-тепе",
+    "ru:title:иерихон",
+    "ru:title:чатал-хююк",
+    "ru:title:гончарное производство",
+    "ru:title:ткачество",
+    "ru:title:лепенски-вир",
+    "ru:title:винча (культура)",
+    "ru:title:импрессо",
+    "ru:title:культура линейно-ленточной керамики",
+    "ru:title:культура триполье — кукутень",
+    "ru:title:культура воронковидных кубков",
+    "ru:title:доггерленд",
+    "ru:title:свайное жилище",
+    "ru:title:доисторические свайные поселения в альпах",
+    "ru:title:скара-брей",
+    "ru:title:мехргарх",
+    "ru:title:период дзёмон",
+    "ru:title:яншао",
+    "ru:title:мегалит",
+    "ru:title:менгир",
+    "ru:title:дольмен",
+    "ru:title:тур (груда камней)",
+    "ru:title:тумулус",
+    "ru:title:каменные круги",
+    "ru:title:стоунхендж",
+    "ru:title:эйвбери",
+    "ru:title:силбери-хилл",
+    "ru:title:ньюгрейндж",
+    "ru:title:мейсхау",
+    "ru:title:карнакские камни",
+    "ru:title:гаврини",
+    "ru:title:барненес",
+    "ru:title:менгир эр-грах",
+    "ru:title:мегалитические храмы мальты",
+    "ru:title:хал-сафлиени",
+    "ru:title:куэва-де-менга",
+    "ru:title:нураги",
+    "ru:title:набта-плая",
+    "ru:title:дольмены западного кавказа",
+    "ru:title:медный век",
+    "ru:title:бронзовый век",
+    "ru:title:железный век",
+    "ru:title:медь",
+    "ru:title:бронза",
+    "ru:title:этци",
+    "ru:title:варненский могильник",
+    "ru:title:лос-мильярес",
+    "ru:title:культура колоколовидных кубков",
+    "ru:title:культура шнуровой керамики",
+    "ru:title:ямная культура",
+    "ru:title:курган",
+    "ru:title:одомашнивание лошади",
+    "ru:title:колесо",
+    "ru:title:унетицкая культура",
+    "ru:title:диск из небры",
+    "ru:title:солнечная повозка",
+    "ru:title:культура террамар",
+    "ru:title:культура курганных погребений",
+    "ru:title:культура полей погребальных урн",
+    "ru:title:гальштатская культура",
+    "ru:title:майкопская культура",
+    "ru:title:аркаим",
+    "ru:title:протоистория",
+    "ru:title:протописьменность",
+    "ru:title:бирка (финансы)",
+    "ru:title:тэртерийские таблички",
+    "ru:title:урукский период",
+    "ru:title:урук",
+    "ru:title:шумер",
+    "ru:title:глиняные таблички",
+    "ru:title:табличка из киша",
+    "ru:title:клинопись",
+    "ru:title:доисторический египет",
+    "ru:title:палетка нармера",
+    "ru:title:египетское иероглифическое письмо",
+    "ru:title:протоэламское письмо",
+    "ru:title:письменность долины инда",
+    "ru:title:цзягувэнь",
+    "ru:title:линейное письмо а",
+    "ru:title:протосинайская письменность",
+    "ru:title:история письменности"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+    "title": "9_Bisonte_Magdaleniense_polícromo.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Stonehenge2007_07_30.jpg",
+    "title": "Stonehenge2007_07_30.jpg"
+   }
+  }
+ ]
+}

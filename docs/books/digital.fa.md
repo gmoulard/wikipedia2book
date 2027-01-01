@@ -46,5 +46,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25DA%25A9%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25B9%25D8%25B5%25D8%25B1_%25D9%25BE%25D8%25A7%25DB%258C%25D8%25AA%25D9%2588%25D9%2586"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ویکی‌کتاب</span><h4>کتاب عصر پایتون</h4><p class="sub">آموزش پایتون</p><p class="note">برنامه‌نویسی به زبان پایتون.</p><p class="note count">6 صفحه</p><p class="note"><a href="https://fa.wikibooks.org/wiki/%DA%A9%D8%AA%D8%A7%D8%A8_%D8%B9%D8%B5%D8%B1_%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86">صفحهٔ اصلی و نویسندگان ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25DA%25A9%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25B9%25D8%25B5%25D8%25B1_%25D9%25BE%25D8%25A7%25DB%258C%25D8%25AA%25D9%2588%25D9%2586">گشودن</a></p></div>
 </div>
 
+## کتاب‌های تولیدشده
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Felektronik.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">تولیدشده (MCP)</span><h4>الکترونیک</h4><p class="sub">رایانه و الکترونیک: ترانزیستور، دیود، مدار مجتمع…</p><p class="note">مهار جریان الکترون‌ها برای تقویت، محاسبه و ارتباط. از ترانزیستور تا تراشه، آنچه دستگاه‌های پیرامون ما را به کار می‌اندازد.</p><p class="note count">223 مقاله · 1 جلد</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Felektronik.json">گشودن</a><a class="yaml" href="catalogue/fa/elektronik.yaml">YAML</a></p></div>
+</div>
+
 عکس‌ها: ویکی‌انبار و ویکی‌پدیا؛ نام پدیدآور و پروانه در صفحهٔ هر فایل آمده است. متن مقاله‌ها: CC BY-SA 4.0.

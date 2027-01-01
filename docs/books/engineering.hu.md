@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3AHusiGeza%2FK%25C3%25B6nyvek%2Fvil%25C3%25A1g%25C3%25ADt%25C3%25A1stechnika"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Radiometer_9965_Nevit.gif?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>világítástechnika</h4><p class="sub">Fényforrások</p><p class="note">Izzólámpa, fénycső, színhőmérséklet és sugárzás.</p><p class="note count">41 szócikk</p><p class="note"><a href="https://hu.wikipedia.org/wiki/Szerkeszt%C5%91:HusiGeza/K%C3%B6nyvek/vil%C3%A1g%C3%ADt%C3%A1stechnika">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikipedia.org%2Fwiki%2FSzerkeszt%25C5%2591%3AHusiGeza%2FK%25C3%25B6nyvek%2Fvil%25C3%25A1g%25C3%25ADt%25C3%25A1stechnika">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fhidak.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Hidak</h4><p class="sub">Boltívek, kábelek és nagy átkelők</p><p class="note">Hogyan épül egy híd, kik tervezték, és melyek a leghíresebbek: a római vízvezetéktől a mai rekordokig, külön fejezettel Magyarország hídjairól.</p><p class="note count">75 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Fhidak.json">Megnyitás</a><a class="yaml" href="catalogue/hu/hidak.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.

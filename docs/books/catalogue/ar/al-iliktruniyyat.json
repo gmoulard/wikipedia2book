@@ -1,0 +1,2068 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ar-al-iliktruniyyat",
+   "name": "الإلكترونيات",
+   "book_title": "الإلكترونيات",
+   "book_subtitle": "الحاسوب والإلكترونيات: الترانزستور والثنائي والدارة المتكاملة…",
+   "book_author": "أُنشئ بواسطة Wikipedia2Book - MCP",
+   "description": "التحكم بتيار الإلكترونات لتضخيم الإشارات والحساب والاتصال: من الترانزستور إلى الرقاقة، ما يحرك الأجهزة من حولنا.",
+   "introduction": "كيف اختيرت مقالات هذا الكتاب\nيستند هذا الكتاب إلى كتاب أُعِدّ من ويكيبيديا الفرنسية. بُحث في ويكي بيانات عن المقالة العربية المقابلة لكل مقالة فرنسية، ثم استُبعدت الموضوعات التي ليست لها مقالة عربية، والمقالات القصيرة جداً، والمكررة. واستُبعدت كذلك مقالات بعيدة عن الموضوع، كالمدن وخدمات الإنترنت. وعدد المقالات الباقية 213.\n\nالفصول الخمسة الأولى تمهيد: مفاهيم الكهرباء، والذرة والإلكترون، وأشباه الموصلات، والدارات. وتشرح الفصول الأربعة التالية المكونات واحداً بعد آخر: المقاومات والمكثفات، والثنائيات، والترانزستورات، والثايرستور والصمامات المفرغة. ثم تأتي دارات التضخيم والتحويل، والبوابات المنطقية والدارات المتكاملة، وتصنيع الرقاقات، والمعالجات والذاكرات. وتختم الكتاب فصول عن الضوء والراديو والتطبيقات والمخترعين والشركات. على المبتدئ أن يقرأ بالترتيب، ولمن يعرف الأسس أن يبدأ بفصول المكونات.\n\nمحتوى كل مقالة\nكل مقالة هي ملف PDF الرسمي من ويكيبيديا كما هو في يوم إنشاء الكتاب، ولذلك قد تختلف نسختان أُنشئتا في تاريخين مختلفين. يقود جدول المحتويات إلى الصفحة الأولى من كل مقالة، والصفحات مرقمة.\n\nالصور والقصيدة\nعلى الغلاف ترانزستورات متعددة الأشكال، وعلى الصفحة الأخيرة ثنائيات من أشباه الموصلات. واختير للخاتمة بيتان ساخران لحافظ إبراهيم، يذكر فيهما الكهرباء التي تجوب الأرض في لحظة ولا يعوقها إلا رجل واحد.\n\nحدود ينبغي معرفتها\nهذه المجموعة ليست كاملة، ولم تُقرأ المقالات من أولها إلى آخرها. يكتب ويكيبيديا متطوعون: تحقق من المعلومات المهمة لك بالرجوع إلى المصادر المذكورة. هذه مجموعة مقالات وليست كتاباً في تصميم الدارات، ولا تتضمن خطوات تجارب. كهرباء المنازل خطرة وقد تصعق من يلمسها. وتتغير أحوال الشركات والمنتجات كثيراً، فارجع إلى أحدث المقالات.\n\nتعديل هذا الكتاب\nافتحه في Wikipedia2Book لحذف مقالات أو إضافتها أو نقلها، ثم أنشئ ملف PDF وصدّر ملف JSON للاحتفاظ به. نصوص المقالات منشورة برخصة CC BY-SA 4.0، ولكل صورة رخصتها الخاصة المبينة في صفحة ملفها.",
+   "conclusion": "عطلت فن الكهرباء — حافظ إبراهيم\n\nعَطَّلْتَ فَنَّ الكَهْرَباءِ فلمْ نَجِدْ\nشَيئاً يَعوقُ مَسيرَها إِلاّكا\n\nتَسري على وَجهِ البسيطةِ لَحظَةً\nفتَجُوبُها وتَحارُ في أحشاكا\n\nالمصدر: Wikisource, https://ar.wikisource.org/wiki/%D8%B9%D8%B7%D9%84%D8%AA_%D9%81%D9%86_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1_%D9%81%D9%84%D9%85_%D9%86%D8%AC%D8%AF",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "إلكترونيات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "هندسة الإلكترونيات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "هندسة الكهرباء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات تماثلية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D8%AA%D9%85%D8%A7%D8%AB%D9%84%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات رقمية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D8%B1%D9%82%D9%85%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات صغرية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D8%B5%D8%BA%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات صناعية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات بصرية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات استهلاكية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نظام مضمن",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D9%85%D8%B6%D9%85%D9%86",
+     "selected": true
+    },
+    {
+     "title": "هندسة التحكم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85",
+     "selected": true
+    },
+    {
+     "title": "علم الحاسوب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "بيانات رقمية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA_%D8%B1%D9%82%D9%85%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إشارة تماثلية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9_%D8%AA%D9%85%D8%A7%D8%AB%D9%84%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "كهرباء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "تاريخ نظرية الكهرطيسية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%B7%D9%8A%D8%B3%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "تيار كهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%A7%D8%B1_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جهد كهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%AF_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "حقل كهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%82%D9%84_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "كهرطيسية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%87%D8%B1%D8%B7%D9%8A%D8%B3%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "تيار متناوب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%A7%D8%B1_%D9%85%D8%AA%D9%86%D8%A7%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "تيار مستمر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%A7%D8%B1_%D9%85%D8%B3%D8%AA%D9%85%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "تردد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%AF%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "مقاومة كهربائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مواصلة كهربائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "موصلية (كهرباء)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B5%D9%84%D9%8A%D8%A9_%28%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%29",
+     "selected": true
+    },
+    {
+     "title": "موصل كهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B5%D9%84_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "عازل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B2%D9%84",
+     "selected": true
+    },
+    {
+     "title": "التسخين الجولي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D8%B3%D8%AE%D9%8A%D9%86_%D8%A7%D9%84%D8%AC%D9%88%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "سعة كهربية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%A9_%D9%83%D9%87%D8%B1%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "معاوقة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%88%D9%82%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مفاعلة كهربائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%81%D8%A7%D8%B9%D9%84%D8%A9_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "قبولية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D9%88%D9%84%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "محاثة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D8%AB%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "فولت",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "هرتز",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D8%AA%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "دارة قصر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D9%82%D8%B5%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "إلكترون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "غلاف تكافؤ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%BA%D9%84%D8%A7%D9%81_%D8%AA%D9%83%D8%A7%D9%81%D8%A4",
+     "selected": true
+    },
+    {
+     "title": "توزيع إلكتروني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%B2%D9%8A%D8%B9_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "رموز العناصر الإلكترونية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D9%88%D8%B2_%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ألفة إلكترونية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81%D8%A9_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ثغرة إلكترونية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D8%BA%D8%B1%D8%A9_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نفق ميكانيكا الكم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82_%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83%D8%A7_%D8%A7%D9%84%D9%83%D9%85",
+     "selected": true
+    },
+    {
+     "title": "ميكانيكا الكم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83%D8%A7_%D8%A7%D9%84%D9%83%D9%85",
+     "selected": true
+    },
+    {
+     "title": "فلز",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "مادة (هندسة)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AF%D8%A9_%28%D9%87%D9%86%D8%AF%D8%B3%D8%A9%29",
+     "selected": true
+    },
+    {
+     "title": "كيمياء كهربائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "قطب كهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A8_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مصعد (كيمياء)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B9%D8%AF_%28%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1%29",
+     "selected": true
+    },
+    {
+     "title": "مهبط (كيمياء)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%A8%D8%B7_%28%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1%29",
+     "selected": true
+    },
+    {
+     "title": "شبه موصل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D9%85%D9%88%D8%B5%D9%84",
+     "selected": true
+    },
+    {
+     "title": "شبه موصل أصيل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D9%85%D9%88%D8%B5%D9%84_%D8%A3%D8%B5%D9%8A%D9%84",
+     "selected": true
+    },
+    {
+     "title": "إشابة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B4%D8%A7%D8%A8%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "وصلة الموجب والسالب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%B5%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%A8_%D9%88%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "منطقة انخفاض",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B7%D9%82%D8%A9_%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6",
+     "selected": true
+    },
+    {
+     "title": "سيليكون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%84%D9%8A%D9%83%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جرمانيوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D9%85%D8%A7%D9%86%D9%8A%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "سبيكة السيليكون والجرمانيوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%8A%D9%83%D8%A9_%D8%A7%D9%84%D8%B3%D9%8A%D9%84%D9%8A%D9%83%D9%88%D9%86_%D9%88%D8%A7%D9%84%D8%AC%D8%B1%D9%85%D8%A7%D9%86%D9%8A%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "ثنائي أكسيد السيليكون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A3%D9%83%D8%B3%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D9%8A%D9%84%D9%8A%D9%83%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "شبه موصل عضوي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D9%85%D9%88%D8%B5%D9%84_%D8%B9%D8%B6%D9%88%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "زرنيخيد الغاليوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B2%D8%B1%D9%86%D9%8A%D8%AE%D9%8A%D8%AF_%D8%A7%D9%84%D8%BA%D8%A7%D9%84%D9%8A%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "نتريد الغاليوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%AA%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%BA%D8%A7%D9%84%D9%8A%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "كربيد السيليكون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D9%8A%D9%84%D9%8A%D9%83%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "كبريتيد الموليبدنوم الرباعي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A8%D8%B1%D9%8A%D8%AA%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D9%88%D9%84%D9%8A%D8%A8%D8%AF%D9%86%D9%88%D9%85_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "غالينا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D9%84%D9%8A%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "دارة كهربائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "دارة إلكترونية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "دارة متزامنة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D9%85%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "دائرة غير تزامنية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D8%BA%D9%8A%D8%B1_%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "دائرة مقاومة ومكثف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9_%D9%88%D9%85%D9%83%D8%AB%D9%81",
+     "selected": true
+    },
+    {
+     "title": "دائرة ملف ومكثف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D9%85%D9%84%D9%81_%D9%88%D9%85%D9%83%D8%AB%D9%81",
+     "selected": true
+    },
+    {
+     "title": "دائرة مقاومة وملف ومكثف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9_%D9%88%D9%85%D9%84%D9%81_%D9%88%D9%85%D9%83%D8%AB%D9%81",
+     "selected": true
+    },
+    {
+     "title": "مكون إلكتروني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%83%D9%88%D9%86_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "عنصر شبه موصل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%B5%D8%B1_%D8%B4%D8%A8%D9%87_%D9%85%D9%88%D8%B5%D9%84",
+     "selected": true
+    },
+    {
+     "title": "مقلاد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%84%D8%A7%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "آلة كهربائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مقاوم كهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%88%D9%85_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "رمز لوني إلكتروني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%B2_%D9%84%D9%88%D9%86%D9%8A_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مقياس الجهد الانزلاقي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%AC%D9%87%D8%AF_%D8%A7%D9%84%D8%A7%D9%86%D8%B2%D9%84%D8%A7%D9%82%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مقاومة حرارية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9_%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مكثف (كهرباء)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AB%D9%81_%28%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%29",
+     "selected": true
+    },
+    {
+     "title": "مكثف فائق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AB%D9%81_%D9%81%D8%A7%D8%A6%D9%82",
+     "selected": true
+    },
+    {
+     "title": "محث",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%AB",
+     "selected": true
+    },
+    {
+     "title": "ثنائي المساري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "قنطرة الدايود",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%B7%D8%B1%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D9%8A%D9%88%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "وصلة شوتكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%B5%D9%84%D8%A9_%D8%B4%D9%88%D8%AA%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ثنائي زينر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%B2%D9%8A%D9%86%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ثنائي متغير السعة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D9%85%D8%AA%D8%BA%D9%8A%D8%B1_%D8%A7%D9%84%D8%B3%D8%B9%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ثنائي انهياري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ثنائي مساري نفقي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D9%85%D8%B3%D8%A7%D8%B1%D9%8A_%D9%86%D9%81%D9%82%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "دارة متكاملة محددة التطبيق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9_%D9%85%D8%AD%D8%AF%D8%AF%D8%A9_%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
+     "selected": true
+    },
+    {
+     "title": "ثنائي قن",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D9%82%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ثنائي المساري PIN",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1%D9%8A_PIN",
+     "selected": true
+    },
+    {
+     "title": "ترانزستور",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ترانزستور ثنائي القطب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1_%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A7%D9%84%D9%82%D8%B7%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "ترانزستور الأثر الحقلي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1_%D8%A7%D9%84%D8%AD%D9%82%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ترانزستور حقلي وصلي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1_%D8%AD%D9%82%D9%84%D9%8A_%D9%88%D8%B5%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "موسفت",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%81%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "ترانزستور دارلينغتون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1_%D8%AF%D8%A7%D8%B1%D9%84%D9%8A%D9%86%D8%BA%D8%AA%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ترانزستور وحيد الوصلة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1_%D9%88%D8%AD%D9%8A%D8%AF_%D8%A7%D9%84%D9%88%D8%B5%D9%84%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ترانزستور ثنائي القطب ذو البوابة المعزولة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1_%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A7%D9%84%D9%82%D8%B7%D8%A8_%D8%B0%D9%88_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2%D9%88%D9%84%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "وليم شوكلي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%84%D9%8A%D9%85_%D8%B4%D9%88%D9%83%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ثايرستور",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D8%A7%D9%8A%D8%B1%D8%B3%D8%AA%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ثلاثي المساري للتيار المتردد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%84%D8%A7%D8%AB%D9%8A_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1%D9%8A_%D9%84%D9%84%D8%AA%D9%8A%D8%A7%D8%B1_%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D8%AF%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "مزود طاقة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%88%D8%AF_%D8%B7%D8%A7%D9%82%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "بطارية قابلة للشحن",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9_%D9%82%D8%A7%D8%A8%D9%84%D8%A9_%D9%84%D9%84%D8%B4%D8%AD%D9%86",
+     "selected": true
+    },
+    {
+     "title": "حزم البطاريات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D9%85_%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "بطارية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "صمام مفرغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B5%D9%85%D8%A7%D9%85_%D9%85%D9%81%D8%B1%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "صمام القوس الزئبقي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D9%82%D9%88%D8%B3_%D8%A7%D9%84%D8%B2%D8%A6%D8%A8%D9%82%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مضخم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D8%AE%D9%85",
+     "selected": true
+    },
+    {
+     "title": "مضخم عملياتي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D8%AE%D9%85_%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مذبذب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B0%D8%A8%D8%B0%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "مرشح إلكتروني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B4%D8%AD_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "إشارة (علوم)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9_%28%D8%B9%D9%84%D9%88%D9%85%29",
+     "selected": true
+    },
+    {
+     "title": "معالجة الإشارة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9_%D8%A7%D9%84%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ضجيج أبيض",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B6%D8%AC%D9%8A%D8%AC_%D8%A3%D8%A8%D9%8A%D8%B6",
+     "selected": true
+    },
+    {
+     "title": "مبدل تماثلي رقمي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%AF%D9%84_%D8%AA%D9%85%D8%A7%D8%AB%D9%84%D9%8A_%D8%B1%D9%82%D9%85%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مبدل رقمي تماثلي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%AF%D9%84_%D8%B1%D9%82%D9%85%D9%8A_%D8%AA%D9%85%D8%A7%D8%AB%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مستشعر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%D8%B4%D8%B9%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "مقياس التيار الكهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%AA%D9%8A%D8%A7%D8%B1_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مقياس الجهد الكهربائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%AC%D9%87%D8%AF_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مقياس المقاومة الكهربائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مقياس متعدد الأغراض",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D9%85%D8%AA%D8%B9%D8%AF%D8%AF_%D8%A7%D9%84%D8%A3%D8%BA%D8%B1%D8%A7%D8%B6",
+     "selected": true
+    },
+    {
+     "title": "مقياس تيار ذو فك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%AA%D9%8A%D8%A7%D8%B1_%D8%B0%D9%88_%D9%81%D9%83",
+     "selected": true
+    },
+    {
+     "title": "مقياس قدرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D9%82%D8%AF%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "بوابة منطقية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D9%85%D9%86%D8%B7%D9%82%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "منطق ثنائي-ترانزستور",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B7%D9%82_%D8%AB%D9%86%D8%A7%D8%A6%D9%8A-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%D8%B3%D8%AA%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "سيموس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%85%D9%88%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "دارة متكاملة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "قانون مور",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%85%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "دارة متكاملة مختلطة الإشارات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9_%D9%85%D8%AE%D8%AA%D9%84%D8%B7%D8%A9_%D8%A7%D9%84%D8%A5%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "دائرة متكاملة ميكروية أحادية الكتلة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9_%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%8A%D8%A9_%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9_%D8%A7%D9%84%D9%83%D8%AA%D9%84%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نظام كهروميكانيكي دقيق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D9%83%D9%87%D8%B1%D9%88%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83%D9%8A_%D8%AF%D9%82%D9%8A%D9%82",
+     "selected": true
+    },
+    {
+     "title": "أتمتة التصميم الإلكتروني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AA%D9%85%D8%AA%D8%A9_%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تصنيع مكونات من أشباه الموصلات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%86%D9%8A%D8%B9_%D9%85%D9%83%D9%88%D9%86%D8%A7%D8%AA_%D9%85%D9%86_%D8%A3%D8%B4%D8%A8%D8%A7%D9%87_%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "نموذج المسبك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%88%D8%B0%D8%AC_%D8%A7%D9%84%D9%85%D8%B3%D8%A8%D9%83",
+     "selected": true
+    },
+    {
+     "title": "رقاقة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%82%D8%A7%D9%82%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "تنضيد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%B6%D9%8A%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "طباعة حجرية ضوئية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AD%D8%AC%D8%B1%D9%8A%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نقش (تصنيع دقيق)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%82%D8%B4_%28%D8%AA%D8%B5%D9%86%D9%8A%D8%B9_%D8%AF%D9%82%D9%8A%D9%82%29",
+     "selected": true
+    },
+    {
+     "title": "لوحة دارة مطبوعة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%AD%D8%A9_%D8%AF%D8%A7%D8%B1%D8%A9_%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات مطبوعة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "معالج صغري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%84%D8%AC_%D8%B5%D8%BA%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "متحكم صغري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%83%D9%85_%D8%B5%D8%BA%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مجموعة تعليمات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "عتاد حاسوب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AA%D8%A7%D8%AF_%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "وحدة الحساب والمنطق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A9_%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8_%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82",
+     "selected": true
+    },
+    {
+     "title": "حوسبة متوازية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%B3%D8%A8%D8%A9_%D9%85%D8%AA%D9%88%D8%A7%D8%B2%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "معالج متعدد النوى",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%84%D8%AC_%D9%85%D8%AA%D8%B9%D8%AF%D8%AF_%D8%A7%D9%84%D9%86%D9%88%D9%89",
+     "selected": true
+    },
+    {
+     "title": "حوسبة موزعة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%B3%D8%A8%D8%A9_%D9%85%D9%88%D8%B2%D8%B9%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "معالج إشارة رقمية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%84%D8%AC_%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9_%D8%B1%D9%82%D9%85%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "وحدة معالجة الرسوميات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A9_%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85%D9%8A%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "إنتل 4004",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AA%D9%84_4004",
+     "selected": true
+    },
+    {
+     "title": "إنتل 80386",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AA%D9%84_80386",
+     "selected": true
+    },
+    {
+     "title": "إنتل 80486",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AA%D9%84_80486",
+     "selected": true
+    },
+    {
+     "title": "بنتيوم (الإصدار الأول)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D8%AA%D9%8A%D9%88%D9%85_%28%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D9%84%29",
+     "selected": true
+    },
+    {
+     "title": "بنتيوم 4",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D8%AA%D9%8A%D9%88%D9%85_4",
+     "selected": true
+    },
+    {
+     "title": "إنتل كور 2",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AA%D9%84_%D9%83%D9%88%D8%B1_2",
+     "selected": true
+    },
+    {
+     "title": "سبارك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D8%A7%D8%B1%D9%83",
+     "selected": true
+    },
+    {
+     "title": "تخزين بيانات الحاسوب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D8%B2%D9%8A%D9%86_%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة الوصول العشوائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B4%D9%88%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "حاسوب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "حاسوب محمول",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%B3%D9%88%D8%A8_%D9%85%D8%AD%D9%85%D9%88%D9%84",
+     "selected": true
+    },
+    {
+     "title": "طرفية (حاسوب)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%81%D9%8A%D8%A9_%28%D8%AD%D8%A7%D8%B3%D9%88%D8%A8%29",
+     "selected": true
+    },
+    {
+     "title": "تخزين ضوئي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D8%B2%D9%8A%D9%86_%D8%B6%D9%88%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ثنائي باعث للضوء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A8%D8%A7%D8%B9%D8%AB_%D9%84%D9%84%D8%B6%D9%88%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "مصباح ثنائي باعث للضوء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%A8%D8%A7%D8%B9%D8%AB_%D9%84%D9%84%D8%B6%D9%88%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "ثنائي مساري عضوي باعث للضوء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D9%85%D8%B3%D8%A7%D8%B1%D9%8A_%D8%B9%D8%B6%D9%88%D9%8A_%D8%A8%D8%A7%D8%B9%D8%AB_%D9%84%D9%84%D8%B6%D9%88%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "ثنائي ليزري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D9%84%D9%8A%D8%B2%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "عازل كهرضوئي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B2%D9%84_%D9%83%D9%87%D8%B1%D8%B6%D9%88%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "صمام ضوئي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B5%D9%85%D8%A7%D9%85_%D8%B6%D9%88%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ثنائي ضوئي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A_%D8%B6%D9%88%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "خلية شمسية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%B4%D9%85%D8%B3%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "اتصال عن بعد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84_%D8%B9%D9%86_%D8%A8%D8%B9%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "اتصال راديوي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84_%D8%B1%D8%A7%D8%AF%D9%8A%D9%88%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "هوائي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%88%D8%A7%D8%A6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "هاتف ذكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%AA%D9%81_%D8%B0%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "موسيقى إلكترونية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "روبوتية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "حرب إلكترونية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إلكترونيات عضوية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA_%D8%B9%D8%B6%D9%88%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مجهر إلكتروني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%87%D8%B1_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جوليوس إدغار ليلينفيلد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D9%84%D9%8A%D9%88%D8%B3_%D8%A5%D8%AF%D8%BA%D8%A7%D8%B1_%D9%84%D9%8A%D9%84%D9%8A%D9%86%D9%81%D9%8A%D9%84%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "هربرت ماتري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D8%A8%D8%B1%D8%AA_%D9%85%D8%A7%D8%AA%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جون باردين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D9%86_%D8%A8%D8%A7%D8%B1%D8%AF%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "والتر براتين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D9%84%D8%AA%D8%B1_%D8%A8%D8%B1%D8%A7%D8%AA%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جاك كيلبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%83_%D9%83%D9%8A%D9%84%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مختبرات بل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%AA%D8%A8%D8%B1%D8%A7%D8%AA_%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "فيرتشايلد لأشباه الموصلات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B1%D8%AA%D8%B4%D8%A7%D9%8A%D9%84%D8%AF_%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87_%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "آي بي إم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A2%D9%8A_%D8%A8%D9%8A_%D8%A5%D9%85",
+     "selected": true
+    },
+    {
+     "title": "إنتل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AA%D9%84",
+     "selected": true
+    },
+    {
+     "title": "أيه إم دي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%8A%D9%87_%D8%A5%D9%85_%D8%AF%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "أتمل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AA%D9%85%D9%84",
+     "selected": true
+    },
+    {
+     "title": "برودكوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D8%AF%D9%83%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "إنفنيون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D9%81%D9%86%D9%8A%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ميكرون تكنولوجي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%86_%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "موتورولا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%AA%D9%88%D8%B1%D9%88%D9%84%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "إنفيديا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "إن إكس بي لأشباه الموصلات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86_%D8%A5%D9%83%D8%B3_%D8%A8%D9%8A_%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87_%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "أون سيمي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D9%86_%D8%B3%D9%8A%D9%85%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "فيليبس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "كوالكوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A7%D9%84%D9%83%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "رينيساس إلكترونيكس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D9%86%D9%8A%D8%B3%D8%A7%D8%B3_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%83%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "سامسونج للإلكترونيات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC_%D9%84%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "إس كيه هاينكس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B3_%D9%83%D9%8A%D9%87_%D9%87%D8%A7%D9%8A%D9%86%D9%83%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "سوني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "إس تي ميكروإلكترونكس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B3_%D8%AA%D9%8A_%D9%85%D9%8A%D9%83%D8%B1%D9%88%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%83%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "تكساس إنسترومنتس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%83%D8%B3%D8%A7%D8%B3_%D8%A5%D9%86%D8%B3%D8%AA%D8%B1%D9%88%D9%85%D9%86%D8%AA%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "توشيبا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%B4%D9%8A%D8%A8%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "اللجنة الكهرتقنية الدولية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%AA%D9%82%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جائزة نوبل في الفيزياء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84_%D9%81%D9%8A_%D8%A7%D9%84%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "ما الإلكترونيات؟",
+     "level": 1,
+     "article_keys": [
+      "ar:title:إلكترونيات",
+      "ar:title:هندسة الإلكترونيات",
+      "ar:title:هندسة الكهرباء",
+      "ar:title:إلكترونيات تماثلية",
+      "ar:title:إلكترونيات رقمية",
+      "ar:title:إلكترونيات صغرية",
+      "ar:title:إلكترونيات صناعية",
+      "ar:title:إلكترونيات بصرية",
+      "ar:title:إلكترونيات استهلاكية",
+      "ar:title:نظام مضمن",
+      "ar:title:هندسة التحكم",
+      "ar:title:علم الحاسوب",
+      "ar:title:بيانات رقمية",
+      "ar:title:إشارة تماثلية"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "أسس الكهرباء",
+     "level": 1,
+     "article_keys": [
+      "ar:title:كهرباء",
+      "ar:title:تاريخ نظرية الكهرطيسية",
+      "ar:title:تيار كهربائي",
+      "ar:title:جهد كهربائي",
+      "ar:title:حقل كهربائي",
+      "ar:title:كهرطيسية",
+      "ar:title:تيار متناوب",
+      "ar:title:تيار مستمر",
+      "ar:title:تردد",
+      "ar:title:مقاومة كهربائية",
+      "ar:title:مواصلة كهربائية",
+      "ar:title:موصلية (كهرباء)",
+      "ar:title:موصل كهربائي",
+      "ar:title:عازل",
+      "ar:title:التسخين الجولي",
+      "ar:title:سعة كهربية",
+      "ar:title:معاوقة",
+      "ar:title:مفاعلة كهربائية",
+      "ar:title:قبولية",
+      "ar:title:محاثة",
+      "ar:title:فولت",
+      "ar:title:هرتز",
+      "ar:title:دارة قصر"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "الذرات والإلكترونات والبلورات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:إلكترون",
+      "ar:title:غلاف تكافؤ",
+      "ar:title:توزيع إلكتروني",
+      "ar:title:رموز العناصر الإلكترونية",
+      "ar:title:ألفة إلكترونية",
+      "ar:title:ثغرة إلكترونية",
+      "ar:title:نفق ميكانيكا الكم",
+      "ar:title:ميكانيكا الكم",
+      "ar:title:فلز",
+      "ar:title:مادة (هندسة)",
+      "ar:title:كيمياء كهربائية",
+      "ar:title:قطب كهربائي",
+      "ar:title:مصعد (كيمياء)",
+      "ar:title:مهبط (كيمياء)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "أشباه الموصلات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:شبه موصل",
+      "ar:title:شبه موصل أصيل",
+      "ar:title:إشابة",
+      "ar:title:وصلة الموجب والسالب",
+      "ar:title:منطقة انخفاض",
+      "ar:title:سيليكون",
+      "ar:title:جرمانيوم",
+      "ar:title:سبيكة السيليكون والجرمانيوم",
+      "ar:title:ثنائي أكسيد السيليكون",
+      "ar:title:شبه موصل عضوي",
+      "ar:title:زرنيخيد الغاليوم",
+      "ar:title:نتريد الغاليوم",
+      "ar:title:كربيد السيليكون",
+      "ar:title:كبريتيد الموليبدنوم الرباعي",
+      "ar:title:غالينا"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "الدارات والمكونات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:دارة كهربائية",
+      "ar:title:دارة إلكترونية",
+      "ar:title:دارة متزامنة",
+      "ar:title:دائرة غير تزامنية",
+      "ar:title:دائرة مقاومة ومكثف",
+      "ar:title:دائرة ملف ومكثف",
+      "ar:title:دائرة مقاومة وملف ومكثف",
+      "ar:title:مكون إلكتروني",
+      "ar:title:عنصر شبه موصل",
+      "ar:title:مقلاد",
+      "ar:title:آلة كهربائية"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "المقاومات والمكثفات والمحاثات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:مقاوم كهربائي",
+      "ar:title:رمز لوني إلكتروني",
+      "ar:title:مقياس الجهد الانزلاقي",
+      "ar:title:مقاومة حرارية",
+      "ar:title:مكثف (كهرباء)",
+      "ar:title:مكثف فائق",
+      "ar:title:محث"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "الثنائيات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:ثنائي المساري",
+      "ar:title:قنطرة الدايود",
+      "ar:title:وصلة شوتكي",
+      "ar:title:ثنائي زينر",
+      "ar:title:ثنائي متغير السعة",
+      "ar:title:ثنائي انهياري",
+      "ar:title:ثنائي مساري نفقي",
+      "ar:title:دارة متكاملة محددة التطبيق",
+      "ar:title:ثنائي قن",
+      "ar:title:ثنائي المساري pin"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "الترانزستورات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:ترانزستور",
+      "ar:title:ترانزستور ثنائي القطب",
+      "ar:title:ترانزستور الأثر الحقلي",
+      "ar:title:ترانزستور حقلي وصلي",
+      "ar:title:موسفت",
+      "ar:title:ترانزستور دارلينغتون",
+      "ar:title:ترانزستور وحيد الوصلة",
+      "ar:title:ترانزستور ثنائي القطب ذو البوابة المعزولة",
+      "ar:title:وليم شوكلي"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "التغذية والثايرستور والصمامات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:ثايرستور",
+      "ar:title:ثلاثي المساري للتيار المتردد",
+      "ar:title:مزود طاقة",
+      "ar:title:بطارية قابلة للشحن",
+      "ar:title:حزم البطاريات",
+      "ar:title:بطارية",
+      "ar:title:صمام مفرغ",
+      "ar:title:صمام القوس الزئبقي"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "التضخيم والتذبذب والترشيح",
+     "level": 1,
+     "article_keys": [
+      "ar:title:مضخم",
+      "ar:title:مضخم عملياتي",
+      "ar:title:مذبذب",
+      "ar:title:مرشح إلكتروني",
+      "ar:title:إشارة (علوم)",
+      "ar:title:معالجة الإشارة",
+      "ar:title:ضجيج أبيض"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "التحويل والقياس",
+     "level": 1,
+     "article_keys": [
+      "ar:title:مبدل تماثلي رقمي",
+      "ar:title:مبدل رقمي تماثلي",
+      "ar:title:مستشعر",
+      "ar:title:مقياس التيار الكهربائي",
+      "ar:title:مقياس الجهد الكهربائي",
+      "ar:title:مقياس المقاومة الكهربائية",
+      "ar:title:مقياس متعدد الأغراض",
+      "ar:title:مقياس تيار ذو فك",
+      "ar:title:مقياس قدرة"
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "المنطق والدارات المتكاملة",
+     "level": 1,
+     "article_keys": [
+      "ar:title:بوابة منطقية",
+      "ar:title:منطق ثنائي-ترانزستور",
+      "ar:title:سيموس",
+      "ar:title:دارة متكاملة",
+      "ar:title:قانون مور",
+      "ar:title:دارة متكاملة مختلطة الإشارات",
+      "ar:title:دائرة متكاملة ميكروية أحادية الكتلة",
+      "ar:title:نظام كهروميكانيكي دقيق",
+      "ar:title:أتمتة التصميم الإلكتروني"
+     ]
+    },
+    {
+     "id": "c13",
+     "title": "تصنيع الرقاقات واللوحات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:تصنيع مكونات من أشباه الموصلات",
+      "ar:title:نموذج المسبك",
+      "ar:title:رقاقة",
+      "ar:title:تنضيد",
+      "ar:title:طباعة حجرية ضوئية",
+      "ar:title:نقش (تصنيع دقيق)",
+      "ar:title:لوحة دارة مطبوعة",
+      "ar:title:إلكترونيات مطبوعة"
+     ]
+    },
+    {
+     "id": "c14",
+     "title": "المعالجات والذاكرات والحواسيب",
+     "level": 1,
+     "article_keys": [
+      "ar:title:معالج صغري",
+      "ar:title:متحكم صغري",
+      "ar:title:مجموعة تعليمات",
+      "ar:title:عتاد حاسوب",
+      "ar:title:وحدة الحساب والمنطق",
+      "ar:title:حوسبة متوازية",
+      "ar:title:معالج متعدد النوى",
+      "ar:title:حوسبة موزعة",
+      "ar:title:معالج إشارة رقمية",
+      "ar:title:وحدة معالجة الرسوميات",
+      "ar:title:إنتل 4004",
+      "ar:title:إنتل 80386",
+      "ar:title:إنتل 80486",
+      "ar:title:بنتيوم (الإصدار الأول)",
+      "ar:title:بنتيوم 4",
+      "ar:title:إنتل كور 2",
+      "ar:title:سبارك",
+      "ar:title:تخزين بيانات الحاسوب",
+      "ar:title:ذاكرة الوصول العشوائي",
+      "ar:title:حاسوب",
+      "ar:title:حاسوب محمول",
+      "ar:title:طرفية (حاسوب)",
+      "ar:title:تخزين ضوئي"
+     ]
+    },
+    {
+     "id": "c15",
+     "title": "الضوء والراديو والصوت",
+     "level": 1,
+     "article_keys": [
+      "ar:title:ثنائي باعث للضوء",
+      "ar:title:مصباح ثنائي باعث للضوء",
+      "ar:title:ثنائي مساري عضوي باعث للضوء",
+      "ar:title:ثنائي ليزري",
+      "ar:title:عازل كهرضوئي",
+      "ar:title:صمام ضوئي",
+      "ar:title:ثنائي ضوئي",
+      "ar:title:خلية شمسية",
+      "ar:title:اتصال عن بعد",
+      "ar:title:اتصال راديوي",
+      "ar:title:هوائي",
+      "ar:title:هاتف ذكي",
+      "ar:title:موسيقى إلكترونية"
+     ]
+    },
+    {
+     "id": "c16",
+     "title": "تطبيقات الإلكترونيات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:روبوتية",
+      "ar:title:حرب إلكترونية",
+      "ar:title:إلكترونيات عضوية",
+      "ar:title:مجهر إلكتروني"
+     ]
+    },
+    {
+     "id": "c17",
+     "title": "المخترعون والشركات والهيئات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:جوليوس إدغار ليلينفيلد",
+      "ar:title:هربرت ماتري",
+      "ar:title:جون باردين",
+      "ar:title:والتر براتين",
+      "ar:title:جاك كيلبي",
+      "ar:title:مختبرات بل",
+      "ar:title:فيرتشايلد لأشباه الموصلات",
+      "ar:title:آي بي إم",
+      "ar:title:إنتل",
+      "ar:title:أيه إم دي",
+      "ar:title:أتمل",
+      "ar:title:برودكوم",
+      "ar:title:إنفنيون",
+      "ar:title:ميكرون تكنولوجي",
+      "ar:title:موتورولا",
+      "ar:title:إنفيديا",
+      "ar:title:إن إكس بي لأشباه الموصلات",
+      "ar:title:أون سيمي",
+      "ar:title:فيليبس",
+      "ar:title:كوالكوم",
+      "ar:title:رينيساس إلكترونيكس",
+      "ar:title:سامسونج للإلكترونيات",
+      "ar:title:إس كيه هاينكس",
+      "ar:title:سوني",
+      "ar:title:إس تي ميكروإلكترونكس",
+      "ar:title:تكساس إنسترومنتس",
+      "ar:title:توشيبا",
+      "ar:title:اللجنة الكهرتقنية الدولية",
+      "ar:title:جائزة نوبل في الفيزياء"
+     ]
+    }
+   ],
+   "article_order": [
+    "ar:title:إلكترونيات",
+    "ar:title:هندسة الإلكترونيات",
+    "ar:title:هندسة الكهرباء",
+    "ar:title:إلكترونيات تماثلية",
+    "ar:title:إلكترونيات رقمية",
+    "ar:title:إلكترونيات صغرية",
+    "ar:title:إلكترونيات صناعية",
+    "ar:title:إلكترونيات بصرية",
+    "ar:title:إلكترونيات استهلاكية",
+    "ar:title:نظام مضمن",
+    "ar:title:هندسة التحكم",
+    "ar:title:علم الحاسوب",
+    "ar:title:بيانات رقمية",
+    "ar:title:إشارة تماثلية",
+    "ar:title:كهرباء",
+    "ar:title:تاريخ نظرية الكهرطيسية",
+    "ar:title:تيار كهربائي",
+    "ar:title:جهد كهربائي",
+    "ar:title:حقل كهربائي",
+    "ar:title:كهرطيسية",
+    "ar:title:تيار متناوب",
+    "ar:title:تيار مستمر",
+    "ar:title:تردد",
+    "ar:title:مقاومة كهربائية",
+    "ar:title:مواصلة كهربائية",
+    "ar:title:موصلية (كهرباء)",
+    "ar:title:موصل كهربائي",
+    "ar:title:عازل",
+    "ar:title:التسخين الجولي",
+    "ar:title:سعة كهربية",
+    "ar:title:معاوقة",
+    "ar:title:مفاعلة كهربائية",
+    "ar:title:قبولية",
+    "ar:title:محاثة",
+    "ar:title:فولت",
+    "ar:title:هرتز",
+    "ar:title:دارة قصر",
+    "ar:title:إلكترون",
+    "ar:title:غلاف تكافؤ",
+    "ar:title:توزيع إلكتروني",
+    "ar:title:رموز العناصر الإلكترونية",
+    "ar:title:ألفة إلكترونية",
+    "ar:title:ثغرة إلكترونية",
+    "ar:title:نفق ميكانيكا الكم",
+    "ar:title:ميكانيكا الكم",
+    "ar:title:فلز",
+    "ar:title:مادة (هندسة)",
+    "ar:title:كيمياء كهربائية",
+    "ar:title:قطب كهربائي",
+    "ar:title:مصعد (كيمياء)",
+    "ar:title:مهبط (كيمياء)",
+    "ar:title:شبه موصل",
+    "ar:title:شبه موصل أصيل",
+    "ar:title:إشابة",
+    "ar:title:وصلة الموجب والسالب",
+    "ar:title:منطقة انخفاض",
+    "ar:title:سيليكون",
+    "ar:title:جرمانيوم",
+    "ar:title:سبيكة السيليكون والجرمانيوم",
+    "ar:title:ثنائي أكسيد السيليكون",
+    "ar:title:شبه موصل عضوي",
+    "ar:title:زرنيخيد الغاليوم",
+    "ar:title:نتريد الغاليوم",
+    "ar:title:كربيد السيليكون",
+    "ar:title:كبريتيد الموليبدنوم الرباعي",
+    "ar:title:غالينا",
+    "ar:title:دارة كهربائية",
+    "ar:title:دارة إلكترونية",
+    "ar:title:دارة متزامنة",
+    "ar:title:دائرة غير تزامنية",
+    "ar:title:دائرة مقاومة ومكثف",
+    "ar:title:دائرة ملف ومكثف",
+    "ar:title:دائرة مقاومة وملف ومكثف",
+    "ar:title:مكون إلكتروني",
+    "ar:title:عنصر شبه موصل",
+    "ar:title:مقلاد",
+    "ar:title:آلة كهربائية",
+    "ar:title:مقاوم كهربائي",
+    "ar:title:رمز لوني إلكتروني",
+    "ar:title:مقياس الجهد الانزلاقي",
+    "ar:title:مقاومة حرارية",
+    "ar:title:مكثف (كهرباء)",
+    "ar:title:مكثف فائق",
+    "ar:title:محث",
+    "ar:title:ثنائي المساري",
+    "ar:title:قنطرة الدايود",
+    "ar:title:وصلة شوتكي",
+    "ar:title:ثنائي زينر",
+    "ar:title:ثنائي متغير السعة",
+    "ar:title:ثنائي انهياري",
+    "ar:title:ثنائي مساري نفقي",
+    "ar:title:دارة متكاملة محددة التطبيق",
+    "ar:title:ثنائي قن",
+    "ar:title:ثنائي المساري pin",
+    "ar:title:ترانزستور",
+    "ar:title:ترانزستور ثنائي القطب",
+    "ar:title:ترانزستور الأثر الحقلي",
+    "ar:title:ترانزستور حقلي وصلي",
+    "ar:title:موسفت",
+    "ar:title:ترانزستور دارلينغتون",
+    "ar:title:ترانزستور وحيد الوصلة",
+    "ar:title:ترانزستور ثنائي القطب ذو البوابة المعزولة",
+    "ar:title:وليم شوكلي",
+    "ar:title:ثايرستور",
+    "ar:title:ثلاثي المساري للتيار المتردد",
+    "ar:title:مزود طاقة",
+    "ar:title:بطارية قابلة للشحن",
+    "ar:title:حزم البطاريات",
+    "ar:title:بطارية",
+    "ar:title:صمام مفرغ",
+    "ar:title:صمام القوس الزئبقي",
+    "ar:title:مضخم",
+    "ar:title:مضخم عملياتي",
+    "ar:title:مذبذب",
+    "ar:title:مرشح إلكتروني",
+    "ar:title:إشارة (علوم)",
+    "ar:title:معالجة الإشارة",
+    "ar:title:ضجيج أبيض",
+    "ar:title:مبدل تماثلي رقمي",
+    "ar:title:مبدل رقمي تماثلي",
+    "ar:title:مستشعر",
+    "ar:title:مقياس التيار الكهربائي",
+    "ar:title:مقياس الجهد الكهربائي",
+    "ar:title:مقياس المقاومة الكهربائية",
+    "ar:title:مقياس متعدد الأغراض",
+    "ar:title:مقياس تيار ذو فك",
+    "ar:title:مقياس قدرة",
+    "ar:title:بوابة منطقية",
+    "ar:title:منطق ثنائي-ترانزستور",
+    "ar:title:سيموس",
+    "ar:title:دارة متكاملة",
+    "ar:title:قانون مور",
+    "ar:title:دارة متكاملة مختلطة الإشارات",
+    "ar:title:دائرة متكاملة ميكروية أحادية الكتلة",
+    "ar:title:نظام كهروميكانيكي دقيق",
+    "ar:title:أتمتة التصميم الإلكتروني",
+    "ar:title:تصنيع مكونات من أشباه الموصلات",
+    "ar:title:نموذج المسبك",
+    "ar:title:رقاقة",
+    "ar:title:تنضيد",
+    "ar:title:طباعة حجرية ضوئية",
+    "ar:title:نقش (تصنيع دقيق)",
+    "ar:title:لوحة دارة مطبوعة",
+    "ar:title:إلكترونيات مطبوعة",
+    "ar:title:معالج صغري",
+    "ar:title:متحكم صغري",
+    "ar:title:مجموعة تعليمات",
+    "ar:title:عتاد حاسوب",
+    "ar:title:وحدة الحساب والمنطق",
+    "ar:title:حوسبة متوازية",
+    "ar:title:معالج متعدد النوى",
+    "ar:title:حوسبة موزعة",
+    "ar:title:معالج إشارة رقمية",
+    "ar:title:وحدة معالجة الرسوميات",
+    "ar:title:إنتل 4004",
+    "ar:title:إنتل 80386",
+    "ar:title:إنتل 80486",
+    "ar:title:بنتيوم (الإصدار الأول)",
+    "ar:title:بنتيوم 4",
+    "ar:title:إنتل كور 2",
+    "ar:title:سبارك",
+    "ar:title:تخزين بيانات الحاسوب",
+    "ar:title:ذاكرة الوصول العشوائي",
+    "ar:title:حاسوب",
+    "ar:title:حاسوب محمول",
+    "ar:title:طرفية (حاسوب)",
+    "ar:title:تخزين ضوئي",
+    "ar:title:ثنائي باعث للضوء",
+    "ar:title:مصباح ثنائي باعث للضوء",
+    "ar:title:ثنائي مساري عضوي باعث للضوء",
+    "ar:title:ثنائي ليزري",
+    "ar:title:عازل كهرضوئي",
+    "ar:title:صمام ضوئي",
+    "ar:title:ثنائي ضوئي",
+    "ar:title:خلية شمسية",
+    "ar:title:اتصال عن بعد",
+    "ar:title:اتصال راديوي",
+    "ar:title:هوائي",
+    "ar:title:هاتف ذكي",
+    "ar:title:موسيقى إلكترونية",
+    "ar:title:روبوتية",
+    "ar:title:حرب إلكترونية",
+    "ar:title:إلكترونيات عضوية",
+    "ar:title:مجهر إلكتروني",
+    "ar:title:جوليوس إدغار ليلينفيلد",
+    "ar:title:هربرت ماتري",
+    "ar:title:جون باردين",
+    "ar:title:والتر براتين",
+    "ar:title:جاك كيلبي",
+    "ar:title:مختبرات بل",
+    "ar:title:فيرتشايلد لأشباه الموصلات",
+    "ar:title:آي بي إم",
+    "ar:title:إنتل",
+    "ar:title:أيه إم دي",
+    "ar:title:أتمل",
+    "ar:title:برودكوم",
+    "ar:title:إنفنيون",
+    "ar:title:ميكرون تكنولوجي",
+    "ar:title:موتورولا",
+    "ar:title:إنفيديا",
+    "ar:title:إن إكس بي لأشباه الموصلات",
+    "ar:title:أون سيمي",
+    "ar:title:فيليبس",
+    "ar:title:كوالكوم",
+    "ar:title:رينيساس إلكترونيكس",
+    "ar:title:سامسونج للإلكترونيات",
+    "ar:title:إس كيه هاينكس",
+    "ar:title:سوني",
+    "ar:title:إس تي ميكروإلكترونكس",
+    "ar:title:تكساس إنسترومنتس",
+    "ar:title:توشيبا",
+    "ar:title:اللجنة الكهرتقنية الدولية",
+    "ar:title:جائزة نوبل في الفيزياء"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}
