@@ -84,6 +84,7 @@ wikipedia2book/
 │   ├── admin.py                 # Administration page: Wikimedia sign-in of administrators
 │   ├── explorer.py              # Breadth-first exploration of internal links
 │   ├── json_source.py           # Downloads a JSON book from a URL for /api/pdf/from-json
+│   ├── home_page.py             # Home page and FAQ sent in the language of the address, sitemap.xml, robots.txt
 │   ├── book_link.py             # A whole book in a link, for /api/pdf/link and /api/pdf/from-link
 │   ├── mcp_server.py            # MCP server for AI assistants, at /mcp
 │   ├── book_builder.py          # HTML for cover, table of contents, chapters, license and conclusion

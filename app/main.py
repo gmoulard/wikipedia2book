@@ -46,7 +46,7 @@ from urllib.parse import quote, urlsplit
 from typing import Any
 
 from fastapi import Body, FastAPI, HTTPException, Query, Request, Response
-from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, StreamingResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, RedirectResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.datastructures import Headers
 from starlette.routing import Route
@@ -98,6 +98,7 @@ from app.resource_gate import Reservation, ResourceGate, release_memory
 from app.request_limits import PROGRESS_QUERY, Alerts, ClosingStreamingResponse, GenerationLimits, LimitRefused, RequestGuard, asks_for_progress_page, client_keys, count_setting
 from app import wikipedia_api
 from app.json_source import JsonSourceError, download, fetch_project, project_from_payload
+from app.home_page import FAQ_PATH, HOME_PATH, ROBOTS, page_language, render_page, sitemap
 from app.html_document import HTML_TYPES, html_for_print, page_links, without_styles
 from app.volumes import book_volumes, content_slots, volume_project
 from app.models import (
@@ -436,19 +437,33 @@ async def show_progress_page(request: Request, call_next):
 
 
 APP_PATH = "/app"
-FAQ_PATH = "/faq"
 SERVICE_WORKER_PATH = "/sw.js"
 ASSET_LINKS_PATH = "/.well-known/assetlinks.json"
-WEB_PAGES = {"/", APP_PATH, FAQ_PATH, SERVICE_WORKER_PATH, ASSET_LINKS_PATH, ADMIN_PATH, ADMIN_PATH + "/generation"}
+WEB_PAGES = {HOME_PATH, APP_PATH, FAQ_PATH, SERVICE_WORKER_PATH, ASSET_LINKS_PATH, ADMIN_PATH, ADMIN_PATH + "/generation"}
 APP_LINK_PARAMETERS = {"json", "source", "wiki"}
 
 
-@app.get("/", include_in_schema=False)
+def _translated_page(request: Request, path: str) -> HTMLResponse:
+    language, explicit = page_language(request.query_params.get("lang"), request.headers.get("accept-language", ""))
+    return HTMLResponse(render_page(path, language, explicit), headers={"Content-Language": language, "Vary": "Accept-Language"})
+
+
+@app.get(HOME_PATH, include_in_schema=False)
 def home_page(request: Request) -> Response:
     # NE PAS retirer cette redirection : les liens publiés avant la 1.15.0 (/?json=, /?source=, /?wiki=) doivent toujours ouvrir le livre dans l'application.
     if APP_LINK_PARAMETERS & set(request.query_params):
         return RedirectResponse(f"{APP_PATH}?{request.url.query}", status_code=307)
-    return FileResponse(static_directory / "home.html", media_type="text/html")
+    return _translated_page(request, HOME_PATH)
+
+
+@app.get("/robots.txt", include_in_schema=False)
+def robots() -> PlainTextResponse:
+    return PlainTextResponse(ROBOTS)
+
+
+@app.get("/sitemap.xml", include_in_schema=False)
+def site_map() -> Response:
+    return Response(sitemap(), media_type="application/xml")
 
 
 @app.get(APP_PATH, include_in_schema=False)
@@ -473,8 +488,8 @@ def asset_links() -> JSONResponse:
 
 
 @app.get(FAQ_PATH, include_in_schema=False)
-def faq_page() -> FileResponse:
-    return FileResponse(static_directory / "faq.html", media_type="text/html")
+def faq_page(request: Request) -> HTMLResponse:
+    return _translated_page(request, FAQ_PATH)
 
 
 def _mediawiki_error(error: Exception) -> HTTPException:

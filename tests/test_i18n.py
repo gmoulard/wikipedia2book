@@ -120,7 +120,7 @@ class HelpPagesTest(unittest.TestCase):
         french = set(_extract_blocks(I18N_PATH.read_text(encoding="utf-8"))["fr"])
         for page in ("home.html", "faq.html"):
             html = (I18N_PATH.parent / page).read_text(encoding="utf-8")
-            keys = set(re.findall(r'data-i18n(?:-aria-label)?="([^"]+)"', html))
+            keys = set(re.findall(r'data-i18n(?:-aria-label|-content|-book)?="([^"]+)"', html))
             with self.subTest(page=page):
                 self.assertTrue(keys)
                 self.assertEqual(keys - french, set())

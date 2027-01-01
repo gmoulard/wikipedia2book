@@ -233,6 +233,8 @@ L'application est servie à la même adresse.
 
 La page d'accueil (`/`, `home.html`), l'application (`/app`, `index.html`), la FAQ (`/faq`, `faq.html`), le service worker (`/sw.js`) et leurs fichiers (`/static/…`) sont servis avec `Cache-Control: no-cache` : le navigateur revérifie chaque fichier à chaque chargement (réponse 304 s'il n'a pas changé), ce qui évite de mélanger, après un déploiement, une nouvelle page avec d'anciens scripts ou traductions restés en cache. Les fichiers de `/static/` portent une empreinte (`ETag`) calculée sur leur contenu, et aucune date de modification (`Last-Modified`) (`main.ContentStaticFiles`) : sur Toolforge, tous les fichiers construits sont datés de 1980 ; avec l'empreinte de Starlette (date et taille) et cette date, un navigateur qui revalidait par la date recevait 304 à chaque version et gardait un ancien `i18n.js` (libellés affichés sous forme de clé, par exemple `admin.limits`). Tests : `tests/test_static_cache.py`.
 
+**Pages lues par les moteurs de recherche (`app/home_page.py`).** La page d'accueil et la FAQ sont envoyées déjà traduites : `render_page` remplit `home.html` et `faq.html` avec les textes d'`i18n.js` (`translations`, lus une fois), seule source des traductions ; le navigateur les retraduit ensuite si le visiteur a choisi une autre langue. La langue vient de `?lang=`, sinon de l'en-tête `Accept-Language`, sinon c'est l'anglais (réponses avec `Content-Language` et `Vary: Accept-Language`). `/?json=`, `/?source=` et `/?wiki=` sont toujours redirigés vers `/app`. L'en-tête de chaque page (repère `<!-- w2b:head -->`) porte l'adresse de référence (`canonical`), celle des 20 langues (`hreflang`, `x-default` sans langue), la description et l'aperçu de partage (Open Graph, image `static/share.png` de 1 200 × 630). `GET /sitemap.xml` liste ces adresses ; `GET /robots.txt` écarte `/api/…`, `/admin` et `/app?…`, pour qu'un robot ne génère pas de PDF. Ces adresses absolues sont celles de Toolforge (`book_builder.APP_URL`), aussi pour un conteneur installé ailleurs. Le site de documentation a son propre plan (`jekyll-sitemap`, https://gmoulard.github.io/wikipedia2book/sitemap.xml), sans les pages de traduction, qui renvoient à la page unique ; il ne peut pas avoir de `robots.txt`, lu seulement à la racine de `gmoulard.github.io`. Tests : `tests/test_home_page.py`.
+
 Le serveur ne stocke aucun livre ni PDF sur disque; tout l'état est conservé dans le navigateur et échangé via JSON. Le déploiement ne demande donc ni base de données ni volume persistant, sur aucune plateforme. Seul un dossier temporaire (répertoire temporaire du système) sert pendant chaque génération de PDF, et il est supprimé à la fin (section 11.1 de la spécification fonctionnelle) : la plateforme doit offrir un espace temporaire d'environ deux fois la taille du plus gros livre généré.
 
 #### Déployer son propre conteneur
@@ -1153,6 +1155,7 @@ Wikipedia2Book/
 │   ├── explorer.py
 │   ├── json_source.py
 │   ├── book_link.py
+│   ├── home_page.py
 │   ├── mcp_server.py
 │   ├── book_builder.py
 │   ├── pdf_generator.py

@@ -24,6 +24,7 @@
 .home-hero { text-align: center; }
 .home-logo { width: 140px; height: 140px; object-fit: contain; }
 .home-hero h1, .faq-main h1 { margin: 12px 0 8px; font-family: var(--serif); font-size: 44px; font-weight: 400; }
+.home-name { margin: 8px 0 0; color: var(--ink-soft); font-family: var(--serif); font-size: 24px; }
 .home-tagline { margin: 0 auto; max-width: 640px; color: var(--ink-soft); font-size: 20px; }
 .home-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin: 48px 0 0; padding: 0; list-style: none; }
 .home-step { position: relative; text-align: center; }
@@ -52,6 +53,15 @@
 .home-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
 .home-row-more { margin-top: 20px; }
 .home-link, .generation-actions .button { text-decoration: none; }
+.home-more { margin-top: 64px; text-align: center; }
+.home-about { max-width: 720px; margin: 0 auto; color: var(--ink-soft); font-size: 17px; line-height: 1.6; }
+.home-more h2 { margin: 48px 0 20px; font-family: var(--serif); font-size: 28px; font-weight: 400; }
+.home-books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 0; padding: 0; list-style: none; }
+.home-book > a:first-child { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); font-weight: 700; text-decoration: none; }
+.home-book > a:first-child:hover { border-color: var(--accent); }
+.home-book img { display: block; width: 100%; height: 180px; background: var(--accent-pale); object-fit: cover; }
+.home-book span { display: block; padding: 12px; }
+.home-photo { color: var(--ink-soft); font-size: 12px; }
 .home-page .app-footer { flex-wrap: wrap; margin-top: auto; }
 .home-install { font-size: 14px; font-weight: 400; }
 .home-install-hint { max-width: 420px; margin: 0; color: var(--ink-soft); font-size: 14px; text-align: center; }
@@ -72,6 +82,7 @@
   .home-steps { grid-template-columns: 1fr; gap: 36px; }
   .home-step + .home-step::before { top: -32px; inset-inline-start: calc(50% - 8px); content: '\2193'; }
   [dir="rtl"] .home-step + .home-step::before { content: '\2193'; }
+  .home-books { grid-template-columns: 1fr; }
   .home-cta { min-height: 48px; padding: 0 20px; font-size: 17px; text-align: center; }
   .home-page .app-footer { justify-content: center; }
   .home-page .footer-push { margin: 0; }

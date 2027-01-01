@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import pages_front_matter
 
-TRANSLATION = "layout: translation\nnav_exclude: true\nsearch_exclude: true\n"
+TRANSLATION = "layout: translation\nsitemap: false\nnav_exclude: true\nsearch_exclude: true\n"
 
 
 class PagesFrontMatterTest(unittest.TestCase):
@@ -35,7 +35,7 @@ class PagesFrontMatterTest(unittest.TestCase):
         self.page("books/x.fr.md", "---\ntitle: X\nnav_exclude: true\n---\n\n# X\n")
         self.assertEqual(
             self.built("books/x.fr.md"),
-            "---\ntitle: X\nnav_exclude: true\nlayout: translation\nsearch_exclude: true\n---\n\n# X\n",
+            "---\ntitle: X\nnav_exclude: true\nlayout: translation\nsitemap: false\nsearch_exclude: true\n---\n\n# X\n",
         )
 
     def test_title_with_a_colon_is_quoted(self):
