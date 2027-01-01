@@ -23,6 +23,7 @@ from urllib.parse import quote
 
 from app.book_builder import APP_URL, RTL_LANGUAGES
 
+QUALITY = re.compile(r"\s*;\s*q\s*=\s*", re.I)
 STATIC = Path(__file__).parent / "static"
 HOME_PATH = "/"
 FAQ_PATH = "/faq"
@@ -55,14 +56,19 @@ def page_address(path: str, language: str | None) -> str:
     return SITE_URL + path + (f"?lang={language}" if language else "")
 
 
+def _language_code(tag: str) -> str:
+    return tag.strip().split("-")[0].lower()
+
+
 def page_language(asked: str | None, accepted: str) -> tuple[str, bool]:
-    if asked and asked.lower() in translations():
-        return asked.lower(), True
+    wanted = _language_code(asked or "")
+    if wanted in translations():
+        return wanted, True
     choices = []
     for part in accepted.split(","):
-        name, _, quality = part.partition(";q=")
+        name, _, quality = QUALITY.sub(";", part, count=1).partition(";")
         try:
-            choices.append((-float(quality or 1), len(choices), name.strip()[:2].lower()))
+            choices.append((-float(quality or 1), len(choices), _language_code(name)))
         except ValueError:
             continue
     return next((name for weight, _, name in sorted(choices) if weight < 0 and name in translations()), "en"), False

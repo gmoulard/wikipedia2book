@@ -448,7 +448,7 @@ def _translated_page(request: Request, path: str) -> HTMLResponse:
     return HTMLResponse(render_page(path, language, explicit), headers={"Content-Language": language, "Vary": "Accept-Language"})
 
 
-@app.get(HOME_PATH, include_in_schema=False)
+@app.api_route(HOME_PATH, methods=["GET", "HEAD"], include_in_schema=False)
 def home_page(request: Request) -> Response:
     # NE PAS retirer cette redirection : les liens publiés avant la 1.15.0 (/?json=, /?source=, /?wiki=) doivent toujours ouvrir le livre dans l'application.
     if APP_LINK_PARAMETERS & set(request.query_params):
@@ -456,12 +456,12 @@ def home_page(request: Request) -> Response:
     return _translated_page(request, HOME_PATH)
 
 
-@app.get("/robots.txt", include_in_schema=False)
+@app.api_route("/robots.txt", methods=["GET", "HEAD"], include_in_schema=False)
 def robots() -> PlainTextResponse:
     return PlainTextResponse(ROBOTS)
 
 
-@app.get("/sitemap.xml", include_in_schema=False)
+@app.api_route("/sitemap.xml", methods=["GET", "HEAD"], include_in_schema=False)
 def site_map() -> Response:
     return Response(sitemap(), media_type="application/xml")
 
@@ -487,7 +487,7 @@ def asset_links() -> JSONResponse:
     return JSONResponse(statements)
 
 
-@app.get(FAQ_PATH, include_in_schema=False)
+@app.api_route(FAQ_PATH, methods=["GET", "HEAD"], include_in_schema=False)
 def faq_page(request: Request) -> HTMLResponse:
     return _translated_page(request, FAQ_PATH)
 

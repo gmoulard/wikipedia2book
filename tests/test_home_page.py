@@ -82,6 +82,7 @@ class HomePageTest(unittest.TestCase):
             ("es", "fr", ("es", True)), ("ES", "fr", ("es", True)), ("xx", "fr", ("fr", False)), (None, "de-CH,de;q=0.9,en;q=0.8", ("de", False)),
             (None, "en;q=0.5,it;q=0.9", ("it", False)), (None, "sv,pl;q=0.3", ("pl", False)), (None, "fr;q=0", ("en", False)),
             (None, "fr;q=abc", ("en", False)), (None, "", ("en", False)), ("<script>", "", ("en", False)),
+            ("pt-BR", "", ("pt", True)), (None, "en; q=0.5, fr", ("fr", False)), (None, "en;Q=0.5,it", ("it", False)), (None, "ca,es;q=0.9,en;q=0.8", ("es", False)),
         ]:
             with self.subTest(asked=asked, accepted=accepted):
                 self.assertEqual(page_language(asked, accepted), expected)
@@ -98,6 +99,10 @@ class HomePageTest(unittest.TestCase):
         self.assertTrue(image.startswith("https://"))
         self.assertEqual(self.client.get(image.removeprefix(SITE_URL)).headers["content-type"], "image/png")
         self.assertEqual(soup.find("meta", property="og:title")["content"], translations()["en"]["home.pageTitle"])
+
+    def test_head_requests_are_answered(self):
+        for path in ("/", "/faq", "/robots.txt", "/sitemap.xml"):
+            self.assertEqual(self.client.head(path).status_code, 200, path)
 
     def test_old_book_links_still_open_the_application(self):
         response = self.client.get("/?source=Chat&lang=es", follow_redirects=False)

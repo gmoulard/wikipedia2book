@@ -80,4 +80,4 @@ defaults:
   - scope: { path: "books/README.md" }
     values: { title: Books, parent: Functional, nav_order: 8 }
   - scope: { path: "todo" }
-    values: { nav_exclude: true }
+    values: { nav_exclude: true, sitemap: false }

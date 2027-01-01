@@ -8683,15 +8683,23 @@ const I18N = {
 const SUPPORTED_LANGUAGES = ["fr", "en", "es", "pt", "it", "de", "nl", "tr", "zh", "ja", "ar", "fa", "ru", "pl", "id", "cs", "ko", "vi", "uk", "hu"];
 const RTL_LANGUAGES = ["ar", "fa"];
 
+function knownLanguage(tag) {
+  const code = (tag || "").split("-")[0].toLowerCase();
+  return SUPPORTED_LANGUAGES.includes(code) ? code : null;
+}
+
+function addressLanguage() {
+  return knownLanguage(new URLSearchParams(window.location.search).get("lang"));
+}
+
 function detectLanguage() {
-  const asked = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
-  if (SUPPORTED_LANGUAGES.includes(asked)) return asked;
+  const asked = addressLanguage();
+  if (asked) return asked;
   try {
     const stored = localStorage.getItem("w2b-lang");
     if (stored && SUPPORTED_LANGUAGES.includes(stored)) return stored;
   } catch { /* localStorage indisponible */ }
-  const browserLang = (navigator.language || "en").slice(0, 2).toLowerCase();
-  return SUPPORTED_LANGUAGES.includes(browserLang) ? browserLang : "en";
+  return (navigator.languages || [navigator.language]).map(knownLanguage).find(Boolean) || "en";
 }
 
 const state_i18n = { lang: detectLanguage() };
@@ -8727,6 +8735,7 @@ function applyTranslations() {
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
   document.querySelectorAll("[data-i18n-content]").forEach((el) => { el.content = t(el.dataset.i18nContent); });
   document.querySelectorAll("[data-i18n-book]").forEach((el) => { el.href = `/app?json=${encodeURIComponent(`https://gmoulard.github.io/wikipedia2book/books/catalogue/${t(el.dataset.i18nBook)}.json`)}&lang=${state_i18n.lang}`; });
+  document.querySelectorAll("a.brand").forEach((el) => { el.href = addressLanguage() ? `/?lang=${state_i18n.lang}` : "/"; });
   document.querySelectorAll("[data-i18n-title]").forEach((el) => { el.title = t(el.dataset.i18nTitle); });
   document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAriaLabel)); });
   document.querySelectorAll("[data-i18n-href]").forEach((el) => { el.href = el.dataset.i18nHref.replace("{lang}", state_i18n.lang); });
