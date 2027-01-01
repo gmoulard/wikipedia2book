@@ -173,7 +173,7 @@ class HtmlDocumentGenerationTest(unittest.TestCase):
         self.assertNotIn("<script", page[0])
 
     def _error_page(self):
-        [page] = [html for html in self.htmls if "Page non récupérée" in html]
+        [page] = [html for html in self.htmls if "Page not retrieved" in html]
         return page
 
     def test_wikimedia_page_is_sent_to_the_sources_field(self):

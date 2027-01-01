@@ -8705,8 +8705,8 @@ function detectLanguage() {
 const state_i18n = { lang: detectLanguage() };
 
 function t(key, vars) {
-  const dict = I18N[state_i18n.lang] || I18N.fr;
-  let text = dict[key] ?? I18N.fr[key] ?? key;
+  const dict = I18N[state_i18n.lang] || I18N.en;
+  let text = dict[key] ?? I18N.en[key] ?? key;
   if (vars) {
     Object.entries(vars).forEach(([name, value]) => {
       text = text.replace(new RegExp(`\\{${name}\\}`, "g"), value);

@@ -158,7 +158,7 @@ class PdfStreamTest(unittest.TestCase):
         self.assertEqual(events[-1]["type"], "done")
         pdf = PdfReader(BytesIO(events[-1]["pdf"]))
         self.assertEqual(len(pdf.pages), 1 + 1 + 2 + 2 + 1 + 1)
-        self.assertIn("Licence", [item.title for item in pdf.outline[1]])
+        self.assertIn("License", [item.title for item in pdf.outline[1]])
 
     def test_without_page_numbers_there_are_fewer_steps(self):
         events = self._events(_project(page_numbers=False))
@@ -231,7 +231,7 @@ class PdfStreamTest(unittest.TestCase):
         self.assertEqual(response.headers["content-type"], "application/pdf")
         pdf = PdfReader(BytesIO(response.content))
         self.assertEqual(len(pdf.pages), 1 + 2 + 1)
-        self.assertNotIn("Table des matières", [item.title for item in pdf.outline[1] if not isinstance(item, list)])
+        self.assertNotIn("Table of contents", [item.title for item in pdf.outline[1] if not isinstance(item, list)])
 
     def test_single_article_book_has_no_table_of_contents_even_when_asked(self):
         project = _project(table_of_contents=True)
@@ -241,7 +241,7 @@ class PdfStreamTest(unittest.TestCase):
             response = self.client.post("/api/pdf", json=project)
         self.assertEqual(response.status_code, 200)
         self.assertFalse(any("<nav>" in html for html in pages))
-        self.assertEqual([item.title for item in PdfReader(BytesIO(response.content)).outline[1] if not isinstance(item, list)], ["Chat", "Licence"])
+        self.assertEqual([item.title for item in PdfReader(BytesIO(response.content)).outline[1] if not isinstance(item, list)], ["Chat", "License"])
 
     def test_high_level_generation_from_wikipedia_book_keeps_article_order(self):
         response = self.client.post(
@@ -293,7 +293,7 @@ class PdfStreamTest(unittest.TestCase):
             self.assertEqual("Fin du livre" in pages[-2], bool(conclusion))
             titles = [entry.title for entry in PdfReader(BytesIO(response.content)).outline[1] if not isinstance(entry, list)]
             if conclusion:
-                self.assertLess(titles.index("Conclusion"), titles.index("Licence"))
+                self.assertLess(titles.index("Conclusion"), titles.index("License"))
 
     def test_back_image_is_a_page_after_the_license(self):
         project = _project(conclusion="Fin du livre")
@@ -378,7 +378,7 @@ class PdfStreamTest(unittest.TestCase):
         root = PdfReader(BytesIO(response.content)).outline[1]
         titles = [item.title for item in root if not isinstance(item, list)]
         self.assertEqual(titles[:2], ["Loup", "1 Félidés"])
-        self.assertFalse(any("Sans chapitre" in html for html in pages))
+        self.assertFalse(any("No chapter" in html for html in pages))
 
     def test_structure_without_leading_articles_keeps_unassigned_last(self):
         FakeClient.book = WikipediaBook(subtitle="", chapters=[("Félidés", ["Chat"])])
@@ -473,7 +473,7 @@ class PdfStreamTest(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         pdf = PdfReader(BytesIO(response.content))
         outline_titles = [item.title for item in pdf.outline[1] if not isinstance(item, list)]
-        self.assertNotIn("Table des matières", outline_titles)
+        self.assertNotIn("Table of contents", outline_titles)
 
     def test_high_level_generation_rejects_empty_article_list(self):
         response = self.client.post("/api/books/generate", json={"articles": []})
@@ -503,7 +503,7 @@ class PdfStreamTest(unittest.TestCase):
 
     def test_table_of_contents_can_be_placed_before_any_article(self):
         outline, pages = self._outline(_project(page_numbers=False, toc_position="before:fr:title:chien"))
-        self.assertEqual(outline, ["Chat", "Table des matières", "Chien", "Licence"])
+        self.assertEqual(outline, ["Chat", "Table of contents", "Chien", "License"])
         self.assertEqual(pages, 1 + 2 + 1 + 2 + 1)
 
     def test_table_of_contents_can_be_placed_before_a_chapter(self):
@@ -512,7 +512,7 @@ class PdfStreamTest(unittest.TestCase):
             {"id": "c2", "title": "Canidés", "article_keys": ["fr:title:chien"]},
         ]
         outline, _ = self._outline(_project(page_numbers=False, chapters=chapters, toc_position="before:chapter:c2"))
-        self.assertEqual(outline, ["1 Félins", ["Chat"], "Table des matières", "2 Canidés", ["Chien"], "Licence"])
+        self.assertEqual(outline, ["1 Félins", ["Chat"], "Table of contents", "2 Canidés", ["Chien"], "License"])
 
     def test_sub_chapters_are_numbered_and_nested_in_the_outline(self):
         chapters = [
@@ -521,11 +521,11 @@ class PdfStreamTest(unittest.TestCase):
             {"id": "c3", "title": "Canidés", "level": 2, "article_keys": ["fr:title:chien"]},
         ]
         outline, _ = self._outline(_project(page_numbers=False, table_of_contents=False, chapters=chapters))
-        self.assertEqual(outline, ["1 Animaux", ["1.1 Félins", ["Chat"], "1.2 Canidés", ["Chien"]], "Licence"])
+        self.assertEqual(outline, ["1 Animaux", ["1.1 Félins", ["Chat"], "1.2 Canidés", ["Chien"]], "License"])
 
     def test_table_of_contents_can_be_removed(self):
         outline, pages = self._outline(_project(page_numbers=False, table_of_contents=False))
-        self.assertEqual(outline, ["Chat", "Chien", "Licence"])
+        self.assertEqual(outline, ["Chat", "Chien", "License"])
         self.assertEqual(pages, 1 + 2 + 2 + 1)
 
     def test_book_with_a_last_page_always_has_an_even_page_count(self):
@@ -542,7 +542,7 @@ class PdfStreamTest(unittest.TestCase):
                 outline, pages = self._outline(_project(
                     page_numbers=page_numbers, cover_page=False, license_page=False, back_cover_page=False, back_color="#336699",
                 ))
-                self.assertEqual(outline, ["Table des matières", "Chat", "Chien"])
+                self.assertEqual(outline, ["Table of contents", "Chat", "Chien"])
                 self.assertEqual(pages, 1 + 2 + 2)
 
     def test_without_cover_the_introduction_is_kept_without_cover_background(self):
@@ -558,7 +558,7 @@ class PdfStreamTest(unittest.TestCase):
 
     def test_unknown_anchor_falls_back_to_the_start(self):
         outline, _ = self._outline(_project(page_numbers=False, toc_position="before:fr:title:absent"))
-        self.assertEqual(outline, ["Table des matières", "Chat", "Chien", "Licence"])
+        self.assertEqual(outline, ["Table of contents", "Chat", "Chien", "License"])
 
     def test_invalid_toc_position_is_refused(self):
         response = self.client.post("/api/pdf", json=_project(toc_position="milieu"))
@@ -822,17 +822,17 @@ class PdfStreamTest(unittest.TestCase):
                     pages_by_title[item.title] = pdf.get_destination_page_number(item)
 
         walk(pdf.outline)
-        toc_page = pdf.pages[pages_by_title["Table des matières"]]
+        toc_page = pdf.pages[pages_by_title["Table of contents"]]
         annotations = [reference.get_object() for reference in toc_page.get("/Annots", [])]
         self.assertFalse([a for a in annotations if str((a.get("/A") or {}).get("/URI", "")).startswith(TOC_LINK_PREFIX)])
         destinations = [a["/Dest"] if "/Dest" in a else a["/A"]["/D"] for a in annotations if "/Dest" in a or "/D" in (a.get("/A") or {})]
         targets = [pdf.get_page_number(destination[0].get_object()) for destination in destinations]
-        self.assertEqual(targets, [pages_by_title["1 Félins"], pages_by_title["Chat"], pages_by_title["Sans chapitre"], pages_by_title["Chien"]])
+        self.assertEqual(targets, [pages_by_title["1 Félins"], pages_by_title["Chat"], pages_by_title["No chapter"], pages_by_title["Chien"]])
 
     def test_table_of_contents_can_be_placed_before_the_articles_without_chapter(self):
         chapters = [{"id": "c1", "title": "Félins", "article_keys": ["fr:title:chat"]}]
         outline, _ = self._outline(_project(page_numbers=False, chapters=chapters, toc_position="before:chapter:"))
-        self.assertEqual(outline, ["1 Félins", ["Chat"], "Table des matières", "Sans chapitre", ["Chien"], "Licence"])
+        self.assertEqual(outline, ["1 Félins", ["Chat"], "Table of contents", "No chapter", ["Chien"], "License"])
 
     def test_empty_book_title_defaults_to_the_first_article_in_book_order(self):
         chapters = [{"id": "c1", "title": "Canidés", "article_keys": ["fr:title:chien"]}]
@@ -1157,11 +1157,11 @@ class RemoteFilesTest(unittest.TestCase):
         response = self.client.post("/api/pdf", json=self._project())
         self.assertEqual(response.status_code, 200)
         self.assertEqual(len(PdfReader(BytesIO(response.content)).pages), 1 + 1 + 2 + 2 + 1 + 3 + 1 + 1)
-        page = [html for html in self.htmls if "Page non récupérée" in html]
+        page = [html for html in self.htmls if "Page not retrieved" in html]
         self.assertEqual(len(page), 1)
         self.assertIn(self.PHOTO, page[0])
         self.assertIn("Introuvable", page[0])
-        marked = [line for html in self.htmls if "toc-line" in html for line in html.split("</li>") if "(erreur de génération)" in line]
+        marked = [line for html in self.htmls if "toc-line" in html for line in html.split("</li>") if "(generation error)" in line]
         self.assertTrue(marked)
         self.assertTrue(all("Photo" in line for line in marked))
 
@@ -1231,7 +1231,7 @@ class WebPageRenderingTest(unittest.TestCase):
         self.assertEqual(len(pdf.pages), 1 + 1 + 1 + 3 + 1)
 
     def _error_pages(self):
-        return [html for html in self.rendered if "Page non récupérée" in html]
+        return [html for html in self.rendered if "Page not retrieved" in html]
 
     def test_page_that_cannot_be_rendered_at_all_is_replaced_by_an_error_page(self):
         self.fail_without_styles = True

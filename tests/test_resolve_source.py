@@ -519,7 +519,14 @@ class PdfFromSourceTest(unittest.TestCase):
     def test_wiki_language_for_titles(self):
         FakeClient.pages = {"Kat": ("Kat", 0)}
         project, language = self.project(source="Kat", wiki="nl")
-        self.assertEqual((project.main_articles[0].language, language), ("nl", "fr"))
+        self.assertEqual((project.main_articles[0].language, language), ("nl", "en"))
+
+    def test_without_language_titles_are_english_and_sources_french(self):
+        FakeClient.pages = {"Kat": ("Kat", 0)}
+        for params, expected in (({}, ("fr", "en")), ({"language": "de"}, ("de", "de")), ({"language": "de", "wiki": "nl"}, ("nl", "de"))):
+            with self.subTest(params=params):
+                project, language = self.project(source="Kat", **params)
+                self.assertEqual((project.main_articles[0].language, language), expected)
 
     def test_unknown_source_and_missing_parameter(self):
         response = self.client.get("/api/pdf/from-source", params={"source": "Inexistant"})

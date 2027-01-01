@@ -347,6 +347,7 @@ async def _lifespan(app: FastAPI):
 
 app = FastAPI(title="Wikipedia2Book", version=VERSION, lifespan=_lifespan)
 static_directory = Path(__file__).parent / "static"
+PDF_DEFAULT_LANGUAGE = "en"
 PDF_LANGUAGE_PATTERN = "^(" + "|".join(PDF_LABELS) + ")$"
 
 
@@ -2215,7 +2216,7 @@ def _volume_of(project: Project, volume: int | None) -> Project:
 
 
 @app.post("/api/books/volumes", response_model=VolumePlan, description="Show how a book above the article limit is cut into volumes.")
-async def plan_book_volumes(project: Project, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN)) -> VolumePlan:
+async def plan_book_volumes(project: Project, language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN)) -> VolumePlan:
     volumes = book_volumes(project, ARTICLE_LIMIT)
     return VolumePlan(
         limit=ARTICLE_LIMIT,
@@ -2237,7 +2238,7 @@ async def plan_book_volumes(project: Project, language: str = Query(default="fr"
 
 @app.post("/api/pdf")
 async def create_pdf(
-    project: Project, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
+    project: Project, language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
 ) -> Response:
     return await _create_pdf_response(_volume_of(project, volume), language)
 
@@ -2245,25 +2246,26 @@ async def create_pdf(
 @app.get("/api/pdf/from-source")
 async def create_pdf_from_source(
     source: list[str] = Query(min_length=1, max_length=MAX_URL_SOURCES),
-    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    language: str | None = Query(default=None, pattern=PDF_LANGUAGE_PATTERN),
     wiki: str = Query(default="", max_length=12),
     summary: bool = False,
     volume: int | None = VOLUME_QUERY,
     progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
     try:
-        project = await project_from_sources(source, wiki or language, summary)
+        # NE PAS faire suivre PDF_DEFAULT_LANGUAGE aux sources : les liens déjà publiés sans langue cherchent leurs titres sur les wikis français.
+        project = await project_from_sources(source, wiki or language or "fr", summary)
     except (MediaWikiError, ValueError) as error:
         refusal = _mediawiki_error(error)
         for item in source:
             note_refused_url(item, refusal)
         raise refusal from error
-    return await _create_pdf_response(_volume_of(project, volume), language, progress=progress)
+    return await _create_pdf_response(_volume_of(project, volume), language or PDF_DEFAULT_LANGUAGE, progress=progress)
 
 
 @app.post("/api/pdf/link", response_model=PdfLink, description="Make the link that generates the PDF of a book when the user opens it. The link holds the whole book: documents and images are given by address (url), never by content. volume asks for one volume of a book above the article limit.")
 def create_pdf_link(
-    project: Project, request: Request, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
+    project: Project, request: Request, language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
 ) -> PdfLink:
     project = _volume_of(project, volume)
     _selected_items(project)
@@ -2278,7 +2280,7 @@ def create_pdf_link(
 @app.get(PDF_LINK_PATH)
 async def create_pdf_from_link(
     book: str = Query(min_length=1, max_length=MAX_LINK_BOOK),
-    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN),
     progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
     try:
@@ -2291,7 +2293,7 @@ async def create_pdf_from_link(
 @app.get("/api/pdf/from-json")
 async def create_pdf_from_json(
     url: str = Query(min_length=1, max_length=2048),
-    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN),
     volume: int | None = VOLUME_QUERY,
     progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
@@ -2307,7 +2309,7 @@ async def create_pdf_from_json(
 @app.post("/api/pdf/from-json")
 async def create_pdf_from_json_body(
     payload: Any = Body(...),
-    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN),
     volume: int | None = VOLUME_QUERY,
 ) -> Response:
     try:
@@ -2320,7 +2322,7 @@ async def create_pdf_from_json_body(
 @app.post("/api/pdf/from-wikitext")
 async def create_pdf_from_wikitext(
     payload: BookWikitextRequest,
-    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN),
     volume: int | None = VOLUME_QUERY,
 ) -> Response:
     resolved = await read_book_wikitext(payload)
@@ -2385,7 +2387,7 @@ def _attachment_header(filename: str) -> str:
 
 @app.post("/api/books/generate", response_class=Response)
 async def generate_book(
-    payload: BookGenerationRequest, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN)
+    payload: BookGenerationRequest, language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN)
 ) -> Response:
     articles = [add_article_reference(article) for article in payload.articles]
     options = payload.model_dump(exclude={"articles"})
@@ -2400,7 +2402,7 @@ async def generate_book(
 @app.post("/api/books/generate-from-wikipedia-book", response_class=Response)
 async def generate_book_from_wikipedia_book_endpoint(
     payload: WikipediaBookGenerationRequest,
-    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN),
 ) -> Response:
     return await _generate_book_from_wikipedia_book(
         url=payload.url,
@@ -2427,7 +2429,7 @@ async def generate_book_from_wikipedia_book_get(
     orientation: str = Query(default="portrait", pattern=r"^(portrait|landscape)$"),
     page_numbers: bool = True,
     table_of_contents: bool = True,
-    language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN),
+    language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN),
     progress: bool = PROGRESS_PARAMETER,
 ) -> Response:
     response = await _generate_book_from_wikipedia_book(
@@ -2494,7 +2496,7 @@ def _book_name(page_title: str) -> str:
 
 @app.post("/api/pdf/stream")
 async def create_pdf_stream(
-    project: Project, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
+    project: Project, language: str = Query(default=PDF_DEFAULT_LANGUAGE, pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
 ) -> StreamingResponse:
     project = _volume_of(project, volume)
     selected = _selected_items(project)
