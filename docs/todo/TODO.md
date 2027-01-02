@@ -83,7 +83,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-09:54-316](item/TODO-30dec26-09h54-316.md)**: Bibliothèque en hongrois : les livres existants des contributeurs (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [~] **[TODO-30dec26-16:50-607](item/TODO-30dec26-16h50-607.md)**: Livres générés (MCP) en turc : 10 livres (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-38.
 - [~] **[TODO-1jan27-17:08-851](item/TODO-1jan27-17h08-851.md)**: Lien Wikipedia2Book dans les modèles de livre : relevé par langue et contrôle des wikis non joignables (demande du 01/01/2027). Dépend de : aucune.
-- [ ] **[TODO-1jan27-17:08-395](item/TODO-1jan27-17h08-395.md)**: Lien Wikipedia2Book dans les modèles de livre russe, turc, hongrois, ukrainien, polonais et vietnamien (ru, tr, hu, uk, pl, vi) (demande du 01/01/2027). Dépend de : aucune.
 - [ ] **[TODO-1jan27-17:08-696](item/TODO-1jan27-17h08-696.md)**: Lien Wikipedia2Book dans les modèles de livre arabe et persan (ar, fa) (demande du 01/01/2027). Dépend de : aucune.
 - [ ] **[TODO-1jan27-17:08-460](item/TODO-1jan27-17h08-460.md)**: Lien Wikipedia2Book dans les modèles de livre des autres Wikipédias et des projets frères (demande du 01/01/2027). Dépend de : TODO-1jan27-17:08-698, TODO-1jan27-17:08-395, TODO-1jan27-17:08-696.
 
