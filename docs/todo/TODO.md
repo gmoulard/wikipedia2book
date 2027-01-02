@@ -15,25 +15,25 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | Lot | Titre | Actions | Dépend de | État |
 |-----|-------|---------|-----------|------|
 | LOT-48 | Livres des contributeurs en français : recherche des livres restants | TODO-30dec26-10:03-930, TODO-30dec26-10:03-935, TODO-30dec26-10:03-674 | aucun | [~] ouverture depuis le site publié et photos de 8 livres |
-| LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [~] claude/pensive-cray-1zau6l |
-| LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
-| LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
-| LOT-34 | Bibliothèque des livres existants : néerlandais (nl) | TODO-30dec26-09:54-230 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot35 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
-| LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
-| LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
-| LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot41 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
-| LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-44 | Bibliothèque des livres existants : coréen (ko) | TODO-30dec26-09:54-592 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot45 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
-| LOT-46 | Bibliothèque des livres existants : ukrainien (uk) | TODO-30dec26-09:54-482 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-47 | Bibliothèque des livres existants : hongrois (hu) | TODO-30dec26-09:54-316 | LOT-29 | [~] claude/pensive-cray-1zau6l |
+| LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot29 · main · 2027-01-02 15:13 |
+| LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot30 · main · 2027-01-02 15:13 |
+| LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot31 · main · 2027-01-02 15:13 |
+| LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot32 · main · 2027-01-02 15:13 |
+| LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot33 · main · 2027-01-02 15:13 |
+| LOT-34 | Bibliothèque des livres existants : néerlandais (nl) | TODO-30dec26-09:54-230 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot34 · main · 2027-01-02 15:13 |
+| LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot35 · main · 2027-01-02 15:13 |
+| LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot36 · main · 2027-01-02 15:13 |
+| LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot37 · main · 2027-01-02 15:13 |
+| LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot38 · main · 2027-01-02 15:13 |
+| LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot39 · main · 2027-01-02 15:13 |
+| LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot40 · main · 2027-01-02 15:13 |
+| LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot41 · main · 2027-01-02 15:13 |
+| LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot42 · main · 2027-01-02 15:13 |
+| LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot43 · main · 2027-01-02 15:13 |
+| LOT-44 | Bibliothèque des livres existants : coréen (ko) | TODO-30dec26-09:54-592 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot44 · main · 2027-01-02 15:13 |
+| LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot45 · main · 2027-01-02 15:13 |
+| LOT-46 | Bibliothèque des livres existants : ukrainien (uk) | TODO-30dec26-09:54-482 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot46 · main · 2027-01-02 15:13 |
+| LOT-47 | Bibliothèque des livres existants : hongrois (hu) | TODO-30dec26-09:54-316 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot47 · main · 2027-01-02 15:13 |
 | LOT-4 | Livres : Géographie et destinations | TODO-30dec26-00:25-511, TODO-30dec26-00:25-450, TODO-30dec26-00:25-337, TODO-30dec26-00:25-163, TODO-30dec26-00:25-159, TODO-30dec26-00:25-105, TODO-30dec26-00:25-861, TODO-30dec26-00:25-856, TODO-30dec26-00:25-903, TODO-30dec26-00:25-183, TODO-30dec26-00:25-270, TODO-30dec26-00:25-312, TODO-30dec26-00:25-247, TODO-30dec26-00:25-248, TODO-30dec26-00:25-975 | aucun | [ ] |
 | LOT-5 | Livres : Exploration et aventure | TODO-30dec26-00:25-573, TODO-30dec26-00:25-233, TODO-30dec26-00:25-99, TODO-30dec26-00:25-181, TODO-30dec26-00:25-636, TODO-30dec26-00:25-276, TODO-30dec26-00:25-649, TODO-30dec26-00:25-767, TODO-30dec26-00:25-532, TODO-30dec26-00:25-929, TODO-30dec26-00:25-438, TODO-30dec26-00:25-180, TODO-30dec26-00:25-898, TODO-30dec26-00:25-835, TODO-30dec26-00:25-565 | aucun | [ ] |
 | LOT-6 | Livres : Mer et navigation | TODO-30dec26-00:25-633, TODO-30dec26-00:25-988, TODO-30dec26-00:25-174, TODO-30dec26-00:25-591, TODO-30dec26-00:25-634, TODO-30dec26-00:25-569, TODO-30dec26-00:25-519, TODO-30dec26-00:25-738, TODO-30dec26-00:25-216, TODO-30dec26-00:25-652, TODO-30dec26-00:25-103, TODO-30dec26-00:25-187, TODO-30dec26-00:25-928, TODO-30dec26-00:25-719, TODO-30dec26-00:25-944 | aucun | [ ] |
@@ -58,21 +58,21 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [?] claude/sharp-bell-xprhl5 |
 | LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [?] claude/sharp-bell-xprhl5 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [?] claude/sharp-bell-xprhl5 |
-| LOT-50 | Livres générés (MCP) en portugais : 10 livres (pt) | TODO-30dec26-16:50-170 | LOT-49, LOT-33 | [?] claude/zealous-fermi-gzczyj |
-| LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [?] claude/zealous-fermi-gzczyj |
-| LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot52 · claude/zealous-fermi-gzczyj · 2026-12-31 20:23 |
-| LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [?] claude/zealous-fermi-gzczyj |
-| LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [?] claude/zealous-fermi-gzczyj |
-| LOT-55 | Livres générés (MCP) en arabe : 10 livres (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [?] claude/zealous-fermi-gzczyj |
-| LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [?] claude/zealous-fermi-gzczyj |
-| LOT-57 | Livres générés (MCP) en russe : 10 livres (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [?] claude/zealous-fermi-gzczyj |
-| LOT-58 | Livres générés (MCP) en polonais : 10 livres (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [?] main |
-| LOT-59 | Livres générés (MCP) en indonésien : 10 livres (id) | TODO-30dec26-16:50-773 | LOT-49, LOT-42 | [?] claude/zealous-fermi-gzczyj |
-| LOT-60 | Livres générés (MCP) en tchèque : 10 livres (cs) | TODO-30dec26-16:50-633 | LOT-49, LOT-43 | [?] claude/zealous-fermi-gzczyj |
-| LOT-61 | Livres générés (MCP) en coréen : 10 livres (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [?] claude/zealous-fermi-gzczyj |
-| LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [?] |
-| LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [?] claude/zealous-fermi-gzczyj |
-| LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [?] claude/zealous-fermi-gzczyj |
+| LOT-50 | Livres générés (MCP) en portugais : 10 livres (pt) | TODO-30dec26-16:50-170 | LOT-49, LOT-33 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot50 · main · 2027-01-02 15:13 |
+| LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot51 · main · 2027-01-02 15:13 |
+| LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot52 · main · 2027-01-02 15:13 |
+| LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot53 · main · 2027-01-02 15:13 |
+| LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot54 · main · 2027-01-02 15:13 |
+| LOT-55 | Livres générés (MCP) en arabe : 10 livres (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot55 · main · 2027-01-02 15:13 |
+| LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot56 · main · 2027-01-02 15:13 |
+| LOT-57 | Livres générés (MCP) en russe : 10 livres (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot57 · main · 2027-01-02 15:13 |
+| LOT-58 | Livres générés (MCP) en polonais : 10 livres (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot58 · main · 2027-01-02 15:13 |
+| LOT-59 | Livres générés (MCP) en indonésien : 10 livres (id) | TODO-30dec26-16:50-773 | LOT-49, LOT-42 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot59 · main · 2027-01-02 15:13 |
+| LOT-60 | Livres générés (MCP) en tchèque : 10 livres (cs) | TODO-30dec26-16:50-633 | LOT-49, LOT-43 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot60 · main · 2027-01-02 15:13 |
+| LOT-61 | Livres générés (MCP) en coréen : 10 livres (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot61 · main · 2027-01-02 15:13 |
+| LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot62 · main · 2027-01-02 15:13 |
+| LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot63 · main · 2027-01-02 15:13 |
+| LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot64 · main · 2027-01-02 15:13 |
 | LOT-65 | Lien Wikipedia2Book dans les modèles de livre des wikis | TODO-1jan27-17:08-851, TODO-1jan27-17:08-198, TODO-1jan27-17:08-706, TODO-1jan27-17:08-698, TODO-1jan27-17:08-395, TODO-1jan27-17:08-696, TODO-1jan27-17:08-460 | aucun | [~] relevé fait, liens posés à revoir vers le 08/01/2027 ; autres actions libres |
 | LOT-66 | Page d'accueil : informations et régénération des livres | TODO-2jan27-07:28-816, TODO-2jan27-07:31-686 | aucun | [~] premier passage de nuit à constater |
 
