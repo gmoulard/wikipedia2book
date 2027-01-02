@@ -799,6 +799,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   | 1.32.0 | 2027-01-01 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.34.0 | 2027-01-01 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.34.1 | 2027-01-01 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+  | 1.34.2 | 2027-01-02 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   Une ligne par passage, une colonne par scénario. ✅ ok ; <span class="bench-new">nouveau</span> : premier passage du scénario, pas encore de référence ; ⚠️ à surveiller et ❌ régression, avec entre parenthèses l'écart du temps *application par page* à la référence ; ❌ échec : la génération n'a pas abouti ; case vide : scénario non joué. Toutes les mesures (pages, phases *Wikipédia*, *Application*, *Transfert*, *Total*, écart) sont dans [benchmark-results.csv](benchmark-results.csv), une ligne par scénario et par passage.
   <!-- benchmark-table:end -->
@@ -855,6 +856,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   * Passage du 2027-01-01 dans le workflow, niveau `max`, version 1.32.0 (commit `add76d78` : page d'accueil pour les moteurs de recherche), avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 2 % sous la référence à 19 % au-dessus. Il est plus long qu'en 1.31.0 (2,03 s au lieu de 1,56 s pour `200-pages`), alors que la génération du PDF n'a pas changé, et comparable au passage de la 1.27.3 (2,0 s) : l'écart vient sans doute de la machine du workflow.
   * Passage du 2027-01-01 dans le workflow, niveau `max`, version 1.34.0 (commit `5bb9c2f4` : photos et PDF déjà générés de la page d'accueil), avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 2 % sous la référence à 20 % au-dessus, comme en 1.32.0. Le temps *Wikipédia*, plus long que la référence pour `50-pages`, `200-pages` et `livre-reference-images`, ne dépend pas de l'application.
   * Passage du 2027-01-01 dans le workflow, niveau `min`, version 1.34.1 (commit `7f23ce1b` : livres de contributeurs sur la page d'accueil), avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* de 1 à 2 % au-dessus de la référence, comme en 1.34.0.
+  * Passage du 2027-01-02 dans le workflow, niveau `min`, version 1.34.2 (commit `32066685` : livre remplacé sur la page d'accueil en arabe), avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* de 24 à 27 % sous la référence. La génération du PDF n'a pas changé depuis la 1.34.1 : l'écart vient sans doute de la machine du workflow.
 
 ### 1.12 Test aux limites
 
