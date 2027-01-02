@@ -74,7 +74,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [?] claude/zealous-fermi-gzczyj |
 | LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [?] claude/zealous-fermi-gzczyj |
 | LOT-65 | Lien Wikipedia2Book dans les modèles de livre des wikis | TODO-1jan27-17:08-851, TODO-1jan27-17:08-198, TODO-1jan27-17:08-706, TODO-1jan27-17:08-698, TODO-1jan27-17:08-395, TODO-1jan27-17:08-696, TODO-1jan27-17:08-460 | aucun | [~] relevé fait, liens posés à revoir vers le 08/01/2027 ; autres actions libres |
-| LOT-66 | Page d'accueil : informations des trois livres | TODO-2jan27-07:28-816 | aucun | [?] claude/sharp-bell-xprhl5 |
+| LOT-66 | Page d'accueil : informations et régénération des livres | TODO-2jan27-07:28-816, TODO-2jan27-07:31-686 | aucun | [~] claude/sharp-bell-xprhl5 |
 
 ## 0. Suivi et statistiques
 
@@ -184,6 +184,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 2. Améliorations possibles
 
+- [~] **[TODO-2jan27-07:31-686](item/TODO-2jan27-07h31-686.md)**: Livres de la page d'accueil : régénérer une langue par nuit (section 1.6 de la spécification technique). Dépend de : aucune.
 
 ## 3. Problèmes et bugs
 

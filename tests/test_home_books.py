@@ -14,6 +14,7 @@
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
+import datetime
 import importlib.util
 import io
 import tempfile
@@ -37,11 +38,20 @@ class HomeBooksTest(unittest.TestCase):
 
     def test_only_new_or_changed_books_are_generated(self):
         books = {"fr/space": "https://fr/a", "en/space": "https://en/b", "de/cell": "https://de/c"}
-        published = {"fr-space.pdf": (home_books.fingerprint("https://fr/a"), "2027-01-01T00:00:00Z"), "en-space.pdf": ("old", "2027-01-01T00:00:00Z")}
+        published = {"fr-space.pdf": home_books.fingerprint("https://fr/a"), "en-space.pdf": "old"}
         changed = {book: page for book, page in books.items() if book != "fr/space"}
         self.assertEqual(home_books.missing_books(books, published), changed)
-        self.assertEqual(home_books.missing_books(books, published, "2026-12-15T00:00:00Z"), changed)
-        self.assertEqual(home_books.missing_books(books, published, "2027-02-01T00:00:00Z"), books)
+
+    def test_one_language_each_night_and_all_of_them_in_twenty_nights(self):
+        books = home_books.home_books()
+        start = datetime.date(2027, 12, 20)
+        nights = [home_books.language_of_the_night(books, start + datetime.timedelta(days=day)) for day in range(40)]
+        self.assertEqual(len(set(nights[:20])), 20)
+        self.assertEqual(nights[:20], nights[20:])
+        for language in nights[:20]:
+            self.assertEqual({book.split("/")[0] for book in home_books.books_in(books, language)}, {language})
+            self.assertEqual(len(home_books.books_in(books, language)), 3)
+        self.assertRaises(SystemExit, home_books.books_in, books, "xx")
 
     def test_the_book_is_generated_from_its_wiki_page(self):
         requests = []

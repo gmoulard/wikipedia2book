@@ -59,11 +59,20 @@ def fingerprint(page):
     return hashlib.sha256(page.encode()).hexdigest()[:12]
 
 
-def missing_books(books, published, oldest=None):
-    def current(book):
-        label, updated = published.get(asset_name(book), (None, ""))
-        return label == fingerprint(books[book]) and (oldest is None or updated >= oldest)
-    return {book: page for book, page in books.items() if not current(book)}
+def missing_books(books, published):
+    return {book: page for book, page in books.items() if published.get(asset_name(book)) != fingerprint(page)}
+
+
+def language_of_the_night(books, day):
+    languages = sorted({book.split("/")[0] for book in books})
+    return languages[day.toordinal() % len(languages)]
+
+
+def books_in(books, language):
+    found = {book: page for book, page in books.items() if book.split("/")[0] == language}
+    if not found:
+        raise SystemExit(f"Langue inconnue : {language}")
+    return found
 
 
 def check_pdf(path):
@@ -96,8 +105,8 @@ def gh(*arguments):
 
 def published_assets(repository):
     release = gh("api", f"repos/{repository}/releases/tags/{RELEASE}", "--jq", ".id").strip()
-    rows = gh("api", "--paginate", f"repos/{repository}/releases/{release}/assets?per_page=100", "--jq", '.[] | select(.state == "uploaded") | {name, label, updated_at}')
-    return {asset["name"]: (asset["label"], asset["updated_at"]) for asset in map(json.loads, rows.splitlines())}
+    rows = gh("api", "--paginate", f"repos/{repository}/releases/{release}/assets?per_page=100", "--jq", '.[] | select(.state == "uploaded") | {name, label}')
+    return {asset["name"]: asset["label"] for asset in map(json.loads, rows.splitlines())}
 
 
 def publish(repository, book, page, path):
@@ -130,13 +139,17 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="http://localhost:8000")
     parser.add_argument("--repository", required=True)
-    parser.add_argument("--max-age-days", type=float)
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument("--all", action="store_true")
+    choice.add_argument("--language", help="code de langue, ou « tonight » pour la langue de la nuit")
     parser.add_argument("--list", action="store_true")
     arguments = parser.parse_args()
-    oldest = None
-    if arguments.max_age_days is not None:
-        oldest = (datetime.datetime.now(datetime.UTC) - datetime.timedelta(days=arguments.max_age_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    books = missing_books(home_books(), published_assets(arguments.repository), oldest)
+    books = home_books()
+    if arguments.language:
+        tonight = language_of_the_night(books, datetime.datetime.now(datetime.UTC).date())
+        books = books_in(books, tonight if arguments.language == "tonight" else arguments.language)
+    elif not arguments.all:
+        books = missing_books(books, published_assets(arguments.repository))
     if arguments.list:
         print(len(books))
         return 0
