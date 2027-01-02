@@ -31,7 +31,7 @@ nav_exclude: true
 ## 生成的图书
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdanao-yu-shenjing-kexue.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>大脑与神经科学</h4><p class="sub">健康与人体：神经元、记忆、阿尔茨海默病……</p><p class="note">大脑的结构、神经元与突触、记忆与意识、成像技术、疾病，还有学者与著名病例：大脑是什么样的，人们又是怎样认识它的。</p><p class="note count">250 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdanao-yu-shenjing-kexue.json">打开</a><a class="yaml" href="catalogue/zh/danao-yu-shenjing-kexue.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdanao-yu-shenjing-kexue.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Chimp_Brain_in_a_jar.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>大脑与神经科学</h4><p class="sub">健康与人体：神经元、记忆、阿尔茨海默病……</p><p class="note">大脑的结构、神经元与突触、记忆与意识、成像技术、疾病，还有学者与著名病例：大脑是什么样的，人们又是怎样认识它的。</p><p class="note count">250 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdanao-yu-shenjing-kexue.json">打开</a><a class="yaml" href="catalogue/zh/danao-yu-shenjing-kexue.yaml">YAML</a></p></div>
 </div>
 
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
