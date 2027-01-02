@@ -61,7 +61,15 @@
 .home-book-pdf:hover { border-color: var(--accent); }
 .home-book img { display: block; width: 100%; height: 180px; background: var(--accent-pale); object-fit: cover; }
 .home-book-name { display: block; padding: 12px; }
-.home-book-open { margin-block-start: 10px; margin-inline-end: 8px; text-decoration: none; }
+.home-book { display: flex; flex-direction: column; align-items: center; }
+.home-book-pdf { align-self: stretch; }
+.home-book p { margin: 0; line-height: 1.45; }
+.home-book .home-book-subtitle { margin-top: 12px; font-size: 14px; font-weight: 600; }
+.home-book .home-book-note { margin-top: 6px; color: var(--ink-soft); font-size: 14px; }
+.home-book .home-book-count { margin-top: auto; padding-top: 10px; color: var(--ink-soft); font-size: 13px; font-weight: 600; }
+.home-book-source { margin-top: 4px; color: var(--accent); font-size: 13px; }
+.home-book-source::after { content: ' \2197'; }
+.home-book-open { margin-block: 14px 8px; text-decoration: none; }
 .home-photo { color: var(--ink-soft); font-size: 12px; }
 .home-page .app-footer { flex-wrap: wrap; margin-top: auto; }
 .home-install { font-size: 14px; font-weight: 400; }

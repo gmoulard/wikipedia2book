@@ -14,6 +14,7 @@
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
+import json
 import re
 import sys
 import types
@@ -89,6 +90,23 @@ class HomePageTest(unittest.TestCase):
                 self.assertEqual((response.status_code, response.headers["content-type"]), (200, "image/jpeg"))
         self.assertEqual({path.stem.removeprefix("book-") for path in (ROOT / "app" / "static").glob("book-*.jpg")}, {*home_photos()})
         self.assertIn(PDF_URL, (ROOT / "app" / "static" / "i18n.js").read_text(encoding="utf-8"))
+
+    def test_sample_books_show_their_library_card(self):
+        library = {}
+        for path in (ROOT / "scripts" / "books").glob("*.json"):
+            books = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(books, list):
+                library.update({book["url"]: book for book in books if "note" in book})
+        for language, texts in translations().items():
+            _, soup = self.page(f"/?lang={language}")
+            for number, book in enumerate(soup.select(".home-book"), 1):
+                with self.subTest(language=language, number=number):
+                    page = texts[f"home.book{number}Page"]
+                    card = library[page]
+                    self.assertEqual(book.select_one(".home-book-subtitle").text, card["subtitle"])
+                    self.assertEqual(book.select_one(".home-book-note").text, card["note"])
+                    self.assertEqual(re.findall(r"\d+", book.select_one(".home-book-count").text), [str(card["count"])])
+                    self.assertEqual(book.select_one(".home-book-source")["href"], page)
 
     def test_sample_books_give_their_pdf_and_open_in_the_application(self):
         _, soup = self.page("/?lang=es")
