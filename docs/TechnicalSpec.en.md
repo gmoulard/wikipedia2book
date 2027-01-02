@@ -801,6 +801,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.34.0 | 2027-01-01 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.34.1 | 2027-01-01 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.34.2 | 2027-01-02 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+  | 1.36.0 | 2027-01-02 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -858,6 +859,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * Run of 2027-01-01 in the workflow, `max` level, version 1.34.0 (commit `5bb9c2f4`: photos and ready-made PDFs of the home page), before going to production on Toolforge: `ok` on all eight scenarios, *application per page* time from 2% below the reference to 20% above, as in 1.32.0. The *Wikipedia* time, longer than the reference for `50-pages`, `200-pages` and `livre-reference-images`, does not depend on the application.
   * Run of 2027-01-01 in the workflow, `min` level, version 1.34.1 (commit `7f23ce1b`: contributors' books on the home page), before going to production on Toolforge: `ok` on all three scenarios, *application per page* time 1 to 2% above the reference, as in 1.34.0.
   * Run of 2027-01-02 in the workflow, `min` level, version 1.34.2 (commit `32066685`: book replaced on the Arabic home page), before going to production on Toolforge: `ok` on all three scenarios, *application per page* time 24 to 27% below the reference. PDF generation has not changed since 1.34.1: the difference probably comes from the workflow machine.
+  * Run of 2027-01-02 in the workflow, `max` level, version 1.36.0 (commit `75cddaa`: default cover and last page images), before going to production on Toolforge: `ok` on all eight scenarios, *application per page* time 32 to 46% below the reference. The higher total times (50 and 200 pages, reference book) come from the download from Wikipedia. The scenarios have no background image: the cost of the new default images is not measured.
 
 ### 1.12 Limit test
 
