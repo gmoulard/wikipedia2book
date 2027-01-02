@@ -71,6 +71,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 
 ## 2. Améliorations possibles
 
+- [x] **[TODO-2jan27-07:28-816](item/TODO-2jan27-07h28-816.md)**: Page d'accueil : informations de la bibliothèque pour les trois livres (spécification fonctionnelle, « Page d'accueil et FAQ »). Dépend de : aucune. 1.35.1, validé par l'utilisateur le 02/01/2027.
 - [x] **Caractères chinois rares dans le PDF officiel de Wikisource** : signalé à Wikimédia le 18/11/2026, https://phabricator.wikimedia.org/T445303 (étiquettes Proton et All-and-every-Wikisource) ; suivre la réponse (section 18 des spécifications).
 
 ## 3. Problèmes et bugs
