@@ -75,6 +75,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot64 · main · 2027-01-02 15:13 |
 | LOT-65 | Lien Wikipedia2Book dans les modèles de livre des wikis | TODO-1jan27-17:08-851, TODO-1jan27-17:08-198, TODO-1jan27-17:08-706, TODO-1jan27-17:08-698, TODO-1jan27-17:08-395, TODO-1jan27-17:08-696, TODO-1jan27-17:08-460 | aucun | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot65 · main · 2027-01-02 15:18 |
 | LOT-66 | Page d'accueil : informations et régénération des livres | TODO-2jan27-07:28-816, TODO-2jan27-07:31-686 | aucun | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot66 · main · 2027-01-02 15:18 |
+| LOT-67 | Ouverture des livres de contributeurs : contrôle de fichier dans le navigateur | TODO-2jan27-15:46-324 | aucun | [ ] |
 
 ## 0. Suivi et statistiques
 
@@ -82,7 +83,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 1. Nouvelles fonctionnalités
 
-- [~] [TODO-2jan27-08:09-412](item/TODO-2jan27-08h09-412.md) Images par défaut du livre tirées du premier article (images de fond). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-975](item/TODO-30dec26-00h25-975.md)**: Livre « La Méditerranée » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-10:03-935](item/TODO-30dec26-10h03-935.md)**: Bibliothèque en français : d'autres livres des pages personnelles de contributeurs (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié (217 livres ajoutés).
 - [~] **[TODO-30dec26-10:03-674](item/TODO-30dec26-10h03-674.md)**: Bibliothèque en français : photos manquantes des livres des contributeurs (demande du 30/12/2026). Dépend de : aucune. Reste : photo de 8 livres (255 changées) ; Commons non joignable depuis la session du 31/12/2026.
@@ -189,4 +189,4 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 3. Problèmes et bugs
 
-Tout est réalisé : voir [Actions réalisées](Todo-done.md).
+- [ ] **[TODO-2jan27-15:46-324](item/TODO-2jan27-15h46-324.md)**: Ouverture d'un livre de contributeur impossible quand Wikimédia limite l'adresse du visiteur (HTTP 429). Dépend de : aucune.
