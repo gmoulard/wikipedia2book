@@ -798,6 +798,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.31.0 | 2026-12-31 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.32.0 | 2027-01-01 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.34.0 | 2027-01-01 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.34.1 | 2027-01-01 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -853,6 +854,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * 2026-12-30 run in the workflow, version 1.29.0 (commit `1a51f8e`: buttons and footer of the home page), maximum level (minor version): `ok` on all eight scenarios, application time per page from 17% shorter to 5% longer than the reference; the total time gaps come from the download from Wikipedia.
   * Run of 2027-01-01 in the workflow, `max` level, version 1.32.0 (commit `add76d78`: home page for search engines), before going to production on Toolforge: `ok` on all eight scenarios, *application per page* time from 2% below the reference to 19% above. It is longer than in 1.31.0 (2.03 s instead of 1.56 s for `200-pages`), although the PDF generation has not changed, and comparable to the 1.27.3 run (2.0 s): the gap probably comes from the workflow machine.
   * Run of 2027-01-01 in the workflow, `max` level, version 1.34.0 (commit `5bb9c2f4`: photos and ready-made PDFs of the home page), before going to production on Toolforge: `ok` on all eight scenarios, *application per page* time from 2% below the reference to 20% above, as in 1.32.0. The *Wikipedia* time, longer than the reference for `50-pages`, `200-pages` and `livre-reference-images`, does not depend on the application.
+  * Run of 2027-01-01 in the workflow, `min` level, version 1.34.1 (commit `7f23ce1b`: contributors' books on the home page), before going to production on Toolforge: `ok` on all three scenarios, *application per page* time 1 to 2% above the reference, as in 1.34.0.
 
 ### 1.12 Limit test
 
