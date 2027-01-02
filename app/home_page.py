@@ -32,7 +32,7 @@ PDF_URL = "https://github.com/gmoulard/wikipedia2book/releases/download/home-boo
 SHARE_IMAGE = "/static/share.png"
 TEMPLATES = {HOME_PATH: "home.html", FAQ_PATH: "faq.html"}
 HEAD_MARK = "<!-- w2b:head -->"
-HOME_BOOK = re.compile(r'(<li class="home-book" data-home-book="([^"]+)">.*?href=")[^"]*(".*?src=")[^"]*(".*?home-book-source" href=")[^"]*(".*?home-book-open" href=")[^"]*(".*?home-photo" href=")[^"]*("[^>]*>)[^<]*', re.DOTALL)
+HOME_BOOK = re.compile(r'(<li class="home-book" data-home-book="([^"]+)">.*?href=")[^"]*(".*?src=")[^"]*(".*?home-book-open" href=")[^"]*(".*?home-book-source" href=")[^"]*(".*?home-photo" href=")[^"]*("[^>]*>)[^<]*', re.DOTALL)
 ROBOTS = f"""User-agent: *
 Disallow: /api/
 Disallow: /admin
@@ -65,7 +65,7 @@ def _home_book(found: re.Match[str], language: str) -> str:
     photo_page, credit = home_photos()[photo]
     page = texts[f"{found[2]}Page"]
     opening = f"/app?source={quote(page, safe='')}&amp;lang={language}"
-    return f"{found[1]}{PDF_URL}{language}-{photo}.pdf{found[3]}/static/book-{photo}.jpg{found[4]}{escape(page)}{found[5]}{opening}{found[6]}{escape(photo_page)}{found[7]}{escape(credit)}"
+    return f"{found[1]}{PDF_URL}{language}-{photo}.pdf{found[3]}/static/book-{photo}.jpg{found[4]}{opening}{found[5]}{escape(page)}{found[6]}{escape(photo_page)}{found[7]}{escape(credit)}"
 
 
 def page_address(path: str, language: str | None) -> str:
