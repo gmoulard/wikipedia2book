@@ -117,6 +117,11 @@ def same(first, second):
     return unquote(first).replace(" ", "_") == unquote(second).replace(" ", "_")
 
 
+# NE PAS changer la couverture des livres pour adultes : elle est choisie à la main, sans nudité ni scène explicite.
+def chosen_by_hand():
+    return {book for page in community.BOOKS.glob("adults*.md") for book in re.findall(r"catalogue%2F([^\"]+\.json)", page.read_text(encoding="utf-8"))}
+
+
 def apply(caches):
     images = {}
     for cache in sorted(caches.glob("*.jsonl")):
@@ -134,13 +139,13 @@ def apply(caches):
         text = path.read_text(encoding="utf-8")
         indent = re.search(r"\n( +)", text)
         path.write_text(json.dumps(listed, ensure_ascii=False, indent=len(indent[1]) if indent else None) + ("\n" if text.endswith("\n") else ""), encoding="utf-8")
-    changed = {}
+    changed, adults = {}, chosen_by_hand()
     for yaml_path in sorted(CATALOGUE.glob("*/*.yaml")):
         language, stem = yaml_path.parent.name, yaml_path.stem
         paths = [path for path in catalogue_books(language) if re.fullmatch(rf"{re.escape(stem)}(-complet|-\d+)?", path.stem)]
         paths.sort(key=lambda path: (path.stem != stem, not path.stem.endswith("-complet"), path.stem))
         name = paths and images.get(f"{language}/{paths[0].name}")
-        if not name:
+        if not name or f"{language}%2F{paths[0].name}" in adults:
             continue
         new = books.file_page(name.replace("_", " "))
         summary = yaml_path.read_text(encoding="utf-8")
