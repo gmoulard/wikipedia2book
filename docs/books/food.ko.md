@@ -12,7 +12,7 @@ nav_exclude: true
 <p><a href="./">← 모든 주제</a></p>
 
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fitallia-yori.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>이탈리아 요리</h4><p class="sub">음식과 음료: 파스타, 피자, 치즈, 티라미수…</p><p class="note">고대 로마의 식탁에서 오늘날의 피자집까지. 파스타와 소스, 빵, 치즈, 지방의 맛, 디저트, 커피와 포도주를 모았습니다.</p><p class="note count">171 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fitallia-yori.json">열기</a><a class="yaml" href="catalogue/ko/itallia-yori.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fitallia-yori.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tagliatelle_al_rag%C3%B9_%28image_modified%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>이탈리아 요리</h4><p class="sub">음식과 음료: 파스타, 피자, 치즈, 티라미수…</p><p class="note">고대 로마의 식탁에서 오늘날의 피자집까지. 파스타와 소스, 빵, 치즈, 지방의 맛, 디저트, 커피와 포도주를 모았습니다.</p><p class="note count">171 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fitallia-yori.json">열기</a><a class="yaml" href="catalogue/ko/itallia-yori.yaml">YAML</a></p></div>
 </div>
 
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.

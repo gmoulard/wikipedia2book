@@ -21,7 +21,7 @@ nav_exclude: true
 ## 생성된 책
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fmesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>메소포타미아</h4><p class="sub">고대와 신화: 수메르, 바빌론, 아시리아…</p><p class="note">티그리스강과 유프라테스강 사이에서 도시와 문자, 법전과 제국이 태어났습니다. 점토에 새겨진 역사를 따라갑니다.</p><p class="note count">142 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fmesopotamia.json">열기</a><a class="yaml" href="catalogue/ko/mesopotamia.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fmesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tigris_River_At_Diyarbakir.JPG?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>메소포타미아</h4><p class="sub">고대와 신화: 수메르, 바빌론, 아시리아…</p><p class="note">티그리스강과 유프라테스강 사이에서 도시와 문자, 법전과 제국이 태어났습니다. 점토에 새겨진 역사를 따라갑니다.</p><p class="note count">142 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fmesopotamia.json">열기</a><a class="yaml" href="catalogue/ko/mesopotamia.yaml">YAML</a></p></div>
 </div>
 
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.

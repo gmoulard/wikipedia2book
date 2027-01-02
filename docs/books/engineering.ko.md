@@ -22,7 +22,7 @@ nav_exclude: true
 ## 생성된 책
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdari.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>다리</h4><p class="sub">공학과 기술: 홍예교, 현수교, 이순신대교…</p><p class="note">다리는 강과 바다를 건너 사람과 사람을 잇습니다. 고대 로마의 가르교에서 인천대교까지, 이름난 다리와 그것을 세운 기술을 살펴봅니다.</p><p class="note count">62 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdari.json">열기</a><a class="yaml" href="catalogue/ko/dari.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdari.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Morning_Fog_at_GGB.JPG?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>다리</h4><p class="sub">공학과 기술: 홍예교, 현수교, 이순신대교…</p><p class="note">다리는 강과 바다를 건너 사람과 사람을 잇습니다. 고대 로마의 가르교에서 인천대교까지, 이름난 다리와 그것을 세운 기술을 살펴봅니다.</p><p class="note count">62 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fdari.json">열기</a><a class="yaml" href="catalogue/ko/dari.yaml">YAML</a></p></div>
 </div>
 
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.
