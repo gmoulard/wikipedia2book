@@ -33,6 +33,23 @@ from app.models import Article
 
 CATALOGUE = community.BOOKS / "catalogue"
 PARALLEL = 1
+NOT_NICE = re.compile(
+    r"flag|drapeau|bandera|bandeira|bandiera|bendera|flagge|fahne|vlag|vlajka|zászló|bayra|флаг|прапор|پرچم|علم_|旗|"
+    r"coat[ _]of[ _]arms|\bcoa\b|blason|armoiries|escudo|wappen|stemma|bras[ãa]o|herb[ _]|znak|címer|герб|شعار|"
+    r"emblem|insigne|\bseal\b|logo|icon|banner|signature|firma\b|unterschrift|stamp|timbre|"
+    r"map(?![a-z])|\bmaps?\b|carte\b|mapa|karte|kaart|harita|карта|نقشه|خريطة|地図|地图|locator|location|"
+    r"diagram|chart|graph|schema|scheme|plan[ _]|table",
+    re.I,
+)
+
+
+def banned(name):
+    name = unquote(name)
+    return name.lower().endswith((".svg", ".gif")) or bool(NOT_NICE.search(name.replace("_", " ")) or NOT_NICE.search(name))
+
+
+def nice(name):
+    return unquote(name).lower().endswith((".jpg", ".jpeg")) and not banned(name)
 
 
 def community_files():
@@ -66,10 +83,16 @@ def file_name(url):
     return unquote(parts[-2] if "thumb" in parts else parts[-1])
 
 
+def only_nice_images():
+    names = wikipedia_api.lead_image_names
+    wikipedia_api.lead_image_names = lambda page: [name for name in names(page) if nice(name)]
+    wikipedia_api.LEAD_IMAGE_TYPES = {"image/jpeg"}
+
+
 async def fetch(language, cache):
     done = {}
     if cache.exists():
-        done = {row["key"]: row for row in map(json.loads, cache.read_text(encoding="utf-8").splitlines()) if "error" not in row}
+        done = {row["key"]: row for row in map(json.loads, cache.read_text(encoding="utf-8").splitlines()) if "error" not in row and (not row["image"] or nice(row["image"]))}
     entries = community_files()
     wanted = [(book["url"], contributor_image(book["url"])) for book in json.loads(entries[language].read_text(encoding="utf-8"))] if language in entries else []
     wanted += [(f"{language}/{path.name}", generated_image(path)) for path in catalogue_books(language)]
@@ -98,13 +121,16 @@ def same(first, second):
 def apply(caches):
     images = {}
     for cache in sorted(caches.glob("*.jsonl")):
-        images.update({row["key"]: row["image"] for row in map(json.loads, cache.read_text(encoding="utf-8").splitlines()) if row.get("image")})
+        images.update({row["key"]: row["image"] for row in map(json.loads, cache.read_text(encoding="utf-8").splitlines()) if row.get("image") and nice(row["image"])})
     for language, path in community_files().items():
         listed = json.loads(path.read_text(encoding="utf-8"))
         for book in listed:
             name = images.get(book["url"])
             if name and unquote(book.get("image", "")).replace(" ", "_") != name:
                 book["image"] = quote(name, safe="")
+                book.pop("position", None)
+            elif not name and book.get("image") and banned(book["image"]):
+                book.pop("image")
                 book.pop("position", None)
         text = path.read_text(encoding="utf-8")
         indent = re.search(r"\n( +)", text)
@@ -157,5 +183,6 @@ if __name__ == "__main__":
         apply(arguments.cache)
     else:
         wikipedia_api.API_INTERVAL_S = 3.0
+        only_nice_images()
         arguments.cache.mkdir(parents=True, exist_ok=True)
         asyncio.run(fetch(arguments.language, arguments.cache / f"{arguments.language}.jsonl"))
