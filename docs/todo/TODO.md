@@ -74,7 +74,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot63 · main · 2027-01-02 15:13 |
 | LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot64 · main · 2027-01-02 15:13 |
 | LOT-65 | Lien Wikipedia2Book dans les modèles de livre des wikis | TODO-1jan27-17:08-851, TODO-1jan27-17:08-198, TODO-1jan27-17:08-706, TODO-1jan27-17:08-698, TODO-1jan27-17:08-395, TODO-1jan27-17:08-696, TODO-1jan27-17:08-460 | aucun | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot65 · main · 2027-01-02 15:18 |
-| LOT-66 | Page d'accueil : informations et régénération des livres | TODO-2jan27-07:28-816, TODO-2jan27-07:31-686 | aucun | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot66 · main · 2027-01-02 15:18 |
+| LOT-66 | Page d'accueil : informations et régénération des livres | TODO-2jan27-07:28-816, TODO-2jan27-07:31-686 | aucun | [~] premier passage de nuit à constater (prévu le 03/01/2027 à 01:23 UTC) |
 | LOT-67 | Ouverture des livres de contributeurs : contrôle de fichier dans le navigateur | TODO-2jan27-15:46-324 | aucun | [ ] |
 
 ## 0. Suivi et statistiques
