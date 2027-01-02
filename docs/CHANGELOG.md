@@ -150,5 +150,6 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.36.0  | 2027-01-02 | GMoulard  | A book now gets default images from its first article: the first image of the infobox (or of the page) on the cover, the second on the last page. Only Wikimedia Commons images are used. |
 | 1.36.1  | 2027-01-02 | GMoulard  | Default images: when the first article has no image (or only one), the following articles are used. |
 | 1.36.2  | 2027-01-02 | GMoulard  | Home page: the "Example" button is removed, and the FAQ link is now at the top, left of "Open". |
+| 1.36.3  | 2027-01-02 | GMoulard  | Wiki book compilations ending with a category line (for example a short one on ru.wikibooks or ar.wikibooks) are no longer refused: category lines are not counted when recognising a list of pages. |
 
 End of the document
