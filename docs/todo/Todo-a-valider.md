@@ -33,6 +33,7 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 - [?] **[TODO-1jan27-17:08-706](item/TODO-1jan27-17h08-706.md)**: Lien Wikipedia2Book dans le modèle de livre allemand (de) : demande en page de discussion (demande du 01/01/2027). Dépend de : aucune.
 - [?] **[TODO-1jan27-17:08-698](item/TODO-1jan27-17h08-698.md)**: Lien Wikipedia2Book dans les modèles de livre portugais, néerlandais, tchèque et indonésien (pt, nl, cs, id) (demande du 01/01/2027). Dépend de : aucune.
 - [?] **[TODO-1jan27-17:08-395](item/TODO-1jan27-17h08-395.md)**: Lien Wikipedia2Book dans les modèles de livre russe, turc, hongrois, ukrainien, polonais et vietnamien (ru, tr, hu, uk, pl, vi) (demande du 01/01/2027). Dépend de : aucune.
+- [?] **[TODO-1jan27-17:08-696](item/TODO-1jan27-17h08-696.md)**: Lien Wikipedia2Book dans les modèles de livre arabe et persan (ar, fa) (demande du 01/01/2027). Dépend de : aucune.
 
 ## 2. Améliorations possibles
 
