@@ -21,7 +21,7 @@ import httpx
 from unittest.mock import AsyncMock
 
 from app.models import Article
-from app.wikipedia_api import USER_AGENT, MediaWikiClient, MediaWikiPageNotFound, article_url, book_wikitext_title, parse_article_url, parse_book_wikitext, subpage_chapters, navbox_chapters, navbox_title
+from app.wikipedia_api import USER_AGENT, MediaWikiClient, MediaWikiPageNotFound, article_url, book_wikitext_title, is_book_listing, parse_article_url, parse_book_wikitext, subpage_chapters, navbox_chapters, navbox_title
 
 
 def _book_client(wikitext):
@@ -114,6 +114,15 @@ class BookWikitextTest(unittest.TestCase):
         book = parse_book_wikitext("\n".join(f":[[Article {n}]]" for n in range(10)), limit=3)
         self.assertEqual(book.chapters, [("", ["Article 0", "Article 1", "Article 2"])])
         self.assertEqual(book_wikitext_title("=== Sous-titre ===\n:[[Brest]]"), "")
+
+
+class BookListingTest(unittest.TestCase):
+    def test_category_lines_are_not_counted(self):
+        content = "{{сохранённая книга}}\n\n== test ==\n:[[A]]\n:[[B]]\n\n[[Категория:Книги]]\n[[تصنيف:كتب|عنوان]] [[Category:Books]]\n"
+        self.assertTrue(is_book_listing(content))
+
+    def test_visible_links_in_text_are_still_counted(self):
+        self.assertFalse(is_book_listing(":[[A]]\n:[[B]]\n[[:Category:Books]]\nsee [[Category:Books]]\n"))
 
 
 class GetArticlePdfTest(unittest.TestCase):
