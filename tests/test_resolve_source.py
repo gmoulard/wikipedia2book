@@ -40,6 +40,9 @@ class FakeClient:
     subpage_book = WikipediaBook(subtitle="", chapters=[])
     pdf_version = ""
 
+    async def get_lead_images(self, title, language, site="wikipedia"):
+        return []
+
     async def __aenter__(self):
         return self
 

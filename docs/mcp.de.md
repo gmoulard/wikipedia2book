@@ -23,6 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Gut zu wissen
 
 - Der Assistent gibt Ihnen einen Link. Das PDF wird erstellt, wenn Sie den Link öffnen. Bei einem großen Buch kann das mehrere Minuten dauern.
+- Titelseite und letzte Seite erhalten die ersten beiden Bilder des ersten Artikels. Sie können den Assistenten um andere Bilder oder um keine bitten.
 - Der Link enthält das ganze Buch: Seiten, Kapitel, Texte, Umschlag und Format. Der Server behält keine Kopie. Jeder, der den Link hat, kann dasselbe Buch erstellen.
 - Ein Link fasst etwa 250 Artikel mit ihren Kapiteln. Lange Texte verringern diese Zahl.
 - Bilder und Dokumente müssen eine Internetadresse haben. Um eine Datei von Ihrem Computer hinzuzufügen, nutzen Sie die [Website](https://wikipedia2book.toolforge.org/app).

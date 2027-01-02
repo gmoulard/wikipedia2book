@@ -23,6 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Nên biết
 
 - Trợ lý đưa cho bạn một liên kết. Tệp PDF được tạo khi bạn mở liên kết, và có thể mất vài phút với một cuốn sách lớn.
+- Bìa và trang cuối dùng hai hình đầu tiên của bài viết đầu tiên. Bạn có thể yêu cầu trợ lý dùng hình khác hoặc không dùng hình.
 - Liên kết chứa toàn bộ cuốn sách: các trang, chương, văn bản, bìa và khổ giấy. Máy chủ không giữ bản sao nào. Bất kỳ ai có liên kết đều có thể tạo ra cùng cuốn sách đó.
 - Một liên kết chứa khoảng 250 bài cùng các chương. Văn bản dài làm giảm con số này.
 - Hình ảnh và tài liệu phải có địa chỉ internet. Để thêm một tệp từ máy tính, hãy dùng [trang web](https://wikipedia2book.toolforge.org/app).

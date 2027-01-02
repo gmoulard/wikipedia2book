@@ -23,6 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Goed om te weten
 
 - De assistent geeft u een link. De pdf wordt gemaakt wanneer u de link opent. Voor een groot boek kan dat enkele minuten duren.
+- De omslag en de laatste pagina krijgen de eerste twee afbeeldingen van het eerste artikel. U kunt de assistent om andere afbeeldingen vragen, of om geen.
 - De link bevat het hele boek: pagina's, hoofdstukken, teksten, omslag en formaat. De server bewaart geen kopie. Iedereen die de link heeft, kan hetzelfde boek maken.
 - Een link bevat ongeveer 250 artikelen met hun hoofdstukken. Lange teksten verlagen dit aantal.
 - Afbeeldingen en documenten moeten een internetadres hebben. Gebruik de [website](https://wikipedia2book.toolforge.org/app) om een bestand van uw computer toe te voegen.

@@ -200,6 +200,39 @@ def api_limiter() -> ApiLimiter:
     return _api_limiters[loop]
 
 
+COMMONS_FILES = ("https://upload.wikimedia.org/wikipedia/commons/", "https://thumb.wikimedia.org/wikipedia/commons/")
+LEAD_IMAGE_TYPES = {"image/jpeg", "image/png", "image/gif", "image/webp", "image/svg+xml", "image/tiff"}
+LEAD_IMAGE_WIDTH = 2000
+LEAD_IMAGE_MIN_SHOWN_PX = 100
+LEAD_IMAGE_MIN_FILE_PX = 500
+LEAD_IMAGE_CANDIDATES = 8
+NOT_ILLUSTRATIONS = ".navbox, .metadata, .ambox, .noprint, .bandeau-container, .sistersitebox, .side-box"
+
+
+def lead_image_names(html: str) -> list[str]:
+    soup = BeautifulSoup(html, "html.parser")
+    for element in soup.select(NOT_ILLUSTRATIONS):
+        element.extract()
+    names: list[str] = []
+    for image in soup.select('[class*="infobox"] img, [class*="taxobox"] img') + soup.select("img"):
+        link = image.find_parent("a", href=True)
+        if link is None:
+            continue
+        address = urlsplit(link["href"])
+        if address.path.startswith("/wiki/"):
+            name = unquote(address.path[len("/wiki/"):]).replace("_", " ")
+        elif address.path == "/w/index.php":
+            name = parse_qs(address.query).get("title", [""])[0].replace("_", " ")
+        else:
+            continue
+        shown, original = (str(image.get(field, "")) for field in ("width", "data-file-width"))
+        if ":" not in name or name in names or not shown.isdigit() or not original.isdigit():
+            continue
+        if int(shown) >= LEAD_IMAGE_MIN_SHOWN_PX and int(original) >= LEAD_IMAGE_MIN_FILE_PX:
+            names.append(name)
+    return names[:LEAD_IMAGE_CANDIDATES]
+
+
 class MediaWikiClient:
     def __init__(self, timeout: float = 20.0) -> None:
         self.timeout = timeout
@@ -312,6 +345,23 @@ class MediaWikiClient:
         creator = revisions[0].get("user", "") if revisions else ""
 
         return introduction, creator
+
+    async def get_lead_images(self, title: str, language: str, site: str = "wikipedia") -> list[tuple[str, str]]:
+        page = await self._get(language, {"action": "parse", "page": title, "prop": "text", "redirects": 1, "disabletoc": 1}, site)
+        names = lead_image_names(page.get("parse", {}).get("text", ""))
+        if not names:
+            return []
+        result = (await self._get(language, {"prop": "imageinfo", "titles": "|".join(names), "iiprop": "url|mime", "iiurlwidth": LEAD_IMAGE_WIDTH}, site)).get("query", {})
+        renamed = {item["from"]: item["to"] for item in result.get("normalized", [])}
+        files = {item["title"]: item["imageinfo"][0] for item in result.get("pages", []) if item.get("imageinfo")}
+        images = []
+        for name in names:
+            info = files.get(renamed.get(name, name), {})
+            url = (info.get("thumburl") or info.get("url", "")).split("?", 1)[0]
+            # NE PAS accepter les fichiers locaux d'un wiki : ce sont souvent des images non libres (logos, affiches), à ne pas imprimer en couverture.
+            if url.startswith(COMMONS_FILES) and info.get("mime") in LEAD_IMAGE_TYPES:
+                images.append((name.split(":", 1)[1], url))
+        return images[:2]
 
     async def get_article_pdf(self, title: str, language: str, paper: str, site: str = "wikipedia") -> bytes:
         url = article_pdf_url(title, language, paper, site)

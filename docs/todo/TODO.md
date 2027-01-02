@@ -82,6 +82,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 1. Nouvelles fonctionnalités
 
+- [~] [TODO-2jan27-08:09-412](item/TODO-2jan27-08h09-412.md) Images par défaut du livre tirées du premier article (images de fond). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-975](item/TODO-30dec26-00h25-975.md)**: Livre « La Méditerranée » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-10:03-935](item/TODO-30dec26-10h03-935.md)**: Bibliothèque en français : d'autres livres des pages personnelles de contributeurs (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié (217 livres ajoutés).
 - [~] **[TODO-30dec26-10:03-674](item/TODO-30dec26-10h03-674.md)**: Bibliothèque en français : photos manquantes des livres des contributeurs (demande du 30/12/2026). Dépend de : aucune. Reste : photo de 8 livres (255 changées) ; Commons non joignable depuis la session du 31/12/2026.

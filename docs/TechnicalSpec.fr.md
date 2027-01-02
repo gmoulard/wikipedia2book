@@ -109,6 +109,7 @@ Pour une page d'un autre projet Wikimédia (section 3.1 de la spécification fon
 | Liens d'une page web d'un autre site | aucun appel à l'API MediaWiki : la page est téléchargée et lue avec BeautifulSoup | `page_links` (`html_document.py`) | `GET /api/documents/links?url=…` | 4.5 (spécification fonctionnelle) |
 | Introduction d'un article | `prop=extracts&titles=<titre>&exintro=1&explaintext=1` | `get_intro_and_creator` (1er appel) | `GET /api/articles/intro` | 3.3 |
 | Créateur d'une page (première révision) | `prop=revisions&titles=<titre>&rvlimit=1&rvdir=newer&rvprop=user` | `get_intro_and_creator` (2e appel) | `GET /api/articles/intro`, `/api/books/generate-from-wikipedia-book` (créateur de la page de livre, pris comme auteur quand `book_author` est absent) | 3.3 |
+| Images par défaut d'un article | `action=parse&page=<titre>&prop=text` puis `prop=imageinfo&iiprop=url\|mime&iiurlwidth=2000` | `get_lead_images` | `GET /api/articles/images`, `/api/pdf/from-source`, `/api/books/generate-from-wikipedia-book` | 3.3 |
 | PDF officiel d'un article | REST `page/pdf/<titre>/<a4, letter ou legal>` | `get_article_pdf` | génération du PDF (`/api/pdf`, `/api/pdf/stream`, `/api/books/generate*`) | 7 |
 
 Règles communes :

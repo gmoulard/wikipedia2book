@@ -147,5 +147,6 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.34.2  | 2027-01-02 | GMoulard  | Home page in Arabic: the book about outer space, one article of which Wikipedia cannot turn into a PDF, is replaced by "Principles of Science" from Wikibooks. |
 | 1.35.0  | 2027-01-02 | GMoulard  | Home page: each of the three books now shows its subtitle, its description and its number of articles, as in the library, with a link to its original page and authors on the wiki. |
 | 1.35.1  | 2027-01-02 | GMoulard  | Home page: the "Original page and authors" link of the three books is now a button next to "Open". |
+| 1.36.0  | 2027-01-02 | GMoulard  | A book now gets default images from its first article: the first image of the infobox (or of the page) on the cover, the second on the last page. Only Wikimedia Commons images are used. |
 
 End of the document

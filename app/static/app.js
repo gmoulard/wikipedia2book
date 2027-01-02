@@ -26,6 +26,8 @@ const state = {
   articleLimit: null,
   editionMode: 'simple',
   coverImageChosen: false,
+  suggestedImages: new Set(),
+  declinedImages: new Set(),
 };
 
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -801,6 +803,7 @@ function addDocumentToBook(document) {
 }
 
 function removeBackground(field) {
+  state.declinedImages.add(field);
   state.project[field] = null;
   queueSave({ [field]: null });
   renderBackgrounds();
@@ -843,7 +846,7 @@ const PREVIEW_BOX_PX = [200, 270];
 
 function changedExtendedSettings(project) {
   const changed = COUNTED_SETTINGS.filter((field) => (field.endsWith('_image') || field.endsWith('_color')
-    ? Boolean(project[field]) !== Boolean(EXTENDED_DEFAULTS[field])
+    ? Boolean(project[field]) && !state.suggestedImages.has(project[field].url)
     : project[field] !== EXTENDED_DEFAULTS[field])).length;
   return changed + (marginPresetOf(project) === 'standard' ? 0 : 1);
 }
@@ -851,8 +854,11 @@ function changedExtendedSettings(project) {
 function resetExtendedSettings() {
   const patch = { ...EXTENDED_DEFAULTS };
   state.coverImageChosen = false;
+  state.declinedImages.clear();
   queueSave(patch);
   renderBookSettings();
+  const first = state.project.main_articles[0];
+  if (first) suggestBookImages(first);
 }
 
 function pageSizeMm(project) {
@@ -936,12 +942,15 @@ function setEditionMode(mode) {
 function setCoverBackground(choice) {
   if (choice === 'image') { state.coverImageChosen = true; renderEdition(); return; }
   state.coverImageChosen = false;
+  state.declinedImages.add('cover_image');
   if (state.project.cover_image) removeBackground('cover_image'); else renderEdition();
 }
 
 function setProject(project) {
   state.project = normalizeProject(project);
   state.coverImageChosen = false;
+  state.suggestedImages.clear();
+  state.declinedImages.clear();
   renderWorkspace();
   setView(state.activeView);
 }
@@ -1002,6 +1011,28 @@ async function suggestIntroAndAuthor(article) {
     if (!state.project.book_author && info.author) patch.book_author = info.author;
     if (Object.keys(patch).length) {
       Object.assign(state.project, patch);
+      queueSave(patch);
+      renderBookSettings();
+    }
+  } catch { /* suggestion non critique */ }
+}
+
+async function suggestBookImages(article) {
+  const project = state.project;
+  if (!project) return;
+  try {
+    const params = new URLSearchParams({ title: article.title, language: article.language, site: article.site || 'wikipedia' });
+    const images = await getJson(`/api/articles/images?${params}`);
+    if (state.project !== project) return;
+    const patch = {};
+    for (const [field, { color }] of Object.entries(BACKGROUND_EXTRAS)) {
+      const current = project[field];
+      const replaceable = !current || state.suggestedImages.has(current.url);
+      if (!images[field] || !replaceable || project[color] || state.declinedImages.has(field)) continue;
+      state.suggestedImages.add(images[field].url);
+      patch[field] = images[field];
+    }
+    if (Object.keys(patch).length) {
       queueSave(patch);
       renderBookSettings();
     }
@@ -1110,7 +1141,7 @@ async function pushArticle(article) {
   state.project.main_articles.push(article);
   queueSave({ main_articles: state.project.main_articles });
   renderWorkspace();
-  if (wasFirst) await suggestIntroAndAuthor(article);
+  if (wasFirst) await Promise.all([suggestIntroAndAuthor(article), suggestBookImages(article)]);
   return true;
 }
 
@@ -1141,7 +1172,7 @@ async function importBook(book, bookName, contents = null, hintKey = 'sources.su
     }
     queueSave({ main_articles: state.project.main_articles, chapters: state.project.chapters, unassigned_first: state.project.unassigned_first, book_subtitle: state.project.book_subtitle, name: state.project.name, book_title: state.project.book_title });
     renderWorkspace();
-    if (wasFirst) await suggestIntroAndAuthor(newArticles[0]);
+    if (wasFirst) await Promise.all([suggestIntroAndAuthor(newArticles[0]), suggestBookImages(newArticles[0])]);
     setQuery('');
     const bookLink = contents
       ? `<a href="${escapeHtml(safeUrl(contents.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(contents.title)}</a>`

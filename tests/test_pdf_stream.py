@@ -84,6 +84,9 @@ class FakeClient:
     wait = None
     missing = ()
 
+    async def get_lead_images(self, title, language, site="wikipedia"):
+        return []
+
     async def __aenter__(self):
         return self
 
