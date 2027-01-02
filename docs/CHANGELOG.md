@@ -144,5 +144,6 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.33.0  | 2027-01-01 | GMoulard  | English is the default language everywhere: a PDF requested by a link or through the API without `language` gets its generated titles in English (they were in French), and an interface text missing in a language falls back to English. Sources given without a language are still looked up on the French wikis, so links already published open the same articles. |
 | 1.34.0  | 2027-01-01 | GMoulard  | Home page: a click on the photo of a book downloads its PDF, already generated in the 20 languages (GitHub release `home-books`), and a new "Open" button opens the book in the application. The three photos are served by the site itself: they did not show on some computers when loaded from Wikimedia Commons. |
 | 1.34.1  | 2027-01-01 | GMoulard  | Home page: the three books are now books made by Wikipedia and Wikibooks contributors, about science or art, in each of the 20 languages, instead of books generated through MCP. Their PDFs are generated from the book page on the wiki. |
+| 1.34.2  | 2027-01-02 | GMoulard  | Home page in Arabic: the book about outer space, one article of which Wikipedia cannot turn into a PDF, is replaced by "Principles of Science" from Wikibooks. |
 
 End of the document
