@@ -1,0 +1,154 @@
+# This file is part of Wikipedia2Book
+# <https://github.com/gmoulard/wikipedia2book>.
+# Copyright (c) 2026 Guillaume Moulard.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published
+# by the Free Software Foundation, version 3.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+import argparse
+import asyncio
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import quote, unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(Path(__file__).parent))
+
+import books
+import community
+from app import main, wikipedia_api
+from app.models import Article
+
+CATALOGUE = community.BOOKS / "catalogue"
+PARALLEL = 1
+
+
+def community_files():
+    return {("fr" if path.name == "community.json" else path.name.split(".")[1]): path for path in sorted(Path(__file__).parent.glob("community*.json"))}
+
+
+def catalogue_books(language):
+    return sorted((CATALOGUE / language).glob("*.json"))
+
+
+async def contributor_image(url):
+    host = urlsplit(url).hostname.split(".")[0]
+    project = await main.project_from_sources([url], host, False)
+    return project.cover_image and project.cover_image.url
+
+
+async def generated_image(path):
+    data = json.loads(path.read_text(encoding="utf-8"))["projects"][0]
+    order = {key: index for index, key in enumerate(data.get("article_order", []))}
+    articles = [Article.model_validate(article) for article in data["main_articles"]]
+    articles.sort(key=lambda article: order.get(article.key, len(order)))
+    async with wikipedia_api.MediaWikiClient() as client:
+        found = (await main.default_images(client, articles))["cover_image"]
+    return found and found["url"]
+
+
+def file_name(url):
+    if not url:
+        return ""
+    parts = urlsplit(url).path.split("/")
+    return unquote(parts[-2] if "thumb" in parts else parts[-1])
+
+
+async def fetch(language, cache):
+    done = {}
+    if cache.exists():
+        done = {row["key"]: row for row in map(json.loads, cache.read_text(encoding="utf-8").splitlines()) if "error" not in row}
+    entries = community_files()
+    wanted = [(book["url"], contributor_image(book["url"])) for book in json.loads(entries[language].read_text(encoding="utf-8"))] if language in entries else []
+    wanted += [(f"{language}/{path.name}", generated_image(path)) for path in catalogue_books(language)]
+    gate = asyncio.Semaphore(PARALLEL)
+    with cache.open("a", encoding="utf-8") as out:
+        async def one(key, task):
+            if key in done:
+                task.close()
+                return
+            async with gate:
+                try:
+                    row = {"key": key, "image": file_name(await asyncio.wait_for(task, 300))}
+                except Exception as error:
+                    row = {"key": key, "error": f"{type(error).__name__}: {error}"[:300]}
+            out.write(json.dumps(row, ensure_ascii=False) + "\n")
+            out.flush()
+
+        await asyncio.gather(*(one(key, task) for key, task in wanted))
+    print(language, "terminé :", len(wanted), "livres")
+
+
+def apply(caches):
+    images = {}
+    for cache in sorted(caches.glob("*.jsonl")):
+        images.update({row["key"]: row["image"] for row in map(json.loads, cache.read_text(encoding="utf-8").splitlines()) if row.get("image")})
+    for language, path in community_files().items():
+        listed = json.loads(path.read_text(encoding="utf-8"))
+        for book in listed:
+            name = images.get(book["url"])
+            if name and unquote(book.get("image", "")).replace(" ", "_") != name:
+                book["image"] = quote(name, safe="")
+                book.pop("position", None)
+        text = path.read_text(encoding="utf-8")
+        indent = re.search(r"\n( +)", text)
+        path.write_text(json.dumps(listed, ensure_ascii=False, indent=len(indent[1]) if indent else None) + ("\n" if text.endswith("\n") else ""), encoding="utf-8")
+    changed = {}
+    for key, name in images.items():
+        if "://" in key:
+            continue
+        language, file = key.split("/")
+        json_path = CATALOGUE / language / file
+        data = json.loads(json_path.read_text(encoding="utf-8"))
+        project = data["projects"][0]
+        old = project["cover_image"]["url"]
+        new = books.file_page(name.replace("_", " "))
+        if unquote(old).replace(" ", "_") == unquote(new).replace(" ", "_"):
+            continue
+        if unquote(project["back_image"]["url"]).replace(" ", "_") == unquote(new).replace(" ", "_"):
+            project["back_image"] = project["cover_image"]
+        project["cover_image"] = {"url": new, "title": name}
+        json_path.write_text(books.workspace_text(project), encoding="utf-8")
+        yaml_path = json_path.with_suffix(".yaml")
+        summary = yaml_path.read_text(encoding="utf-8")
+        summary = re.sub(r"(?m)^cover_photo: .*$", lambda found: f"cover_photo: {json.dumps(new, ensure_ascii=False)}", summary)
+        summary = re.sub(r"(?m)^back_photo: .*$", lambda found: f"back_photo: {json.dumps(project['back_image']['url'], ensure_ascii=False)}", summary)
+        yaml_path.write_text(summary, encoding="utf-8")
+        changed[f"{language}%2F{file}"] = name
+    for page in sorted(community.BOOKS.glob("*.md")):
+        before = page.read_text(encoding="utf-8")
+        after = re.sub(
+            r'(<div class="card"><a href="[^"]*?catalogue%2F([^"]+)"><img src="https://fr\.wikipedia\.org/wiki/Special:FilePath/)[^?"]*',
+            lambda found: found[1] + quote(changed[found[2]], safe="") if found[2] in changed else found[0],
+            before,
+        )
+        if after != before:
+            page.write_text(after, encoding="utf-8")
+    community.apply()
+    print(len(changed), "livres générés changés")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Vignette de chaque livre de la bibliothèque : la première image de son premier article.")
+    parser.add_argument("command", choices=("fetch", "apply"))
+    parser.add_argument("cache", type=Path)
+    parser.add_argument("--language")
+    arguments = parser.parse_args()
+    if arguments.command == "apply":
+        apply(arguments.cache)
+    else:
+        wikipedia_api.API_INTERVAL_S = 3.0
+        arguments.cache.mkdir(parents=True, exist_ok=True)
+        asyncio.run(fetch(arguments.language, arguments.cache / f"{arguments.language}.jsonl"))
