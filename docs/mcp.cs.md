@@ -23,7 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Dobré vědět
 
 - Asistent vám dá odkaz. PDF se vytvoří, když odkaz otevřete, což u velké knihy může trvat několik minut.
-- Obálka a poslední strana dostanou první dva obrázky z prvního článku. Můžete asistenta požádat o jiné obrázky, nebo o žádné.
+- Obálka a poslední strana dostanou první dva obrázky z prvního článku. Můžete asistenta požádat o jiné obrázky, nebo o žádné. Chybí-li obrázek, vezme se z dalších článků.
 - Odkaz obsahuje celou knihu: stránky, kapitoly, texty, obálku a formát. Server si neponechává žádnou kopii. Stejnou knihu může vytvořit každý, kdo má odkaz.
 - Do odkazu se vejde asi 250 článků i s kapitolami. Dlouhé texty tento počet snižují.
 - Obrázky a dokumenty musí mít internetovou adresu. Soubor z počítače přidáte na [webu](https://wikipedia2book.toolforge.org/app).

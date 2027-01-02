@@ -1016,24 +1016,43 @@ async def article_intro(
     return {"introduction": introduction, "author": creator}
 
 
-async def default_images(client: MediaWikiClient, title: str, language: str, site: str) -> dict[str, dict[str, str] | None]:
+IMAGE_SEARCH_ARTICLES = 10
+
+
+async def lead_images(client: MediaWikiClient, title: str, language: str, site: str) -> list[dict[str, str]] | None:
     try:
         images = await client.get_lead_images(title, language, site)
     except (MediaWikiError, ValueError) as error:
         logging.getLogger(__name__).warning("Images par défaut non trouvées : %s", type(error).__name__)
-        images = []
-    found = [{"title": name[:300], "url": url} for name, url in images if len(url) <= 2048]
-    return {"cover_image": found[0] if found else None, "back_image": found[1] if len(found) > 1 else None}
+        return None
+    return [{"title": name[:300], "url": url} for name, url in images if len(url) <= 2048]
 
 
-@app.get("/api/articles/images", description="Default images of a book, taken from its first article: cover_image is the first image of the infobox or of the page, back_image the second one. Copy them into the fields of the same name of the Project, unless the user wants other images or none.")
+def image_fields(images: list[dict[str, str]]) -> dict[str, dict[str, str] | None]:
+    return {"cover_image": images[0] if images else None, "back_image": images[1] if len(images) > 1 else None}
+
+
+async def default_images(client: MediaWikiClient, articles: list[Article]) -> dict[str, dict[str, str] | None]:
+    found: dict[str, dict[str, str]] = {}
+    for article in articles[:IMAGE_SEARCH_ARTICLES]:
+        images = await lead_images(client, article.title, article.language, article.site)
+        if images is None:
+            break
+        for image in images:
+            found.setdefault(image["url"], image)
+        if len(found) >= 2:
+            break
+    return image_fields(list(found.values()))
+
+
+@app.get("/api/articles/images", description="Default images of a book, from one article: cover_image is the first image of the infobox or of the page, back_image the second one. Call it on the first article and copy them into the fields of the same name of the Project, unless the user wants other images or none. While one is missing, call it on the next articles (10 at most) and use their first images.")
 async def article_images(
     title: str = Query(min_length=1, max_length=300),
     language: str = Query(default="fr", pattern=r"^[a-z0-9-]{2,12}$"),
     site: Site = "wikipedia",
 ) -> dict[str, dict[str, str] | None]:
     async with MediaWikiClient() as client:
-        return await default_images(client, title, language, site)
+        return image_fields(await lead_images(client, title, language, site) or [])
 
 
 @app.post("/api/articles", response_model=Article, status_code=201, description="Make an article of a book from an exact title or an address, without checking that the page exists. resolve_source checks it.")
@@ -1234,7 +1253,7 @@ async def project_from_sources(sources: list[str], wiki_language: str, with_summ
     images = {}
     if unique:
         async with MediaWikiClient() as client:
-            images = await default_images(client, unique[0].title, unique[0].language, unique[0].site)
+            images = await default_images(client, unique)
     if not unique and not documents:
         raise ValueError("Aucune page à mettre dans le livre.")
     in_chapters = {key for chapter in chapters for key in chapter.article_keys}
@@ -2493,8 +2512,7 @@ async def _generate_book_from_wikipedia_book(
         async with MediaWikiClient() as client:
             if book_author is None:
                 _, book_author = await client.get_intro_and_creator(source_title, source_language)
-            first = book.articles[0]
-            images = await default_images(client, first.title, first.language, first.site)
+            images = await default_images(client, book.articles)
     except (MediaWikiError, ValueError) as error:
         raise _mediawiki_error(error) from error
     book_title = (book_title or _book_name(source_title))[:200]

@@ -23,7 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Perlu diketahui
 
 - Asisten memberi Anda sebuah tautan. PDF dibuat ketika Anda membuka tautan itu, dan untuk buku besar ini bisa memakan waktu beberapa menit.
-- Sampul dan halaman terakhir memakai dua gambar pertama dari artikel pertama. Anda dapat meminta asisten memakai gambar lain, atau tanpa gambar.
+- Sampul dan halaman terakhir memakai dua gambar pertama dari artikel pertama. Anda dapat meminta asisten memakai gambar lain, atau tanpa gambar. Gambar yang kurang diambil dari artikel berikutnya.
 - Tautan memuat seluruh buku: halaman, bab, teks, sampul, dan formatnya. Server tidak menyimpan salinan. Siapa pun yang memiliki tautan dapat membuat buku yang sama.
 - Satu tautan memuat sekitar 250 artikel beserta babnya. Teks yang panjang mengurangi jumlah ini.
 - Gambar dan dokumen harus memiliki alamat internet. Untuk menambahkan berkas dari komputer Anda, gunakan [situs web](https://wikipedia2book.toolforge.org/app).

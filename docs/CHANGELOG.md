@@ -148,5 +148,6 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.35.0  | 2027-01-02 | GMoulard  | Home page: each of the three books now shows its subtitle, its description and its number of articles, as in the library, with a link to its original page and authors on the wiki. |
 | 1.35.1  | 2027-01-02 | GMoulard  | Home page: the "Original page and authors" link of the three books is now a button next to "Open". |
 | 1.36.0  | 2027-01-02 | GMoulard  | A book now gets default images from its first article: the first image of the infobox (or of the page) on the cover, the second on the last page. Only Wikimedia Commons images are used. |
+| 1.36.1  | 2027-01-02 | GMoulard  | Default images: when the first article has no image (or only one), the following articles are used. |
 
 End of the document

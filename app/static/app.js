@@ -28,6 +28,9 @@ const state = {
   coverImageChosen: false,
   suggestedImages: new Set(),
   declinedImages: new Set(),
+  articleImages: new Map(),
+  imagesPending: false,
+  imageSearch: Promise.resolve(),
 };
 
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -857,8 +860,8 @@ function resetExtendedSettings() {
   state.declinedImages.clear();
   queueSave(patch);
   renderBookSettings();
-  const first = state.project.main_articles[0];
-  if (first) suggestBookImages(first);
+  state.imagesPending = true;
+  suggestBookImages();
 }
 
 function pageSizeMm(project) {
@@ -951,6 +954,7 @@ function setProject(project) {
   state.coverImageChosen = false;
   state.suggestedImages.clear();
   state.declinedImages.clear();
+  state.imagesPending = false;
   renderWorkspace();
   setView(state.activeView);
 }
@@ -1017,21 +1021,44 @@ async function suggestIntroAndAuthor(article) {
   } catch { /* suggestion non critique */ }
 }
 
-async function suggestBookImages(article) {
-  const project = state.project;
-  if (!project) return;
-  try {
+const IMAGE_SEARCH_ARTICLES = 10;
+
+async function articleImages(article) {
+  const key = articleKey(article);
+  if (!state.articleImages.has(key)) {
     const params = new URLSearchParams({ title: article.title, language: article.language, site: article.site || 'wikipedia' });
     const images = await getJson(`/api/articles/images?${params}`);
+    state.articleImages.set(key, [images.cover_image, images.back_image].filter(Boolean));
+  }
+  return state.articleImages.get(key);
+}
+
+// NE PAS lancer deux recherches en parallèle : chacune redemanderait les mêmes articles et la plus lente écraserait l'autre.
+function suggestBookImages() {
+  state.imageSearch = state.imageSearch.then(searchBookImages);
+  return state.imageSearch;
+}
+
+async function searchBookImages() {
+  const project = state.project;
+  if (!project || !state.imagesPending) return;
+  try {
+    const found = new Map();
+    for (const article of project.main_articles.slice(0, IMAGE_SEARCH_ARTICLES)) {
+      for (const image of await articleImages(article)) found.set(image.url, image);
+      if (found.size >= 2) break;
+    }
     if (state.project !== project) return;
+    const images = [...found.values()];
     const patch = {};
-    for (const [field, { color }] of Object.entries(BACKGROUND_EXTRAS)) {
+    Object.entries(BACKGROUND_EXTRAS).forEach(([field, { color }], index) => {
       const current = project[field];
       const replaceable = !current || state.suggestedImages.has(current.url);
-      if (!images[field] || !replaceable || project[color] || state.declinedImages.has(field)) continue;
-      state.suggestedImages.add(images[field].url);
-      patch[field] = images[field];
-    }
+      if (!images[index] || !replaceable || project[color] || state.declinedImages.has(field)) return;
+      state.suggestedImages.add(images[index].url);
+      if (current?.url !== images[index].url) patch[field] = images[index];
+    });
+    state.imagesPending = images.length < 2;
     if (Object.keys(patch).length) {
       queueSave(patch);
       renderBookSettings();
@@ -1141,7 +1168,8 @@ async function pushArticle(article) {
   state.project.main_articles.push(article);
   queueSave({ main_articles: state.project.main_articles });
   renderWorkspace();
-  if (wasFirst) await Promise.all([suggestIntroAndAuthor(article), suggestBookImages(article)]);
+  if (wasFirst) state.imagesPending = true;
+  await Promise.all([wasFirst && suggestIntroAndAuthor(article), suggestBookImages()]);
   return true;
 }
 
@@ -1172,7 +1200,8 @@ async function importBook(book, bookName, contents = null, hintKey = 'sources.su
     }
     queueSave({ main_articles: state.project.main_articles, chapters: state.project.chapters, unassigned_first: state.project.unassigned_first, book_subtitle: state.project.book_subtitle, name: state.project.name, book_title: state.project.book_title });
     renderWorkspace();
-    if (wasFirst) await Promise.all([suggestIntroAndAuthor(newArticles[0]), suggestBookImages(newArticles[0])]);
+    if (wasFirst) state.imagesPending = true;
+    await Promise.all([wasFirst && suggestIntroAndAuthor(newArticles[0]), suggestBookImages()]);
     setQuery('');
     const bookLink = contents
       ? `<a href="${escapeHtml(safeUrl(contents.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(contents.title)}</a>`

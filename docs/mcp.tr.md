@@ -23,7 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Bilmeniz gerekenler
 
 - Asistan size bir bağlantı verir. PDF, bağlantıyı açtığınızda oluşturulur; büyük bir kitap için bu birkaç dakika sürebilir.
-- Kapak ve son sayfa, ilk maddenin ilk iki görselini alır. Asistandan başka görseller isteyebilir veya hiç görsel olmamasını söyleyebilirsiniz.
+- Kapak ve son sayfa, ilk maddenin ilk iki görselini alır. Asistandan başka görseller isteyebilir veya hiç görsel olmamasını söyleyebilirsiniz. Eksik görsel sonraki maddelerden alınır.
 - Bağlantı kitabın tamamını içerir: sayfalar, bölümler, metinler, kapak ve biçim. Sunucu hiçbir kopya saklamaz. Bağlantıya sahip olan herkes aynı kitabı oluşturabilir.
 - Bir bağlantı, bölümleriyle birlikte yaklaşık 250 madde içerebilir. Uzun metinler bu sayıyı azaltır.
 - Görsellerin ve belgelerin bir internet adresi olmalıdır. Bilgisayarınızdan dosya eklemek için [web sitesini](https://wikipedia2book.toolforge.org/app) kullanın.

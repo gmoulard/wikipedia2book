@@ -21,6 +21,7 @@ from unittest.mock import AsyncMock, patch
 from fastapi.testclient import TestClient
 
 from app import main
+from app.models import Article
 from app.wikipedia_api import MediaWikiClient, MediaWikiError, lead_image_names
 
 COMMONS = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/"
@@ -61,6 +62,17 @@ class LeadImageTest(unittest.TestCase):
         ])
         images = asyncio.run(client.get_lead_images("Chat", "fr"))
         self.assertEqual(images, [("Texte.jpg", COMMONS + "Texte.jpg"), ("Autre.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/Autre.jpg")])
+
+    def test_next_articles_fill_the_missing_images(self):
+        a, b = ({"title": name, "url": COMMONS + name} for name in ("A.jpg", "B.jpg"))
+        client = MediaWikiClient()
+        client.get_lead_images = AsyncMock(side_effect=[[], [("A.jpg", a["url"])], [("A.jpg", a["url"]), ("B.jpg", b["url"])], []])
+        articles = [Article(title=str(i), language="fr", url=f"https://fr.wikipedia.org/wiki/{i}") for i in range(4)]
+        self.assertEqual(asyncio.run(main.default_images(client, articles)), {"cover_image": a, "back_image": b})
+        self.assertEqual(client.get_lead_images.await_count, 3)
+        client.get_lead_images = AsyncMock(return_value=[])
+        asyncio.run(main.default_images(client, articles * 5))
+        self.assertEqual(client.get_lead_images.await_count, main.IMAGE_SEARCH_ARTICLES)
 
     def test_endpoint_gives_cover_and_back_images_and_survives_a_wiki_failure(self):
         client = TestClient(main.app)

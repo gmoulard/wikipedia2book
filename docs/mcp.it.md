@@ -23,7 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Buono a sapersi
 
 - L'assistente ti dà un link. Il PDF viene generato quando apri il link, e per un libro grande possono servire diversi minuti.
-- La copertina e l'ultima pagina ricevono le prime due immagini del primo articolo. Può chiedere all'assistente altre immagini, o nessuna.
+- La copertina e l'ultima pagina ricevono le prime due immagini del primo articolo. Può chiedere all'assistente altre immagini, o nessuna. Un'immagine mancante viene presa dagli articoli successivi.
 - Il link contiene tutto il libro: pagine, capitoli, testi, copertina e formato. Il server non ne conserva alcuna copia. Chiunque abbia il link può generare lo stesso libro.
 - Un link contiene circa 250 voci con i loro capitoli. Testi lunghi riducono questo numero.
 - Le immagini e i documenti devono avere un indirizzo internet. Per aggiungere un file dal tuo computer, usa il [sito](https://wikipedia2book.toolforge.org/app).

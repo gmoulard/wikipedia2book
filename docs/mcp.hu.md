@@ -23,7 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Jó tudni
 
 - Az asszisztens egy linket ad. A PDF akkor készül el, amikor megnyitja a linket, ami nagy könyvnél több percig is tarthat.
-- A borító és az utolsó oldal az első cikk első két képét kapja. Kérhet az asszisztenstől más képeket, vagy kép nélküli változatot.
+- A borító és az utolsó oldal az első cikk első két képét kapja. Kérhet az asszisztenstől más képeket, vagy kép nélküli változatot. A hiányzó kép a következő cikkekből származik.
 - A link az egész könyvet tartalmazza: az oldalakat, a fejezeteket, a szövegeket, a borítót és a formátumot. A kiszolgáló nem őriz meg másolatot. Bárki, akinek megvan a link, elkészítheti ugyanazt a könyvet.
 - Egy linkbe körülbelül 250 szócikk fér a fejezeteivel együtt. A hosszú szövegek csökkentik ezt a számot.
 - A képeknek és a dokumentumoknak internetes címmel kell rendelkezniük. A saját számítógépén lévő fájl hozzáadásához használja a [weboldalt](https://wikipedia2book.toolforge.org/app).

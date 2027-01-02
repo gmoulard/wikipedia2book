@@ -23,7 +23,7 @@ https://wikipedia2book.toolforge.org/mcp
 ## Bon à savoir
 
 - L'assistant vous donne un lien. Le PDF est généré quand vous ouvrez le lien, ce qui peut prendre plusieurs minutes pour un gros livre.
-- La couverture et la dernière page reçoivent les deux premières images du premier article. Vous pouvez demander à l'assistant d'autres images, ou aucune.
+- La couverture et la dernière page reçoivent les deux premières images du premier article. Vous pouvez demander à l'assistant d'autres images, ou aucune. Une image manquante est prise dans les articles suivants.
 - Le lien contient tout le livre : ses pages, ses chapitres, ses textes, sa couverture et son format. Le serveur n'en garde pas de copie. Toute personne qui a le lien peut générer le même livre.
 - Un lien contient environ 250 articles avec leurs chapitres. De longs textes réduisent ce nombre.
 - Les images et les documents doivent avoir une adresse internet. Pour ajouter un fichier de votre ordinateur, utilisez le [site](https://wikipedia2book.toolforge.org/app).
