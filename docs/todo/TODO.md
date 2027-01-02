@@ -14,7 +14,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 
 | Lot | Titre | Actions | Dépend de | État |
 |-----|-------|---------|-----------|------|
-| LOT-48 | Livres des contributeurs en français : recherche des livres restants | TODO-30dec26-10:03-930, TODO-30dec26-10:03-935, TODO-30dec26-10:03-674 | aucun | [~] ouverture depuis le site publié et photos de 8 livres |
+| LOT-48 | Livres des contributeurs en français : recherche des livres restants | TODO-30dec26-10:03-930, TODO-30dec26-10:03-935, TODO-30dec26-10:03-674 | aucun | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot48 · main · 2027-01-02 15:18 |
 | LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot29 · main · 2027-01-02 15:13 |
 | LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot30 · main · 2027-01-02 15:13 |
 | LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [~] session_01GwDBoYyWMTRSNzkUnsc1wA-lot31 · main · 2027-01-02 15:13 |
