@@ -15,7 +15,7 @@ nav_exclude: true
 ## 投稿者による本
 
 <div class="grid contrib">
-<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E6%2596%2599%25E7%2590%2586%25E6%259C%25AC"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ウィキブックス</span><h4>料理本</h4><p class="sub">材料・道具・調理法</p><p class="note">料理の基礎、道具、技法、さまざまな料理をまとめた大部の本。</p><p class="note count">159 ページ</p><p class="note"><a href="https://ja.wikibooks.org/wiki/%E6%96%99%E7%90%86%E6%9C%AC">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E6%2596%2599%25E7%2590%2586%25E6%259C%25AC">開く</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E6%2596%2599%25E7%2590%2586%25E6%259C%25AC"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Sushi_%2826478755502%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ウィキブックス</span><h4>料理本</h4><p class="sub">材料・道具・調理法</p><p class="note">料理の基礎、道具、技法、さまざまな料理をまとめた大部の本。</p><p class="note count">159 ページ</p><p class="note"><a href="https://ja.wikibooks.org/wiki/%E6%96%99%E7%90%86%E6%9C%AC">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E6%2596%2599%25E7%2590%2586%25E6%259C%25AC">開く</a></p></div>
 </div>
 
 ## 自動生成の本
