@@ -36,9 +36,8 @@ PARALLEL = 1
 NOT_NICE = re.compile(
     r"flag|drapeau|bandera|bandeira|bandiera|bendera|flagge|fahne|vlag|vlajka|zászló|bayra|флаг|прапор|پرچم|علم_|旗|"
     r"coat[ _]of[ _]arms|\bcoa\b|blason|armoiries|escudo|wappen|stemma|bras[ãa]o|herb[ _]|znak|címer|герб|شعار|"
-    r"emblem|insigne|\bseal\b|logo|icon|banner|signature|firma\b|unterschrift|stamp|timbre|"
-    r"map(?![a-z])|\bmaps?\b|carte\b|mapa|karte|kaart|harita|карта|نقشه|خريطة|地図|地图|locator|location|"
-    r"diagram|chart|graph|schema|scheme|plan[ _]|table",
+    r"emblem|insigne|unterschrift|timbre|карта|نقشه|خريطة|地図|地图|diagram|schema|scheme|"
+    r"\b(?:seals?|logos?|icons?|banner|signature|firma|stamps?|maps?\d*|carte|mapa|karte|kaart|harita|locator|location|charts?|graphs?|plans?)\b",
     re.I,
 )
 
