@@ -171,6 +171,8 @@ Toutes leurs actions ont été retirées du TODO le 30/12/2026 ; suite à donner
 - [x] **[TODO-30dec26-00:26-316](item/TODO-30dec26-00h26-316.md)**: Livre « Le BDSM » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [x] **[TODO-30dec26-00:26-21](item/TODO-30dec26-00h26-21.md)**: Livre « La littérature érotique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [x] **[TODO-30dec26-09:40-200](item/TODO-30dec26-09h40-200.md)**: Livre « Le libertinage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-1jan27-17:08-198](item/TODO-1jan27-17h08-198.md)**: Lien Wikipedia2Book dans le modèle de livre italien (it) : proposition en page de discussion (demande du 01/01/2027). Dépend de : aucune. **Abandonnée** le 02/01/2027 (demande de l'utilisateur), rien de publié.
+- [x] **[TODO-1jan27-17:08-706](item/TODO-1jan27-17h08-706.md)**: Lien Wikipedia2Book dans le modèle de livre allemand (de) : demande en page de discussion (demande du 01/01/2027). Dépend de : aucune. **Abandonnée** le 02/01/2027 (demande de l'utilisateur), rien de publié.
 
 ## 2. Améliorations possibles
 

@@ -2,7 +2,7 @@
 
 <!-- {% raw %} -->
 
-Préparé le 02/01/2027 pour le lot LOT-65 du [TODO](TODO.md), à partir de l'état des modèles lu le même jour par l'API. **Rien n'est publié** : chaque message attend l'utilisateur, wiki par wiki. Les constats par langue sont dans la [note technique](note-technique-liens-wikis.md).
+Préparé le 02/01/2027 pour le lot LOT-65 du [TODO](TODO.md), à partir de l'état des modèles lu le même jour par l'API. **Dépassé en partie** : le 02/01/2027, l'utilisateur a fait modifier directement les modèles non protégés et publier les demandes pt et ru ; ne rien reposter sans lire l'état dans la note technique. Les constats par langue sont dans la [note technique](note-technique-liens-wikis.md).
 
 ## Mode d'emploi
 

@@ -1,6 +1,6 @@
 # Brouillons de communication sur Wikipedia2Book
 
-Préparé le 18/11/2026 à partir de `../docs/todo/todo-mediawiki2latex-visibility.md` et de la section « Communication » de `../docs/todo/Todo-done.md`. **Rien n'est publié** : chaque action attend ton accord, numéro par numéro.
+Préparé le 18/11/2026 à partir de `../docs/todo/note-technique-liens-wikis.md` et de la section « Communication » de `../docs/todo/Todo-done.md`. **Rien n'est publié** : chaque action attend ton accord, numéro par numéro.
 
 Pour toutes les publications :
 - résumé de modification qui signale le conflit d'intérêts : « conflit d'intérêts : je suis l'auteur de Wikipedia2Book » ou « COI: I am the author of Wikipedia2Book » ;
