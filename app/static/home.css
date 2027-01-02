@@ -67,9 +67,9 @@
 .home-book .home-book-subtitle { margin-top: 12px; font-size: 14px; font-weight: 600; }
 .home-book .home-book-note { margin-top: 6px; color: var(--ink-soft); font-size: 14px; }
 .home-book .home-book-count { margin-top: auto; padding-top: 10px; color: var(--ink-soft); font-size: 13px; font-weight: 600; }
-.home-book-source { margin-top: 4px; color: var(--accent); font-size: 13px; }
+.home-book-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-block: 14px 8px; }
+.home-book-actions .button { text-decoration: none; }
 .home-book-source::after { content: ' \2197'; }
-.home-book-open { margin-block: 14px 8px; text-decoration: none; }
 .home-photo { color: var(--ink-soft); font-size: 12px; }
 .home-page .app-footer { flex-wrap: wrap; margin-top: auto; }
 .home-install { font-size: 14px; font-weight: 400; }
