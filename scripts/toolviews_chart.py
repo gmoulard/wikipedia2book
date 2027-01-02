@@ -15,6 +15,7 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 import argparse
+import importlib.util
 import json
 import math
 import sys
@@ -24,6 +25,10 @@ from pathlib import Path
 
 import toolforge_hourly
 from toolviews_stats import read_rows
+
+_spec = importlib.util.spec_from_file_location("community", Path(__file__).with_name("books") / "community.py")
+community = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(community)
 
 DAILY_DAYS = 62
 MONTHLY_MONTHS = 24
@@ -636,7 +641,16 @@ def section(title, parts):
     return [f"## {title}", *parts] if parts else []
 
 
-def build_page(rows, hourly=None, generations=None, languages=None, interfaces=None, sources=None, books=None, mcp=None):
+def library_section(library):
+    if not library:
+        return []
+    return section("6. Library", [
+        "Books of the [library](books/), each counted once, by language, made by contributors or generated through MCP.",
+        community.donut(library).rstrip("\n"),
+    ])
+
+
+def build_page(rows, hourly=None, generations=None, languages=None, interfaces=None, sources=None, books=None, mcp=None, library=None):
     if not rows:
         raise ValueError("toolviews.csv ne contient aucun jour")
     days = sorted(rows)
@@ -670,6 +684,7 @@ def build_page(rows, hourly=None, generations=None, languages=None, interfaces=N
         xychart("Monthly hits", months, [monthly.get(month, 0) for month in months], 700),
         "## 5. AI assistants (MCP)",
         *(mcp_section(mcp or {}) or ["No data yet."]),
+        *library_section(library),
     ]) + "\n"
 
 
@@ -696,7 +711,7 @@ def main():
         sources = toolforge_hourly.read_sources(args.sources) if args.sources else {}
         books = toolforge_hourly.read_books(args.books) if args.books else {}
         mcp = toolforge_hourly.read_mcp(args.mcp) if args.mcp else {}
-        args.output.write_text(build_page(rows, hourly, generations, languages, interfaces, sources, books, mcp), encoding="utf-8")
+        args.output.write_text(build_page(rows, hourly, generations, languages, interfaces, sources, books, mcp, community.library_books()), encoding="utf-8")
     except (ValueError, KeyError) as error:
         print(f"Erreur statistiques : {error}", file=sys.stderr)
         return 1

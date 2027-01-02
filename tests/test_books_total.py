@@ -15,6 +15,7 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 import importlib.util
 import re
+import sys
 import unittest
 from pathlib import Path
 
@@ -23,6 +24,8 @@ BOOKS = ROOT / "docs" / "books"
 spec = importlib.util.spec_from_file_location("community", ROOT / "scripts" / "books" / "community.py")
 community = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(community)
+sys.path.insert(0, str(ROOT / "scripts"))
+import toolviews_chart
 TOTALS = {
     "en": "**{n} books** generated",
     "es": "**{n} libros** generados",
@@ -45,16 +48,17 @@ class BooksTotalTest(unittest.TestCase):
                 books.update(found)
             self.assertIn(total.format(n=len(books)), text, portal.name)
 
-    def test_french_portal_donut_is_up_to_date(self):
-        page = (BOOKS / "books.fr.md").read_text(encoding="utf-8")
+    def test_library_chart_counts_each_book_once_and_left_the_portals(self):
         found = community.library_books(BOOKS)
-        self.assertIn(community.donut(found), page)
         everything = set().union(*found.values())
         self.assertEqual(sum(map(len, found.values())), len(everything))
-        self.assertNotIn('class="stats"', page)
         generated = sum("json=" in link for link in everything)
-        row = community.table_row("<strong>Toutes</strong>", len(everything) - generated, generated)
-        self.assertIn(row, page)
+        row = community.table_row("<strong>All</strong>", len(everything) - generated, generated)
+        self.assertIn(row, community.donut(found))
+        self.assertNotIn('class="donut"', (BOOKS / "books.fr.md").read_text(encoding="utf-8"))
+        build = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, library=found)
+        self.assertIn("## 6. Library", build)
+        self.assertIn(row, build)
 
 
 if __name__ == "__main__":

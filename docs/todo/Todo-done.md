@@ -20,6 +20,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 
 ## 1. Nouvelles fonctionnalités
 
+- [x] **[TODO-2jan27-09:15-384](item/TODO-2jan27-09h15-384.md)**: Statistiques de la bibliothèque déplacées dans la page des statistiques.
 - [x] **[TODO-2jan27-09:02-627](item/TODO-2jan27-09h02-627.md)**: Accueil : bouton « Exemple » retiré, « FAQ » en haut à gauche d'« Ouvrir » (1.36.2).
 - [x] Accepter les langues de Wikilivres (DE, IT, JA, ID, HI, HU, ZH, PL, EN), exemple d'erreur https://de.wikibooks.org/wiki/Tauchen_in_Hilfeleistungsunternehmen:_-Teil_D-_Tauchermedizin — déjà accepté : vérifié le 17/11/2026 sur Toolforge (1.12.4), dans le navigateur et par l'API, PDF généré.
 - [x] Accepter les langues de Wikipédia, Wikiversité, Wikivoyage, Wikisource, Wikiquote, Wiktionnaire et Wikinews, exemple d'erreur https://fr.wikiversity.org/wiki/D%C3%A9veloppement_durable — déjà accepté : vérifié le 17/11/2026, même méthode.

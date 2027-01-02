@@ -103,7 +103,7 @@ class BooksTest(unittest.TestCase):
         mine = sum(book["theme"] == "history" for book in books.community.contributor_books("en"))
         self.assertRegex((self.root / "docs/books/README.md").read_text(encoding="utf-8"), rf'<a href="history\.html">.*?</a><p>{before + 1 + mine} ')
         portal = (self.root / "docs/books/books.fr.md").read_text(encoding="utf-8")
-        self.assertRegex(portal, rf"</i>Français</th><td>[^<]+</td><td>{books.community.french_number(self.total + 1)}</td>")
+        self.assertRegex(portal, rf"\*\*{self.total + 1} [^*]+\*\*")
         project = json.loads(self.book.files("fr")[0].read_text(encoding="utf-8"))["projects"][0]
         self.assertEqual([chapter["article_keys"] for chapter in project["chapters"]], [["fr:title:alpha", "fr:title:beta"], ["fr:title:gamma", "fr:title:ajout"]])
         self.assertTrue(project["conclusion"].startswith("Poème — Auteur\n\nPremier vers\nSecond vers\n\nDernier vers\n\nSource : Wikisource, "))
@@ -136,10 +136,7 @@ class BooksTest(unittest.TestCase):
                 shown = page.count('<div class="card">') + page.count('<div class="card contrib">')
                 self.assertEqual(shown, int(count), (language, theme))
             total = books.book_total(ROOT / "docs" / "books", language, portal)
-            if "<!-- anneau -->" in portal:
-                self.assertRegex(portal, rf"</i>Français</th><td>[^<]+</td><td>{books.community.french_number(total)}</td>")
-            else:
-                self.assertRegex(portal, rf"\*\*{total} [^*]+\*\*")
+            self.assertRegex(portal, rf"\*\*{total} [^*]+\*\*")
 
     def test_introduction_length_is_enforced(self):
         self.book.data["languages"]["fr"]["about"] = "court"
@@ -264,9 +261,8 @@ class AdaptTest(unittest.TestCase):
                 books.build(book)
         after = {page: page.read_text(encoding="utf-8") for page in before}
         french = self.pages / "books.fr.md"
-        self.assertIn(books.community.donut(books.community.library_books(self.pages)), after[french])
         for pages in (before, after):
-            pages[french], replaced = books.community.DONUT.subn("", pages[french])
+            pages[french], replaced = re.subn(r'<div class="stats">\n.*?\n</div>\n', "", pages[french], flags=re.S)
             self.assertEqual(replaced, 1)
         self.assertEqual(after, before)
         page = (self.pages / "sports.pt.md").read_text(encoding="utf-8")
