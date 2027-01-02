@@ -91,6 +91,10 @@ async def fetch(language, cache):
     print(language, "terminé :", len(wanted), "livres")
 
 
+def same(first, second):
+    return unquote(first).replace(" ", "_") == unquote(second).replace(" ", "_")
+
+
 def apply(caches):
     images = {}
     for cache in sorted(caches.glob("*.jsonl")):
@@ -106,27 +110,30 @@ def apply(caches):
         indent = re.search(r"\n( +)", text)
         path.write_text(json.dumps(listed, ensure_ascii=False, indent=len(indent[1]) if indent else None) + ("\n" if text.endswith("\n") else ""), encoding="utf-8")
     changed = {}
-    for key, name in images.items():
-        if "://" in key:
+    for yaml_path in sorted(CATALOGUE.glob("*/*.yaml")):
+        language, stem = yaml_path.parent.name, yaml_path.stem
+        paths = [path for path in catalogue_books(language) if re.fullmatch(rf"{re.escape(stem)}(-complet|-\d+)?", path.stem)]
+        paths.sort(key=lambda path: (path.stem != stem, not path.stem.endswith("-complet"), path.stem))
+        name = paths and images.get(f"{language}/{paths[0].name}")
+        if not name:
             continue
-        language, file = key.split("/")
-        json_path = CATALOGUE / language / file
-        data = json.loads(json_path.read_text(encoding="utf-8"))
-        project = data["projects"][0]
-        old = project["cover_image"]["url"]
         new = books.file_page(name.replace("_", " "))
-        if unquote(old).replace(" ", "_") == unquote(new).replace(" ", "_"):
-            continue
-        if unquote(project["back_image"]["url"]).replace(" ", "_") == unquote(new).replace(" ", "_"):
-            project["back_image"] = project["cover_image"]
-        project["cover_image"] = {"url": new, "title": name}
-        json_path.write_text(books.workspace_text(project), encoding="utf-8")
-        yaml_path = json_path.with_suffix(".yaml")
         summary = yaml_path.read_text(encoding="utf-8")
+        old = json.loads(re.search(r"(?m)^cover_photo: (.*)$", summary)[1])
+        back = json.loads(re.search(r"(?m)^back_photo: (.*)$", summary)[1])
+        if same(old, new):
+            continue
+        if same(back, new):
+            back = old
+        for path in paths:
+            project = json.loads(path.read_text(encoding="utf-8"))["projects"][0]
+            project["cover_image"] = {"url": new, "title": name}
+            project["back_image"] = {"url": back, "title": unquote(back.split(":")[-1])}
+            path.write_text(books.workspace_text(project), encoding="utf-8")
+            changed[f"{language}%2F{path.name}"] = name
         summary = re.sub(r"(?m)^cover_photo: .*$", lambda found: f"cover_photo: {json.dumps(new, ensure_ascii=False)}", summary)
-        summary = re.sub(r"(?m)^back_photo: .*$", lambda found: f"back_photo: {json.dumps(project['back_image']['url'], ensure_ascii=False)}", summary)
+        summary = re.sub(r"(?m)^back_photo: .*$", lambda found: f"back_photo: {json.dumps(back, ensure_ascii=False)}", summary)
         yaml_path.write_text(summary, encoding="utf-8")
-        changed[f"{language}%2F{file}"] = name
     for page in sorted(community.BOOKS.glob("*.md")):
         before = page.read_text(encoding="utf-8")
         after = re.sub(
@@ -137,7 +144,7 @@ def apply(caches):
         if after != before:
             page.write_text(after, encoding="utf-8")
     community.apply()
-    print(len(changed), "livres générés changés")
+    print(len(changed), "fichiers de livres générés changés")
 
 
 if __name__ == "__main__":
