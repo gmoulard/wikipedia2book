@@ -56,4 +56,4 @@ Sur Wikilivres (Wikibooks), deux modèles sont concernés : celui des compilatio
 
 ## Avant de poser un lien
 
-Accord de l'utilisateur wiki par wiki, conflit d'intérêts signalé, un ou deux wikis par jour, relecture du modèle juste avant. Marche à suivre complète dans la fiche des projets frères.
+Accord de l'utilisateur wiki par wiki, conflit d'intérêts signalé, un ou deux wikis par jour, relecture du modèle juste avant. Marche à suivre complète dans la fiche des projets frères. Messages, modifications avant/après et ordre conseillé pour les 14 Wikipédias sans lien : [textes prêts à publier](textes-liens-wikis.md).
