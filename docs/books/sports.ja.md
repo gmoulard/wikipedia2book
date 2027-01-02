@@ -21,7 +21,7 @@ nav_exclude: true
 ## 自動生成の本
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fbasukettoboru.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>バスケットボール</h4><p class="sub">スポーツとゲーム：ポジション、NBA、伝説の選手……</p><p class="note">1891年にアメリカの体育館で生まれ、世界に広まったスポーツ。競技のきほん、NBA、名選手、国際大会を紹介します。</p><p class="note count">79 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fbasukettoboru.json">開く</a><a class="yaml" href="catalogue/ja/basukettoboru.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fbasukettoboru.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/LeBron_James_Layup_%28Cleveland_vs_Brooklyn_2018%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>バスケットボール</h4><p class="sub">スポーツとゲーム：ポジション、NBA、伝説の選手……</p><p class="note">1891年にアメリカの体育館で生まれ、世界に広まったスポーツ。競技のきほん、NBA、名選手、国際大会を紹介します。</p><p class="note count">79 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fbasukettoboru.json">開く</a><a class="yaml" href="catalogue/ja/basukettoboru.yaml">YAML</a></p></div>
 </div>
 
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

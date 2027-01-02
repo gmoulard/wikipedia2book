@@ -21,7 +21,7 @@ nav_exclude: true
 ## 自動生成の本
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fmesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>メソポタミア</h4><p class="sub">古代と神話：シュメール、バビロン、アッシリア……</p><p class="note">ティグリス川とユーフラテス川のあいだに、都市、文字、法典、帝国が生まれました。粘土に刻まれた歴史をたどります。</p><p class="note count">161 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fmesopotamia.json">開く</a><a class="yaml" href="catalogue/ja/mesopotamia.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fmesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/GilgameshTablet.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>メソポタミア</h4><p class="sub">古代と神話：シュメール、バビロン、アッシリア……</p><p class="note">ティグリス川とユーフラテス川のあいだに、都市、文字、法典、帝国が生まれました。粘土に刻まれた歴史をたどります。</p><p class="note count">161 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fmesopotamia.json">開く</a><a class="yaml" href="catalogue/ja/mesopotamia.yaml">YAML</a></p></div>
 </div>
 
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

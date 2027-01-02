@@ -21,7 +21,7 @@ nav_exclude: true
 ## 自動生成の本
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fhashi.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>橋</h4><p class="sub">工学と技術：アーチ橋、吊橋、明石海峡大橋……</p><p class="note">橋は岸と岸を、そして人と人を結びます。ローマ時代のポン・デュ・ガールから明石海峡大橋まで、谷や海峡を越える工夫をたどります。</p><p class="note count">86 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fhashi.json">開く</a><a class="yaml" href="catalogue/ja/hashi.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fhashi.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Temporary_wooden_footbridge_leading_to_the_city_of_Luang_Prabang.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>橋</h4><p class="sub">工学と技術：アーチ橋、吊橋、明石海峡大橋……</p><p class="note">橋は岸と岸を、そして人と人を結びます。ローマ時代のポン・デュ・ガールから明石海峡大橋まで、谷や海峡を越える工夫をたどります。</p><p class="note count">86 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fhashi.json">開く</a><a class="yaml" href="catalogue/ja/hashi.yaml">YAML</a></p></div>
 </div>
 
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

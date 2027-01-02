@@ -12,7 +12,7 @@ nav_exclude: true
 <p><a href="./">← すべてのテーマ</a></p>
 
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fshokuchu-shokubutsu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>食虫植物</h4><p class="sub">植物と園芸：ハエトリグサ、ウツボカズラ、モウセンゴケ……</p><p class="note">葉を閉じるもの、粘る毛でとらえるもの、つぼに落とすもの、水ごと吸い込むもの。獲物をとらえる植物を、わなの種類ごとに紹介します。</p><p class="note count">52 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fshokuchu-shokubutsu.json">開く</a><a class="yaml" href="catalogue/ja/shokuchu-shokubutsu.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fshokuchu-shokubutsu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Dionaea_muscipula_trap.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>食虫植物</h4><p class="sub">植物と園芸：ハエトリグサ、ウツボカズラ、モウセンゴケ……</p><p class="note">葉を閉じるもの、粘る毛でとらえるもの、つぼに落とすもの、水ごと吸い込むもの。獲物をとらえる植物を、わなの種類ごとに紹介します。</p><p class="note count">52 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fshokuchu-shokubutsu.json">開く</a><a class="yaml" href="catalogue/ja/shokuchu-shokubutsu.yaml">YAML</a></p></div>
 </div>
 
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。
