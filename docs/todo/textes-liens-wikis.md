@@ -27,6 +27,7 @@ Quatorze demandes du même auteur en quelques jours passeraient pour du démarch
 - Le passage « Chercher » a été trouvé une seule fois dans chaque modèle le 02/01/2027.
 - Le modèle modifié a été rendu par chaque wiki sur son livre d'essai, sans rien enregistrer (`action=parse` avec `templatesandboxtext`) : les liens mènent au bon livre, avec la bonne langue.
 - L'outil a lu les 14 livres d'essai et le lien direct a donné un PDF pour 14 d'entre eux (de, it, ru, tr, hu, uk, pl, vi, fa, ar, pt, nl, cs, id).
+- Les pages de discussion générales citées existent. Celles des modèles n'existent pas encore, sauf en allemand, en portugais et en turc : le message créera la page, sans doute peu suivie.
 
 Le nombre de pages facultatif de l'ancien lien PDF (it, pt, tr, uk, vi) n'est pas repris : il décrivait l'ancien PDF.
 
@@ -51,7 +52,7 @@ Le nombre de pages facultatif de l'ancien lien PDF (it, pt, tr, uk, vi) n'est pa
 
 ## nl.wikipedia
 
-Néerlandais, vague 1. Accueil favorable : MartinD et Bertux ont essayé l'outil avec succès (De kroeg, 13 et 14/11/2026) ; Bertux a aussi relevé la question du logo Wikipédia dans les PDF. Le modèle n'a jamais eu de lien PDF : c'est un ajout, pas une réparation. La proposition du 10/12/2026 sur Overleg help:Boeken est sans réponse.
+Néerlandais, vague 1. Accueil favorable : MartinD et Bertux ont essayé l'outil avec succès (De kroeg, 13 et 14/11/2026) ; Bertux a aussi relevé la question du logo Wikipédia dans les PDF. Le modèle n'a pas de lien PDF : c'est un ajout, pas une réparation. La proposition du 10/12/2026 sur Overleg help:Boeken est sans réponse.
 
 - **Page où écrire** : [Overleg sjabloon:Hoofding opgeslagen boek](https://nl.wikipedia.org/w/index.php?title=Overleg_sjabloon:Hoofding_opgeslagen_boek&action=edit&section=new) (le lien ouvre une nouvelle section).
 - **Modèle visé** : [Sjabloon:Hoofding opgeslagen boek](https://nl.wikipedia.org/wiki/Sjabloon:Hoofding_opgeslagen_boek).
@@ -649,7 +650,7 @@ Résumé de modification :
 
 ## hu.wikipedia
 
-Hongrois, vague 4. Le lien PDF a été **retiré volontairement** par Rpi153 le 14/12/2025 (T150871) : lui répondre, ne pas remettre de lien sans son accord ou celui d'un autre contributeur. Ne pas mettre de logo : un filtre de hu.wikipedia refuse les images des comptes récents. Annonce du 12/12/2026 archivée sans réponse. Vérifier à l'aperçu que `{{ping}}` existe sur ce wiki.
+Hongrois, vague 4. Le lien PDF a été **retiré volontairement** par Rpi153 le 14/12/2025 (T150871) : lui répondre, ne pas remettre de lien sans son accord ou celui d'un autre contributeur. Ne pas mettre de logo : un filtre de hu.wikipedia refuse les images des comptes récents. Annonce du 12/12/2026 archivée sans réponse.
 
 - **Page où écrire** : [Sablonvita:Elmentett könyv](https://hu.wikipedia.org/w/index.php?title=Sablonvita:Elmentett_k%C3%B6nyv&action=edit&section=new) (le lien ouvre une nouvelle section).
 - **Modèle visé** : [Sablon:Elmentett könyv](https://hu.wikipedia.org/wiki/Sablon:Elmentett_k%C3%B6nyv).
