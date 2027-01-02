@@ -17,7 +17,7 @@ Sur Wikilivres (Wikibooks), deux modèles sont concernés : celui des compilatio
 
 | Langue | Wikipédia, livre enregistré | Wikilivres, compilation | Wikilivres, version imprimable |
 |---|---|---|---|
-| français (fr) | [Modèle:Livre sauvegardé](https://fr.wikipedia.org/wiki/Mod%C3%A8le:Livre_sauvegard%C3%A9) : **présent** | [Modèle:Compilation](https://fr.wikibooks.org/wiki/Mod%C3%A8le:Compilation) : **présent** ; 154 pages ; non protégé | [Modèle:Version imprimable](https://fr.wikibooks.org/wiki/Mod%C3%A8le:Version_imprimable) : absent ; 182 pages ; non protégé |
+| français (fr) | [Modèle:Livre sauvegardé](https://fr.wikipedia.org/wiki/Mod%C3%A8le:Livre_sauvegard%C3%A9) : **présent** | [Modèle:Compilation](https://fr.wikibooks.org/wiki/Mod%C3%A8le:Compilation) : **présent** ; 154 pages ; non protégé | [Modèle:Version imprimable](https://fr.wikibooks.org/wiki/Mod%C3%A8le:Version_imprimable) : **présent** (posé le 02/01/2027, version 777575 ; annoncé en page de discussion, version 777576) ; 182 pages ; non protégé |
 | anglais (en) | [Template:Saved book](https://en.wikipedia.org/wiki/Template:Saved_book) : **présent** | [Template:Saved book](https://en.wikibooks.org/wiki/Template:Saved_book) : absent ; 0 pages ; protégé (`autoconfirmed`) ; lien PDF mort | [Template:Print version](https://en.wikibooks.org/wiki/Template:Print_version) : absent ; plus de 500 pages ; protégé (`sysop`) |
 | espagnol (es) | [Plantilla:Libro guardado](https://es.wikipedia.org/wiki/Plantilla:Libro_guardado) : **présent** | [Plantilla:Colecciones](https://es.wikibooks.org/wiki/Plantilla:Colecciones) : **présent** (posé le 02/01/2027, version 440443) ; 29 pages ; non protégé | [Plantilla:Versión imprimible](https://es.wikibooks.org/wiki/Plantilla:Versi%C3%B3n_imprimible) : absent ; 8 pages ; non protégé |
 | italien (it) | [Template:Libro salvato](https://it.wikipedia.org/wiki/Template:Libro_salvato) : absent ; abandonné (décision du 02/01/2027) | [Template:Raccolta salvata](https://it.wikibooks.org/wiki/Template:Raccolta_salvata) : absent ; 90 pages ; non protégé ; lien PDF mort | [Template:Versione stampabile](https://it.wikibooks.org/wiki/Template:Versione_stampabile) : absent ; 14 pages ; non protégé |
@@ -41,7 +41,7 @@ Sur Wikilivres (Wikibooks), deux modèles sont concernés : celui des compilatio
 ### Ce qui en ressort
 
 - **Wikipédia** : lien présent en français, anglais, espagnol, coréen, japonais, néerlandais, tchèque, hongrois, polonais, turc, ukrainien, vietnamien, indonésien, arabe et persan ; abandonné en italien et en allemand ; demandé en portugais et en russe ; sans objet en chinois (pas de page de livre).
-- **Wikilivres** : lien présent dans les compilations en français, portugais, polonais, néerlandais, espagnol, persan et indonésien (les six derniers posés le 02/01/2027 ; en portugais, relecture possible avant affichage). Aucun modèle de version imprimable ne le porte.
+- **Wikilivres** : lien présent dans les compilations en français, portugais, polonais, néerlandais, espagnol, persan et indonésien (les six derniers posés le 02/01/2027 ; en portugais, relecture possible avant affichage). Parmi les modèles de version imprimable, seul le français le porte (posé le 02/01/2027, à surveiller : JackPotte avait refusé le même ajout en anglais).
 - **Compilations, par nombre de pages** : portugais (plus de 500), allemand (320), polonais (114), italien (90), néerlandais (55), russe (34), espagnol (29). Les autres ont moins de 15 pages.
 - **Anglais** : Template:Saved book de Wikilivres n'est inclus dans aucune page : y poser le lien ne servirait à rien. Le modèle utile est Template:Print version (plus de 500 pages), réservé aux administrateurs ; JackPotte s'y est opposé le 06/12/2026.
 - **Allemand** : le modèle des compilations cite déjà mediawiki2latex ; proposer Wikipedia2Book à côté, sans le remplacer.
@@ -132,7 +132,7 @@ Wikis non accessibles ce jour-là : état d'après `communication/communication-
 4. Revoir vers le 08/01/2027 les modèles modifiés le 31/12/2026 (en, es, ko, ja).
 5. meta : relancer la brève de Tech/News mi-janvier 2027.
 6. Revoir vers le 09/01/2027 les modèles modifiés et les demandes publiées le 02/01/2027.
-7. Wikilivres : compilations en russe (aperçu du lien à mettre au point) et en arabe (livres refusés par l'outil) ; versions imprimables, en commençant par le français après accord, JackPotte ayant refusé le même ajout en anglais.
+7. Wikilivres : compilations en russe (aperçu du lien à mettre au point) et en arabe (livres refusés par l'outil) ; versions imprimables des autres langues, après la réaction sur le modèle français.
 
 Chaque publication demande l'accord de l'utilisateur.
 
