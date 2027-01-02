@@ -158,6 +158,8 @@ Des tests automatisés existent sous `tests/` (stdlib `unittest`, lancés avec l
 
 - `test_books.py` : `scripts/books/books.py` et `arrange.py` sans réseau — articles retenus et écartés, livre, carte et compteur écrits sans doublon, longueur de l'introduction, sauts de page des poèmes, clôture de l'action ; plan de lecture (mêmes articles, volumes, comptes, fichiers réécrits à l'identique).
 
+- `test_books_thumbnails.py` : `scripts/books/thumbnails.py apply` ne remplace jamais la couverture d'un livre pour adultes, choisie à la main.
+
 - `test_benchmark.py` : `scripts/benchmark.py` contre un faux serveur local qui imite `/api/pdf/stream` (phases mesurées, pages comptées, événement `error`), scénario lu depuis un livre JSON du dépôt (`json_file`, `livre-reference-images` = `app/static/testPerformanceReference.json`, livre de référence figé), seuils du verdict (temps application par page : +50 % à surveiller, +100 % régression), cohérence de `scripts/benchmark/scenarios.json`.
 
 - `test_admin.py` : administrateurs en hexadécimal (défaut, variable, valeur invalide), cookies signés (falsification, expiration, état), connexion complète avec un faux Wikimédia (`admin.oauth_transport` = `httpx.MockTransport`), compte refusé, nom retiré de la liste, état ou code refusés, connexion non configurée, statistiques de `admin_summary_payload`.
